@@ -1,6 +1,6 @@
 # Orchard · 果园
 
-[简体中文](README.zh-CN.md) · [Research plan](docs/method.md) · [Pilot](pilot/README.md) · [Contribute a question](CONTRIBUTING.md)
+[简体中文](README.zh-CN.md) · [Research plan](docs/method.md) · [Pilot](pilot/README.md) · [Updates](CHANGELOG.md) · [Contribute a question](CONTRIBUTING.md)
 
 **How long does it take a solution to find its problem?**
 
@@ -11,6 +11,8 @@ We call these opportunities *fallen fruit*. The idea has already ripened in one 
 Orchard is an experiment in using AI to find these connections systematically. Our long-term goal is a research system that can read across fields, translate a problem into mathematics, try an existing method and hand a researcher **a claim they can check and a reason it might be wrong**.
 
 **Today** we have a human-guided pilot, a deliberately simple keyword baseline and offline experiments. The search and judgment still need people. We welcome corrections, prior work and independent reruns.
+
+**21 December · [Arithmetic tensor geometry](cases/atg/README.md)**  How much can four people extract using only local linear maps? Three copies of the signed tensor give **4 × 4** independent labels, with **4 × 5** impossible. In the limit, every nonzero rational parameter gives **two bits per copy**. [See the sixteen block sums](cases/atg/README.md#what-can-three-copies-do) · [Read the proof](cases/atg/proof.md) · [Check the formal statements](cases/atg/README.md#reproduce-the-checks)
 
 ## The first question is what counts
 
@@ -33,12 +35,13 @@ python orchard.py verify cold-chain
 | Question | Borrowed idea | What we can check |
 | --- | --- | --- |
 | [How many measurement settings does one lithium hydride instance need?](cases/lih/README.md) | Graph coloring and a counting argument | The published construction uses 18 groups. Two partitions attain **17**, and [a counting argument](cases/lih/hand-proof.md) rules out 16. Fewer groups can still cost more samples. |
+| [Can repeating an optimal three-copy protocol attain the limit?](cases/atg/README.md) | The square construction from arithmetic tensor geometry and interpolation | For the signed tensor, repeating the [optimal three-copy protocol](cases/atg/blocks.svg) gives **4/3 bits per copy**. Joint processing approaches **2 bits per copy**, even without external shared labels. |
 | [How different can two optimal wetland maps be?](cases/wetlands/README.md) | Graph cuts from image segmentation | At the 10% target, two optimal maps differ by **237 planning units** in a reconstruction using the archived tables. The paper's 50% recommendation is outside this result. |
 | [Which route improvements survive a fair comparison?](pilot/README.md) | Subset dynamic programming and route partitioning | Two published distance tables allow **156.3 → 148.0 km** and **51.1 → 49.7 km**. Field savings and priority remain open. |
 
-The [pilot ledger](pilot/index.csv) includes 100 deliberately selected papers. We fixed ten primary comparisons before computing alternatives. The cold-store example was an extra check within the 100. The measurement and wetland studies were separate follow-ups. **These numbers cannot estimate a discovery rate.**
+The [pilot ledger](pilot/index.csv) includes 100 deliberately selected papers. We fixed ten primary comparisons before computing alternatives. The cold-store example was an extra check within the 100. The measurement, wetland and arithmetic tensor geometry studies are separate follow-ups. **These numbers cannot estimate a discovery rate.**
 
-Run `python orchard.py verify --full` for the whole collection, including the second LiH proof checker and regeneration of three wetland certificates. It works offline with the standard library. Use `python orchard.py list` to pick a subset. The [optional sampling analysis](cases/lih/diagnostic.py) uses NumPy.
+Use `python orchard.py list` to pick a subset or `python orchard.py verify atg` for arithmetic tensor geometry. Run `python orchard.py verify --full` for all offline Python checks, including the second LiH checker, regeneration of three wetland certificates and the three-copy calculation from the path graph. The [Lean proof replay](cases/atg/README.md#reproduce-the-checks) is separate. The [optional sampling analysis](cases/lih/diagnostic.py) uses NumPy.
 
 ## What we want to build
 

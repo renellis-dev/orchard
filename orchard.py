@@ -19,6 +19,14 @@ BUNDLES = {
         "Several optimal maps at the same score",
         [("cases/wetlands/verify.py", "--self-test")],
     ),
+    "atg": (
+        "Arithmetic tensor geometry: four-party extraction and the three-copy optimum",
+        [
+            ("cases/atg/verify.py", "--self-test"),
+            ("cases/atg/compose.py",),
+            ("cases/atg/region.py",),
+        ],
+    ),
     "pilot": (
         "Selection, keyword errors and ten primary comparisons",
         [
@@ -73,6 +81,10 @@ def verify(target, full):
     integrity(target)
     for command in checks:
         execute(*command)
+    if target == "atg":
+        if full:
+            execute("cases/atg/crosscheck.py")
+        print("Finite checks only. For a fresh Lean build and replay, see cases/atg/README.md.")
     if full and target == "lih":
         print("Running the second implementation of the lower bound.", flush=True)
         execute("cases/lih/crosscheck.py")
@@ -95,7 +107,7 @@ def main():
     check.add_argument(
         "--full",
         action="store_true",
-        help="also run LiH's second proof checker and regenerate wetland flows",
+        help="also cross-check LiH and the ATG cluster state, and regenerate wetland flows",
     )
     args = parser.parse_args()
     if args.action == "list":

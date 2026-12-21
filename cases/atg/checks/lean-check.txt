@@ -1,0 +1,70 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib4 v4.19.0. Fresh directory, all local modules built from source, no local precompiled imports.
+ef305560dbd03a3437be17bf6d2c8d2157aa902b8a1a2d39e32ea93175cc6061  Bridge.lean
+bfbf6fbb52f5197cc815915cb0d88c73f205014bd4993fcdad86973f1531ce5f  Cube.lean
+652e2c7b6e95f8abdb4c3624cbedeaa6aeb88d16a9b249ebc8a4a4d3d732236a  Exclude36.lean
+7d524fb58b8fd555ba3dd5d516634d4ceb4dbc0b9607f87d08be42ee6d78aa81  Exclude45.lean
+4cdd3d723ba481d344dd208c67a6730fd5843892d5544b0589d97d4afc5fde3a  Interpolation.lean
+599b605c4d199d249ba5af2cae07c456c241a5a117353905e7f24fc5d09b679e  Limit.lean
+499cb3c3416b88c8ff60639e6518e91dbfec0fd6ae88bb8ce33055189f3313e5  Optimum.lean
+798ab52ad5076ca2080dc56db00299e85a504c35691bbc258039277314fc0ad2  Orbit.lean
+094742ba77a8246d353d137b19e48048f9e6aaf9f9b5e3c70c23910846bb802e  Parallel.lean
+25c6e08671caed7bb50bfce0b128194adce9dabae9a5ad860ad5f9f2a07e054f  PureLimit.lean
+19259512840e1751ff44b29d2842391a32d9953cb2c19b7ab8d5d21d7ae60f37  Rate.lean
+5df13abaaca1f153eadef3b89e27fe30caf4faa6207dfb1fe20608af3ca867c1  Relabel.lean
+23e3c2f872aaa40c400fef734a3cd729d4a08650acad7a8e9fa4160572b5a9c6  ReplayProject.lean
+f6afa32280c7f92ec15c59b5b33b6703425180f5468188d89a3054063826abce  Reuse.lean
+7e3a9fde246990163152e8f0fbf0a4bd05d25730e8d0d469547cbf73301a0499  Rigidity.lean
+a8fc5bd55ca550a3fdfb00f2e8861cc637d32a9635a3a40c03ee5149675d8595  Tags.lean
+45b109decd1a4cad24367b95890f6712c1b3ce4bb9e599d3256cd211d66c83a7  Unassisted.lean
+112eac9927ec203705fab9ec0dcbdcb3250fbece8e1f58cc4e9f85cbfde8d4f2  Walsh.lean
+Checking Rigidity
+'ExactExtraction.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactExtraction.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Walsh
+'ExactExtraction.unitW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactExtraction.walsh_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Cube
+'ExactExtraction.noColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Tags
+'ExactExtraction.tag_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Exclude45
+'ExactExtraction.exclude45' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Exclude36
+'ExactExtraction.exclude36' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Optimum
+'ExactExtraction.question_after_C6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactExtraction.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactExtraction.three_copy_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Interpolation
+'Readable.local_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readable.exp_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Parallel
+'Readable.parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Reuse
+'Readable.substitute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readable.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readable.rounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Rate
+'Readable.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readable.cubic_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readable.full_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readable.question_C11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Limit
+'Readable.eto_extraction_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Unassisted
+'Readable.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readable.self_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Readable.unassisted_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PureLimit
+'Readable.unassisted_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Bridge
+'Readable.signed_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Relabel
+'Relabelled.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Relabelled.exact_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Relabelled.cheaper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Orbit
+'EdgeSum.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EdgeSum.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+All 17 modules accepted.

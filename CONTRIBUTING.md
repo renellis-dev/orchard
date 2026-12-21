@@ -29,6 +29,8 @@ Keep source and license information alongside a minimal instance. Include the ba
 
 From the root, run `python orchard.py verify --full`. The core checks require Python 3.10+ with assertions enabled. If you intentionally change an evidence file, document why and update its line in [evidence.sha256](evidence.sha256). Keep the two historical pilot snapshots intact and place subsequent corrections in a separate record.
 
+For an [arithmetic tensor geometry](cases/atg/README.md) replication, include the source page, Lean declaration and toolchain version. Say which of the Python checks, Lean build and kernel replay you ran. A mismatch between the published question and its formal statement is worth reporting even when every check succeeds.
+
 ## 中文说明
 
 最有价值的贡献，可能是你所在学科里人人都默认、外行却总会漏掉的一条限制。**只带问题来也可以。** 更早的解、能推翻结论的反例和独立复算，都欢迎[开一条公开议题](https://github.com/renellis-dev/orchard/issues/new)。
@@ -55,3 +57,5 @@ From the root, run `python orchard.py verify --full`. The core checks require Py
 提交新计算时，附上来源、许可、最小输入、原方案、候选解和验算办法，最好再带一个应被拒绝的例子。失败过程和适用边界也值得保留。优先提供离线、可单独运行的程序，避免验算时执行下载来的研究代码。
 
 在根目录运行 `python orchard.py verify --full`。Python 最低为 3.10，请保留断言。若有意更改证据文件，说明原因并更新[校验清单](evidence.sha256)对应行。首轮的两份历史快照保留原样，后续更正单列。
+
+复核[算术张量几何](cases/atg/README.zh-CN.md)时，请给出原文页码、Lean 定理名、工具链版本，并注明实际运行了 Python 检查、Lean 编译、内核重放中的哪几项。即使计算都通过，发现原题与形式化表述有出入也值得单独报告。

@@ -1,0 +1,34 @@
+# 果园更新 · Orchard updates
+
+[中文首页](README.zh-CN.md) · [English home](README.md)
+
+## 2026-12-21 · 算术张量几何
+
+[进入新模块](cases/atg/README.zh-CN.md) · [中文主证明](cases/atg/proof.zh-CN.md) · [原文与查新](cases/atg/sources.zh-CN.md)
+
+在氢化锂那道题里，排出 17 组只做完了一半，还得证明 16 组不可能。这次也有同样的一道坎。用一张小表能把三份符号张量变成两对各有 4 种取值的独立标签。可要证明最优，得排除四个人各自使用**任意有理矩阵**时可能做得更好的情况。
+
+- **恰好三份。** [Eto 第 58 页](https://hexagonmath.org/pdf/2612.04265v1#page=58)问能否提取 $4\times5$。我们证明它和 $3\times6$ 都不可行，最大维数积就是 **16**。可以从[这张图](cases/atg/blocks.svg)开始手算。
+- **允许联合处理很多份。** 同一例子的三份最优方案重复使用，每份只能得到 $4/3$ 比特。借用 OpenAI [《Arithmetic tensor geometry》第 7 节](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L1870-L1908)的办法，先完成插值再回收共享标签，极限达到 **2 比特/份**。这对 [Eto 定义](https://hexagonmath.org/pdf/2612.04265v1#page=36)中的每个非零有理参数都成立，完全不借外部标签时也达到同一极限。
+- **保留一个失败例。** 过早回收标签会在应当为零的位置产生 $-45/2$。新模块把这条错误捷径变成了[回归检验](cases/atg/compose.py)。
+
+从仓库根目录运行以下命令。第一条复算有限例子，第二条还从路径图重建三份簇态、核对分组和图示。两者仅用 Python 3.10+ 标准库。
+
+~~~sh
+python orchard.py verify atg
+python orchard.py verify atg --full
+~~~
+
+两道主问题、无辅助极限和两条补充结论已通过 [Lean 4 内核检查](cases/atg/README.zh-CN.md#两层复核)。一般稀疏矩阵与多标签的推广另有书面论证。形式定义与原题的对应、同行评议和优先权仍需独立审查。本模块独立于首轮的 100 篇样本和十篇主试，两份历史快照保持原样。
+
+## 2026-12-21 · Arithmetic tensor geometry
+
+[Explore the module](cases/atg/README.md) · [Full argument](cases/atg/proof.md) · [Reproduce the checks](cases/atg/README.md#reproduce-the-checks)
+
+The LiH study needed a construction with 17 groups and a proof that 16 could never suffice. The new case has a similar challenge. A small table gives two independent four-valued labels from three signed tensors. Proving optimality means covering **arbitrary rational matrices** at all four sites.
+
+- **Exactly three copies.** [Eto's question on p. 58](https://hexagonmath.org/pdf/2612.04265v1#page=58) asks if $4\times5$ is possible. We exclude both $4\times5$ and $3\times6$. The [sixteen block sums](cases/atg/blocks.svg) attain the maximum product, **16**.
+- **Many copies.** Repeating the optimal three-copy protocol gives $4/3$ bits per input. Adapting [OpenAI's square construction](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L1870-L1908), we first finish interpolation and then reuse a common label. The [extraction rate](https://hexagonmath.org/pdf/2612.04265v1#page=36) reaches **two bits per copy** for every nonzero rational parameter. The same limit holds without external labels.
+- **A failing shortcut.** Reusing a label prematurely yields $-45/2$ in an entry that must vanish. The [regression test](cases/atg/compose.py) reproduces that failure.
+
+Run `python orchard.py verify atg` with Python 3.10+ for the finite calculations. Add `--full` to start from the path graph and cross-check the witness, diagram and recorded proof metadata. The separate Lean 4 project checks both central answers, the unassisted limit and two additional results. Sparse and multiple-label extensions have written proofs. Independent review of the problem translation and priority is still needed. The new module leaves the pilot sample of 100 papers and its ten primary comparisons unchanged.

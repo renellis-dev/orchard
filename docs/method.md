@@ -46,6 +46,12 @@ A candidate, a feasible improvement, an optimality proof, a priority claim and a
 
 AI helped identify, implement and check the current examples. Different code paths and repeated runs can still share a bad reading of a table. We reserve “external replication” for work by another research group that obtains the inputs and reconstructs the comparison.
 
+### Translating a question into a theorem
+
+The [arithmetic tensor geometry study](../cases/atg/README.md) illustrates a trap. Its witness uses only signs and groups of indices. The original question allows four arbitrary rational matrices. An exhaustive search over groups would leave that gap open. In this case both shapes that could beat the witness require equality in a rank inequality, and equality forces a reduction to weighted groups.
+
+First check the quantifiers and permitted maps against the source. Then use original coordinates to recompute the small example and a known failure. Finally have Lean check the general statement, including [the equivalence between the two coordinate descriptions](../cases/atg/lean/Bridge.lean). The fidelity of the translation and priority of the result remain questions for independent readers.
+
 ## The next experiment
 
 **Hypothesis.** Given equal access to sources and equal review budgets, structural translation will deliver more verifiable transfers than the [keyword baseline](../pilot/screen.py). The first batch was used while designing the rules. It is training material for this question.

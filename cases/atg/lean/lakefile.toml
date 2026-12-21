@@ -1,0 +1,20 @@
+name = "atg_extraction"
+version = "0.1.0"
+defaultTargets = ["Optimum", "Limit", "Bridge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "Optimum"
+roots = ["Rigidity", "Walsh", "Tags", "Cube", "Exclude45", "Exclude36", "Optimum"]
+
+[[lean_lib]]
+name = "Limit"
+roots = ["Interpolation", "Parallel", "Reuse", "Rate", "Limit", "Unassisted", "PureLimit"]
+
+[[lean_lib]]
+name = "Bridge"
+roots = ["Bridge", "Relabel", "Orbit"]

@@ -1,0 +1,14 @@
+Modules 17, safe declarations 395, theorem entries 289, unsafe/partial codegen entries skipped 604.
+Rechecked ExactExtraction.question_after_C6
+Rechecked ExactExtraction.three_copy_optimum
+Rechecked Readable.eto_extraction_rate
+Rechecked Readable.unassisted_all
+Rechecked Readable.unassisted_limit
+Rechecked Readable.bridge
+Rechecked Readable.signed_three
+Rechecked Relabelled.original
+Rechecked Relabelled.exact_all
+Rechecked Relabelled.cheaper
+Rechecked EdgeSum.obstruction
+Rechecked EdgeSum.sharp
+PASS. Kernel replay with only upstream dependencies preloaded.

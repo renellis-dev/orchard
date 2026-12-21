@@ -16,6 +16,14 @@ Suggested credit for a figure or text excerpt, with the actual commit substitute
 
 For a scientific result please also cite the original study, input version and checker path. See [CITATION.cff](CITATION.cff). AI tools assisted with screening, coding, verification and writing. Source citations imply no endorsement of the Orchard analysis.
 
+## Arithmetic tensor geometry · 算术张量几何
+
+The [module](cases/atg/README.md) studies questions from Tokuhiro Eto, [*The Integers We Thought We Knew*, Hexagon 2612.04265v1](https://hexagonmath.org/2612.04265v1), §7.6 and Appendix C. It adapts the readable-label inequality and square construction from OpenAI, [*Arithmetic tensor geometry*](https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026), Corollary 4.1 and §7.1. The extension to blocked comparison cites OpenAI, [*Adelic comparison for tensors and Hodge filtrations*](https://github.com/openai/math/tree/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026), Definition A.2 and Lemma A.3. Both OpenAI releases are dated 11 December 2026 in the repository.
+
+Orchard's original Lean and Python sources are covered by the project software license. The explanatory proofs, Typst manuscript and diagram follow the writing and illustration terms above. Upstream papers, programs and binaries are excluded. [Lean](https://github.com/leanprover/lean4/tree/v4.19.0) and [mathlib](https://github.com/leanprover-community/mathlib4/tree/v4.19.0) are separate dependencies for formal verification. The numerical witness and the verification records are Orchard outputs.
+
+[算术张量几何模块](cases/atg/README.zh-CN.md)使用上述公开论文的问题、定义和方法。[原文定位](cases/atg/sources.zh-CN.md)区分原有结果和本研究的推导。新写的 Lean 与 Python 程序沿用项目代码许可，证明文稿、排印稿和图示沿用文稿许可。仓库只给出上游文献与工具链的链接和版本。
+
 ## Redistributed inputs
 
 | Material | Credit and terms | Changes |

@@ -1,0 +1,30 @@
+$ python -I -S verify.py --self-test
+Exact 4 x 4 witness. Output entries checked = 256
+4 x 5 excluded. Row families x frequencies, extremal and mixed candidates = (48657, 1134, 168)
+3 x 6 excluded. Row families x singleton subsets = 543900
+Maximum product at n = 3, kappa = -1, J = 1 is 16.
+Three-term relabelling. Rational parameters checked = 61
+Two-input modular tests. Parity cases checked = 36450
+Laurent block. Index tuples checked = 15333
+Self-test passed. Three corruptions rejected and affine sanity tests passed.
+PASS. Finite checks complete. See the proofs for the general statements.
+
+$ python -I -S compose.py
+rounds = 2  target = (4, 4)  entries = 256
+rounds = 3  target = (8, 8)  entries = 4096
+rounds = 3  target = (8, 8)  entries = 4096
+rounds = 2  target = (6, 4)  entries = 576
+rounds = 2  target = (6, 2)  entries = 144
+Parallel batch p = 2  nonzero entries including returned labels = 64
+Parallel batch p = 2  nonzero entries including returned labels = 324
+Rejected an incorrect tag update at site a.
+Rejected premature reuse. Spurious off-diagonal coefficient = -45/2
+PASS. Exact rational contractions including off-diagonal entries.
+
+$ python -I -S region.py
+Certified by rational intervals: 0.36907024642854 < t* < 0.36907024642855
+0.0500444728116 < gamma* < 0.0500444728118
+1.03529683762 < 2^gamma* < 1.03529683763
+Frontier consistency (floating-point only), samples = 294
+W2 basis exchange: all 16 coefficients checked exactly.
+PASS. The boundary proof is in the note.
