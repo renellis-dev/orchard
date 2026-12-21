@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="352" viewBox="0 0 1160 352" role="img" aria-labelledby="title desc">
+<title id="title">A cubic bridge and a maximizing placement</title>
+<desc id="desc">Two copies of a subdivided K4. On each half use the word AABBACCC, including the common bridge 7. Circles denote A, diamonds B and squares C. The Euclidean triangle has lengths AB = BC = 2/3 and AC = 8/9.</desc>
+<rect width="1160" height="352" fill="#f6f9fb" rx="16"/>
+<path d="M752 28V324" stroke="#c6d2dc" stroke-width="1.5"/>
+<path d="M242 311L305 176" fill="none" stroke="#037669" stroke-width="5" stroke-linecap="round"/>
+<path d="M242 41L305 176" fill="none" stroke="#037669" stroke-width="5" stroke-linecap="round"/>
+<path d="M39 176L242 41" fill="none" stroke="#b34d13" stroke-width="5" stroke-linecap="round"/>
+<path d="M168 176L242 311" fill="none" stroke="#b34d13" stroke-width="5" stroke-linecap="round"/>
+<path d="M168 176L39 176" fill="none" stroke="#037669" stroke-width="5" stroke-linecap="round"/>
+<path d="M168 176L242 41" fill="none" stroke="#39549d" stroke-width="5" stroke-linecap="round"/>
+<path d="M39 176L242 311" fill="none" stroke="#39549d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="273.5" cy="243.5" r="17" fill="#037669" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="273.5" y="250.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">0</text>
+<circle cx="273.5" cy="108.5" r="17" fill="#037669" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="273.5" y="115.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">1</text>
+<path d="M140.5 87.5l21 21 -21 21 -21 -21Z" fill="#b34d13" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="140.5" y="115.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">2</text>
+<path d="M205 222.5l21 21 -21 21 -21 -21Z" fill="#b34d13" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="205" y="250.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="103.5" cy="176" r="17" fill="#037669" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="103.5" y="182.7" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">4</text>
+<rect x="189" y="92.5" width="32" height="32" rx="4" fill="#39549d" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="205" y="115.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">5</text>
+<rect x="124.5" y="227.5" width="32" height="32" rx="4" fill="#39549d" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="140.5" y="250.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">6</text>
+<path d="M498 311L435 176" fill="none" stroke="#037669" stroke-width="5" stroke-linecap="round"/>
+<path d="M498 41L435 176" fill="none" stroke="#037669" stroke-width="5" stroke-linecap="round"/>
+<path d="M701 176L498 41" fill="none" stroke="#b34d13" stroke-width="5" stroke-linecap="round"/>
+<path d="M572 176L498 311" fill="none" stroke="#b34d13" stroke-width="5" stroke-linecap="round"/>
+<path d="M572 176L701 176" fill="none" stroke="#037669" stroke-width="5" stroke-linecap="round"/>
+<path d="M572 176L498 41" fill="none" stroke="#39549d" stroke-width="5" stroke-linecap="round"/>
+<path d="M701 176L498 311" fill="none" stroke="#39549d" stroke-width="5" stroke-linecap="round"/>
+<circle cx="466.5" cy="243.5" r="17" fill="#037669" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="466.5" y="250.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">0</text>
+<circle cx="466.5" cy="108.5" r="17" fill="#037669" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="466.5" y="115.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">1</text>
+<path d="M599.5 87.5l21 21 -21 21 -21 -21Z" fill="#b34d13" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="599.5" y="115.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">2</text>
+<path d="M535 222.5l21 21 -21 21 -21 -21Z" fill="#b34d13" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="535" y="250.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="636.5" cy="176" r="17" fill="#037669" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="636.5" y="182.7" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">4</text>
+<rect x="519" y="92.5" width="32" height="32" rx="4" fill="#39549d" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="535" y="115.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">5</text>
+<rect x="583.5" y="227.5" width="32" height="32" rx="4" fill="#39549d" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="599.5" y="250.2" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">6</text>
+<path d="M305 176H435" stroke="#39549d" stroke-width="5"/>
+<rect x="354" y="160" width="32" height="32" rx="4" fill="#39549d" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="370" y="182.7" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">7</text>
+<circle cx="39" cy="176" r="8.5" fill="#142e41" stroke="white" stroke-width="2"/>
+<circle cx="701" cy="176" r="8.5" fill="#142e41" stroke="white" stroke-width="2"/>
+<circle cx="168" cy="176" r="8.5" fill="#142e41" stroke="white" stroke-width="2"/>
+<circle cx="572" cy="176" r="8.5" fill="#142e41" stroke="white" stroke-width="2"/>
+<circle cx="242" cy="41" r="8.5" fill="#142e41" stroke="white" stroke-width="2"/>
+<circle cx="498" cy="41" r="8.5" fill="#142e41" stroke="white" stroke-width="2"/>
+<circle cx="242" cy="311" r="8.5" fill="#142e41" stroke="white" stroke-width="2"/>
+<circle cx="498" cy="311" r="8.5" fill="#142e41" stroke="white" stroke-width="2"/>
+<circle cx="305" cy="176" r="8.5" fill="#142e41" stroke="white" stroke-width="2"/>
+<circle cx="435" cy="176" r="8.5" fill="#142e41" stroke="white" stroke-width="2"/>
+<path d="M824 249L956 101.419513L1088 249Z" stroke="#254458" fill="#e4eef2" stroke-width="4"/>
+<circle cx="824" cy="249" r="21" fill="#037669" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="824" y="255.7" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">A</text>
+<path d="M956 76.4195l25 25 -25 25 -25 -25Z" fill="#b34d13" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="956" y="108.12" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">B</text>
+<rect x="1068" y="229" width="40" height="40" rx="4" fill="#39549d" stroke="#f6f9fb" stroke-width="2.5"/>
+<text x="1088" y="255.7" font-family="Calibri,DejaVu Sans,sans-serif" fill="#ffffff" font-size="21" font-weight="bold" text-anchor="middle">C</text>
+<text x="854" y="157" font-family="Calibri,DejaVu Sans,sans-serif" fill="#18354a" font-size="25" font-weight="bold" text-anchor="middle">2/3</text>
+<text x="1058" y="157" font-family="Calibri,DejaVu Sans,sans-serif" fill="#18354a" font-size="25" font-weight="bold" text-anchor="middle">2/3</text>
+<text x="956" y="286" font-family="Calibri,DejaVu Sans,sans-serif" fill="#18354a" font-size="25" font-weight="bold" text-anchor="middle">8/9</text>
+</svg>

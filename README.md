@@ -12,6 +12,8 @@ Orchard is an experiment in using AI to find these connections systematically. O
 
 **Today** we have a human-guided pilot, a deliberately simple keyword baseline and offline experiments. The search and judgment still need people. We welcome corrections, prior work and independent reruns.
 
+**21 December · [Euclidean tensor geometry](cases/etg/README.md)**  Each side of a cubic bridge has ten optimal placements. How much freedom remains across the bridge? Every cross distance is forced. The normalized Ptolemaic maximum of its line graph is **64/3** with exactly **100 labelled optimizers**. The graph tensor application uses five external hypotheses. [See the graph](cases/etg/README.md#read-the-left-half-first) · [Proof](cases/etg/proof.md) · [Verification](cases/etg/README.md#verification)
+
 **21 December · [Arithmetic tensor geometry](cases/atg/README.md)**  How much can four people extract using only local linear maps? Three copies of the signed tensor give **4 × 4** independent labels, with **4 × 5** impossible. In the limit, every nonzero rational parameter gives **two bits per copy**. [See the sixteen block sums](cases/atg/README.md#what-can-three-copies-do) · [Read the proof](cases/atg/proof.md) · [Check the formal statements](cases/atg/README.md#reproduce-the-checks)
 
 ## The first question is what counts
@@ -35,13 +37,14 @@ python orchard.py verify cold-chain
 | Question | Borrowed idea | What we can check |
 | --- | --- | --- |
 | [How many measurement settings does one lithium hydride instance need?](cases/lih/README.md) | Graph coloring and a counting argument | The published construction uses 18 groups. Two partitions attain **17**, and [a counting argument](cases/lih/hand-proof.md) rules out 16. Fewer groups can still cost more samples. |
+| [How large is the edge sum of a cubic bridge's line graph?](cases/etg/README.md) | Spectral geometry, quadratic mass tests and certificates | Closing a **1/15** gap also gives exact results for a family of graphs and [uniform stability](cases/etg/lean/Stability.lean). |
 | [Can repeating an optimal three-copy protocol attain the limit?](cases/atg/README.md) | The square construction from arithmetic tensor geometry and interpolation | For the signed tensor, repeating the [optimal three-copy protocol](cases/atg/blocks.svg) gives **4/3 bits per copy**. Joint processing approaches **2 bits per copy**, even without external shared labels. |
 | [How different can two optimal wetland maps be?](cases/wetlands/README.md) | Graph cuts from image segmentation | At the 10% target, two optimal maps differ by **237 planning units** in a reconstruction using the archived tables. The paper's 50% recommendation is outside this result. |
 | [Which route improvements survive a fair comparison?](pilot/README.md) | Subset dynamic programming and route partitioning | Two published distance tables allow **156.3 → 148.0 km** and **51.1 → 49.7 km**. Field savings and priority remain open. |
 
-The [pilot ledger](pilot/index.csv) includes 100 deliberately selected papers. We fixed ten primary comparisons before computing alternatives. The cold-store example was an extra check within the 100. The measurement, wetland and arithmetic tensor geometry studies are separate follow-ups. **These numbers cannot estimate a discovery rate.**
+The [pilot ledger](pilot/index.csv) includes 100 deliberately selected papers. We fixed ten primary comparisons before computing alternatives. The cold-store example was an extra check within the 100. The measurement, wetland and both tensor geometry studies are separate follow-ups. **These numbers cannot estimate a discovery rate.**
 
-Use `python orchard.py list` to pick a subset or `python orchard.py verify atg` for arithmetic tensor geometry. Run `python orchard.py verify --full` for all offline Python checks, including the second LiH checker, regeneration of three wetland certificates and the three-copy calculation from the path graph. The [Lean proof replay](cases/atg/README.md#reproduce-the-checks) is separate. The [optional sampling analysis](cases/lih/diagnostic.py) uses NumPy.
+Use `python orchard.py list` to pick a subset or run `python orchard.py verify atg` and `python orchard.py verify etg --full` for the two tensor geometry studies. Run `python orchard.py verify --full` for all offline Python checks, including the second LiH checker, regeneration of three wetland certificates, the three-copy calculation from the path graph and independent interpolation of the bridge certificates. The [four-party](cases/atg/README.md#reproduce-the-checks) and [bridge](cases/etg/README.md#verification) Lean builds run separately. The [optional sampling analysis](cases/lih/diagnostic.py) uses NumPy.
 
 ## What we want to build
 

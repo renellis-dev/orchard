@@ -1,0 +1,57 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib4 v4.19.0 from local cache. Fresh local build. Lake reported the git/path source override below.
+693d9f113d13fe8a754ad6ff0284925c48117a7035baddcb0a3fedce5dfa876d  Algebra.lean
+3c183b2f4adaf9a676a5e3aaa1d23b618dd4fce5a82c938f45bd2dedc0f67fbd  Ambient.lean
+ff225a25215d8025a4342b59268ff044ed78fce06c463eeae6b18410cc1097ee  Bouquet.lean
+e9b4a6f4ff5a8123e02d422b8cf16bd11020019e18b333bcc65325dde926eb5f  Cell0.lean
+d1348dbd9da2fecad34e4628deb1f40c795c8bd02a810bf6b78dfb263789c79c  Cell2.lean
+85521f17b9b52775136a4c4a8308e26e98e59f83f7dc6c4790220a6c4a350f6b  Cell3.lean
+fad299285f7481caa7883972c640cd8527af0dfabf7bfa09afea9a476202b939  Certificate.lean
+a4f556e29db6be86850cbdd06a106ec198154b0d4331008ef9ce0de88ae5b95c  Geometry.lean
+20371ca520a84a465664eb312ec291d80ad858680cdb75cb72454d65ef77a45b  Gluing.lean
+76fbc6bd0daa79eab2d496bf412f38f4d3e581f2b1d32869748981927784e926  Local.lean
+a38c7f55159ef9c0527d7f9367f26c3470879a4a28167ac6996e3226a4a69ffd  OrchardETG.lean
+0f43f9e254242169cbff84e0ce52f6646283ce71899061da3f7e98bffcc70e57  Perturbation.lean
+4ca307527ee4685386e4f5a5f8f49173552f26db4a9f19c3156899a01cece39c  Quantitative.lean
+e7156065dda856ce7497682fbf19cc4ce2986f44851b9f63ecfb6c375785c2e0  ReplayProject.lean
+7bdf53dbc11bb43713cd77b58366af1b167772b4974b77387812fb8304467286  Stability.lean
+e5f8fa94139502ac68801abe2cf1b4f8990db1080df59c199b75a89b8d92472d  Transport.lean
+21a072ce65d39d2764891788a9966b77d226ed8b66ab0757e96a10e15878cd37  lakefile.toml
+55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+✔ [1000/1015] Built Algebra
+✔ [1001/1015] Built Geometry
+✔ [1002/1015] Built Certificate
+✔ [1003/1015] Built Transport
+✔ [1004/1015] Built Cell0
+✔ [1005/1015] Built Cell2
+✔ [1006/1015] Built Cell3
+✔ [1007/1015] Built Local
+✔ [1008/1015] Built Ambient
+✔ [1009/1015] Built Gluing
+✔ [1010/1015] Built Bouquet
+✔ [1011/1015] Built Quantitative
+✔ [1012/1015] Built Stability
+✔ [1013/1015] Built Perturbation
+ℹ [1014/1015] Built OrchardETG
+info: ././././OrchardETG.lean:5:0: 'Orchard.passes_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:6:0: 'Orchard.split_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:7:0: 'Orchard.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:8:0: 'Orchard.cell0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:9:0: 'Orchard.cell2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:10:0: 'Orchard.cell3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:11:0: 'Orchard.all_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:12:0: 'Orchard.local_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:13:0: 'Orchard.half_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:14:0: 'Orchard.glued' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:15:0: 'Orchard.bouquet_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:16:0: 'Orchard.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:17:0: 'Orchard.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:18:0: 'Orchard.winner_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:19:0: 'Orchard.bridge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:20:0: 'Orchard.bridge_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:21:0: 'Orchard.bridge_optima' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:22:0: 'Orchard.uniform_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././OrchardETG.lean:23:0: 'Orchard.sharp_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+37.85 s 2301128 KiB

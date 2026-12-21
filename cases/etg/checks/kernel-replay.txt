@@ -1,0 +1,23 @@
+warning: manifest out of date: source kind (git/path) of dependency 'mathlib' changed; use `lake update mathlib` to update it
+Modules 15, safe declarations 663, theorem entries 376, unsafe/partial codegen entries skipped 12964.
+Rechecked Orchard.passes_sound
+Rechecked Orchard.split_pos
+Rechecked Orchard.checked
+Rechecked Orchard.cell0
+Rechecked Orchard.cell2
+Rechecked Orchard.cell3
+Rechecked Orchard.all_cells
+Rechecked Orchard.local_estimate
+Rechecked Orchard.half_bound
+Rechecked Orchard.glued
+Rechecked Orchard.bouquet_bound
+Rechecked Orchard.attained
+Rechecked Orchard.rigid
+Rechecked Orchard.winner_count
+Rechecked Orchard.bridge_bound
+Rechecked Orchard.bridge_sharp
+Rechecked Orchard.bridge_optima
+Rechecked Orchard.uniform_stability
+Rechecked Orchard.sharp_family
+PASS. Kernel replay with only upstream dependencies preloaded.
+26.15 s 2476188 KiB

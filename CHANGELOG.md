@@ -2,6 +2,18 @@
 
 [中文首页](README.zh-CN.md) · [English home](README.md)
 
+## 2026-12-21 · 欧氏张量几何
+
+[十顶点桥图](cases/etg/README.zh-CN.md) · [中文证明](cases/etg/proof.zh-CN.md) · [English proof](cases/etg/proof.md) · [原文与查新](cases/etg/sources.zh-CN.md)
+
+[Tomar 点名的另一张十顶点图](https://hexagonmath.org/pdf/2612.00226v8#page=50)原有上下界相差 $1/15$。我们在每侧证出 $32/3$ 的精确界，再用取等处的质量约束确定跨桥距离。整张线图的托勒密最大值为 $64/3$，有 100 个带标号的最优距离矩阵，按图的对称性合并为 6 类。
+
+- 推广到 $m$ 份共点，最优值为 $32m/3$，最优矩阵有 $10^m$ 个。给出与份数无关的平方根稳定性界及次数不能提高的例子。
+- [Lean 内核重放](cases/etg/checks/kernel-replay.txt)覆盖几何命题。图张量的渐近秩结论沿用外部谱理论与矩形乘法的五项前提。独立评审与先例核查仍需继续。
+- `python orchard.py verify etg --full` 用标准库跑两套证书计算、十顶点图分类和重建检查。另见[算术张量几何的 16 页中文稿](cases/atg/paper.zh-CN.pdf)。
+
+The new [Euclidean tensor geometry study](cases/etg/README.md) closes the $1/15$ gap for the cubic bridge. It gives exact optima, counts and stability for all numbers of copies sharing a port. The [tensor application](cases/etg/proof.md#7-tensor-consequence-and-the-role-of-euclidean-geometry) is conditional. The formal proof covers normalized real distances. These research drafts are separate from the pilot.
+
 ## 2026-12-21 · 算术张量几何
 
 [进入新模块](cases/atg/README.zh-CN.md) · [中文主证明](cases/atg/proof.zh-CN.md) · [原文与查新](cases/atg/sources.zh-CN.md)

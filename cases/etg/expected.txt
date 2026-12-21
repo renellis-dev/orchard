@@ -1,0 +1,20 @@
+5 stars, 15 edges per half. 10 centers in 3 orbits. 100 labelled gluings.
+Cell 0: 198 rows (16 multiplier terms), D <= 13757431525415424, det(B) has 381 digits.
+Cell 2: 205 rows (14 multiplier terms), D <= 128433468896253480960, det(B) has 492 digits.
+Cell 3: 216 rows (15 multiplier terms), D <= 148412825607720960, det(B) has 404 digits.
+All 619 rows exact. Local stability K=24, L=5.
+Sharp sums 32/3, 64/3. The tensor application uses external hypotheses.
+15 negative controls rejected.
+Cell 0: 198 signed-identity terms, 434 integer squares.
+Cell 2: 205 signed-identity terms, 434 integer squares.
+Cell 3: 216 signed-identity terms, 434 integer squares.
+Matched 15 edges, 28 pair slots, 10 centers, 4 symmetries and 18 Lean project files.
+Found 19 matching theorem entries in the two saved transcripts. No Lean run here.
+6,561 words, 10 centers, 4 local symmetries, 6 global orbits.
+1,305 exact evaluations and 6 reverse rational Schur tests passed.
+order   all labelled   fixed neighbors   3-colorable   Petersen   bridge
+    4              1                 1             1          0        0
+    6             70                 7             7          0        0
+    8         19,355               553           553          0        0
+   10     11,180,820           133,105       131,395        360    1,350
+Rebuilt the original graph and triangle diagram.

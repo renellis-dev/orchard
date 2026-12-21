@@ -12,6 +12,8 @@
 
 **目前走到了哪一步？** 我们做了一轮有人参与筛选和判断的试验，留下了一个简单的关键词筛法和一组能离线复算的案例。自动检索、建模和独立审查还没有连成一套系统。
 
+**12 月 21 日更新 · [欧氏张量几何](cases/etg/README.zh-CN.md)**　十顶点桥图的两侧各有十种最优布局，桥另一侧的距离还能任选吗？我们证明所有跨桥距离都被固定，线图的归一化托勒密极值为 **64/3**，最优距离矩阵恰有 **100 个**。相应张量指数有五项外部前提。[看图手算](cases/etg/README.zh-CN.md#先读半张图) · [证明](cases/etg/proof.zh-CN.md) · [复核](cases/etg/README.zh-CN.md#怎样复核)
+
 **12 月 21 日更新 · [算术张量几何](cases/atg/README.zh-CN.md)**　四个人各做一次局部变换，从三份输入中能提取多大的两对独立标签？符号情形恰好能做到 **4 × 4**，做不到 **4 × 5**。份数增加时，每个非零有理参数的提取率都趋于 **2 比特/份**。[看 16 个分块怎样抵消](cases/atg/README.zh-CN.md#三份恰好能得到多少) · [手算证明](cases/atg/proof.zh-CN.md) · [核验范围](cases/atg/README.zh-CN.md#两层复核)
 
 ## 先弄明白，谁的奶算进去
@@ -35,13 +37,14 @@ python orchard.py verify cold-chain
 |原问题|借来的方法|可以核查的结论|
 |---|---|---|
 |[这份氢化锂数据，至少要分几组测量？](cases/lih/README.zh-CN.md)|图着色与计数证明|公开方案用了 18 组。我们给出两份 **17 组**方案，也[证明了 16 组不可能](cases/lih/proof.zh-CN.md)。组数少了，采样代价仍可能更高。|
+|[三正则桥图的距离总和有多大？](cases/etg/README.zh-CN.md)|谱几何、质量不等式与二次证书|上下界原来只差 **1/15**。消去这个缺口还能得到一族共点图的精确值和[稳定性](cases/etg/lean/Stability.lean)。|
 |[把三份的最优方案反复用，能达到极限吗？](cases/atg/README.zh-CN.md)|算术张量几何的平方构造与插值|符号例子中，重复[三份最优方案](cases/atg/blocks.svg)每份只能得到 **4/3 比特**。联合处理许多份可以逼近 **2 比特/份**，也无需外部共享标签。|
 |[两个同样最优的湿地保护方案，地图能差多少？](cases/wetlands/README.zh-CN.md)|图像分割里的最小割|按公开表格重建，10% 目标下两份最优方案相差 **237 个地块**。这一结论不涉及论文主推的 50% 方案。|
 |[哪些配送路线确实能缩短？](pilot/README.zh-CN.md)|子集动态规划与回路分割|按两份公开距离表，分别从 **156.3 缩到 148.0 公里**、从 **51.1 缩到 49.7 公里**。实际能省多少、是否已有先例，还需另查。|
 
-[首轮账本](pilot/screening.zh-CN.csv)收了 100 篇有意挑选的论文。我们先定下十篇主试和各自的比较指标，再求替代解。冷库题来自这 100 篇，属于筛查后加试。氢化锂、湿地和算术张量几何单列研究。**这批数字不能用来估计科研发现的命中率。**
+[首轮账本](pilot/screening.zh-CN.csv)收了 100 篇有意挑选的论文。我们先定下十篇主试和各自的比较指标，再求替代解。冷库题来自这 100 篇，属于筛查后加试。氢化锂、湿地和两项张量几何研究单列。**这批数字不能用来估计科研发现的命中率。**
 
-运行 `python orchard.py list` 查看单项入口。`python orchard.py verify atg` 单独复算算术张量几何。`python orchard.py verify --full` 用标准库离线跑全部 Python 检查，含氢化锂的第二套验算、湿地的三份证书重建，以及从路径图重算三份簇态的提取。重新检查一般定理请另跑 [Lean 内核验证](cases/atg/README.zh-CN.md#两层复核)。[采样代价分析](cases/lih/diagnostic.py)另需 NumPy。
+运行 `python orchard.py list` 查看单项入口。`python orchard.py verify atg` 与 `python orchard.py verify etg --full` 分别核验算术和欧氏张量几何。`python orchard.py verify --full` 用标准库离线跑全部 Python 检查，含氢化锂的第二套验算、湿地的三份证书重建，从路径图重算三份簇态的提取，以及重建桥图的整数证书恒等式。Lean 工程单独运行，见[四方提取](cases/atg/README.zh-CN.md#两层复核)和[桥图](cases/etg/README.zh-CN.md#怎样复核)。[采样代价分析](cases/lih/diagnostic.py)另需 NumPy。
 
 ## 从一次捡果子，到一套长期实验
 

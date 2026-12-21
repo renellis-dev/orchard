@@ -27,6 +27,14 @@ BUNDLES = {
             ("cases/atg/region.py",),
         ],
     ),
+    "etg": (
+        "Euclidean tensor geometry: 64/3 and 100 optimal matrices for the cubic bridge",
+        [
+            ("cases/etg/verify.py", "--self-test"),
+            ("cases/etg/render_lean.py", "--check"),
+            ("cases/etg/audit.py",),
+        ],
+    ),
     "pilot": (
         "Selection, keyword errors and ten primary comparisons",
         [
@@ -85,6 +93,12 @@ def verify(target, full):
         if full:
             execute("cases/atg/crosscheck.py")
         print("Finite checks only. For a fresh Lean build and replay, see cases/atg/README.md.")
+    if target == "etg":
+        if full:
+            execute("cases/etg/crosscheck.py")
+            execute("cases/etg/small_orders.py")
+            execute("cases/etg/diagram.py")
+        print("For real inequalities and kernel replay, see cases/etg/README.md.")
     if full and target == "lih":
         print("Running the second implementation of the lower bound.", flush=True)
         execute("cases/lih/crosscheck.py")
@@ -107,7 +121,7 @@ def main():
     check.add_argument(
         "--full",
         action="store_true",
-        help="also cross-check LiH and the ATG cluster state, and regenerate wetland flows",
+        help="also cross-check LiH, ATG and ETG, and regenerate wetland flows",
     )
     args = parser.parse_args()
     if args.action == "list":

@@ -24,6 +24,12 @@ Orchard's original Lean and Python sources are covered by the project software l
 
 [算术张量几何模块](cases/atg/README.zh-CN.md)使用上述公开论文的问题、定义和方法。[原文定位](cases/atg/sources.zh-CN.md)区分原有结果和本研究的推导。新写的 Lean 与 Python 程序沿用项目代码许可，证明文稿、排印稿和图示沿用文稿许可。仓库只给出上游文献与工具链的链接和版本。
 
+## Euclidean tensor geometry · 欧氏张量几何
+
+The [cubic bridge study](cases/etg/README.md) uses the price calculus and curvature theorem from OpenAI's [Euclidean geometry preprint](https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026). The problem, grouping value and conditional tensor bounds come from [T. S. Tomar](https://hexagonmath.org/pdf/2612.00226v8). The five triples, local benchmark and small-order classification come from [P. Lepiarz](https://hexagonmath.org/pdf/2612.02049v1). We adapted the mathematical split inequality and quadratic certification strategy of [J. Bronder](https://hexagonmath.org/pdf/2612.03183v1). See the [source notes](cases/etg/sources.zh-CN.md) for the mass bound of H. Zhou and further dependencies.
+
+[桥图模块](cases/etg/README.zh-CN.md)提供此次计算的整数权重和新写的验证程序。核验用 Lean 4.19.0 与 mathlib v4.19.0，重放程序沿用果园四方提取工程的做法。稿件、排印源文件和原图按本项目 CC BY 4.0 条款署名。两个张量几何模块所附 PDF 都是果园自己的研究稿。未分发上游论文、证明库或第三方证书。
+
 ## Redistributed inputs
 
 | Material | Credit and terms | Changes |

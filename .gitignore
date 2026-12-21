@@ -10,4 +10,5 @@ Thumbs.db
 scratch/
 *.pdf
 !cases/atg/paper.zh-CN.pdf
+!cases/etg/paper.zh-CN.pdf
 *.zip

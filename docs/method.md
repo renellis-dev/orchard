@@ -52,6 +52,12 @@ The [arithmetic tensor geometry study](../cases/atg/README.md) illustrates a tra
 
 First check the quantifiers and permitted maps against the source. Then use original coordinates to recompute the small example and a known failure. Finally have Lean check the general statement, including [the equivalence between the two coordinate descriptions](../cases/atg/lean/Bridge.lean). The fidelity of the translation and priority of the result remain questions for independent readers.
 
+### How one result changes the next question
+
+The [Euclidean tensor geometry case](../cases/etg/README.md) illustrates an observe, orient, decide, act loop. Checking later versions removed a planar problem from consideration. Two different cubic graphs on ten vertices had the same proposed value. The solution for Petersen supplied a method, while a bridge in the second graph split the fifteen-site problem into two eight-site ones. We targeted the missing exact bound and asked in advance what would fix the cross distances. Numerical search was followed by integer checks and formal proofs.
+
+The results changed the next question. A positive definite remainder measured how far a placement could deviate from an optimizer. A zero of the mass polynomial determined all cross distances. Together these gave a family of graphs with exact optima and a [uniform stability theorem](../cases/etg/lean/Stability.lean).
+
 ## The next experiment
 
 **Hypothesis.** Given equal access to sources and equal review budgets, structural translation will deliver more verifiable transfers than the [keyword baseline](../pilot/screen.py). The first batch was used while designing the rules. It is training material for this question.
