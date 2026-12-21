@@ -1,0 +1,113 @@
+# SPDX-License-Identifier: MIT
+"""Run Orchard's offline evidence checks. Python 3.10+, no packages required."""
+
+import argparse
+import hashlib
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+BUNDLES = {
+    "cold-chain": ("A coverage counterexample", [("cases/cold-chain/verify.py",)]),
+    "lih": (
+        "A matching construction and lower bound",
+        [("cases/lih/verify.py", "--self-test")],
+    ),
+    "wetlands": (
+        "Several optimal maps at the same score",
+        [("cases/wetlands/verify.py", "--self-test")],
+    ),
+    "pilot": (
+        "Selection, keyword errors and ten primary comparisons",
+        [
+            ("pilot/screen.py",),
+            ("pilot/checks/apple.py",),
+            ("pilot/checks/schedule.py",),
+            ("pilot/checks/coverage.py",),
+            ("pilot/checks/routes.py", "garut"),
+            ("pilot/checks/timetable.py",),
+            ("pilot/checks/routes.py", "eggs"),
+            ("pilot/checks/cutting.py",),
+            ("pilot/checks/stations.py",),
+            ("pilot/checks/wind.py",),
+            ("pilot/checks/kings.py",),
+        ],
+    ),
+}
+
+
+def integrity(target):
+    """Check tracked evidence bytes before interpreting any results."""
+    prefix = "pilot/" if target == "pilot" else f"cases/{target}/"
+    count = 0
+    for line in (ROOT / "evidence.sha256").read_text(encoding="ascii").splitlines():
+        digest, filename = line.split("  ", 1)
+        if filename.startswith(prefix):
+            path = ROOT / filename
+            if (
+                not path.resolve().is_relative_to(ROOT)
+                or hashlib.sha256(path.read_bytes()).hexdigest() != digest
+            ):
+                raise ValueError(f"Changed evidence file: {filename}")
+            count += 1
+    if not count:
+        raise ValueError(f"No checksums found for {target}")
+
+
+def execute(script, *args, capture=False):
+    # Invoke only the fixed programs above and below. Data never selects executable paths.
+    result = subprocess.run(
+        [sys.executable, "-I", "-S", "-B", str(ROOT / script), *args],
+        cwd=ROOT,
+        stdout=subprocess.PIPE if capture else None,
+        check=True,
+    )
+    return result.stdout
+
+
+def verify(target, full):
+    heading, checks = BUNDLES[target]
+    print(f"\n[{target}] {heading}", flush=True)
+    integrity(target)
+    for command in checks:
+        execute(*command)
+    if full and target == "lih":
+        print("Running the second implementation of the lower bound.", flush=True)
+        execute("cases/lih/crosscheck.py")
+    if full and target == "wetlands":
+        for weight, name in [("0.1", "flow10"), ("100", "flow20"), ("1", "flow")]:
+            saved = ROOT / "cases" / "wetlands" / "certificates" / f"{name}.json"
+            rebuilt = execute("cases/wetlands/solve.py", "--blm", weight, capture=True)
+            if json.loads(rebuilt) != json.loads(saved.read_bytes()):
+                raise ValueError(f"Reconstructed witness differs at BLM {weight}")
+        print("All three max-flow witnesses regenerated.", flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="action", required=True)
+    sub.add_parser("list", help="show available checks")
+    check = sub.add_parser("verify", help="verify a case or the complete collection")
+    check.add_argument("target", choices=["all", *BUNDLES], default="all", nargs="?")
+    check.add_argument(
+        "--full",
+        action="store_true",
+        help="also run LiH's second proof checker and regenerate wetland flows",
+    )
+    args = parser.parse_args()
+    if args.action == "list":
+        for key, (heading, _) in BUNDLES.items():
+            print(f"{key:<12} {heading}")
+        return
+    if sys.version_info < (3, 10) or not __debug__:
+        parser.error("Use Python 3.10 or later, without -O.")
+    targets = BUNDLES if args.target == "all" else [args.target]
+    for target in targets:
+        verify(target, args.full)
+    print("\nAll requested checks passed. This verifies calculations on the supplied inputs.")
+
+
+if __name__ == "__main__":
+    main()

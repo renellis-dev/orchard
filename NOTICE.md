@@ -1,0 +1,44 @@
+# Attribution and reuse · 署名与复用
+
+[Orchard](README.md) · [果园](README.zh-CN.md)
+
+Copyright © 2026 Orchard contributors.
+
+- **Original software** in this repository is licensed under the [MIT License](LICENSE). This includes the command line, numerical checkers, solver and screening code.
+- **Original writing and illustrations** are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) ([legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en)). This covers Orchard's original research notes, proofs, screening commentary and diagrams. Credit Orchard contributors, link the source and license, and indicate changes.
+- **Source materials** retain their own terms. Article titles, identifiers, reported measurements and recorded inputs are attributed below. The project licenses above grant no additional rights in third-party material. When reusing case data, check the source for the terms applicable to that material.
+
+果园原创代码按 [MIT](LICENSE) 授权。原创文稿、证明、筛选评语和图示按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 授权。复用文稿请注明 Orchard contributors、原文链接、许可和改动。第三方研究、数据和元数据按各自来源的条款处理，果园不代原作者另行授权。
+
+Suggested credit for a figure or text excerpt, with the actual commit substituted for `<commit>` and any changes described separately.
+
+> Orchard contributors (2026). [Orchard · 果园](https://github.com/renellis-dev/orchard), commit `<commit>`. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+For a scientific result please also cite the original study, input version and checker path. See [CITATION.cff](CITATION.cff). AI tools assisted with screening, coding, verification and writing. Source citations imply no endorsement of the Orchard analysis.
+
+## Redistributed inputs
+
+| Material | Credit and terms | Changes |
+| --- | --- | --- |
+| [LiH](cases/lih/README.md) | Federico Zahariev and Vassiliki-Alexandra (Vanda) Glezakou. [Certified Optimal Measurement Reduction over Quantum Context Landscapes: Reproducibility Deposit](https://doi.org/10.5281/zenodo.23202274), 7 October 2026. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Original notice](cases/lih/SOURCE-LICENSE). | Two original data files, one renamed. Further groupings, circuit records and diagnostics are new analyses of the same support. |
+| [Yellow River Delta](cases/wetlands/README.md) | Liehui Zhi, Xue Li, Xiaowen Li, Tiantian Ma, Weihua Guo, Baoshan Cui and Dawei Wang. [An integrated strategy maximises cobenefits of conservation and restoration for ecosystem services in coastal wetlands](https://doi.org/10.5281/zenodo.18634553), 13 February 2026. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). | Four input tables unchanged. Seven configuration fields excerpted in [archive.json](cases/wetlands/data/archive.json). New target scenarios, flows and membership tables are Orchard calculations. |
+
+## Primary and exploratory sources
+
+[Search ranks](pilot/search.csv) and identifiers come from the Crossref title search. [Titles and publication dates](pilot/index.csv) include targeted publisher lookups. The [screening notes](pilot/screening.zh-CN.csv) and [pilot report](pilot/README.md) locate the relevant equations, tables, figures and supplemental sources. The numerical checks use factual parameters, incidence relations, anonymized constraints, reconstructed graph instances and our computed witnesses. The repository excludes publisher PDFs, article prose, abstracts, third-party source programs and original figures.
+
+| ID | Original study, 2026 | Material used in the check |
+| --- | --- | --- |
+| P001 | [Dachen Wang et al.](https://doi.org/10.3390/agronomy16020272) | Point-pair intervals computed from the 30-point [workbook](https://github.com/JCDW123/Path-planning-for-a-Cartesian-apple-harvesting-robot-using-the-improved-grey-wolf-optimizer/tree/7b915df2a6da32827d857005ac6a982a1d87875e), tour orders read from the figure |
+| P002 | [Rogelio Gutierrez, Igor Cardoso and Hamidreza Validi](https://doi.org/10.1007/s11590-026-02320-x) | [Model inputs and fixtures](https://github.com/hamidrezavalidi/FIFA_World_Cup_2026/tree/de630611aa8de6047ce4d52237527f907f07bdc4), score comparisons with [Kondo, Soh and Banbara](https://github.com/banbaralab/cpaior2027-drs-supplemental-materials/tree/e09304d75bc7df06717e6b982d431f21dba6cf83) |
+| P003 | [María del Rosario Ingaramo and Federico Marangoni](https://doi.org/10.30972/fac.3619063) | Occurrence sets by species and candidate cell numbers |
+| P004 | [Dody Chandrahadinata and Magvira Apriliani Syadiah](https://doi.org/10.33364/kalibrasi/v.24-1.2802) | Pairwise integer costs, quantities, trip and stop IDs |
+| P005 | [Vina Artania, Aghny Citra Harum and Puspa Nur Afifah](https://ejurnal.undana.ac.id/index.php/fraktal/article/view/28759) | Numerical conflict and time constraints, anonymous identifiers |
+| P006 | [Diky Dwi Suprayitno and Widya Setiafindari](https://doi.org/10.59024/jisi.v4i4.2169) | Pairwise integer costs, load and stop IDs |
+| P007 | [Xiongtao Fan, Lu Yang and Xuefeng Zhao](https://doi.org/10.1038/s41598-026-43977-9) | Stock sizes, demands and reported purchase totals |
+| P008 | [Yasmine El Belghiti, Abdelfattah Mouloud and Aziz Soulhi](https://doi.org/10.3390/sci8110341) | Precedence, durations and equipment compatibility sets |
+| P009 | [Pengfei Wang et al.](https://doi.org/10.3390/electronics15143122) | Grid cell indices and model parameters |
+| P010 | [Qi Zhang et al.](https://doi.org/10.1038/s44335-026-00056-6) | Occupied lattice coordinates read from Figure 3A |
+| P021 | [Tito Bisma May Willis and Ade Aisyah Arifna Putri](https://journal.itk.ac.id/index.php/sjt/article/view/8481356) | Volumes and the within-radius relation. The [diagram](assets/coverage.svg) visualizes our own two-plan comparison. |
+
+For P005 and P021 we link to the journal pages. The frozen lists preserve the identifiers printed by the journals. Source corrections and earlier comparable results are welcome via the [contribution guide](CONTRIBUTING.md).

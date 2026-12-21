@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="270" viewBox="0 0 1120 270" role="img" aria-labelledby="title desc">
+<title id="title">同样七个冷库，两种计量口径</title><desc id="desc">从 H 换到 E，入选点奶量多了 905 升，H、I、J、K 失去覆盖。</desc>
+<rect width="1120" height="270" rx="18" fill="#f8f7ef"/>
+<g font-family="Arial, Helvetica, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<g transform="translate(45 32)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<text x="65" y="39" font-size="20" text-anchor="start" font-weight="500" fill="#172f2a">入选冷库</text>
+<g transform="translate(231 32)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<text x="251" y="39" font-size="20" text-anchor="start" font-weight="500" fill="#172f2a">附近有站</text>
+<g transform="translate(430 32)">
+<path d="M-7 -7 7 7 M7 -7 -7 7" fill="none" stroke="#b53718" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<text x="450" y="39" font-size="20" text-anchor="start" font-weight="500" fill="#172f2a">未覆盖</text>
+<text x="1086" y="39" font-size="20" text-anchor="end" font-weight="500" fill="#466157">7 个冷库   /   20 个收奶点   /   3 公里</text>
+<path d="M30 63H1090 M30 158H1090" stroke="#cbd6c6" stroke-width="1.5"/>
+<text x="167" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">A</text>
+<text x="198" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">B</text>
+<text x="229" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">C</text>
+<text x="260" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">D</text>
+<rect x="277" y="74" width="28" height="126" rx="12" fill="#f7e3ba"/>
+<text x="291" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#172f2a">E</text>
+<text x="322" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">F</text>
+<text x="353" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">G</text>
+<rect x="370" y="74" width="28" height="126" rx="12" fill="#f7e3ba"/>
+<text x="384" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#172f2a">H</text>
+<text x="415" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">I</text>
+<text x="446" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">J</text>
+<text x="477" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">K</text>
+<text x="508" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">M</text>
+<text x="539" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">N</text>
+<text x="570" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">O</text>
+<text x="601" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">P</text>
+<text x="632" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">Q</text>
+<text x="663" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">R</text>
+<text x="694" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">S</text>
+<text x="725" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">T</text>
+<text x="756" y="96" font-size="18" text-anchor="middle" font-weight="700" fill="#466157">U</text>
+<text x="862" y="96" font-size="20" text-anchor="middle" font-weight="600" fill="#172f2a">入选点奶量</text>
+<text x="1013" y="96" font-size="20" text-anchor="middle" font-weight="600" fill="#172f2a">覆盖奶量</text>
+<text x="34" y="135" font-size="21" text-anchor="start" font-weight="700" fill="#172f2a">原方案</text>
+<g transform="translate(167 128)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(198 128)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(229 128)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(260 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(291 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(322 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(353 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(384 128)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(415 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(446 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(477 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(508 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(539 128)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(570 128)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(601 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(632 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(663 128)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(694 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(725 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(756 128)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<text x="862" y="136" font-size="24" text-anchor="middle" font-weight="700" fill="#172f2a">12,179 L</text>
+<text x="1013" y="136" font-size="24" text-anchor="middle" font-weight="700" fill="#172f2a">16,597 L</text>
+<text x="34" y="194" font-size="21" text-anchor="start" font-weight="700" fill="#172f2a">H 换成 E</text>
+<g transform="translate(167 187)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(198 187)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(229 187)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(260 187)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(291 187)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(322 187)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(353 187)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(384 187)">
+<path d="M-7 -7 7 7 M7 -7 -7 7" fill="none" stroke="#b53718" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(415 187)">
+<path d="M-7 -7 7 7 M7 -7 -7 7" fill="none" stroke="#b53718" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(446 187)">
+<path d="M-7 -7 7 7 M7 -7 -7 7" fill="none" stroke="#b53718" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(477 187)">
+<path d="M-7 -7 7 7 M7 -7 -7 7" fill="none" stroke="#b53718" stroke-width="4.3" stroke-linecap="round"/>
+</g>
+<g transform="translate(508 187)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(539 187)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(570 187)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(601 187)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(632 187)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(663 187)">
+<circle r="10.4" fill="#116447"/><circle r="3" fill="#f8f7ef"/>
+</g>
+<g transform="translate(694 187)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(725 187)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<g transform="translate(756 187)">
+<circle r="8.5" fill="#e4ece1" stroke="#64876d" stroke-width="2"/>
+</g>
+<text x="862" y="195" font-size="24" text-anchor="middle" font-weight="700" fill="#172f2a">13,084 L</text>
+<text x="1013" y="195" font-size="24" text-anchor="middle" font-weight="700" fill="#172f2a">15,938 L</text>
+<rect x="24" y="211" width="1072" height="45" rx="9" fill="#e7eee1"/>
+<text x="38" y="241" font-size="20" text-anchor="start" font-weight="600" fill="#172f2a">换点后的变化</text>
+<text x="454" y="241" font-size="20" text-anchor="middle" font-weight="600" fill="#b53718">H、I、J、K 失去覆盖</text>
+<text x="862" y="242" font-size="24" text-anchor="middle" font-weight="700" fill="#116447">+905 L</text>
+<text x="1013" y="242" font-size="24" text-anchor="middle" font-weight="700" fill="#b53718">−659 L</text>
+</g></svg>

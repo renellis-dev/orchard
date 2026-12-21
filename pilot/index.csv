@@ -1,0 +1,101 @@
+ref,family,stage,source,publication,doi,title
+P001,tour,primary,targeted,2026-01-22,10.3390/agronomy16020272,Path Planning for a Cartesian Apple Harvesting Robot Using the Improved Grey Wolf Optimizer
+P002,tournament,primary,targeted,2026-06-14,10.1007/s11590-026-02320-x,Sport scheduling to minimize travels at the FIFA World Cup 2026
+P003,coverage,primary,search,2026-06-22,10.30972/fac.3619063,Determination of priority areas for amphibian conservation in the Iberá Natural Reserve and their relationship with existing conservation units
+P004,cvrp,primary,targeted,2026-05-31,10.33364/kalibrasi/v.24-1.2802,Perancangan Rute Distribusi Menggunakan Metode Saving Matrix dan Sistem Milkrun
+P005,coloring,primary,targeted,2026-11-30,10.35508/fractal.v7i2.28759,Penerapan Pewarnaan Graf Pada Penentuan Jadwal Perkuliahan Program Studi Matematika: Algoritma Welch-Powell
+P006,tour,primary,targeted,2026-09-10,10.59024/jisi.v4i4.2169,Optimasi Rute Distribusi UMKM Berkah Telur Untuk Efisiensi Biaya Dan Jarak Menggunakan Metode Saving Matrix Dan Nearest Neighbor
+P007,cutting,primary,targeted,2026-03-12,10.1038/s41598-026-43977-9,Automated production cutting optimization for minimizing material waste of pipelines in prefabricated MEP systems based on integer programming
+P008,assembly,primary,targeted,2026-11-03,10.3390/sci8110341,A Feasibility-Oriented Heuristic for Garment Assembly Line Balancing with Machine Compatibility Constraints
+P009,wind,primary,search,2026-07-15,10.3390/electronics15143122,Dynamic Dual-Mutation Strategy-Based Grey Wolf Optimizer for Solving Discrete Wind Farm Layout Optimization Problem
+P010,independent-set,primary,targeted,2026-03-02,10.1038/s44335-026-00056-6,Analog counterdiabatic quantum computing
+P011,flow-shop,screened,targeted,2026-11-12,10.1007/s44245-026-00415-4,Dynamic heuristic scheduling for aerospace flow-shop manufacturing under variable workloads
+P012,flow-shop,screened,targeted,2026-06-30,10.14421/jiehis.6308,Optimization of Flow Shop Scheduling in Milling Stoper Production Using Campbell Dudek Smith Algorithm
+P013,lot-sizing,screened,targeted,2026-06-30,10.33096/hk4zc884,Penerapan Metode Silver Meal Heuristic dalam Perencanaan Pengendalian Persediaan Beras Mallopi pada Perum BULOG Sentra Pengolahan Beras Makassar
+P014,cutting,screened,targeted,2026-07-11,10.24912/jmts.v9i2.37362,Efisiensi Pemotongan Baja Profil pada Proyek Konstruksi Menggunakan Integer Linear Programming Berbasis Spreadsheet
+P015,cutting,screened,targeted,2026-11-09,10.3390/buildings16214464,A Sequential Framework for Reinforcement Bar Cutting with Reusable Leftover Management and Computational Traceability
+P016,layout,screened,targeted,2026-07-21,10.3390/asi9070156,An Integrated Decision-Support Workflow for Facility Layout Planning
+P017,lot-sizing,screened,targeted,2026-04-10,10.31004/jutin.v9i2.58886,Analisis Pengendalian Persediaan Batang Kayu pada Produksi Sekop untuk Meminimalkan Biaya Persediaan
+P018,lot-sizing,screened,targeted,2026-04-10,10.31004/jutin.v9i2.59083,Perhitungan Kebutuhan Bahan Baku Tas untuk Meningkatkan Efisiensi Produksi dan Mengurangi Biaya Kerugian
+P019,assembly,screened,targeted,2026-06-30,10.24002/ijieem.v8i1.11454,Improving Incubator Manufacturing Performance Through RPW-Based Line Balancing and Constraint Management
+P020,tour,screened,targeted,2026-10-10,10.3390/machines14101176,Offline Pose Generation and Multi-Objective Hole-Sequence Optimization for Five-Axis Multi-Hole Drilling on Complex Surfaces: A Numerical Framework
+P021,coverage,exploratory,targeted,2026-08-31,10.35718/specta.v10i2.8481356,Penentuan Lokasi Cold Storage dan Rute Kendaraan Pada Produk Perishable dengan Maximal Covering dan Vehicle Routing Problem
+P022,cvrp,screened,targeted,2026-05-12,10.55826/jtmit.v5i2.1766,Optimasi Rute Distribusi Cabai Merah Menggunakan Metode Saving Matrix dan Nearest Neighbor pada Depot Roga Berastagi
+P023,coloring,screened,targeted,2026-07-23,10.31605/saintifik.v12i2.648,Penjadwalan Mata Pelajaran dengan Pewarnaan Graf Menggunakan Algoritma Greedy
+P024,cvrp,screened,targeted,2026-09-02,10.21070/ijins.v27i4.2205,"Clarke and Wright Green Vehicle Routing Minimizes Costs Emissions and Distance: Metode Perutean Kendaraan Ramah Lingkungan Clarke dan Wright Meminimalkan Biaya, Emisi, dan Jarak"
+P025,tour,screened,targeted,2026-07-09,10.30880/ekst.2026.06.01.056,Tourist Route Optimisation in Melaka and Penang Using Nearest Neighbour and GRASP Algorithms
+P026,coverage,screened,targeted,2026-07-30,10.31315/opsi.v19i1.16791,Initiating a used cooking oil collection network: An SCP–TSP approach within the circular economy framework
+P027,coverage,screened,targeted,2026-10-26,10.26593/jrsi.10272,Optimasi Penentuan Lokasi dan Jumlah Charging Station Untuk Sepeda Motor Listrik di Kota Bandung
+P028,coverage,screened,targeted,2026-07-06,10.25170/jpk.v3i04.8003,Pengembangan Model Masalah Set Covering Problem untuk Menentukan Lokasi Pontensial SPBU (Studi Kasus: Kota Tangerang Selatan)
+P029,coverage,screened,targeted,2026-04-01,10.69829/oper-026-0301-ta05,"The optimization of accessibility and installation of smart delivery lockers in the Tepebasi district of Eskisehir, Turkiye"
+P030,coloring,screened,targeted,2026-02-26,10.1088/2058-9565/ae3b6d,Graph coloring via quantum optimization on a Rydberg-qudit atom array
+P031,tour,screened,targeted,2026-03-25,10.1038/s44335-026-00060-w,A compact digital compute-in-memory Ising annealer with probabilistic SRAM bit in 28 nm for travelling salesman problem
+P032,tour,screened,targeted,2026-02-28,10.1038/s44335-026-00054-8,LIMO: Low-power in-memory-annealer and matrix-multiplication primitive for edge computing
+P033,coverage,screened,targeted,2026-11,10.1016/j.ecolmodel.2026.111768,Constraint-based graph optimization for marine protected area networks: A graph neural network-informed approach
+P034,sensors,screened,targeted,2026-09-03,10.3390/en19174158,Topology-Driven Empirical Placement of PMUs for Network Observability with and Without Zero-Injection Consideration
+P035,tournament,screened,search,2026-11-10,10.1093/imaman/dpag043,Scheduling a double round robin tournament with triples
+P036,layout,screened,search,2026-02-20,10.21070/ijins.v26i2.2036,Warehouse Layout Reconfiguration Reduces Travel Distance Using Class Based Storage
+P037,scheduling,screened,search,2026-10-20,10.1051/0004-6361/202660375,Visplot: A visibility plot and observation scheduling tool for astronomical observatories
+P038,scheduling,screened,search,2026-01-14,10.3847/1538-3881/ae2a2e,AstroQ: Automated Scheduling of Cadenced Astronomical Observations
+P039,scheduling,screened,search,2026-10-12,10.56028/aetr.17.1.1698.2026,ARMG Scheduling Optimization Study for Automated Terminals with Sender Selection
+P040,sensors,screened,search,2026-02-18,10.3390/buildings16040824,Optimal Sensor Placement for Structural Health Monitoring of Buildings Using a Kalman Filter-Based Approach
+P041,sensors,screened,search,2026-10-31,10.3390/s26216915,A Gated Multi-Objective Learning-to-Optimize Framework for Fault-Tolerant Sensor Placement in Bridge Structural Health Monitoring
+P042,sensors,screened,search,2026-02-10,10.3390/en19040927,Graph-Guided Genetic Algorithm for Optimal PMU Placement Ensuring Topological and Numerical Observability
+P043,sensors,screened,search,2026-12-01,10.1088/2631-8695/aeca9c,A sensitivity-constrained optimization framework for optimal PMU placement to achieve full power system observability
+P044,sensors,screened,search,2026-03-27,10.30521/jes.1765760,A new approach for optimal phasor measurement units placement
+P045,sensors,screened,search,2026-03-30,10.22399/ijcesen.5262,Optimizing PMU Placement for Enhanced Observability and Reliability Enhancement in Power Systems
+P046,wind,screened,search,2026-07-01,10.3390/en19133122,A Multi-Population Ivy Algorithm for Solving the Grid-Based Wind Turbine Layout Optimization Problem
+P047,wind,screened,search,2026-09-01,10.1088/1612-202x/aea499,High-efficiency wind farm layout optimization algorithm based on coherent Ising machine
+P048,wind,screened,search,2026-06-08,10.3390/electronics15122521,A Double-Stage Optimization Approach for Wind Farm Layout Optimization
+P049,wind,screened,search,2026-07-29,10.3390/math14152710,A Comparative Study of Structure-Preserving Representations for Variable-Turbine-Number Wind Farm Layout Optimization
+P050,wind,screened,search,2026-09-09,10.3390/en19184254,Integrated Bi-Level Optimization of Wind Farm Siting and Layout with Endogenous Grid-Connection Cost
+P051,network,screened,search,2026-04-10,10.1002/we.70116,Cable Layout Optimization of Offshore Wind Farm Based on Global Dynamic Minimum Spanning Tree Algorithm
+P052,network,screened,search,2026-09-05,10.3390/w18172207,Global Mixed-Integer Nonlinear Optimization Revisits Optimal Valve Placement in Water Distribution Networks
+P053,coverage,screened,search,2026-04-19,10.29130/dubited.1829747,Optimal Placement of Electric Vehicle Charging Stations in Düzce Province Using Binary Particle Swarm Optimization and Genetic Algorithm
+P054,cvrp,screened,search,2026-04-23,10.3390/systems14050461,Dynamic Collection Routing Optimization for Domestic Waste with Mixed Fleets
+P055,network,screened,search,2026-06-29,10.3390/math14132304,A Sustainable Location-Routing Problem for Waste Collection Using Electric Vehicle Fleets and Continuous Waste Accumulation
+P056,cvrp,screened,search,2026-07-21,10.59261/jequi.v8i3.354,"Field Data Integrated Vehicle Routing Optimization Using Greedy Allocation, NNH, and 2-Opt for Landfill Waste Collection"
+P057,coloring,screened,search,2025-12-22,10.29303/jm.v7i4.10001,Penerapan Pewarnaan Graf pada Pembagian Kamar Asrama Mahasiswi Universitas Mataram dengan Algoritma Welch Powell
+P058,coloring,screened,search,2025-12-21,10.29303/griya.v5i4.910,Penerapan Metode Welch-Powell Improvement Pada Pewarnaan Graf Untuk Penjadwalan KBM SMAN 7 Mataram Menggunakan Python
+P059,coloring,screened,search,2025-12-31,10.26740/mathunesa.v13n3.p180-188,IMPLEMENTASI PEWARNAAN ALGORITMA WELCH-POWELL DENGAN METODE WEBSTER UNTUK OPTIMALISASI DURASI LAMPU LALU LINTAS
+P060,coloring,screened,search,2026-05-21,10.62097/almantiq.v2i1.2820,PENYUSUNAN JADWAL UJIAN TADRIS MATEMATIKA YANG EFISIEN MENGGUNAKAN ALGORITMA WELCH–POWELL
+P061,coloring,screened,search,2026-08-31,10.26740/mathunesa.v14n02.p453-459,Penerapan Pewarnaan Graf dalam Menentukan Jumlah Hari Minimum pada Penjadwalan Kunjungan Destinasi Wisata Populer di Sumatera Barat
+P062,coloring,screened,search,2026-05-05,10.64570/jamm.v2i1.58,"Graph Coloring Application in Course Scheduling Using the Welch-Powell Algorithm (Case Study: Mathematics Study Program, Dharma Andalas University)"
+P063,coloring,screened,search,2026-07-09,10.30880/ekst.2026.06.01.055,Comparative Study of Graph Colouring and Simulated Annealing for Examination Timetabling at UTHM Pagoh
+P064,scheduling,screened,search,2026-11-23,10.14445/22315373/ijmtt-v72i10p104,Mixed-Integer Programming Optimisation for University Course Timetabling Problem
+P065,cutting,screened,search,2026-11-27,10.1108/ecam-09-2025-1443,Solving the rebar cutting-stock problem with a hybrid mountain Gazelle optimization framework for minimizing waste and procurement in construction projects
+P066,cutting,screened,search,2026-09-23,10.1111/itor.70269,The one‐dimensional cutting stock problem with sequence‐dependent setups
+P067,cutting,screened,search,2026-06-01,10.1088/1742-6596/3261/1/012009,One-dimensional cutting problem considering bar utilization and machine cutting efficiency
+P068,cutting,screened,search,2026-09-22,10.1111/itor.70273,Minimizing cutting costs in 1D rod cutting
+P069,cutting,screened,search,2026-02-24,10.29103/tj.v16i1.1313,The Optimasi Penggunaan Besi Tulangan Menggunakan Cutting Optimization Pro pada Proyek Bangunan Gedung
+P070,layout,screened,search,2026-04-30,10.21070/ijins.v26i4.2098,Facility Layout Redesign Reduces Material Handling Distance
+P071,layout,screened,search,2026-10-31,10.12962/j30254256.v4i1.10823,Facility Layout Redesign Using BLOCPLAN Algorithm to Minimize Material Handling Distance and Cost in Black Tea Production Facility
+P072,layout,screened,search,2026-06-20,10.21070/acopen.11.2026.14319,Systematic Layout Planning Reduces Tofu Material Handling Distance
+P073,layout,screened,search,2026-05-15,10.62051/ajmse.v1n2.15,Optimization Design of Workshop Facility Layout for Company A
+P074,design,screened,search,2026-08-29,10.1002/qre.70365,Orthogonal Balanced Design for Mixture Order of Addition Experiments
+P075,scheduling,screened,search,2026-03-17,10.54097/9rzr9813,Optimization of Crop Planting Strategy Based on Mixed-Integer Programming under Multiple Scenarios
+P076,scheduling,screened,search,2026-05-30,10.18860/cauchy.v11i1.37815,University Scheduling Optimization Using Integer Programming: A Case Study
+P077,scheduling,screened,search,2026-06-30,10.70730/sta.v31i2.266473,A Satisfaction-Based Multi-Objective Mixed-Integer Programming Model for the Nurse Rostering Problem
+P078,scheduling,screened,search,2026-06-26,10.31004/joecy.v6i2.10562,Nurse Scheduling Model Strategy in Emergency Unit Using Integer Linear Programming
+P079,assembly,screened,search,2026-11-30,10.37373/jenius.v7i2.2210,Penerapan line balancing pada perakitan AC menggunakan metode ranked positional weight (RPW)
+P080,assembly,screened,search,2026-07-17,10.21070/acopen.11.2026.13992,Balancing Fire Door Production Line Using Ranked Positional Weight and Region Method
+P081,assembly,screened,search,2026-01-31,10.52333/destek.v14i1.1697,ANALISIS LINE BALANCING PADA LINTASAN PRODUKSI PT. X DENGAN RANKED POSITIONAL WEIGHT (RPW)
+P082,assembly,screened,search,2026-11-30,10.37373/jenius.v7i2.2279,Analisis line balancing produksi tinta untuk meningkatkan efisiensi lini dengan metode ranked positional weight (RPW)
+P083,assembly,screened,search,2026-07-28,10.55732/v7jf3t56,Line Balancing in Mountain Sandal Production Using the Ranked Positional Weight (RPW) and Largest Candidate Rule (LCR) Methods
+P084,network,screened,search,2026-07-23,10.3390/en19153462,Hybrid LSF–FPA Optimization for Optimal Capacitor Placement and Sizing in Radial Distribution Systems
+P085,network,screened,search,2026-10-13,10.1007/s12351-026-01095-4,Hierarchical facility location-inventory-routing problem for maximal joint and gradual coverage
+P086,coverage,screened,search,2026-06-16,10.26629/jtr.2026.13,Optimal Location of Emergency Service Centres Using the Set Covering Location Problem with Multiple Coverage (SCLP-MC): A Case Study of the Libyan Iron and Steel Company
+P087,coverage,screened,search,2026-03-12,10.1111/gean.70036,Massive Retail Location Choice as a Human‐Flow‐Covering Problem
+P088,lot-sizing,screened,search,2026-11-30,10.37373/jenius.v7i2.2239,Optimasi lot sizing dalam perencanaan kebutuhan material untuk menekan biaya persediaan PT Pelumas Kendaraan Indonesia
+P089,lot-sizing,screened,search,2026-01-20,10.31004/jutin.v9i1.56242,Metode Lot Sizing untuk Menentukan Biaya Persediaan Beras pada Perum Bulog Kantor Cabang Semarang
+P090,lot-sizing,screened,search,2026-05-31,10.37373/jenius.v7i1.1950,Penerapan metode Silver Meal untuk optimalisasi persediaan bahan baku obat nyamuk bakar pada PT. FNM
+P091,lot-sizing,screened,search,2026-02-28,10.33752/invantri.v5i2.9518,"ANALISIS PERBANDINGAN METODE LOT SIZING EOQ, POQ, DAN LUC DALAM PERENCANAAN MATERIAL BERBASIS MRP PADA INDUSTRI PLASTIK"
+P092,lot-sizing,screened,search,2026-04-28,10.37090/qeskpr49,Analisis Pengendalian Persediaan Kertas pada PT. JKL Menggunakan Metode Algoritma Wagner Within
+P093,tour,screened,search,2026-06-29,10.25217/numerical.v10i1.7875,Analisis Perbandingan Algoritma Nearest Neighbor dan Branch and Bound dalam Penentuan Rute Wisata Pulau Penyengat Berbasis Graf Berbobot
+P094,cvrp,screened,search,2026-04-10,10.31004/jutin.v9i2.59174,Penerapan Rute Distribusi Barang Menggunakan Metode Saving Matrix dan Nearest Neighbor (Study Kasus: AMDK K3PG Gresik )
+P095,cvrp,screened,search,2026-03-02,10.69714/qg10gc79,ANALISIS PENENTUAN RUTE DISTRIBUSI PASIR BETON SECARA OPTIMAL DENGAN METODE SAVING MATRIX PADA TB. HEHE
+P096,flow-shop,screened,search,2026-11-21,10.32722/printpack.v5i2.4009,"PENJADWALAN PRODUKSI PT X UNTUK MEMINIMALKAN NILAI MAKESPAN DAN MEAN FLOW TIME DENGAN METODE ALGORITMA NAWAZ ENSCORE & HAM (NEH) DAN ALGORITMA CAMPBELL, DUDEK, & SMITH (CDS)"
+P097,flow-shop,screened,search,2026-07-01,10.32524/saintek.v10i1.1813,OPTIMASI PENJADWALAN BATCH PRODUKSI SIRUP MENGGUNAKAN ALGORITMA CAMPBELL DUDEK AND SMITH (CDS) UNTUK MEMINIMALKAN MAKESPAN DI CV. BUNGA PADI 168
+P098,flow-shop,screened,search,2026-12-03,10.55117/bufbd.2047969,"Comparative Performance Analysis of Priority Rules, the NEH Heuristic and a Genetic Algorithm for Permutation Flow Shop Scheduling"
+P099,flow-shop,screened,search,2026-03-29,10.37373/jenius.v7i1.1986,Flow shop scheduling optimization using firefly algorithm to minimize makespan
+P100,flow-shop,screened,search,2026-04-08,10.62885/improsci.v3i5.1130,Production Scheduling Optimization Using The Campbell Dudek Smith (CDS) Method to Minimize Makespan in A Flow Shop Manufacturing System

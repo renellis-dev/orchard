@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.svg text eol=lf
+cases/lih/lih_jw.json -text
+cases/lih/published18.txt -text
+cases/lih/SOURCE-LICENSE -text
+cases/wetlands/data/*.dat -text
+pilot/cohort.json -text
+pilot/primary.json -text

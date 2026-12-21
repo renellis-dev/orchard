@@ -1,0 +1,8 @@
+Input 630 words; 76272 anticommuting pairs; support SHA-256 8d534a43e4b636b000e1e8f62619f9cb6a6ca2100f87d45928a4903ba5e77619
+published18.txt 18 nonempty groups. Diagonalization checked. {'CX': 213, 'H': 229, 'S': 54}
+group17.txt 17 nonempty groups. Diagonalization checked. {'CX': 196, 'H': 229, 'S': 76}
+reference17.txt 17 nonempty groups. Diagonalization checked. {'S': 73, 'H': 231, 'CX': 198}
+Rejected missing groups, a duplicate, a conflict and a flipped phase.
+Induced witness 424 vertices, classification {'PPUUUU': 576, 'HHHHHH': 2592, 'UUPPUU': 576, 'UUUUPP': 576}
+Projection counts [k,t,sets,left,right] [[6, 0, 0, 0, 0], [6, 2, 36, 30, 90], [8, 0, 39, 39, 3780]]
+No 16-color cover. Exact minimum is 17.

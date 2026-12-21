@@ -1,0 +1,75 @@
+{
+  "families": {
+    "tour": [
+      "travell?ing sales(?:man|person)|\\btsp\\b|hamiltonian (?:tour|cycle)|tour (?:planning|route)|drilling (?:path|sequenc)|hole sequenc|route.*tourist|rute.*wisata",
+      "nearest neighbou?r|harvesting robot|shortest (?:path|tour)|rute terpendek|symmetric tour|pengiriman.*telur"
+    ],
+    "cvrp": [
+      "\\bcvrp\\b|vehicle rout|rute distribusi|rute pengiriman|saving[s]? matri|clarke.?and.?wright|green vrp|waste collection|waste transport",
+      "milkrun|milk[ -]?run|armada|delivery rout|truck route|capacity of.*vehicles|kendaraan|\\bvrp\\b|fleet size"
+    ],
+    "tournament": [
+      "tournament|sport[s]? schedul|world cup|round[ -]robin|leagu[e].*schedul",
+      "home and away|fixtures|venue assignment|match schedul|team travel"
+    ],
+    "coverage": [
+      "covering location|set cover|maximum cover|maximal cover|facility location|conservation priorit|priority areas|conservation unit|marine protected|reserve design|p.median|location problem",
+      "catchment|coverage|service radius|accessibility|demand points|facility siting|representativeness|complementarity|species richness|penentuan lokasi"
+    ],
+    "coloring": [
+      "pewarnaan|graph colou?ring|welch.?powell|exam(?:ination)? (?:timetabl|schedul)|course timetabl|vertex colou?ring|chromatic number|qubit.wise commut",
+      "adjacent vertices|jumlah warna|bilangan kromatik|penjadwalan mata|algoritma dsatur|anticommutat|clique cover"
+    ],
+    "independent-set": [
+      "maximum (?:weight )?independent set|maximum stable set|hard.core lattice|king.s graph",
+      "rydberg|unit.disk graph|counterdiabatic|independent set problem|neutral atom"
+    ],
+    "cutting": [
+      "cutting[ -]stock|trim loss|bin packing|rebar (?:cut|wast)|cutting pattern|rebar optim|pemotongan baja|pemotongan besi|pipe.*cutting",
+      "material waste|offcut|cutting waste|cutting optimi|sisa potong|cut loss|waste of pipelines"
+    ],
+    "assembly": [
+      "assembly line|line balancing|ranked positional weight|keseimbangan lintasan|saldo de linea",
+      "work[ -]?stations?|stasiun kerja|takt time|smoothness index|balance delay"
+    ],
+    "wind": [
+      "wind farm layout|wind turbine layout|windfarm layout|wind turbine placement|wind turbine micro.siting|\\bwflo",
+      "wake (?:effect|loss|model)|turbine location|turbine positions|turbine number|turbine spacing"
+    ],
+    "sensors": [
+      "sensor (?:placement|layout|location)|phasor measurement|\\bpmus?\\b|observability.*placement|structural health monitoring|optimal accelerometer",
+      "sensor config|sensor network|observability|dominating set|sensor deployment"
+    ],
+    "flow-shop": [
+      "flow[ -]?shop|flowshop|campbell.?dudek|flow line schedul|penjadwalan produksi",
+      "makespan|waktu penyelesaian|permutation schedul|algoritma cds|machine sequence"
+    ],
+    "lot-sizing": [
+      "lot[ -]?siz|silver[ -]?meal|wagner[ -]?whitin|pemesanan bahan|pengendalian persediaan|economic order quantity",
+      "holding cost|biaya simpan|reorder point|inventory cost|stok pengaman|biaya persediaan"
+    ],
+    "scheduling": [
+      "rostering|shift schedul|telescope schedul|observation schedul|crop rotation|course schedul|class schedul|workforce schedul|nurse schedul|planting schedul|employee schedul",
+      "time windows?|port schedul|scheduling|rest periods?|teacher preference|telescope|planting plan"
+    ],
+    "layout": [
+      "facility layout|plant layout|tata letak|warehouse slotting|quadratic assignment|storage location assignment|\\bblocplan",
+      "material handling|layout planning|material flow|department adjacency|storage assignment|order picking"
+    ],
+    "network": [
+      "cable layout|cabling|wind farm cable|network reconfiguration|capacitor placement|distribution (?:network|system)|valve placement|location.routing|cable routing",
+      "power flow|network design|radiality|cable length|voltage profile|network flow"
+    ],
+    "design": [
+      "experimental design|orthogonal array|run order|design of experiments|factorial design",
+      "orthogonality|aliasing|confounding|mixed.level|design efficiency"
+    ]
+  },
+  "signals": {
+    "baseline": "greedy|nearest neighbou?r|silver[ -]?meal|welch.?powell|clarke.?and.?wright|saving[s]? matri|campbell.?dudek|exhaustive search|brute[ -]?force",
+    "material": "github|zenodo|open.source|dataset|publicly available|benchmark instance|laporan permintaan|distance matrix|matriks jarak",
+    "strong": "proven optimal|globally optimal|optimality gap|certified bound|branch.and.(?:bound|price|cut)|column generation|exact algorithm|state.of.the.art",
+    "limited": "computational (?:bottleneck|burden|challenge)|prohibitive|scalability|annealing hardware|quantum annealer|limited to small",
+    "review": "systematic (?:literature )?review|survey of|bibliometric|corrigendum|erratum|scoping review|retraction"
+  }
+}

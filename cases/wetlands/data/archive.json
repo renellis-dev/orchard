@@ -1,0 +1,20 @@
+{
+  "doi": "10.5281/zenodo.18634553",
+  "zip_sha256": "10247edfd86bcadf1ccc3a5011babf127d0a729bb1fcd9acf01e204812d4d31f",
+  "input_dat_sha256": "4df7c190acda0ac30e95632cf2f95c14fe8c9409f7be40d1866f029d3b084f66",
+  "configuration_excerpt": {
+    "BLM": "1",
+    "PROP": "0.5",
+    "RANDSEED": "-1",
+    "NUMREPS": "10",
+    "NUMITNS": "1000000",
+    "COSTTHRESH": "0.00000000000000E+0000",
+    "SPECNAME": "spec.dat"
+  },
+  "member_sha256": {
+    "pu": "1027fdd547aad7668a3eb86d9aa31351dbf56e712f0b34b7f632e88089fbb5a0",
+    "bound": "c3a5a955fa90aa8bf8700b82f08f6c8f11b1a7d04c6d0ef62613d8720eace146",
+    "puvspr": "c78d1367361f90174cd9af7d6d68682a3a2a8e38e998f1f423eea6edd138865a",
+    "spec": "4f4855fb40ffc0e43a2fd06695162a40e7421e8f4003e3a58ca27e8ee3f155b4"
+  }
+}

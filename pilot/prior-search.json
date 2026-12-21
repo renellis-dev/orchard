@@ -1,0 +1,25 @@
+{
+  "date_utc": "2026-12-19",
+  "examples": {
+    "P004": [
+      "\"Perancangan Rute Distribusi Menggunakan Metode Saving Matrix dan Sistem Milkrun\" perbaikan optimal metode eksak \"Garut\" 2026",
+      "\"156,30\" \"Milkrun\" distributor \"Garut\" 2026 saving matrix rute distribusi 148 km jarak",
+      "\"10.33364/kalibrasi/v.24-1.2802\" optimasi rute lain",
+      "\"156,3\" \"Garut\" metode saving matrix distribusi rute jarak optimasi 12 toko"
+    ],
+    "P006": [
+      "\"Berkah Telur\" optimasi rute distribusi jarak \"49,7\" 2026",
+      "\"UMKM Berkah Telur\" metode algoritma rute biaya alternatif distribusi 51,1 atau 49,7",
+      "\"10.59024/jisi.v4i4.2169\" Suprayitno Setiafindari route optimization 2026",
+      "\"Berkah Telur\" \"613,2\" alternatif rute nearest neighbour 2-opt 2026 distribusi"
+    ],
+    "LiH": [
+      "\"LiH\" \"17\" fully commuting groups Pauli strings \"630\" measurement quantum exact Hamiltonian JW graph coloring preprint",
+      "\"LiH\" \"17 groups\" full commutativity partitioning Hamiltonian measurements FC commuting sets Pauli Jordan-Wigner STO-3G grouping exact",
+      "\"LiH\" \"144\" number measurement settings QWC fully commuting exact \"17\" graph coloring Quantum VQE 630 terms",
+      "\"LiH\" \"17\" \"Pauli\" \"cliques\" partition optimal graph clique cover VQE 2019 2026 restricted molecular grouping STO-3G Jena",
+      "\"630\" LiH VQE \"Pauli\" grouped \"commuting\" families groups \"17\" shot count measurement reduction Hamiltonian 12 qubits",
+      "\"LiH\" full commuting \"18\" number of groups 2607.16869 FC CSCO measurement classification grouped Hamiltonian"
+    ]
+  }
+}

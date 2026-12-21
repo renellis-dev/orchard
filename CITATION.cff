@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the specific Orchard commit and the original sources for each case you use."
+title: "Orchard · 果园"
+type: software
+authors:
+  - name: "Orchard contributors"
+repository-code: "https://github.com/renellis-dev/orchard"
+url: "https://github.com/renellis-dev/orchard"
+keywords:
+  - cross-disciplinary discovery
+  - reproducibility
+  - combinatorial optimization
+  - research methods
