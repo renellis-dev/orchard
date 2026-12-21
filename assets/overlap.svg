@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="345" viewBox="0 0 1120 345" role="img" aria-labelledby="t d">
+<title id="t">Triangle obstruction for the two possible parity splits</title>
+<desc id="d">Overlap graph and complement for each split. Vertex labels agree within each pair. T counts triangles. M is the maximum through one edge.</desc>
+<rect width="1120" height="345" rx="17" fill="#f8f7ef"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="bold">
+<path d="M560 20V325" stroke="#c6d3cb" stroke-width="2"/>
+<g transform="translate(140 169)">
+<text x="0" y="-129" fill="#16382a" font-size="24">6 + 2   ·   G</text>
+<path d="M0 -95L-105 65" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 -95L22 -9" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 -95L105 65" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 -95L-22 -9" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 29L-105 65" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 29L22 -9" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 29L105 65" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 29L-22 -9" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-105 65L105 65" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-105 65L-22 -9" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M22 -9L105 65" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M22 -9L-22 -9" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-43 104L43 104" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<circle cx="0" cy="-95" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="0" y="-89" fill="#fff" font-size="17">1</text>
+<circle cx="0" cy="29" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="0" y="35" fill="#fff" font-size="17">2</text>
+<circle cx="-105" cy="65" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-105" y="71" fill="#fff" font-size="17">3</text>
+<circle cx="22" cy="-9" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="22" y="-3" fill="#fff" font-size="17">4</text>
+<circle cx="105" cy="65" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="105" y="71" fill="#fff" font-size="17">5</text>
+<circle cx="-22" cy="-9" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-22" y="-3" fill="#fff" font-size="17">6</text>
+<circle cx="-43" cy="104" r="13.4" fill="#a5401b" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-43" y="110" fill="#fff" font-size="17">7</text>
+<circle cx="43" cy="104" r="13.4" fill="#a5401b" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="43" y="110" fill="#fff" font-size="17">8</text>
+<text x="0" y="151" font-size="22" fill="#173b2e">T = 8   ·   M = 2</text></g>
+<g transform="translate(420 169)">
+<text x="0" y="-129" fill="#16382a" font-size="24">6 + 2   ·   G</text>
+<path d="M39 -152H57" stroke="#16382a" stroke-width="2.4"/>
+<path d="M-103 0L-67 0" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-103 0L0 -90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-103 0L0 90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-67 0L0 -90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-67 0L0 90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-18 0L18 0" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-18 0L0 -90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-18 0L0 90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M18 0L0 -90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M18 0L0 90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M67 0L103 0" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M67 0L0 -90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M67 0L0 90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M103 0L0 -90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M103 0L0 90" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<circle cx="-103" cy="0" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-103" y="6" fill="#fff" font-size="17">1</text>
+<circle cx="-67" cy="0" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-67" y="6" fill="#fff" font-size="17">2</text>
+<circle cx="-18" cy="0" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-18" y="6" fill="#fff" font-size="17">3</text>
+<circle cx="18" cy="0" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="18" y="6" fill="#fff" font-size="17">4</text>
+<circle cx="67" cy="0" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="67" y="6" fill="#fff" font-size="17">5</text>
+<circle cx="103" cy="0" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="103" y="6" fill="#fff" font-size="17">6</text>
+<circle cx="0" cy="-90" r="13.4" fill="#a5401b" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="0" y="-84" fill="#fff" font-size="17">7</text>
+<circle cx="0" cy="90" r="13.4" fill="#a5401b" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="0" y="96" fill="#fff" font-size="17">8</text>
+<text x="0" y="151" font-size="22" fill="#173b2e">T = 6   ·   M = 2</text></g>
+<g transform="translate(700 169)">
+<text x="0" y="-129" fill="#16382a" font-size="24">5 + 3   ·   G</text>
+<path d="M-82 -6L-82 -86" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-82 -6L82 -86" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-82 -6L-82 66" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 -6L-82 -86" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 -6L82 -86" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 -6L0 101" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M82 -6L-82 -86" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M82 -6L82 -86" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M82 -6L82 66" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-82 -86L82 -86" stroke="#c55022" stroke-width="5" fill="none"/>
+<path d="M-82 66L0 101" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-82 66L82 66" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 101L82 66" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<circle cx="-82" cy="-6" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-82" y="0" fill="#fff" font-size="17">1</text>
+<circle cx="0" cy="-6" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="0" y="0" fill="#fff" font-size="17">2</text>
+<circle cx="82" cy="-6" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="82" y="0" fill="#fff" font-size="17">3</text>
+<circle cx="-82" cy="-86" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-82" y="-80" fill="#fff" font-size="17">4</text>
+<circle cx="82" cy="-86" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="82" y="-80" fill="#fff" font-size="17">5</text>
+<circle cx="-82" cy="66" r="13.4" fill="#a5401b" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-82" y="72" fill="#fff" font-size="17">6</text>
+<circle cx="0" cy="101" r="13.4" fill="#a5401b" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="0" y="107" fill="#fff" font-size="17">7</text>
+<circle cx="82" cy="66" r="13.4" fill="#a5401b" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="82" y="72" fill="#fff" font-size="17">8</text>
+<text x="0" y="151" font-size="22" fill="#173b2e">T = 4   ·   M = 3</text></g>
+<g transform="translate(980 169)">
+<text x="0" y="-129" fill="#16382a" font-size="24">5 + 3   ·   G</text>
+<path d="M39 -152H57" stroke="#16382a" stroke-width="2.4"/>
+<path d="M68 -43L0 -93" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M68 -43L-68 -43" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M68 -43L0 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M68 -43L97 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 -93L-68 -43" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 -93L-97 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M0 -93L97 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-68 -43L-97 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-68 -43L0 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-82 90L-97 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-82 90L0 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M-82 90L97 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M82 90L-97 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M82 90L0 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<path d="M82 90L97 19" stroke="#52675e" stroke-width="2.7" fill="none"/>
+<circle cx="68" cy="-43" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="68" y="-37" fill="#fff" font-size="17">1</text>
+<circle cx="0" cy="-93" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="0" y="-87" fill="#fff" font-size="17">2</text>
+<circle cx="-68" cy="-43" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-68" y="-37" fill="#fff" font-size="17">3</text>
+<circle cx="-82" cy="90" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-82" y="96" fill="#fff" font-size="17">4</text>
+<circle cx="82" cy="90" r="13.4" fill="#116447" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="82" y="96" fill="#fff" font-size="17">5</text>
+<circle cx="-97" cy="19" r="13.4" fill="#a5401b" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="-97" y="25" fill="#fff" font-size="17">6</text>
+<circle cx="0" cy="19" r="13.4" fill="#a5401b" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="0" y="25" fill="#fff" font-size="17">7</text>
+<circle cx="97" cy="19" r="13.4" fill="#a5401b" stroke="#f8f7ef" stroke-width="1.5"/>
+<text x="97" y="25" fill="#fff" font-size="17">8</text>
+<text x="0" y="151" font-size="22" fill="#173b2e">T = 4   ·   M = 2</text></g>
+</g></svg>

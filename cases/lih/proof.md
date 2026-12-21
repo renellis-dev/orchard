@@ -1,5 +1,7 @@
 # An exact 17-setting certificate for a fixed LiH Pauli list
 
+[Proof by hand](hand-proof.md) · [中文手算证明](proof.zh-CN.md) · [Case and data](README.md)
+
 **Claim.** The anticommutation graph of the 630 nonidentity words in the bundled [input](lih_jw.json) has chromatic number 17. The vertex set and order are fixed by the original data file in [the October 2026 deposit](https://doi.org/10.5281/zenodo.23202274). The reference construction and numerical lower bound appear in [Table 6 of Zahariev and Glezakou, v2](https://arxiv.org/pdf/2607.16869v2#page=18). The proof below is a finite, computer-assisted proof for this particular list.
 
 ## 1. Interpretation and upper bound

@@ -32,7 +32,7 @@ python orchard.py verify cold-chain
 
 | Question | Borrowed idea | What we can check |
 | --- | --- | --- |
-| [How many measurement settings does one lithium hydride instance need?](cases/lih/README.md) | Graph coloring and a counting argument | The published construction uses 18 groups. Two partitions attain **17**, and a proof rules out 16. Fewer groups can still cost more samples. |
+| [How many measurement settings does one lithium hydride instance need?](cases/lih/README.md) | Graph coloring and a counting argument | The published construction uses 18 groups. Two partitions attain **17**, and [a counting argument](cases/lih/hand-proof.md) rules out 16. Fewer groups can still cost more samples. |
 | [How different can two optimal wetland maps be?](cases/wetlands/README.md) | Graph cuts from image segmentation | At the 10% target, two optimal maps differ by **237 planning units** in a reconstruction using the archived tables. The paper's 50% recommendation is outside this result. |
 | [Which route improvements survive a fair comparison?](pilot/README.md) | Subset dynamic programming and route partitioning | Two published distance tables allow **156.3 → 148.0 km** and **51.1 → 49.7 km**. Field savings and priority remain open. |
 

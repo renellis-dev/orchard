@@ -13,7 +13,7 @@ We allow general commuting groups and entangling Clifford gates. A stricter requ
 | What needs checking | Evidence |
 | --- | --- |
 | Can 17 groups suffice? | [First partition](group17.txt) and [HF-rearranged partition](reference17.txt), each with every word exactly once. [Gate lists](settings.json) explicitly diagonalize both and the [published 18 groups](published18.txt). |
-| Could 16 suffice? | A [proof on 424 of the original words](proof.md) forces the structure of every putative 16-coloring, then rules it out. There is also a [hand proof in Chinese](proof.zh-CN.md). |
+| Could 16 suffice? | A [proof on 424 of the original words](proof.md) forces the structure of every putative 16-coloring, then rules it out. A proof by hand in [English](hand-proof.md) and [Chinese](proof.zh-CN.md) reduces the last step to counting triangles. |
 | What if the verifier has a bug? | A [second implementation](crosscheck.py) constructs the witness in the opposite direction and counts without fixing a permutation. Four deliberately corrupted examples test the [first checker](verify.py). Both implementations belong to this project. |
 
 Run from the repository root with Python 3.10 or newer, with assertions enabled.

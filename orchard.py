@@ -76,6 +76,7 @@ def verify(target, full):
     if full and target == "lih":
         print("Running the second implementation of the lower bound.", flush=True)
         execute("cases/lih/crosscheck.py")
+        execute("cases/lih/triangles.py")
     if full and target == "wetlands":
         for weight, name in [("0.1", "flow10"), ("100", "flow20"), ("1", "flow")]:
             saved = ROOT / "cases" / "wetlands" / "certificates" / f"{name}.json"
