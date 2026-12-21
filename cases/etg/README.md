@@ -1,6 +1,6 @@
 # Euclidean tensor geometry
 
-[简体中文](README.zh-CN.md) · [Orchard](../../README.md) · [Full proof](proof.md) · [Lean project](lean/) · [Source notes in Chinese](sources.zh-CN.md)
+[简体中文](README.zh-CN.md) · [Orchard](../../README.md) · [Full proof](proof.md) · [Chinese PDF](paper.zh-CN.pdf) · [Lean project](lean/) · [Source notes in Chinese](sources.zh-CN.md)
 
 **There are ten black vertices but fifteen sites.** Each edge of the drawing is a site. For every two edges that meet, charge the distance between their sites. How large can the thirty charges be in total?
 
@@ -40,5 +40,7 @@ lake env lean --run ReplayProject.lean
 ~~~
 
 Start with [the 19 audited names](lean/OrchardETG.lean), [the hypotheses](lean/Ambient.lean) and [the main statements](lean/Bouquet.lean). See the [build transcript](checks/lean-check.txt) and [kernel replay](checks/kernel-replay.txt). The optional [search reconstruction](discover.py) uses Python 3.12.14, NumPy 2.3.5, SciPy 1.16.3, Clarabel 0.11.1 and SymPy 1.14.0. Run `python cases/etg/discover.py` to compare all recovered weights in memory. Other numerical libraries may change the search path.
+
+The [typesetting source](proof.typ) reads the weight tables as decimal text. The [17-page PDF](paper.zh-CN.pdf) prints all 619 entries on pages 12–17. With PyMuPDF (tested on 1.26.7), `python cases/etg/check_appendix.py` compares each printed entry with its source and runs both validators on the extracted weights in a temporary directory. The paper links to [the exact proof and data commit](https://github.com/renellis-dev/orchard/tree/1c517d479d9ff7c24351ef95d952fb9bf1a1930e/cases/etg).
 
 Research preprint, 21 December 2026. Lean 4.19.0 and mathlib v4.19.0 cover the real metric statements. Graph translation, symmetry orbit counting, external tensor results and priority need separate review. The same AI assistant produced the manuscript, software and formalization. See [attribution and reuse](../../NOTICE.md).

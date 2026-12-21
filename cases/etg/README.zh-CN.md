@@ -1,6 +1,6 @@
 # 欧氏张量几何
 
-[English](README.md) · [果园](../../README.zh-CN.md) · [中文证明](proof.zh-CN.md) · [英文全文](proof.md) · [原文与查新](sources.zh-CN.md)
+[English](README.md) · [果园](../../README.zh-CN.md) · [中文证明](proof.zh-CN.md) · [17 页 PDF](paper.zh-CN.pdf) · [英文全文](proof.md) · [原文与查新](sources.zh-CN.md)
 
 **图上有 10 个黑点，问题却有 15 个站点。** 把每条边当作一个站点，共端点的两条边就要付一次它们之间的距离。允许站点重合。把整体尺度固定后，这 30 笔距离加起来最多是多少？
 
@@ -47,6 +47,8 @@ lake env lean --run ReplayProject.lean
 | 取等和稳定性用的三个见证 | [0](lean/Cell0.lean)、[2](lean/Cell2.lean)、[3](lean/Cell3.lean) |
 | 对称分区、任意实权重、取等与拼接 | [Transport](lean/Transport.lean)、[Local](lean/Local.lean)、[Ambient](lean/Ambient.lean)、[Gluing](lean/Gluing.lean) |
 | 主定理和核验 | [Bouquet](lean/Bouquet.lean)、[19 个目标](lean/OrchardETG.lean)、[编译记录](checks/lean-check.txt)、[内核重放](checks/kernel-replay.txt) |
+
+**从送审稿反查。** [排印源文件](proof.typ)直接读取证书的十进制文本，附录第 12–17 页印出全部 619 行。若另有 PyMuPDF（测试版本 1.26.7），运行 `python cases/etg/check_appendix.py` 可逐行对照，再用提取的数字在临时目录运行两套验算。PDF 页脚固定链接到本稿的[证明与数据版本](https://github.com/renellis-dev/orchard/tree/1c517d479d9ff7c24351ef95d952fb9bf1a1930e/cases/etg)。
 
 **可选的发现实验。** 在装好数值软件的环境从根目录运行 `python cases/etg/discover.py`。用 Python 3.12.14、NumPy 2.3.5、SciPy 1.16.3、Clarabel 0.11.1 和 SymPy 1.14.0 重新得到三组相同权重。不同线性代数库可能改变数值搜索路径。程序只比较结果，不改证书。
 

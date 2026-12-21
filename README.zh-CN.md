@@ -12,9 +12,9 @@
 
 **目前走到了哪一步？** 我们做了一轮有人参与筛选和判断的试验，留下了一个简单的关键词筛法和一组能离线复算的案例。自动检索、建模和独立审查还没有连成一套系统。
 
-**12 月 21 日更新 · [欧氏张量几何](cases/etg/README.zh-CN.md)**　十顶点桥图的两侧各有十种最优布局，桥另一侧的距离还能任选吗？我们证明所有跨桥距离都被固定，线图的归一化托勒密极值为 **64/3**，最优距离矩阵恰有 **100 个**。相应张量指数有五项外部前提。[看图手算](cases/etg/README.zh-CN.md#先读半张图) · [证明](cases/etg/proof.zh-CN.md) · [复核](cases/etg/README.zh-CN.md#怎样复核)
+**12 月 21 日更新 · [欧氏张量几何](cases/etg/README.zh-CN.md)**　十顶点桥图的两侧各有十种最优布局，桥另一侧的距离还能任选吗？我们证明所有跨桥距离都被固定，线图的归一化托勒密极值为 **64/3**，最优距离矩阵恰有 **100 个**。相应张量指数有五项外部前提。[看图手算](cases/etg/README.zh-CN.md#先读半张图) · [证明](cases/etg/proof.zh-CN.md) · [17 页 PDF](cases/etg/paper.zh-CN.pdf) · [复核](cases/etg/README.zh-CN.md#怎样复核)
 
-**12 月 21 日更新 · [算术张量几何](cases/atg/README.zh-CN.md)**　四个人各做一次局部变换，从三份输入中能提取多大的两对独立标签？符号情形恰好能做到 **4 × 4**，做不到 **4 × 5**。份数增加时，每个非零有理参数的提取率都趋于 **2 比特/份**。[看 16 个分块怎样抵消](cases/atg/README.zh-CN.md#三份恰好能得到多少) · [手算证明](cases/atg/proof.zh-CN.md) · [核验范围](cases/atg/README.zh-CN.md#两层复核)
+**12 月 21 日更新 · [算术张量几何](cases/atg/README.zh-CN.md)**　四个人各做一次局部变换，从三份输入中能提取多大的两对独立标签？符号情形恰好能做到 **4 × 4**，做不到 **4 × 5**。份数增加时，每个非零有理参数的提取率都趋于 **2 比特/份**。[看 16 个分块怎样抵消](cases/atg/README.zh-CN.md#三份恰好能得到多少) · [手算证明](cases/atg/proof.zh-CN.md) · [16 页 PDF](cases/atg/paper.zh-CN.pdf) · [核验范围](cases/atg/README.zh-CN.md#两层复核)
 
 ## 先弄明白，谁的奶算进去
 
