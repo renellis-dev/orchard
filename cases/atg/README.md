@@ -1,6 +1,6 @@
 # Arithmetic tensor geometry
 
-[简体中文](README.zh-CN.md) · [Orchard](../../README.md) · [Full proof](proof.md) · [Lean project](lean/)
+[简体中文](README.zh-CN.md) · [Orchard](../../README.md) · [Full proof](proof.md) · [Chinese PDF](paper.zh-CN.pdf) · [Lean project](lean/)
 
 **Four people each receive a label.** The first two see the same row index, the last two the same column index. Each combination of a row and a column carries a coefficient. With one rational linear map per person, how many rows and columns can we keep while turning all the coefficients into ones?
 
@@ -55,6 +55,6 @@ lake env lean --run ReplayProject.lean
 
 The formal results use Lean 4.19.0 and mathlib v4.19.0. Replay uses the same kernel. The sparse rectangular extension, simultaneous entropy region and two-error comparison are written proofs outside this formalization. See [§10](proof.md#10-verification-and-scope) for the exact scope.
 
-The [Chinese typesetting source](proof.typ) builds with `typst compile proof.typ` in this directory. The 16-page reference layout used Typst 0.15.2, Microsoft YaHei, Calibri and Libertinus Serif.
+The [Chinese typesetting source](proof.typ) builds with `typst compile proof.typ` in this directory. The 16-page PDF was built with the Typst 0.15.2 Python package (PDF creator metadata 0.15.1), Microsoft YaHei, Calibri and Libertinus Serif.
 
 One AI assistant developed the proofs, code and checks. The translation from the source questions and any priority claim still need independent review. The model makes no claim about physical success probabilities. See [attribution and source terms](../../NOTICE.md).

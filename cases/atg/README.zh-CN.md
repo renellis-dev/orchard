@@ -1,6 +1,6 @@
 # 算术张量几何
 
-[English](README.md) · [果园](../../README.zh-CN.md) · [中文证明](proof.zh-CN.md) · [英文全文](proof.md) · [原文与查新](sources.zh-CN.md)
+[English](README.md) · [果园](../../README.zh-CN.md) · [中文证明](proof.zh-CN.md) · [16 页 PDF](paper.zh-CN.pdf) · [英文全文](proof.md) · [原文与查新](sources.zh-CN.md)
 
 **四个人各拿到一串数字。** 甲、乙拿到同一个行号，丙、丁拿到同一个列号。行列组合会改变这一项的系数。四个人各自对手中的向量做有理线性变换，能否消去这些系数，同时保留尽可能多的行号和列号？
 
@@ -53,6 +53,6 @@ lake env lean --run ReplayProject.lean
 | 两条补充结论 | [逐项重排](lean/Relabel.lean)和[两种边配对之和的轨道](lean/Orbit.lean) |
 | 既有检查记录 | [编译和公理表](checks/lean-check.txt)、[内核重放](checks/kernel-replay.txt) |
 
-Lean 4.19.0 与 mathlib v4.19.0 的检查覆盖以上形式命题。重放使用同一个内核。一般稀疏矩阵的 $\log_2 s$ 结论、同时指定多组速率的熵区域和双误差比较仍是纸笔证明。详见[英文稿 §10](proof.md#10-verification-and-scope)。在本目录运行 `typst compile proof.typ` 可生成[中文排印稿](proof.typ)。核验版使用 Typst 0.15.2、微软雅黑、Calibri 和 Libertinus Serif，替换字体可能改变分页。
+Lean 4.19.0 与 mathlib v4.19.0 的检查覆盖以上形式命题。重放使用同一个内核。一般稀疏矩阵的 $\log_2 s$ 结论、同时指定多组速率的熵区域和双误差比较仍是纸笔证明。详见[英文稿 §10](proof.md#10-verification-and-scope)。在本目录运行 `typst compile proof.typ` 可生成[中文排印稿](proof.typ)。核验版使用 Typst Python 包 0.15.2（PDF 元数据标为 0.15.1）、微软雅黑、Calibri 和 Libertinus Serif，替换字体可能改变分页。
 
 原题与形式定义的对应、先例和优先权仍需独立审查。研究稿、程序与形式化由同一 AI 助手完成。这里的有理线性限制不估计物理实验成功概率。引用和复用见[项目说明](../../NOTICE.md)。

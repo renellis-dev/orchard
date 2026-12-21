@@ -20,7 +20,7 @@
    #line(length:100%,stroke:0.5pt+hair)
    #v(3pt)
    #set text(font:sans,fill:muted,size:8.7pt)
-   果园研究稿　·　未经同行评议 #h(1fr) #text(fill:ink,weight:"bold")[#counter(page).display("1")]　/　#counter(page).final().first()
+   #link("https://github.com/renellis-dev/orchard/tree/6694a7cde355d06cc6a1c6fe8812f557ebc4f357/cases/atg")[果园研究稿 · Orchard contributors]　/　#link("https://creativecommons.org/licenses/by/4.0/")[CC BY 4.0]　/　未经同行评议 #h(1fr) #text(fill:ink,weight:"bold")[#counter(page).display("1")]　/　#counter(page).final().first()
  ])
 #set text(font:("Libertinus Serif","Microsoft YaHei"),size:11.55pt,fill:ink,lang:"zh")
 #set par(justify:true,leading:0.87em,spacing:1.01em)

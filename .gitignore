@@ -9,4 +9,5 @@ Thumbs.db
 .ruff_cache/
 scratch/
 *.pdf
+!cases/atg/paper.zh-CN.pdf
 *.zip

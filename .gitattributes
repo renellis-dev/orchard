@@ -2,6 +2,7 @@
 *.md text eol=lf
 *.py text eol=lf
 *.svg text eol=lf
+*.pdf binary
 cases/lih/lih_jw.json -text
 cases/lih/published18.txt -text
 cases/lih/SOURCE-LICENSE -text
