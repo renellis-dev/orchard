@@ -1,0 +1,16 @@
+{
+  "source": "https://api.github.com/repos/qiskit-community/qiskit-aqua/releases/tags/0.1.0",
+  "retrieved": "2026-12-21T19:05:38+00:00",
+  "data": [
+    {
+      "tag_name": "0.1.0",
+      "name": "QISKit ACQUA 0.1.0",
+      "html_url": "https://github.com/qiskit-community/qiskit-aqua/releases/tag/0.1.0",
+      "published_at": "2018-06-15T02:20:28Z",
+      "created_at": "2018-06-15T02:15:21Z",
+      "target_commitish": "stable",
+      "draft": false,
+      "prerelease": false
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "J054": {
+    "id": "J054",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12167439/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T01:55:36+00:00",
+    "end": "2026-12-22T01:56:24+00:00",
+    "result": "ok",
+    "digest": "d15d5695e3f3937a3710a817746171c67fc38621deada002e8e95c80ade18903"
+  },
+  "J058": {
+    "id": "J058",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12686923/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T01:56:26+00:00",
+    "end": "2026-12-22T01:56:48+00:00",
+    "result": "ok",
+    "digest": "6c3cba6cf158f1ed63efb6ce291995483185f2f2de29f7fcff6f60b793858100"
+  },
+  "J059": {
+    "id": "J059",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13853287/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T01:56:50+00:00",
+    "end": "2026-12-22T01:56:53+00:00",
+    "result": "ok",
+    "digest": "a6a89519ea9043f072d7f5932928107836842f042363599b804bf380e3b75cf7"
+  },
+  "J060": {
+    "id": "J060",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12637967/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T01:56:55+00:00",
+    "end": "2026-12-22T01:57:30+00:00",
+    "result": "ok",
+    "digest": "0149018fcdb04d1a421467052c83bf154e79dcb6ddecdffd867e6f09da5efad7"
+  },
+  "J061": {
+    "id": "J061",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13284274/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T01:57:32+00:00",
+    "end": "2026-12-22T01:57:35+00:00",
+    "result": "ok",
+    "digest": "e28f6cecf263130769e3259fb95e9ae32e341c04b108b31f6f52ca8b52a7f682"
+  },
+  "J062": {
+    "id": "J062",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12774906/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T01:57:37+00:00",
+    "end": "2026-12-22T01:58:44+00:00",
+    "result": "<HTTPError 500: 'Internal Server Error'>",
+    "digest": ""
+  },
+  "J065": {
+    "id": "J065",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13385921/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T01:58:46+00:00",
+    "end": "2026-12-22T01:59:01+00:00",
+    "result": "ok",
+    "digest": "d0797bae5752a85fbb5012596d3e77b28a5eb16abd07020353dc2f6aa761f373"
+  },
+  "J070": {
+    "id": "J070",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8347086/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T01:59:03+00:00",
+    "end": "2026-12-22T01:59:55+00:00",
+    "result": "ok",
+    "digest": "6b0beba12189f72db1432a6b6c78fa256687a186a81ece149e950c843d2c7ca3"
+  },
+  "J072": {
+    "id": "J072",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8271893/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T01:59:57+00:00",
+    "end": "2026-12-22T02:00:24+00:00",
+    "result": "ok",
+    "digest": "d6d9db4ce78d419061da555b5f56b61ff95c720ca385c7c84c2c4f88c1491479"
+  },
+  "J075": {
+    "id": "J075",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13611327/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T02:00:26+00:00",
+    "end": "2026-12-22T02:01:09+00:00",
+    "result": "ok",
+    "digest": "ea6dbf501b0c792fc307ff139e3b9ff48cf007424fc87e3bb03d062efcf0ba6f"
+  },
+  "J076": {
+    "id": "J076",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11512018/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T02:06:40+00:00",
+    "end": "2026-12-22T02:06:53+00:00",
+    "result": "ok",
+    "digest": "4c7565613684d91ec4371b557056f7a1fa5865c28c082002628c80cb6d443ef0"
+  },
+  "J078": {
+    "id": "J078",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12517581/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T02:06:55+00:00",
+    "end": "2026-12-22T02:06:58+00:00",
+    "result": "ok",
+    "digest": "e736d9c1afbfa1b596dc29ba18f9bbf4ca8d882b41c1a994757406e55924c8a5"
+  },
+  "J085": {
+    "id": "J085",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13606987/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T02:07:00+00:00",
+    "end": "2026-12-22T02:07:04+00:00",
+    "result": "ok",
+    "digest": "ca674833464188c4c19caa8c099aa85a04716f0ef6c9f59a736be68a429fc687"
+  },
+  "J094": {
+    "id": "J094",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11541218/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T02:07:06+00:00",
+    "end": "2026-12-22T02:07:08+00:00",
+    "result": "ok",
+    "digest": "12feb9f41306c54005817d0b3b4f91213f5c200f4fef67167f1004f8fe3c927d"
+  },
+  "J095": {
+    "id": "J095",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12308496/fullTextXML",
+    "first_result": "TimeoutError('The read operation timed out')",
+    "start": "2026-12-22T02:07:10+00:00",
+    "end": "2026-12-22T02:07:27+00:00",
+    "result": "ok",
+    "digest": "c60d4f4c76cebd1d92e12a008e480f940e64c14e46cb0ef1a160f7bfdf403375"
+  }
+}

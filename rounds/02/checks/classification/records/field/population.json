@@ -1,0 +1,3410 @@
+[
+  {
+    "id": "L001",
+    "period": 3,
+    "doi": "10.7717/peerj.6190",
+    "pmc": "PMC6330204",
+    "name": "Forest floor temperature and greenness link significantly to canopy attributes in South Africa's fragmented coastal forests.",
+    "day": "2019-01-10"
+  },
+  {
+    "id": "L002",
+    "period": 2,
+    "doi": "10.1016/j.dib.2016.01.056",
+    "pmc": "PMC4752730",
+    "name": "Urbanization data of Samara city, Russia.",
+    "day": "2016-02-03"
+  },
+  {
+    "id": "L003",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e38971",
+    "pmc": "PMC11491907",
+    "name": "Analysis of land use land cover change dynamics in Habru District, Amhara Region, Ethiopia.",
+    "day": "2024-10-05"
+  },
+  {
+    "id": "L004",
+    "period": 6,
+    "doi": "10.3390/rs17173052",
+    "pmc": "PMC7618111",
+    "name": "A Machine Learning Model Integrating Remote Sensing, Ground Station, and Geospatial Data to Predict Fine-Resolution Daily Air Temperature for Tuscany, Italy.",
+    "day": "2025-09-01"
+  },
+  {
+    "id": "L005",
+    "period": 6,
+    "doi": "10.1155/tswj/9005930",
+    "pmc": "PMC12767580",
+    "name": "Impact of Climate Variation on Land Use Land Cover Change in Kassala State, Sudan.",
+    "day": "2025-12-26"
+  },
+  {
+    "id": "L006",
+    "period": 6,
+    "doi": "10.1016/j.dib.2025.112010",
+    "pmc": "PMC12446190",
+    "name": "Time series flood mapping using the Copernicus dataset in Google Earth Engine of the Mountainous Region.",
+    "day": "2025-08-26"
+  },
+  {
+    "id": "L007",
+    "period": 6,
+    "doi": "10.1038/s41598-025-21458-9",
+    "pmc": "PMC12569013",
+    "name": "BOLM high resolution land use and land cover dataset and benchmark results for the rapidly developing City of Dhaka Bangladesh.",
+    "day": "2025-10-28"
+  },
+  {
+    "id": "L008",
+    "period": 1,
+    "doi": "10.1186/1476-072x-5-18",
+    "pmc": "PMC1482310",
+    "name": "Spatially targeting Culex quinquefasciatus aquatic habitats on modified land cover for implementing an Integrated Vector Management (IVM) program in three villages within the Mwea Rice Scheme, Kenya.",
+    "day": "2006-05-09"
+  },
+  {
+    "id": "L009",
+    "period": 3,
+    "doi": "10.3390/s19245574",
+    "pmc": "PMC6960866",
+    "name": "Polarimetric SAR Time-Series for Identification of Winter Land Use.",
+    "day": "2019-12-17"
+  },
+  {
+    "id": "L010",
+    "period": 3,
+    "doi": "10.1007/s10661-018-6687-2",
+    "pmc": "PMC5913389",
+    "name": "Quantifying the connections-linkages between land-use and water in the Kathmandu Valley, Nepal.",
+    "day": "2018-04-23"
+  },
+  {
+    "id": "L011",
+    "period": 6,
+    "doi": "10.1038/s41598-025-29710-y",
+    "pmc": "PMC12698863",
+    "name": "Investigating sand dunes flora conservation based on remote sensing and predictive modeling in the Mediterranean coastal region, Egypt.",
+    "day": "2025-12-10"
+  },
+  {
+    "id": "L012",
+    "period": 4,
+    "doi": "10.1371/journal.pone.0248543",
+    "pmc": "PMC8297798",
+    "name": "Spatio-temporal modelling for the evaluation of an altered Indian saline Ramsar site and its drivers for ecosystem management and restoration.",
+    "day": "2021-07-22"
+  },
+  {
+    "id": "L013",
+    "period": 4,
+    "doi": "10.1007/s10661-022-10542-6",
+    "pmc": "PMC9548474",
+    "name": "Geospatial measurement of urban sprawl using multi-temporal datasets from 1991 to 2021: case studies of four Indian medium-sized cities.",
+    "day": "2022-10-10"
+  },
+  {
+    "id": "L014",
+    "period": 3,
+    "doi": "10.3390/s19051140",
+    "pmc": "PMC6427458",
+    "name": "Integration of Sentinel-1 and Sentinel-2 for Classification and LULC Mapping in the Urban Area of Belém, Eastern Brazilian Amazon.",
+    "day": "2019-03-06"
+  },
+  {
+    "id": "L015",
+    "period": 6,
+    "doi": "10.1177/00368504251391263",
+    "pmc": "PMC12682998",
+    "name": "Space-air-ground remote sensing-based spatial database design for cultivated land monitoring integrated with InSAR analysis.",
+    "day": "2025-10-01"
+  },
+  {
+    "id": "L016",
+    "period": 6,
+    "doi": "10.1038/s41598-025-25671-4",
+    "pmc": "PMC12672576",
+    "name": "Mapping malaria risk in India between 2019 and 2023: a tool for the public to track malaria.",
+    "day": "2025-12-01"
+  },
+  {
+    "id": "L017",
+    "period": 3,
+    "doi": "10.3390/s20092454",
+    "pmc": "PMC7249656",
+    "name": "Locating Forest Management Units Using Remote Sensing and Geostatistical Tools in North-Central Washington, USA.",
+    "day": "2020-04-26"
+  },
+  {
+    "id": "L018",
+    "period": 5,
+    "doi": "10.1038/s41597-024-03990-x",
+    "pmc": "PMC11486956",
+    "name": "A 30-m annual grassland dataset from 1991 to 2020 for Inner Mongolia, China.",
+    "day": "2024-10-17"
+  },
+  {
+    "id": "L019",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0124415",
+    "pmc": "PMC4414273",
+    "name": "Trends in developed land cover adjacent to habitat for threatened salmon in Puget Sound, Washington, USA.",
+    "day": "2015-04-29"
+  },
+  {
+    "id": "L020",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0229153",
+    "pmc": "PMC7094850",
+    "name": "GIS-based flood hazard mapping using relative frequency ratio method: A case study of Panjkora River Basin, eastern Hindu Kush, Pakistan.",
+    "day": "2020-03-25"
+  },
+  {
+    "id": "L021",
+    "period": 6,
+    "doi": "10.3390/s25010228",
+    "pmc": "PMC11723451",
+    "name": "Seasonal Land Use and Land Cover Mapping in South American Agricultural Watersheds Using Multisource Remote Sensing: The Case of Cuenca Laguna Merín, Uruguay.",
+    "day": "2025-01-03"
+  },
+  {
+    "id": "L022",
+    "period": 3,
+    "doi": "10.3390/ijerph17010362",
+    "pmc": "PMC6981506",
+    "name": "Expansion of Impervious Surfaces and Their Driving Forces in Highly Urbanized Cities in Kyrgyzstan.",
+    "day": "2020-01-05"
+  },
+  {
+    "id": "L023",
+    "period": 5,
+    "doi": "10.1038/s41597-024-03610-8",
+    "pmc": "PMC11258303",
+    "name": "Annual Impervious Surface Data from 2001-2020 for West African Countries: Ghana, Togo, Benin and Nigeria.",
+    "day": "2024-07-18"
+  },
+  {
+    "id": "L024",
+    "period": 3,
+    "doi": "10.1029/2020gh000310",
+    "pmc": "PMC7705338",
+    "name": "Mapping Artisanal and Small-Scale Gold Mining in Senegal Using Sentinel 2 Data.",
+    "day": "2020-12-01"
+  },
+  {
+    "id": "L025",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0042309",
+    "pmc": "PMC3414527",
+    "name": "Evidence of incipient forest transition in Southern Mexico.",
+    "day": "2012-08-08"
+  },
+  {
+    "id": "L026",
+    "period": 3,
+    "doi": "10.3390/rs12091464",
+    "pmc": "PMC8318154",
+    "name": "Isolating Anthropogenic Wetland Loss by Concurrently Tracking Inundation and Land Cover Disturbance across the Mid-Atlantic Region, U.S.",
+    "day": "2020-05-01"
+  },
+  {
+    "id": "L027",
+    "period": 6,
+    "doi": "10.3390/s25206351",
+    "pmc": "PMC12567950",
+    "name": "Analyzing the Influence of Anthropogenic Heat on Groundwater Using Remote-Sensing and In Situ Data.",
+    "day": "2025-10-14"
+  },
+  {
+    "id": "L028",
+    "period": 3,
+    "doi": "10.1016/j.dib.2018.03.082",
+    "pmc": "PMC5996349",
+    "name": "Data on spatiotemporal land use land cover changes in peri-urban West Arsi Zone, Ethiopia: Empirical evidences from Shashemene peri-urban areas.",
+    "day": "2018-03-22"
+  },
+  {
+    "id": "L029",
+    "period": 4,
+    "doi": "10.3390/insects12030233",
+    "pmc": "PMC8002081",
+    "name": "Application of Remote Sensing Data for Locust Research and Management-A Review.",
+    "day": "2021-03-09"
+  },
+  {
+    "id": "L030",
+    "period": 5,
+    "doi": "10.1016/j.mex.2024.103011",
+    "pmc": "PMC11538794",
+    "name": "Multi-temporal assessment of a wildfire chronosequence by remote sensing.",
+    "day": "2024-10-18"
+  },
+  {
+    "id": "L031",
+    "period": 1,
+    "doi": "10.1007/s00267-011-9785-2",
+    "pmc": "PMC3249557",
+    "name": "Representative landscapes in the forested area of Canada.",
+    "day": "2011-11-23"
+  },
+  {
+    "id": "L032",
+    "period": 6,
+    "doi": "10.1038/s41598-025-92034-4",
+    "pmc": "PMC11868624",
+    "name": "Spatio-temporal analysis of urban expansion and land use dynamics using google earth engine and predictive models.",
+    "day": "2025-02-27"
+  },
+  {
+    "id": "L033",
+    "period": 3,
+    "doi": "10.1016/j.heliyon.2020.e04859",
+    "pmc": "PMC7495054",
+    "name": "Changes in landscape composition and configuration in the Beressa watershed, Blue Nile basin of Ethiopian Highlands: historical and future exploration.",
+    "day": "2020-09-14"
+  },
+  {
+    "id": "L034",
+    "period": 3,
+    "doi": "10.3390/s19143120",
+    "pmc": "PMC6679328",
+    "name": "Detailed Urban Land Use Land Cover Classification at the Metropolitan Scale Using a Three-Layer Classification Scheme.",
+    "day": "2019-07-15"
+  },
+  {
+    "id": "L035",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0227438",
+    "pmc": "PMC6953846",
+    "name": "Cloud-computing and machine learning in support of country-level land cover and ecosystem extent mapping in Liberia and Gabon.",
+    "day": "2020-01-10"
+  },
+  {
+    "id": "L036",
+    "period": 6,
+    "doi": "10.1038/s41598-025-94189-6",
+    "pmc": "PMC11978854",
+    "name": "The impact of urbanization on land use land cover change using geographic information system and remote sensing: a case of Mizan Aman City Southwest Ethiopia.",
+    "day": "2025-04-08"
+  },
+  {
+    "id": "L037",
+    "period": 3,
+    "doi": "10.7717/peerj.9115",
+    "pmc": "PMC7224232",
+    "name": "Assessment and simulation of land use and land cover change impacts on the land surface temperature of Chaoyang District in Beijing, China.",
+    "day": "2020-05-11"
+  },
+  {
+    "id": "L038",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0208949",
+    "pmc": "PMC6314608",
+    "name": "Satellite image fusion to detect changing surface permeability and emerging urban heat islands in a fast-growing city.",
+    "day": "2019-01-02"
+  },
+  {
+    "id": "L039",
+    "period": 5,
+    "doi": "10.1038/s41598-024-73085-5",
+    "pmc": "PMC11436747",
+    "name": "Mapping decadal land cover dynamics in Sicily's coastal regions.",
+    "day": "2024-09-27"
+  },
+  {
+    "id": "L040",
+    "period": 3,
+    "doi": "10.3390/ijerph15061175",
+    "pmc": "PMC6025299",
+    "name": "Land Use Change Assessment and Water Quality of Ephemeral Ponds for Irrigation in the North West Province, South Africa.",
+    "day": "2018-06-05"
+  },
+  {
+    "id": "L041",
+    "period": 4,
+    "doi": "10.1371/journal.pone.0246566",
+    "pmc": "PMC7870010",
+    "name": "Land use/land cover change, physico-chemical parameters and freshwater snails in Yewa North, Southwestern Nigeria.",
+    "day": "2021-02-08"
+  },
+  {
+    "id": "L042",
+    "period": 6,
+    "doi": "10.3390/jimaging11080249",
+    "pmc": "PMC12387187",
+    "name": "Reclassification Scheme for Image Analysis in GRASS GIS Using Gradient Boosting Algorithm: A Case of Djibouti, East Africa.",
+    "day": "2025-07-23"
+  },
+  {
+    "id": "L043",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e14393",
+    "pmc": "PMC10020106",
+    "name": "The spatial distribution and expansion of <i>Eucalyptus</i> in its hotspots: Implications on agricultural landscapes.",
+    "day": "2023-03-08"
+  },
+  {
+    "id": "L044",
+    "period": 4,
+    "doi": "10.1038/s41597-022-01547-4",
+    "pmc": "PMC9307859",
+    "name": "An update on global mining land use.",
+    "day": "2022-07-22"
+  },
+  {
+    "id": "L045",
+    "period": 5,
+    "doi": "10.1371/journal.pone.0311961",
+    "pmc": "PMC11687893",
+    "name": "Land use land cover change as a casual factor for climate variability and trends in the Bilate River Basin, Ethiopia.",
+    "day": "2024-12-31"
+  },
+  {
+    "id": "L046",
+    "period": 1,
+    "doi": "10.1186/1475-2875-12-420",
+    "pmc": "PMC3842636",
+    "name": "Geographic information systems and logistic regression for high-resolution malaria risk mapping in a rural settlement of the southern Brazilian Amazon.",
+    "day": "2013-11-15"
+  },
+  {
+    "id": "L047",
+    "period": 6,
+    "doi": "10.1038/s41598-025-25908-2",
+    "pmc": "PMC12647242",
+    "name": "Hybrid deep learning and optimization-based land use and land cover classification for advancing sustainable agriculture in Najran city, Saudi Arabia.",
+    "day": "2025-11-25"
+  },
+  {
+    "id": "L048",
+    "period": 5,
+    "doi": "10.7717/peerj.15478",
+    "pmc": "PMC10252825",
+    "name": "Ecodatacube.eu: analysis-ready open environmental data cube for Europe.",
+    "day": "2023-06-06"
+  },
+  {
+    "id": "L049",
+    "period": 1,
+    "doi": "10.1186/1475-2875-5-13",
+    "pmc": "PMC1420309",
+    "name": "Landscape determinants and remote sensing of anopheline mosquito larval habitats in the western Kenya highlands.",
+    "day": "2006-02-16"
+  },
+  {
+    "id": "L050",
+    "period": 3,
+    "doi": "10.1016/j.isprsjprs.2020.05.013",
+    "pmc": "PMC7386944",
+    "name": "Cloud removal in Sentinel-2 imagery using a deep residual neural network and SAR-optical data fusion.",
+    "day": "2020-08-01"
+  },
+  {
+    "id": "L051",
+    "period": 4,
+    "doi": "10.3390/plants11172294",
+    "pmc": "PMC9460333",
+    "name": "Spatial Autocorrelation Analysis of Land Use and Ecosystem Service Value in the Huangshui River Basin at the Grid Scale.",
+    "day": "2022-09-02"
+  },
+  {
+    "id": "L052",
+    "period": 3,
+    "doi": "10.3390/ijerph15040795",
+    "pmc": "PMC5923837",
+    "name": "Mapping and Modelling Malaria Risk Areas Using Climate, Socio-Demographic and Clinical Variables in Chimoio, Mozambique.",
+    "day": "2018-04-19"
+  },
+  {
+    "id": "L053",
+    "period": 6,
+    "doi": "10.3390/s25082472",
+    "pmc": "PMC12030848",
+    "name": "LO-MLPRNN: A Classification Algorithm for Multispectral Remote Sensing Images by Fusing Selective Convolution.",
+    "day": "2025-04-14"
+  },
+  {
+    "id": "L054",
+    "period": 4,
+    "doi": "10.1155/2021/6658818",
+    "pmc": "PMC8004381",
+    "name": "Improvement in the Accuracy of the Postclassification of Land Use and Land Cover Using Landsat 8 Data Based on the Majority of Segment-Based Filtering Approach.",
+    "day": "2021-03-19"
+  },
+  {
+    "id": "L055",
+    "period": 4,
+    "doi": "10.1029/2022gh000669",
+    "pmc": "PMC9453924",
+    "name": "Estimation of On-Road PM<sub>2.5</sub> Distributions by Combining Satellite Top-of-Atmosphere With Microscale Geographic Predictors for Healthy Route Planning.",
+    "day": "2022-09-01"
+  },
+  {
+    "id": "L056",
+    "period": 5,
+    "doi": "10.1371/journal.pone.0288694",
+    "pmc": "PMC10365312",
+    "name": "Mapping, intensities and future prediction of land use/land cover dynamics using google earth engine and CA- artificial neural network model.",
+    "day": "2023-07-24"
+  },
+  {
+    "id": "L057",
+    "period": 6,
+    "doi": "10.1038/s41598-025-12234-w",
+    "pmc": "PMC12274504",
+    "name": "Remote sensing and climatic data for flood impact assessment in Al-Ain (UAE).",
+    "day": "2025-07-18"
+  },
+  {
+    "id": "L058",
+    "period": 3,
+    "doi": "10.3390/s18092939",
+    "pmc": "PMC6164590",
+    "name": "On the Effects of InSAR Temporal Decorrelation and Its Implications for Land Cover Classification: The Case of the Ocean-Reclaimed Lands of the Shanghai Megacity.",
+    "day": "2018-09-04"
+  },
+  {
+    "id": "L059",
+    "period": 2,
+    "doi": "10.1186/2193-1801-3-576",
+    "pmc": "PMC4201658",
+    "name": "Characterization of change in the Harike wetland, a Ramsar site in India, using landsat satellite data.",
+    "day": "2014-10-01"
+  },
+  {
+    "id": "L060",
+    "period": 6,
+    "doi": "10.1371/journal.pone.0328533",
+    "pmc": "PMC12373178",
+    "name": "Analyzing land suitability for key cereal crops in Mansa Watershed, Southwest Ethiopia.",
+    "day": "2025-08-22"
+  },
+  {
+    "id": "L061",
+    "period": 4,
+    "doi": "10.1007/s10661-022-10298-z",
+    "pmc": "PMC9361964",
+    "name": "Evaluation of urban green space per capita with new remote sensing and geographic information system techniques and the importance of urban green space during the COVID-19 pandemic.",
+    "day": "2022-08-03"
+  },
+  {
+    "id": "L062",
+    "period": 3,
+    "doi": "10.1080/23312041.2018.1467254",
+    "pmc": "PMC6036443",
+    "name": "GEO-CEOS stage 4 validation of the Satellite Image Automatic Mapper lightweight computer program for ESA Earth observation level 2 product generation - Part 2: Validation.",
+    "day": "2018-06-11"
+  },
+  {
+    "id": "L063",
+    "period": 3,
+    "doi": "10.1016/j.catena.2019.104320",
+    "pmc": "PMC7001983",
+    "name": "Fire severity and soil erosion susceptibility mapping using multi-temporal Earth Observation data: The case of Mati fatal wildfire in Eastern Attica, Greece.",
+    "day": "2020-04-01"
+  },
+  {
+    "id": "L064",
+    "period": 4,
+    "doi": "10.1002/gch2.202200041",
+    "pmc": "PMC9360345",
+    "name": "Impacts of Land-Use Change on the Hydrology of Lake Tana Basin, Upper Blue Nile River Basin, Ethiopia.",
+    "day": "2022-06-11"
+  },
+  {
+    "id": "L065",
+    "period": 5,
+    "doi": "10.1371/journal.pone.0304034",
+    "pmc": "PMC11139307",
+    "name": "Assessment of the environmental impacts of conflict-driven Internally Displaced Persons: A sentinel-2 satellite based analysis of land use/cover changes in the Kas locality, Darfur, Sudan.",
+    "day": "2024-05-30"
+  },
+  {
+    "id": "L066",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0185468",
+    "pmc": "PMC5619789",
+    "name": "Assessing multi-decadal land-cover - land-use change in two wildlife protected areas in Tanzania using Landsat imagery.",
+    "day": "2017-09-28"
+  },
+  {
+    "id": "L067",
+    "period": 4,
+    "doi": "10.1016/j.heliyon.2022.e12384",
+    "pmc": "PMC9800546",
+    "name": "Using of intensity analysis approach in Benin coastal zone (West Africa) to assess land use/land cover change for further decision making.",
+    "day": "2022-12-17"
+  },
+  {
+    "id": "L068",
+    "period": 4,
+    "doi": "10.3390/ijerph192316079",
+    "pmc": "PMC9740085",
+    "name": "Urban Land-Cover Changes in Major Cities in China from 1990 to 2015.",
+    "day": "2022-12-01"
+  },
+  {
+    "id": "L069",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0055882",
+    "pmc": "PMC3572178",
+    "name": "High resolution population distribution maps for Southeast Asia in 2010 and 2015.",
+    "day": "2013-02-13"
+  },
+  {
+    "id": "L070",
+    "period": 5,
+    "doi": "10.1155/2024/3937558",
+    "pmc": "PMC11303058",
+    "name": "Analyzing Land Use/Land Cover Changes Using Google Earth Engine and Random Forest Algorithm and Their Implications to the Management of Land Degradation in the Upper Tekeze Basin, Ethiopia.",
+    "day": "2024-07-30"
+  },
+  {
+    "id": "L071",
+    "period": 3,
+    "doi": "10.1016/j.heliyon.2019.e02701",
+    "pmc": "PMC6838926",
+    "name": "Evaluating the conservation state of the <i>páramo</i> ecosystem: An object-based image analysis and CART algorithm approach for central Ecuador.",
+    "day": "2019-10-01"
+  },
+  {
+    "id": "L072",
+    "period": 6,
+    "doi": "10.1038/s41597-025-04759-6",
+    "pmc": "PMC11950319",
+    "name": "Annual 30 m land cover dataset on the Tibetan Plateau from 1990 to 2023.",
+    "day": "2025-03-27"
+  },
+  {
+    "id": "L073",
+    "period": 3,
+    "doi": "10.1111/gcb.15275",
+    "pmc": "PMC7540710",
+    "name": "Global declines in human-driven mangrove loss.",
+    "day": "2020-08-03"
+  },
+  {
+    "id": "L074",
+    "period": 1,
+    "doi": "10.3390/s8042509",
+    "pmc": "PMC3673428",
+    "name": "Estimation of Stand Type Parameters and Land Cover Using Landsat-7 ETM Image: A Case Study from Turkey.",
+    "day": "2008-04-09"
+  },
+  {
+    "id": "L075",
+    "period": 1,
+    "doi": "10.3390/s8128067",
+    "pmc": "PMC3791007",
+    "name": "Spectral and Spatial-Based Classification for Broad-Scale Land Cover Mapping Based on Logistic Regression.",
+    "day": "2008-12-08"
+  },
+  {
+    "id": "L076",
+    "period": 5,
+    "doi": "10.1007/s00267-023-01813-0",
+    "pmc": "PMC10060929",
+    "name": "Impact of COVID-19 Restrictions on the Urban Thermal Environment of Edmonton, Canada.",
+    "day": "2023-03-30"
+  },
+  {
+    "id": "L077",
+    "period": 3,
+    "doi": "10.1007/s10980-019-00820-z",
+    "pmc": "PMC7029708",
+    "name": "Influence of high-resolution data on the assessment of forest fragmentation.",
+    "day": "2019-09-01"
+  },
+  {
+    "id": "L078",
+    "period": 4,
+    "doi": "10.1186/s13021-021-00183-6",
+    "pmc": "PMC8254905",
+    "name": "Modeling land use change and forest carbon stock changes in temperate forests in the United States.",
+    "day": "2021-07-03"
+  },
+  {
+    "id": "L079",
+    "period": 3,
+    "doi": "10.1016/j.dib.2019.104934",
+    "pmc": "PMC6926296",
+    "name": "Mapping land cover on Reunion Island in 2017 using satellite imagery and geospatial ground data.",
+    "day": "2019-12-05"
+  },
+  {
+    "id": "L080",
+    "period": 5,
+    "doi": "10.3390/s24051587",
+    "pmc": "PMC10933803",
+    "name": "Automated Mapping of Land Cover Type within International Heterogenous Landscapes Using Sentinel-2 Imagery with Ancillary Geospatial Data.",
+    "day": "2024-02-29"
+  },
+  {
+    "id": "L081",
+    "period": 4,
+    "doi": "10.1155/2022/3944810",
+    "pmc": "PMC9763003",
+    "name": "Assessment of Land Cover and Land Use Change Dynamics in Kibwezi Watershed, Kenya.",
+    "day": "2022-12-12"
+  },
+  {
+    "id": "L082",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0233110",
+    "pmc": "PMC7241709",
+    "name": "Mangrove forest classification and aboveground biomass estimation using an atom search algorithm and adaptive neuro-fuzzy inference system.",
+    "day": "2020-05-21"
+  },
+  {
+    "id": "L083",
+    "period": 5,
+    "doi": "10.1016/j.rse.2023.113498",
+    "pmc": "PMC10303792",
+    "name": "High-frequency time series comparison of Sentinel-1 and Sentinel-2 satellites for mapping open and vegetated water across the United States (2017-2021).",
+    "day": "2023-04-01"
+  },
+  {
+    "id": "L084",
+    "period": 5,
+    "doi": "10.1016/j.dib.2024.110427",
+    "pmc": "PMC11058092",
+    "name": "&lt;i&gt;Ethiopian Crop Type 2020 (EthCT2020)&lt;/i&gt; dataset: Crop type data for environmental and agricultural remote sensing applications in complex Ethiopian smallholder wheat-based farming systems (Meher season 2020/21).",
+    "day": "2024-04-14"
+  },
+  {
+    "id": "L085",
+    "period": 1,
+    "doi": "10.1371/journal.pntd.0000287",
+    "pmc": "PMC2565701",
+    "name": "Landscape composition and spatial prediction of alveolar echinococcosis in southern Ningxia, China.",
+    "day": "2008-09-03"
+  },
+  {
+    "id": "L086",
+    "period": 4,
+    "doi": "10.3390/s21103399",
+    "pmc": "PMC8153014",
+    "name": "Testing the Contribution of Multi-Source Remote Sensing Features for Random Forest Classification of the Greater Amanzule Tropical Peatland.",
+    "day": "2021-05-13"
+  },
+  {
+    "id": "L087",
+    "period": 4,
+    "doi": "10.1038/s41598-022-05332-6",
+    "pmc": "PMC8799689",
+    "name": "Mapping native and non-native vegetation in the Brazilian Cerrado using freely available satellite products.",
+    "day": "2022-01-28"
+  },
+  {
+    "id": "L088",
+    "period": 4,
+    "doi": "10.1038/s41597-022-01780-x",
+    "pmc": "PMC9675793",
+    "name": "So2Sat POP - A Curated Benchmark Data Set for Population Estimation from Space on a Continental Scale.",
+    "day": "2022-11-19"
+  },
+  {
+    "id": "L089",
+    "period": 5,
+    "doi": "10.1038/s41597-024-03750-x",
+    "pmc": "PMC11344052",
+    "name": "Generating high-resolution land use and land cover maps for the greater Mariño watershed in 2019 with machine learning.",
+    "day": "2024-08-23"
+  },
+  {
+    "id": "L090",
+    "period": 5,
+    "doi": "10.1038/s41597-024-03976-9",
+    "pmc": "PMC11655834",
+    "name": "30 m 5-yearly land cover maps of Qilian Mountain Area (QMA_LC30) from 1990 to 2020.",
+    "day": "2024-12-18"
+  },
+  {
+    "id": "L091",
+    "period": 3,
+    "doi": "10.1016/j.dib.2020.105952",
+    "pmc": "PMC7341363",
+    "name": "Land cover maps of Antananarivo (capital of Madagascar) produced by processing multisource satellite imagery and geospatial reference data.",
+    "day": "2020-06-30"
+  },
+  {
+    "id": "L092",
+    "period": 4,
+    "doi": "10.1371/journal.pone.0246746",
+    "pmc": "PMC7895357",
+    "name": "Spatio-temporal distribution and classification of utilization of urban bare lots in low-slope hilly regions.",
+    "day": "2021-02-19"
+  },
+  {
+    "id": "L093",
+    "period": 6,
+    "doi": "10.7717/peerj.19774",
+    "pmc": "PMC12356185",
+    "name": "Light use efficiency (LUE) based bimonthly gross primary productivity (GPP) for global grasslands at 30 m spatial resolution (2000-2022).",
+    "day": "2025-08-12"
+  },
+  {
+    "id": "L094",
+    "period": 1,
+    "doi": "10.1186/1476-072x-4-17",
+    "pmc": "PMC1187914",
+    "name": "Identification and characterization of larval and adult anopheline mosquito habitats in the Republic of Korea: potential use of remotely sensed data to estimate mosquito distributions.",
+    "day": "2005-07-13"
+  },
+  {
+    "id": "L095",
+    "period": 5,
+    "doi": "10.1007/s10113-023-02116-0",
+    "pmc": "PMC10511367",
+    "name": "A national-scale assessment of land use change in peatlands between 1989 and 2020 using Landsat data and Google Earth Engine-a case study of Ireland.",
+    "day": "2023-09-20"
+  },
+  {
+    "id": "L096",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e17859",
+    "pmc": "PMC10395293",
+    "name": "Dynamics of land cover changes and condition of soil and surface water quality in a Mining-Altered landscape, Ghana.",
+    "day": "2023-07-01"
+  },
+  {
+    "id": "L097",
+    "period": 5,
+    "doi": "10.3390/s23136136",
+    "pmc": "PMC10347002",
+    "name": "Scale Effect of Land Cover Classification from Multi-Resolution Satellite Remote Sensing Data.",
+    "day": "2023-07-04"
+  },
+  {
+    "id": "L098",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0184926",
+    "pmc": "PMC5617164",
+    "name": "Mapping land cover change over continental Africa using Landsat and Google Earth Engine cloud computing.",
+    "day": "2017-09-27"
+  },
+  {
+    "id": "L099",
+    "period": 2,
+    "doi": "10.1186/s12936-016-1534-9",
+    "pmc": "PMC5034649",
+    "name": "A novel method for mapping village-scale outdoor resting microhabitats of the primary African malaria vector, Anopheles gambiae.",
+    "day": "2016-09-22"
+  },
+  {
+    "id": "L100",
+    "period": 6,
+    "doi": "10.1038/s41598-025-86801-6",
+    "pmc": "PMC11811004",
+    "name": "Evaluating flood dynamics and effects in Nagpur city using remote sensing and Shannon's entropy analysis.",
+    "day": "2025-02-10"
+  },
+  {
+    "id": "L101",
+    "period": 5,
+    "doi": "10.1038/s41598-024-54046-4",
+    "pmc": "PMC10869699",
+    "name": "Effects of landscape pattern on land surface temperature in Nanchang, China.",
+    "day": "2024-02-15"
+  },
+  {
+    "id": "L102",
+    "period": 4,
+    "doi": "10.1007/s11356-022-22237-z",
+    "pmc": "PMC9813254",
+    "name": "Utilizing multi-temporal thermal data to assess environmental land degradation impacts: example from Suez Canal region, Egypt.",
+    "day": "2022-08-05"
+  },
+  {
+    "id": "L103",
+    "period": 4,
+    "doi": "10.1038/s41598-022-25560-0",
+    "pmc": "PMC9732054",
+    "name": "Land use and land cover changes influence the land surface temperature and vegetation in Penang Island, Peninsular Malaysia.",
+    "day": "2022-12-08"
+  },
+  {
+    "id": "L104",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0181911",
+    "pmc": "PMC5560701",
+    "name": "National-scale cropland mapping based on spectral-temporal features and outdated land cover information.",
+    "day": "2017-08-17"
+  },
+  {
+    "id": "L105",
+    "period": 2,
+    "doi": "10.1016/j.dib.2017.01.010",
+    "pmc": "PMC5288318",
+    "name": "Land use and land cover data changes in Indian Ocean Islands: Case study of Unguja in Zanzibar Island.",
+    "day": "2017-01-17"
+  },
+  {
+    "id": "L106",
+    "period": 6,
+    "doi": "10.3390/jimaging11050153",
+    "pmc": "PMC12111970",
+    "name": "Machine Learning Algorithms of Remote Sensing Data Processing for Mapping Changes in Land Cover Types over Central Apennines, Italy.",
+    "day": "2025-05-12"
+  },
+  {
+    "id": "L107",
+    "period": 3,
+    "doi": "10.3390/s18124333",
+    "pmc": "PMC6308485",
+    "name": "Investigation on Perceptron Learning for Water Region Estimation Using Large-Scale Multispectral Images.",
+    "day": "2018-12-07"
+  },
+  {
+    "id": "L108",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e33708",
+    "pmc": "PMC11269843",
+    "name": "Comprehensive spatiotemporal evaluation of urban growth, surface urban heat island, and urban thermal conditions on Java island of Indonesia and implications for urban planning.",
+    "day": "2024-06-27"
+  },
+  {
+    "id": "L109",
+    "period": 6,
+    "doi": "10.1038/s41598-025-03942-4",
+    "pmc": "PMC12325972",
+    "name": "High-Resolution prediction of soil pH in European temperate forests using Sentinel-2 and ancillary environmental data.",
+    "day": "2025-08-05"
+  },
+  {
+    "id": "L110",
+    "period": 5,
+    "doi": "10.1016/j.catena.2023.106924",
+    "pmc": "PMC9831782",
+    "name": "Mapping abandoned cropland using Within-Year Sentinel-2 time series.",
+    "day": "2023-01-11"
+  },
+  {
+    "id": "L111",
+    "period": 3,
+    "doi": "10.1016/j.isprsjprs.2019.05.004",
+    "pmc": "PMC6686635",
+    "name": "Local climate zone-based urban land cover classification from multi-seasonal Sentinel-2 images with a recurrent residual network.",
+    "day": "2019-08-01"
+  },
+  {
+    "id": "L112",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0175201",
+    "pmc": "PMC5393606",
+    "name": "A hyper-temporal remote sensing protocol for high-resolution mapping of ecological sites.",
+    "day": "2017-04-17"
+  },
+  {
+    "id": "L113",
+    "period": 6,
+    "doi": "10.1038/s41598-025-04765-z",
+    "pmc": "PMC12218297",
+    "name": "Land use and land cover classification and terrestrial ecosystem carbon storage changes in Vietnam based on Sentinel images.",
+    "day": "2025-07-01"
+  },
+  {
+    "id": "L114",
+    "period": 3,
+    "doi": "10.3390/s19102401",
+    "pmc": "PMC6566574",
+    "name": "Using of Multi-Source and Multi-Temporal Remote Sensing Data Improves Crop-Type Mapping in the Subtropical Agriculture Region.",
+    "day": "2019-05-26"
+  },
+  {
+    "id": "L115",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e16489",
+    "pmc": "PMC10238735",
+    "name": "Watershed prioritization of Kailali district through morphometric parameters and landuse/landcover datasets using GIS.",
+    "day": "2023-05-23"
+  },
+  {
+    "id": "L116",
+    "period": 3,
+    "doi": "10.1016/j.heliyon.2020.e04382",
+    "pmc": "PMC7350127",
+    "name": "Crop proximity index for monitoring of peri-urban land use in agro-industrial crop regions.",
+    "day": "2020-07-08"
+  },
+  {
+    "id": "L117",
+    "period": 4,
+    "doi": "10.1371/journal.pone.0259651",
+    "pmc": "PMC8570509",
+    "name": "Hierarchical landform delineation for the habitats of biological communities on the Korean Peninsula.",
+    "day": "2021-11-05"
+  },
+  {
+    "id": "L118",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e24846",
+    "pmc": "PMC10844129",
+    "name": "Research on the spatial temporary evolution of urban expansion in Xining city and its surrounding areas based on Landsat time series data.",
+    "day": "2024-01-17"
+  },
+  {
+    "id": "L119",
+    "period": 5,
+    "doi": "10.3390/s24196287",
+    "pmc": "PMC11479216",
+    "name": "Enhancing Coffee Agroforestry Systems Suitability Using Geospatial Analysis and Sentinel Satellite Data in Gedeo Zone, Ethiopia.",
+    "day": "2024-09-28"
+  },
+  {
+    "id": "L120",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0239371",
+    "pmc": "PMC7529268",
+    "name": "Analysis of land cover evolution within the built-up areas of provincial capital cities in northeastern China based on nighttime light data and Landsat data.",
+    "day": "2020-10-01"
+  },
+  {
+    "id": "L121",
+    "period": 6,
+    "doi": "10.1038/s41598-025-11558-x",
+    "pmc": "PMC12484934",
+    "name": "Impacts of land use and land cover changes on carbon stocks (1992-2052) Using geospatial technologies in Gena district, Southwest Ethiopia.",
+    "day": "2025-09-30"
+  },
+  {
+    "id": "L122",
+    "period": 4,
+    "doi": "10.3389/fpls.2021.658213",
+    "pmc": "PMC8248806",
+    "name": "Persistent Clones and Local Seed Recruitment Contribute to the Resilience of <i>Enhalus acoroides</i> Populations Under Disturbance.",
+    "day": "2021-06-04"
+  },
+  {
+    "id": "L123",
+    "period": 3,
+    "doi": "10.3390/s20154064",
+    "pmc": "PMC7436155",
+    "name": "High-Resolution U-Net: Preserving Image Details for Cultivated Land Extraction.",
+    "day": "2020-07-22"
+  },
+  {
+    "id": "L124",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0075852",
+    "pmc": "PMC3810380",
+    "name": "Effective key parameter determination for an automatic approach to land cover classification based on multispectral remote sensing imagery.",
+    "day": "2013-10-28"
+  },
+  {
+    "id": "L125",
+    "period": 5,
+    "doi": "10.3390/s23208595",
+    "pmc": "PMC10611051",
+    "name": "Comparing NISAR (Using Sentinel-1), USDA/NASS CDL, and Ground Truth Crop/Non-Crop Areas in an Urban Agricultural Region.",
+    "day": "2023-10-20"
+  },
+  {
+    "id": "L126",
+    "period": 4,
+    "doi": "10.1038/s41597-022-01775-8",
+    "pmc": "PMC9646844",
+    "name": "Sentinel2GlobalLULC: A Sentinel-2 RGB image tile dataset for global land use/cover mapping with deep learning.",
+    "day": "2022-11-09"
+  },
+  {
+    "id": "L127",
+    "period": 6,
+    "doi": "10.1007/s10661-025-13921-x",
+    "pmc": "PMC11937042",
+    "name": "Land use/land cover changes due to gold mining in the Singida region, central Tanzania: environmental and socio-economic implications.",
+    "day": "2025-03-25"
+  },
+  {
+    "id": "L128",
+    "period": 4,
+    "doi": "10.1155/2021/8810279",
+    "pmc": "PMC8081626",
+    "name": "Machine Learning-Based Classification for Crop-Type Mapping Using the Fusion of High-Resolution Satellite Imagery in a Semiarid Area.",
+    "day": "2021-04-20"
+  },
+  {
+    "id": "L129",
+    "period": 4,
+    "doi": "10.1155/2021/6685045",
+    "pmc": "PMC7925022",
+    "name": "Analysis of the Current and Future Prediction of Land Use/Land Cover Change Using Remote Sensing and the CA-Markov Model in Majang Forest Biosphere Reserves of Gambella, Southwestern Ethiopia.",
+    "day": "2021-02-23"
+  },
+  {
+    "id": "L130",
+    "period": 6,
+    "doi": "10.1038/s41598-025-11578-7",
+    "pmc": "PMC12307762",
+    "name": "Exploring the nexus between hydroclimatic variability, population growth, land use land cover change, and long-term upper Nyong Basin River chemistry (Central Africa rainforest).",
+    "day": "2025-07-29"
+  },
+  {
+    "id": "L131",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e39831",
+    "pmc": "PMC11550618",
+    "name": "Geo-spatial based cyclone shelter suitability assessment using analytical hierarchy process (AHP) in the coastal region of Bangladesh.",
+    "day": "2024-10-24"
+  },
+  {
+    "id": "L132",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e40378",
+    "pmc": "PMC11615485",
+    "name": "Analysis and prediction of land surface temperature with increasing urbanisation using satellite imagery.",
+    "day": "2024-11-14"
+  },
+  {
+    "id": "L133",
+    "period": 6,
+    "doi": "10.1038/s41597-025-04614-8",
+    "pmc": "PMC11846897",
+    "name": "A 10-meter resolution dataset of abandoned and reclaimed cropland from 2016 to 2023 in Inner Mongolia, China.",
+    "day": "2025-02-22"
+  },
+  {
+    "id": "L134",
+    "period": 6,
+    "doi": "10.1080/15230430.2025.2483474",
+    "pmc": "PMC12311964",
+    "name": "Land cover change across the major proglacial regions of the sub-Antarctic islands, Antarctic Peninsula, and McMurdo Dry Valleys, during the 21&lt;sup&gt;st&lt;/sup&gt; century.",
+    "day": "2025-05-07"
+  },
+  {
+    "id": "L135",
+    "period": 6,
+    "doi": "10.1038/s41598-025-32741-0",
+    "pmc": "PMC12823661",
+    "name": "Spatio-temporal land-use dynamics and landscape ecological risk assessment in an artificial oasis, Northwestern China.",
+    "day": "2025-12-26"
+  },
+  {
+    "id": "L136",
+    "period": 6,
+    "doi": "10.1371/journal.pone.0330461",
+    "pmc": "PMC12370055",
+    "name": "Spatiotemporal characteristics and optimization strategies of land use and land resource carrying capacity in the three gorges reservoir region (1986-2020).",
+    "day": "2025-08-21"
+  },
+  {
+    "id": "L137",
+    "period": 4,
+    "doi": "10.1038/s41598-022-14333-4",
+    "pmc": "PMC9203757",
+    "name": "Assessing the impact of land use land cover change on regulatory ecosystem services of subtropical scrub forest, Soan Valley Pakistan.",
+    "day": "2022-06-16"
+  },
+  {
+    "id": "L138",
+    "period": 5,
+    "doi": "10.1007/s11356-024-34286-7",
+    "pmc": "PMC11297827",
+    "name": "Integrating machine learning and geospatial data analysis for comprehensive flood hazard assessment.",
+    "day": "2024-07-20"
+  },
+  {
+    "id": "L139",
+    "period": 6,
+    "doi": "10.1007/s00484-025-02908-5",
+    "pmc": "PMC12179009",
+    "name": "A model for assessing the urban heat Island effect in urban regeneration areas: case of mamak and the north ankara.",
+    "day": "2025-04-04"
+  },
+  {
+    "id": "L140",
+    "period": 6,
+    "doi": "10.1186/s12889-025-22545-2",
+    "pmc": "PMC11977928",
+    "name": "Predicting spatio-temporal dynamics of dengue using INLA (integrated nested laplace approximation) in Yogyakarta, Indonesia.",
+    "day": "2025-04-08"
+  },
+  {
+    "id": "L141",
+    "period": 6,
+    "doi": "10.3390/s25185746",
+    "pmc": "PMC12473680",
+    "name": "Multi-Sensor NDVI Time Series for Crop and Fallow Land Classification in Khabarovsk Krai, Russia.",
+    "day": "2025-09-15"
+  },
+  {
+    "id": "L142",
+    "period": 4,
+    "doi": "10.1038/s41598-022-15132-7",
+    "pmc": "PMC9259569",
+    "name": "New land tenure fences are still cropping up in the Greater Mara.",
+    "day": "2022-07-06"
+  },
+  {
+    "id": "L143",
+    "period": 5,
+    "doi": "10.3390/s23052644",
+    "pmc": "PMC10007021",
+    "name": "Land Cover Changes Utilising Landsat Satellite Imageries for the Kumasi Metropolis and Its Adjoining Municipalities in Ghana (1986-2022).",
+    "day": "2023-02-28"
+  },
+  {
+    "id": "L144",
+    "period": 6,
+    "doi": "10.1007/s10661-025-13649-8",
+    "pmc": "PMC11782364",
+    "name": "A comparative methodological approach for argan forest classification using Landsat imagery.",
+    "day": "2025-01-30"
+  },
+  {
+    "id": "L145",
+    "period": 3,
+    "doi": "10.1186/s40249-019-0597-6",
+    "pmc": "PMC6784347",
+    "name": "Spatial distribution of Anopheles gambiae sensu lato larvae in the urban environment of Yaoundé, Cameroon.",
+    "day": "2019-10-09"
+  },
+  {
+    "id": "L146",
+    "period": 4,
+    "doi": "10.1016/j.heliyon.2022.e09799",
+    "pmc": "PMC9287143",
+    "name": "Assessment of hydrological water balance in Lower Nzoia Sub-catchment using SWAT-model: towards improved water governace in Kenya.",
+    "day": "2022-06-30"
+  },
+  {
+    "id": "L147",
+    "period": 2,
+    "doi": "10.1007/s10661-015-4546-y",
+    "pmc": "PMC4419156",
+    "name": "Effect of thematic map misclassification on landscape multi-metric assessment.",
+    "day": "2015-05-05"
+  },
+  {
+    "id": "L148",
+    "period": 5,
+    "doi": "10.1002/gch2.202300155",
+    "pmc": "PMC10566803",
+    "name": "Land Use and Land Cover Change Detection Using the Random Forest Approach: The Case of The Upper Blue Nile River Basin, Ethiopia.",
+    "day": "2023-09-17"
+  },
+  {
+    "id": "L149",
+    "period": 4,
+    "doi": "10.3390/s21123982",
+    "pmc": "PMC8230056",
+    "name": "Multitemporal Mapping of Post-Fire Land Cover Using Multiplatform PRISMA Hyperspectral and Sentinel-UAV Multispectral Data: Insights from Case Studies in Portugal and Italy.",
+    "day": "2021-06-09"
+  },
+  {
+    "id": "L150",
+    "period": 6,
+    "doi": "10.1038/s41598-025-29175-z",
+    "pmc": "PMC12764473",
+    "name": "Analysis of cultivated land changes and driving factors in the Alar Reclamation Area (1990-2019) based on multi-temporal Landsat data and machine learning algorithms.",
+    "day": "2025-12-06"
+  },
+  {
+    "id": "L151",
+    "period": 2,
+    "doi": "10.3390/ijerph14080840",
+    "pmc": "PMC5580544",
+    "name": "Effects of Land Use/Cover Changes and Urban Forest Configuration on Urban Heat Islands in a Loess Hilly Region: Case Study Based on Yan'an City, China.",
+    "day": "2017-07-26"
+  },
+  {
+    "id": "L152",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0070323",
+    "pmc": "PMC3728220",
+    "name": "Land use changes and GHG emissions from tropical forest conversion by oil palm plantations in Riau Province, Indonesia.",
+    "day": "2013-07-30"
+  },
+  {
+    "id": "L153",
+    "period": 4,
+    "doi": "10.7717/peerj.13435",
+    "pmc": "PMC9126145",
+    "name": "Land use/land cover changes in the central part of the Chitwan Annapurna Landscape, Nepal.",
+    "day": "2022-05-20"
+  },
+  {
+    "id": "L154",
+    "period": 5,
+    "doi": "10.1038/s41598-023-49608-x",
+    "pmc": "PMC10719351",
+    "name": "Spatio-temporal analysis of land use land cover change and its impact on land surface temperature of Sialkot City, Pakistan.",
+    "day": "2023-12-13"
+  },
+  {
+    "id": "L155",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e24416",
+    "pmc": "PMC10834479",
+    "name": "A spatio-temporal analysis of the magnitude and trend of land use/land cover changes in Gilgel Gibe Catchment, Southwest Ethiopia.",
+    "day": "2024-01-20"
+  },
+  {
+    "id": "L156",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e32880",
+    "pmc": "PMC11234008",
+    "name": "Soil erosion assessment and identification of erosion hotspot areas in the upper Tekeze Basin, Northern Ethiopia.",
+    "day": "2024-06-13"
+  },
+  {
+    "id": "L157",
+    "period": 5,
+    "doi": "10.7717/peerj.17319",
+    "pmc": "PMC11064868",
+    "name": "Combining multisensor images and social network data to assess the area flooded by a hurricane event.",
+    "day": "2024-04-29"
+  },
+  {
+    "id": "L158",
+    "period": 5,
+    "doi": "10.1371/journal.pone.0304456",
+    "pmc": "PMC11192345",
+    "name": "Assessing vegetation cover and valuing ecosystem services in southwestern Ethiopia: Implications for conservation.",
+    "day": "2024-06-21"
+  },
+  {
+    "id": "L159",
+    "period": 3,
+    "doi": "10.1186/s13021-018-0097-1",
+    "pmc": "PMC5953907",
+    "name": "Landsat phenological metrics and their relation to aboveground carbon in the Brazilian Savanna.",
+    "day": "2018-05-15"
+  },
+  {
+    "id": "L160",
+    "period": 2,
+    "doi": "10.3390/s16111783",
+    "pmc": "PMC5134442",
+    "name": "Optimal Subset Selection of Time-Series MODIS Images and Sample Data Transfer with Random Forests for Supervised Classification Modelling.",
+    "day": "2016-10-25"
+  },
+  {
+    "id": "L161",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e33120",
+    "pmc": "PMC11252955",
+    "name": "Assessing the impact of sea level rise on the Indus delta in Pakistan: A comprehensive analysis of flooded areas and future vulnerabilities.",
+    "day": "2024-06-15"
+  },
+  {
+    "id": "L162",
+    "period": 3,
+    "doi": "10.1080/23312041.2018.1467357",
+    "pmc": "PMC6036445",
+    "name": "GEO-CEOS stage 4 validation of the Satellite Image Automatic Mapper lightweight computer program for ESA Earth observation level 2 product generation - Part 1: Theory.",
+    "day": "2018-06-10"
+  },
+  {
+    "id": "L163",
+    "period": 4,
+    "doi": "10.1038/s41370-022-00467-0",
+    "pmc": "PMC9950293",
+    "name": "Evaluating the accuracy of satellite-based methods to estimate residential proximity to agricultural crops.",
+    "day": "2022-08-24"
+  },
+  {
+    "id": "L164",
+    "period": 4,
+    "doi": "10.1371/journal.pone.0268970",
+    "pmc": "PMC9258877",
+    "name": "Biases and limitations of Global Forest Change and author-generated land cover maps in detecting deforestation in the Amazon.",
+    "day": "2022-07-06"
+  },
+  {
+    "id": "L165",
+    "period": 4,
+    "doi": "10.1016/j.heliyon.2022.e10157",
+    "pmc": "PMC9399169",
+    "name": "Land use change and its effect on selected soil properties in the northwest highlands of Ethiopia.",
+    "day": "2022-08-05"
+  },
+  {
+    "id": "L166",
+    "period": 3,
+    "doi": "10.1016/j.mex.2020.101150",
+    "pmc": "PMC7718173",
+    "name": "Local climate zones classification method from Copernicus land monitoring service datasets: An ArcGIS-based toolbox.",
+    "day": "2020-11-19"
+  },
+  {
+    "id": "L167",
+    "period": 6,
+    "doi": "10.1038/s41598-025-13844-0",
+    "pmc": "PMC12460804",
+    "name": "Urban heat island dynamics in Rawalpindi: a 30-year remote sensing analysis and future projections.",
+    "day": "2025-09-24"
+  },
+  {
+    "id": "L168",
+    "period": 5,
+    "doi": "10.3390/s23146648",
+    "pmc": "PMC10384354",
+    "name": "Graph Neural Network-Based Method of Spatiotemporal Land Cover Mapping Using Satellite Imagery.",
+    "day": "2023-07-24"
+  },
+  {
+    "id": "L169",
+    "period": 6,
+    "doi": "10.1038/s41598-025-21375-x",
+    "pmc": "PMC12559400",
+    "name": "Instability mapping of Dhaka-Kasiani-Gopalganj railway line in Bangladesh with InSAR time series analysis.",
+    "day": "2025-10-27"
+  },
+  {
+    "id": "L170",
+    "period": 6,
+    "doi": "10.1038/s41598-025-05099-6",
+    "pmc": "PMC12144260",
+    "name": "Temporal variation in discriminating Acacia species using optical and radar data.",
+    "day": "2025-06-06"
+  },
+  {
+    "id": "L171",
+    "period": 6,
+    "doi": "10.1038/s41597-025-04900-5",
+    "pmc": "PMC11968865",
+    "name": "Remote sensing for land cover mapping across Victoria, Australia - a machine learning application.",
+    "day": "2025-04-03"
+  },
+  {
+    "id": "L172",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e39020",
+    "pmc": "PMC11497382",
+    "name": "Exploring the dynamics and future projections of land use land cover changes by exploiting geospatial techniques; A case study of the Kabul River Basin.",
+    "day": "2024-10-05"
+  },
+  {
+    "id": "L173",
+    "period": 5,
+    "doi": "10.1007/s10661-023-10945-z",
+    "pmc": "PMC9909150",
+    "name": "Assessing variations in land cover-land use and surface temperature dynamics for Dehradun, India, using multi-time and multi-sensor landsat data.",
+    "day": "2023-02-09"
+  },
+  {
+    "id": "L174",
+    "period": 3,
+    "doi": "10.1038/s41598-020-78755-8",
+    "pmc": "PMC7729962",
+    "name": "Predicting Aedes aegypti infestation using landscape and thermal features.",
+    "day": "2020-12-10"
+  },
+  {
+    "id": "L175",
+    "period": 1,
+    "doi": "10.1186/1476-072x-7-11",
+    "pmc": "PMC2275725",
+    "name": "Hydrological modeling of geophysical parameters of arboviral and protozoan disease vectors in Internally Displaced People camps in Gulu, Uganda.",
+    "day": "2008-03-14"
+  },
+  {
+    "id": "L176",
+    "period": 1,
+    "doi": "10.1100/tsw.2009.135",
+    "pmc": "PMC5823213",
+    "name": "Water quality determination of Küçükçekmece Lake, Turkey by using multispectral satellite data.",
+    "day": "2009-11-01"
+  },
+  {
+    "id": "L177",
+    "period": 6,
+    "doi": "10.1016/j.dib.2025.111981",
+    "pmc": "PMC12396292",
+    "name": "Seasonal flooded rice area extent dataset during dry seasons 2016 to 2019 at the Telangana state scale, South-India.",
+    "day": "2025-08-11"
+  },
+  {
+    "id": "L178",
+    "period": 3,
+    "doi": "10.1038/s41598-020-74215-5",
+    "pmc": "PMC7560821",
+    "name": "Understanding deep learning in land use classification based on Sentinel-2 time series.",
+    "day": "2020-10-14"
+  },
+  {
+    "id": "L179",
+    "period": 2,
+    "doi": "10.3389/fmicb.2017.01660",
+    "pmc": "PMC5591785",
+    "name": "Potential Risk Areas of <i>Aedes albopictus</i> in South-Eastern Iran: A Vector of Dengue Fever, Zika, and Chikungunya.",
+    "day": "2017-09-05"
+  },
+  {
+    "id": "L180",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0122694",
+    "pmc": "PMC4380444",
+    "name": "Development of an indicator to monitor mediterranean wetlands.",
+    "day": "2015-03-31"
+  },
+  {
+    "id": "L181",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e13799",
+    "pmc": "PMC10009465",
+    "name": "Wildlife habitat mapping using Sentinel-2 imagery of Mehao Wildlife Sanctuary, Arunachal Pradesh, India.",
+    "day": "2023-02-20"
+  },
+  {
+    "id": "L182",
+    "period": 1,
+    "doi": "10.1111/j.1365-2699.2011.02585.x",
+    "pmc": "PMC3253337",
+    "name": "Geological control of floristic composition in Amazonian forests.",
+    "day": "2011-11-01"
+  },
+  {
+    "id": "L183",
+    "period": 3,
+    "doi": "10.3390/s18041048",
+    "pmc": "PMC5948890",
+    "name": "Mapping Soil Salinity/Sodicity by using Landsat OLI Imagery and PLSR Algorithm over Semiarid West Jilin Province, China.",
+    "day": "2018-03-31"
+  },
+  {
+    "id": "L184",
+    "period": 5,
+    "doi": "10.3390/ijerph20043059",
+    "pmc": "PMC9967485",
+    "name": "HyFormer: Hybrid Transformer and CNN for Pixel-Level Multispectral Image Land Cover Classification.",
+    "day": "2023-02-09"
+  },
+  {
+    "id": "L185",
+    "period": 2,
+    "doi": "10.1016/j.dib.2017.04.018",
+    "pmc": "PMC5413857",
+    "name": "Data on spatiotemporal land use land cover changes in peri-urban Addis Ababa, Ethiopia: Empirical evidences from Koye-Feche and Qilinto peri-urban areas.",
+    "day": "2017-04-20"
+  },
+  {
+    "id": "L186",
+    "period": 3,
+    "doi": "10.3390/rs12050754",
+    "pmc": "PMC7784704",
+    "name": "Land-Cover Changes to Surface-Water Buffers in the Midwestern USA: 25 Years of Landsat Data Analyses (1993-2017).",
+    "day": "2020-02-01"
+  },
+  {
+    "id": "L187",
+    "period": 1,
+    "doi": "10.3390/s8106188",
+    "pmc": "PMC3707445",
+    "name": "Analyzing Land Use/Land Cover Changes Using Remote Sensing and GIS in Rize, North-East Turkey.",
+    "day": "2008-10-01"
+  },
+  {
+    "id": "L188",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e21245",
+    "pmc": "PMC10633608",
+    "name": "Mapping and monitoring land use land cover dynamics employing Google Earth Engine and machine learning algorithms on Chattogram, Bangladesh.",
+    "day": "2023-10-24"
+  },
+  {
+    "id": "L189",
+    "period": 4,
+    "doi": "10.3390/ijerph192215108",
+    "pmc": "PMC9690903",
+    "name": "Identification of Typical Ecosystem Types by Integrating Active and Passive Time Series Data of the Guangdong-Hong Kong-Macao Greater Bay Area, China.",
+    "day": "2022-11-16"
+  },
+  {
+    "id": "L190",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e21736",
+    "pmc": "PMC10651520",
+    "name": "Evaluating the impact of land use and land cover changes on forest ecosystem service values using landsat dataset in the Atwima Nwabiagya North, Ghana.",
+    "day": "2023-10-28"
+  },
+  {
+    "id": "L191",
+    "period": 6,
+    "doi": "10.1371/journal.pone.0293927",
+    "pmc": "PMC11892837",
+    "name": "Estimation of the domestic water demand‒supply scenario and its key driving factors in the Islamabad-Rawalpindi Metropolitan Area, Pakistan.",
+    "day": "2025-03-10"
+  },
+  {
+    "id": "L192",
+    "period": 5,
+    "doi": "10.3390/s23020871",
+    "pmc": "PMC9862390",
+    "name": "Impact of Iran's Forest Nationalization Law on Forest Cover Changes over Six Decades: A Case Study of a Zagros Sparse Coppice Oak Forest.",
+    "day": "2023-01-12"
+  },
+  {
+    "id": "L193",
+    "period": 4,
+    "doi": "10.1155/2022/5129423",
+    "pmc": "PMC8885258",
+    "name": "Land Cover Change and Its Impact in Crop Yield: A Case Study from Western Nepal.",
+    "day": "2022-02-21"
+  },
+  {
+    "id": "L194",
+    "period": 3,
+    "doi": "10.7717/peerj.10257",
+    "pmc": "PMC7698694",
+    "name": "Remote sensing inversion and spatial variation of land surface temperature over mining areas of Jixi, Heilongjiang, China.",
+    "day": "2020-11-25"
+  },
+  {
+    "id": "L195",
+    "period": 5,
+    "doi": "10.1371/journal.pone.0289962",
+    "pmc": "PMC10490966",
+    "name": "Land use and land cover changes and their impact on ecosystem service values in the north-eastern highlands of Ethiopia.",
+    "day": "2023-09-08"
+  },
+  {
+    "id": "L196",
+    "period": 6,
+    "doi": "10.1007/s10661-024-13598-8",
+    "pmc": "PMC11698823",
+    "name": "Spatiotemporal analysis of land surface temperature and land cover changes in Prešov city using downscaling approach and machine learning algorithms.",
+    "day": "2025-01-03"
+  },
+  {
+    "id": "L197",
+    "period": 5,
+    "doi": "10.1038/s41597-024-03283-3",
+    "pmc": "PMC11082150",
+    "name": "Multispectral analysis-ready satellite data for three East African mountain ecosystems.",
+    "day": "2024-05-09"
+  },
+  {
+    "id": "L198",
+    "period": 5,
+    "doi": "10.1038/s41598-024-54308-1",
+    "pmc": "PMC10873389",
+    "name": "JAXA's new high-resolution land use land cover map for Vietnam using a time-feature convolutional neural network.",
+    "day": "2024-02-16"
+  },
+  {
+    "id": "L199",
+    "period": 6,
+    "doi": "10.1002/ece3.72561",
+    "pmc": "PMC12696338",
+    "name": "Integrating MaxEnt and PLUS for Predictive Modeling of Mangrove Suitability and Land Use Impacts in Coastal Guangdong, China.",
+    "day": "2025-12-10"
+  },
+  {
+    "id": "L200",
+    "period": 1,
+    "doi": "10.3390/s90301980",
+    "pmc": "PMC3345865",
+    "name": "LULC Classification and Topographic Correction of Landsat-7 ETM+ Imagery in the Yangjia River Watershed: the Influence of DEM Resolution.",
+    "day": "2009-03-17"
+  },
+  {
+    "id": "L201",
+    "period": 5,
+    "doi": "10.1038/s41598-023-38563-2",
+    "pmc": "PMC10368671",
+    "name": "Evapotranspiration estimation using Surface Energy Balance Model and medium resolution satellite data: An operational approach for continuous monitoring.",
+    "day": "2023-07-25"
+  },
+  {
+    "id": "L202",
+    "period": 4,
+    "doi": "10.7717/peerj.13573",
+    "pmc": "PMC9308969",
+    "name": "A spatiotemporal ensemble machine learning framework for generating land use/land cover time-series maps for Europe (2000-2019) based on LUCAS, CORINE and GLAD Landsat.",
+    "day": "2022-07-21"
+  },
+  {
+    "id": "L203",
+    "period": 4,
+    "doi": "10.1038/s41597-021-01059-7",
+    "pmc": "PMC8553891",
+    "name": "The normalised Sentinel-1 Global Backscatter Model, mapping Earth's land surface with C-band microwaves.",
+    "day": "2021-10-28"
+  },
+  {
+    "id": "L204",
+    "period": 5,
+    "doi": "10.1038/s41598-024-58501-0",
+    "pmc": "PMC11004128",
+    "name": "Urban growth's implications on land surface temperature in a medium-sized European city based on LCZ classification.",
+    "day": "2024-04-09"
+  },
+  {
+    "id": "L205",
+    "period": 4,
+    "doi": "10.1016/j.jsames.2022.103965",
+    "pmc": "PMC9375646",
+    "name": "Investigation of pre and post environmental impact of the lockdown (COVID-19) on the water quality of the Capibaribe and Tejipió rivers, Recife metropolitan region, Brazil.",
+    "day": "2022-08-13"
+  },
+  {
+    "id": "L206",
+    "period": 4,
+    "doi": "10.1016/j.heliyon.2022.e10449",
+    "pmc": "PMC9463595",
+    "name": "Spatio-temporal variation of land use and land cover changes and their impact on land surface temperature: A case of Kutupalong Refugee Camp, Bangladesh.",
+    "day": "2022-08-31"
+  },
+  {
+    "id": "L207",
+    "period": 2,
+    "doi": "10.3390/s17020404",
+    "pmc": "PMC5336028",
+    "name": "Remote Sensing of Urban Microclimate Change in L'Aquila City (Italy) after Post-Earthquake Depopulation in an Open Source GIS Environment.",
+    "day": "2017-02-19"
+  },
+  {
+    "id": "L208",
+    "period": 3,
+    "doi": "10.1007/s00267-020-01316-2",
+    "pmc": "PMC7434799",
+    "name": "Examining Land Use Changes to Evaluate the Effects of Land Management in a Complex, Dynamic Landscape.",
+    "day": "2020-06-22"
+  },
+  {
+    "id": "L209",
+    "period": 4,
+    "doi": "10.1155/2021/8820116",
+    "pmc": "PMC7902138",
+    "name": "Automatic Impervious Surface Area Detection Using Image Texture Analysis and Neural Computing Models with Advanced Optimizers.",
+    "day": "2021-02-16"
+  },
+  {
+    "id": "L210",
+    "period": 2,
+    "doi": "10.3390/s18010012",
+    "pmc": "PMC5795811",
+    "name": "Landsat-Derived Estimates of Mangrove Extents in the Sierra Leone Coastal Landscape Complex during 1990-2016.",
+    "day": "2017-12-21"
+  },
+  {
+    "id": "L211",
+    "period": 2,
+    "doi": "10.3390/s16071075",
+    "pmc": "PMC4970121",
+    "name": "Identification of Water Bodies in a Landsat 8 OLI Image Using a J48 Decision Tree.",
+    "day": "2016-07-12"
+  },
+  {
+    "id": "L212",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e33474",
+    "pmc": "PMC11261110",
+    "name": "Application of optical images and analytical hierarchy process model for solid waste dumping site analysis in Kombolcha town, Northeastern, Ethiopia.",
+    "day": "2024-06-26"
+  },
+  {
+    "id": "L213",
+    "period": 6,
+    "doi": "10.1038/s41598-025-09247-w",
+    "pmc": "PMC12241483",
+    "name": "ALST-W integrated index for enhanced surface temperature mapping of water bodies and vegetation using Landsat 8/9 satellite bands.",
+    "day": "2025-07-09"
+  },
+  {
+    "id": "L214",
+    "period": 5,
+    "doi": "10.1007/s10661-024-13435-y",
+    "pmc": "PMC11588789",
+    "name": "Land use land cover change as a casual factor for climate variability and trends in the Bilate Watershed, Ethiopia.",
+    "day": "2024-11-25"
+  },
+  {
+    "id": "L215",
+    "period": 4,
+    "doi": "10.1038/s41598-021-96075-3",
+    "pmc": "PMC8368177",
+    "name": "Impact of land use/land cover changes on water quality and human health in district Peshawar Pakistan.",
+    "day": "2021-08-16"
+  },
+  {
+    "id": "L216",
+    "period": 6,
+    "doi": "10.1038/s41598-025-30124-z",
+    "pmc": "PMC12774899",
+    "name": "Carbon sequestration and tourist land use dynamics: Understanding the effects of urbanization and afforestation.",
+    "day": "2025-12-01"
+  },
+  {
+    "id": "L217",
+    "period": 3,
+    "doi": "10.7717/peerj.9919",
+    "pmc": "PMC7594639",
+    "name": "Haiti has more forest than previously reported: land change 2000-2015.",
+    "day": "2020-10-26"
+  },
+  {
+    "id": "L218",
+    "period": 4,
+    "doi": "10.1016/j.heliyon.2022.e10696",
+    "pmc": "PMC9520226",
+    "name": "Spatiotemporal land use and cover changes across agroecologies and slope gradients using geospatial technologies in Zoa watershed, Southwest Ethiopia.",
+    "day": "2022-09-20"
+  },
+  {
+    "id": "L219",
+    "period": 3,
+    "doi": "10.3390/rs12203329",
+    "pmc": "PMC7613400",
+    "name": "Transboundary Basins Need More Attention: Anthropogenic Impacts on Land Cover Changes in Aras River Basin, Monitoring and Prediction.",
+    "day": "2020-10-13"
+  },
+  {
+    "id": "L220",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0197758",
+    "pmc": "PMC6059389",
+    "name": "Mapping the yearly extent of surface coal mining in Central Appalachia using Landsat and Google Earth Engine.",
+    "day": "2018-07-25"
+  },
+  {
+    "id": "L221",
+    "period": 1,
+    "doi": "10.1111/jbi.12084",
+    "pmc": "PMC3736226",
+    "name": "Continental estimates of forest cover and forest cover changes in the dry ecosystems of Africa between 1990 and 2000.",
+    "day": "2013-06-01"
+  },
+  {
+    "id": "L222",
+    "period": 5,
+    "doi": "10.1038/s41598-024-59056-w",
+    "pmc": "PMC11039723",
+    "name": "Employing post classification comparison to detect land use cover change patterns and quantify conversions in Abakaliki LGA Nigeria from 2000 to 2022.",
+    "day": "2024-04-24"
+  },
+  {
+    "id": "L223",
+    "period": 3,
+    "doi": "10.3390/s18020373",
+    "pmc": "PMC5856114",
+    "name": "Multi-Feature Classification of Multi-Sensor Satellite Imagery Based on Dual-Polarimetric Sentinel-1A, Landsat-8 OLI, and Hyperion Images for Urban Land-Cover Classification.",
+    "day": "2018-01-27"
+  },
+  {
+    "id": "L224",
+    "period": 5,
+    "doi": "10.1038/s41598-024-78089-9",
+    "pmc": "PMC11569183",
+    "name": "Vegetation disturbance and regrowth dynamics in shifting cultivation landscapes.",
+    "day": "2024-11-16"
+  },
+  {
+    "id": "L225",
+    "period": 6,
+    "doi": "10.1371/journal.pone.0312585",
+    "pmc": "PMC11975139",
+    "name": "Automated mapping of land cover in Google Earth Engine platform using multispectral Sentinel-2 and MODIS image products.",
+    "day": "2025-04-07"
+  },
+  {
+    "id": "L226",
+    "period": 5,
+    "doi": "10.7717/peerj.17714",
+    "pmc": "PMC11260410",
+    "name": "Monitoring deforestation, forest health, and environmental criticality in a protected area periphery using Geospatial Techniques.",
+    "day": "2024-07-18"
+  },
+  {
+    "id": "L227",
+    "period": 3,
+    "doi": "10.3390/s20247100",
+    "pmc": "PMC7764400",
+    "name": "Multi-Sensor Fusion: A Simulation Approach to Pansharpening Aerial and Satellite Images.",
+    "day": "2020-12-11"
+  },
+  {
+    "id": "L228",
+    "period": 3,
+    "doi": "10.1016/j.heliyon.2018.e00919",
+    "pmc": "PMC6232582",
+    "name": "Assessing land use and land cover changes and agricultural farmland expansions in Gambella Region, Ethiopia, using Landsat 5 and Sentinel 2a multispectral data.",
+    "day": "2018-11-08"
+  },
+  {
+    "id": "L229",
+    "period": 6,
+    "doi": "10.1038/s41598-025-16441-3",
+    "pmc": "PMC12504456",
+    "name": "Predicting the co-invasion of two Asteraceae plant genera in post-mining landscapes using satellite remote sensing and airborne LiDAR.",
+    "day": "2025-10-07"
+  },
+  {
+    "id": "L230",
+    "period": 4,
+    "doi": "10.1016/j.heliyon.2022.e12204",
+    "pmc": "PMC9758424",
+    "name": "The normalized difference vegetation index (NDVI) of the Zat valley, Marrakech: comparison and dynamics.",
+    "day": "2022-12-10"
+  },
+  {
+    "id": "L231",
+    "period": 2,
+    "doi": "10.1186/s13021-016-0052-y",
+    "pmc": "PMC4906059",
+    "name": "Estimating carbon sequestration in the piedmont ecoregion of the United States from 1971 to 2010.",
+    "day": "2016-06-13"
+  },
+  {
+    "id": "L232",
+    "period": 5,
+    "doi": "10.1016/j.jag.2024.103763",
+    "pmc": "PMC11004726",
+    "name": "The relationship between remotely-sensed spectral heterogeneity and bird diversity is modulated by landscape type.",
+    "day": "2024-04-01"
+  },
+  {
+    "id": "L233",
+    "period": 4,
+    "doi": "10.1016/j.heliyon.2022.e12246",
+    "pmc": "PMC9791354",
+    "name": "Impacts of land use and land cover change on ecosystem service values in the Afroalpine area of Guna Mountain, Northwest Ethiopia.",
+    "day": "2022-12-09"
+  },
+  {
+    "id": "L234",
+    "period": 5,
+    "doi": "10.1007/s10661-023-11224-7",
+    "pmc": "PMC10156856",
+    "name": "Modelling of land use land cover changes using machine learning and GIS techniques: a case study in El-Fayoum Governorate, Egypt.",
+    "day": "2023-05-03"
+  },
+  {
+    "id": "L235",
+    "period": 3,
+    "doi": "10.3390/s20072091",
+    "pmc": "PMC7180629",
+    "name": "Land Cover Change in the Central Region of the Lower Yangtze River Based on Landsat Imagery and the Google Earth Engine: A Case Study in Nanjing, China.",
+    "day": "2020-04-08"
+  },
+  {
+    "id": "L236",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e23380",
+    "pmc": "PMC10750153",
+    "name": "Remote sensing and GIS-based study of land use/cover dynamics, driving factors, and implications in southern Ethiopia, with special reference to the Legabora watershed.",
+    "day": "2023-12-07"
+  },
+  {
+    "id": "L237",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0184479",
+    "pmc": "PMC5590965",
+    "name": "A global view of shifting cultivation: Recent, current, and future extent.",
+    "day": "2017-09-08"
+  },
+  {
+    "id": "L238",
+    "period": 5,
+    "doi": "10.1038/s41597-023-02798-5",
+    "pmc": "PMC10703991",
+    "name": "A global land cover training dataset from 1984 to 2020.",
+    "day": "2023-12-07"
+  },
+  {
+    "id": "L239",
+    "period": 5,
+    "doi": "10.1016/j.mex.2022.101995",
+    "pmc": "PMC9860476",
+    "name": "Analysis-ready satellite data mosaics from Landsat and Sentinel-2 imagery.",
+    "day": "2023-01-04"
+  },
+  {
+    "id": "L240",
+    "period": 6,
+    "doi": "10.3390/s25134221",
+    "pmc": "PMC12252468",
+    "name": "Quantifying Root Cohesion Spatial Heterogeneity Using Remote Sensing for Improved Landslide Susceptibility Modeling: A Case Study of Caijiachuan Landslides.",
+    "day": "2025-07-06"
+  },
+  {
+    "id": "L241",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0230193",
+    "pmc": "PMC7069624",
+    "name": "Pine plantations and five decades of land use change in central Chile.",
+    "day": "2020-03-13"
+  },
+  {
+    "id": "L242",
+    "period": 6,
+    "doi": "10.1038/s41598-025-12512-7",
+    "pmc": "PMC12334696",
+    "name": "Land use classification using multi-year Sentinel-2 images with deep learning ensemble network.",
+    "day": "2025-08-08"
+  },
+  {
+    "id": "L243",
+    "period": 2,
+    "doi": "10.7717/peerj.1948",
+    "pmc": "PMC4958010",
+    "name": "Remote sensing of land use/cover changes and its effect on wind erosion potential in southern Iran.",
+    "day": "2016-07-20"
+  },
+  {
+    "id": "L244",
+    "period": 4,
+    "doi": "10.1016/j.jag.2022.102937",
+    "pmc": "PMC9418336",
+    "name": "Large-area mapping of active cropland and short-term fallows in smallholder landscapes using PlanetScope data.",
+    "day": "2022-08-01"
+  },
+  {
+    "id": "L245",
+    "period": 5,
+    "doi": "10.1038/s41598-023-40564-0",
+    "pmc": "PMC10439905",
+    "name": "Land use and land cover (LULC) performance modeling using machine learning algorithms: a case study of the city of Melbourne, Australia.",
+    "day": "2023-08-19"
+  },
+  {
+    "id": "L246",
+    "period": 5,
+    "doi": "10.1038/s41598-024-73030-6",
+    "pmc": "PMC11437167",
+    "name": "Estimating the distribution of reedbed in Britain demonstrates challenges of remotely sensing rare land cover types at large spatial scales.",
+    "day": "2024-09-27"
+  },
+  {
+    "id": "L247",
+    "period": 4,
+    "doi": "10.1038/s41598-021-82497-6",
+    "pmc": "PMC7862303",
+    "name": "Assessing spatio-temporal patterns and driving force of ecosystem service value in the main urban area of Guangzhou.",
+    "day": "2021-02-04"
+  },
+  {
+    "id": "L248",
+    "period": 6,
+    "doi": "10.3390/s25144314",
+    "pmc": "PMC12298132",
+    "name": "Spatiotemporal Land Use Change Detection Through Automated Sampling and Multi-Feature Composite Analysis: A Case Study of the Ebinur Lake Basin.",
+    "day": "2025-07-10"
+  },
+  {
+    "id": "L249",
+    "period": 4,
+    "doi": "10.3390/ijerph18031132",
+    "pmc": "PMC7908386",
+    "name": "Monitoring the Spatial Variation of Aerosol Optical Depth and Its Correlation with Land Use/Land Cover in Wuhan, China: A Perspective of Urban Planning.",
+    "day": "2021-01-28"
+  },
+  {
+    "id": "L250",
+    "period": 4,
+    "doi": "10.3390/rs14184452",
+    "pmc": "PMC7613646",
+    "name": "Introducing ARTMO's Machine-Learning Classification Algorithms Toolbox: Application to Plant-Type Detection in a Semi-Steppe Iranian Landscape.",
+    "day": "2022-09-01"
+  },
+  {
+    "id": "L251",
+    "period": 2,
+    "doi": "10.1186/2193-1801-3-61",
+    "pmc": "PMC3925489",
+    "name": "Using satellite data to monitor land-use land-cover change in North-eastern Latvia.",
+    "day": "2014-01-30"
+  },
+  {
+    "id": "L252",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0011938",
+    "pmc": "PMC2914041",
+    "name": "Conservation of forest birds: evidence of a shifting baseline in community structure.",
+    "day": "2010-08-02"
+  },
+  {
+    "id": "L253",
+    "period": 1,
+    "doi": "10.1186/1476-072x-11-38",
+    "pmc": "PMC3517403",
+    "name": "Mapping heatwave health risk at the community level for public health action.",
+    "day": "2012-09-13"
+  },
+  {
+    "id": "L254",
+    "period": 4,
+    "doi": "10.1371/journal.pone.0272300",
+    "pmc": "PMC9362923",
+    "name": "Using time series vector features for annual cultivated land mapping: A trial in northern Henan, China.",
+    "day": "2022-08-09"
+  },
+  {
+    "id": "L255",
+    "period": 4,
+    "doi": "10.1155/2022/3123788",
+    "pmc": "PMC8769866",
+    "name": "Monitoring Urban Expansion and Loss of Agriculture on the North Coast of West Java Province, Indonesia, Using Google Earth Engine and Intensity Analysis.",
+    "day": "2022-01-12"
+  },
+  {
+    "id": "L256",
+    "period": 2,
+    "doi": "10.3390/s17112537",
+    "pmc": "PMC5713137",
+    "name": "Maize Cropping Systems Mapping Using RapidEye Observations in Agro-Ecological Landscapes in Kenya.",
+    "day": "2017-11-03"
+  },
+  {
+    "id": "L257",
+    "period": 5,
+    "doi": "10.1016/j.dib.2024.111078",
+    "pmc": "PMC11585716",
+    "name": "Comprehensive earthquake-induced landslide inventory dataset of the 2010 Chile megathrust earthquake.",
+    "day": "2024-10-28"
+  },
+  {
+    "id": "L258",
+    "period": 5,
+    "doi": "10.1038/s41598-024-72231-3",
+    "pmc": "PMC11413002",
+    "name": "Disproportionate contributions of land cover and changes to ecosystem functions in Kazakhstan and Mongolia.",
+    "day": "2024-09-20"
+  },
+  {
+    "id": "L259",
+    "period": 3,
+    "doi": "10.3390/s19224891",
+    "pmc": "PMC6891446",
+    "name": "Development of Land-Use/Land-Cover Maps Using Landsat-8 and MODIS Data, and Their Integration for Hydro-Ecological Applications.",
+    "day": "2019-11-09"
+  },
+  {
+    "id": "L260",
+    "period": 5,
+    "doi": "10.1007/s10661-024-12359-x",
+    "pmc": "PMC10803590",
+    "name": "Multi-decadal coastal change detection using remote sensing: the Mediterranean coast of Egypt between El-Dabaa and Ras El-Hekma.",
+    "day": "2024-01-22"
+  },
+  {
+    "id": "L261",
+    "period": 5,
+    "doi": "10.3390/s23157013",
+    "pmc": "PMC10422488",
+    "name": "Unveiling the Dynamics of Thermal Characteristics Related to LULC Changes via ANN.",
+    "day": "2023-08-07"
+  },
+  {
+    "id": "L262",
+    "period": 5,
+    "doi": "10.1038/s41597-024-03179-2",
+    "pmc": "PMC10997610",
+    "name": "Dataset of building locations in Poland in the 1970s and 1980s.",
+    "day": "2024-04-05"
+  },
+  {
+    "id": "L263",
+    "period": 6,
+    "doi": "10.1038/s41597-025-04447-5",
+    "pmc": "PMC11763250",
+    "name": "DeepExtremeCubes: Earth system spatio-temporal data for assessing compound heatwave and drought impacts.",
+    "day": "2025-01-25"
+  },
+  {
+    "id": "L264",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0204684",
+    "pmc": "PMC6192568",
+    "name": "The provision of urban green space and its accessibility: Spatial data effects in Brussels.",
+    "day": "2018-10-17"
+  },
+  {
+    "id": "L265",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0102380",
+    "pmc": "PMC4108356",
+    "name": "Modelling fire frequency in a Cerrado savanna protected area.",
+    "day": "2014-07-23"
+  },
+  {
+    "id": "L266",
+    "period": 4,
+    "doi": "10.1016/j.heliyon.2021.e07358",
+    "pmc": "PMC8261016",
+    "name": "Spatio-temporal analysis of the hydrological response to land cover changes in the sub-basin of the Chicú river, Colombia.",
+    "day": "2021-06-22"
+  },
+  {
+    "id": "L267",
+    "period": 6,
+    "doi": "10.1038/s41597-025-05109-2",
+    "pmc": "PMC12078637",
+    "name": "A sub-meter resolution urban surface albedo dataset for 34 U.S. cities based on deep learning.",
+    "day": "2025-05-14"
+  },
+  {
+    "id": "L268",
+    "period": 4,
+    "doi": "10.1177/00368504211026143",
+    "pmc": "PMC10454881",
+    "name": "Geospatial analysis of wetlands based on land use/land cover dynamics using remote sensing and GIS in Sindh, Pakistan.",
+    "day": "2021-04-01"
+  },
+  {
+    "id": "L269",
+    "period": 5,
+    "doi": "10.1371/journal.pone.0306917",
+    "pmc": "PMC11493286",
+    "name": "Beyond traditional methods: Innovative integration of LISS IV and Sentinel 2A imagery for unparalleled insight into Himalayan ibex habitat suitability.",
+    "day": "2024-10-21"
+  },
+  {
+    "id": "L270",
+    "period": 6,
+    "doi": "10.1038/s41598-025-24567-7",
+    "pmc": "PMC12602701",
+    "name": "Spatio-temporal patterns of land use and land cover, and their impact on groundwater quality in the industrialized Muvattupuzha basin.",
+    "day": "2025-11-10"
+  },
+  {
+    "id": "L271",
+    "period": 3,
+    "doi": "10.1016/j.dib.2020.106553",
+    "pmc": "PMC7701344",
+    "name": "LEM+ dataset: For agricultural remote sensing applications.",
+    "day": "2020-11-21"
+  },
+  {
+    "id": "L272",
+    "period": 5,
+    "doi": "10.3390/s24206664",
+    "pmc": "PMC11511420",
+    "name": "Multi-Source Remote Sensing Data for Wetland Information Extraction: A Case Study of the Nanweng River National Wetland Reserve.",
+    "day": "2024-10-16"
+  },
+  {
+    "id": "L273",
+    "period": 6,
+    "doi": "10.1038/s41598-025-31791-8",
+    "pmc": "PMC12796282",
+    "name": "Mapping coastal transformations with a novel Cellular Automata-Markov-Random forest framework for land use change modeling.",
+    "day": "2025-12-07"
+  },
+  {
+    "id": "L274",
+    "period": 3,
+    "doi": "10.3390/s20102969",
+    "pmc": "PMC7288459",
+    "name": "Integration of Sentinel-1 and Sentinel-2 Data for Land Cover Mapping Using W-Net.",
+    "day": "2020-05-24"
+  },
+  {
+    "id": "L275",
+    "period": 6,
+    "doi": "10.1038/s41598-025-14794-3",
+    "pmc": "PMC12354827",
+    "name": "Global map of characterized dust sources using multisource remote sensing data.",
+    "day": "2025-08-14"
+  },
+  {
+    "id": "L276",
+    "period": 6,
+    "doi": "10.1007/s10661-025-14806-9",
+    "pmc": "PMC12711986",
+    "name": "Impacts of long-term land use and land cover change on land suitability potential in three sub-catchments of the Lake Tana Basin, Ethiopia.",
+    "day": "2025-12-17"
+  },
+  {
+    "id": "L277",
+    "period": 5,
+    "doi": "10.1016/j.dib.2023.109724",
+    "pmc": "PMC10641585",
+    "name": "Sen-2 LULC: Land use land cover dataset for deep learning approaches.",
+    "day": "2023-10-24"
+  },
+  {
+    "id": "L278",
+    "period": 6,
+    "doi": "10.1186/s12936-024-05232-2",
+    "pmc": "PMC11829438",
+    "name": "Spatiotemporal epidemiology of indigenous and imported malaria cases in Goa, western India.",
+    "day": "2025-02-14"
+  },
+  {
+    "id": "L279",
+    "period": 6,
+    "doi": "10.1038/s41598-025-94028-8",
+    "pmc": "PMC12081886",
+    "name": "Assessment of water hyacinth (Pontederia crassipes) distribution and changes in Lake Koka and Lake Ziway through remote sensing techniques.",
+    "day": "2025-05-15"
+  },
+  {
+    "id": "L280",
+    "period": 5,
+    "doi": "10.1038/s41597-023-02623-z",
+    "pmc": "PMC10589363",
+    "name": "Land cover dataset of the China Central-Asia West-Asia Economic Corridor from 1993 to 2018.",
+    "day": "2023-10-20"
+  },
+  {
+    "id": "L281",
+    "period": 6,
+    "doi": "10.1038/s41598-025-26817-0",
+    "pmc": "PMC12639179",
+    "name": "Evaluating the impact of land use/cover changes on hydrological processes in the Lake Tana Basin.",
+    "day": "2025-11-21"
+  },
+  {
+    "id": "L282",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0150062",
+    "pmc": "PMC4764337",
+    "name": "Pushing the Limits: The Pattern and Dynamics of Rubber Monoculture Expansion in Xishuangbanna, SW China.",
+    "day": "2016-02-23"
+  },
+  {
+    "id": "L283",
+    "period": 5,
+    "doi": "10.1007/s42965-023-00304-x",
+    "pmc": "PMC10206575",
+    "name": "Monitoring tea plantations during 1990-2022 using multi-temporal satellite data in Assam (India).",
+    "day": "2023-05-24"
+  },
+  {
+    "id": "L284",
+    "period": 5,
+    "doi": "10.1371/journal.pone.0301444",
+    "pmc": "PMC11020762",
+    "name": "The rectangular tile classification model based on Sentinel integrated images enhances grassland mapping accuracy: A case study in Ordos, China.",
+    "day": "2024-04-16"
+  },
+  {
+    "id": "L285",
+    "period": 6,
+    "doi": "10.1038/s41598-025-96601-7",
+    "pmc": "PMC11993567",
+    "name": "Assessment of land use/land cover changes for Kafr El-Sheikh governorate, Egypt, utilizing remote sensing.",
+    "day": "2025-04-12"
+  },
+  {
+    "id": "L286",
+    "period": 6,
+    "doi": "10.1007/s10661-025-14662-7",
+    "pmc": "PMC12552304",
+    "name": "Decoding spatiotemporal dynamics of suspended sediment and vegetation in shallow reservoirs with Sentinel-2 and ANNs: A case study of Lake Tisza, Hungary.",
+    "day": "2025-10-24"
+  },
+  {
+    "id": "L287",
+    "period": 6,
+    "doi": "10.3389/frai.2025.1696859",
+    "pmc": "PMC12753931",
+    "name": "A new framework with convoluted oscillatory neural network for efficient object-based land use and land cover classification on remote sensing images.",
+    "day": "2025-12-17"
+  },
+  {
+    "id": "L288",
+    "period": 5,
+    "doi": "10.1007/s10661-024-12986-4",
+    "pmc": "PMC11349865",
+    "name": "Land use land cover change in the African Great Lakes Region: a spatial-temporal analysis and future predictions.",
+    "day": "2024-08-27"
+  },
+  {
+    "id": "L289",
+    "period": 5,
+    "doi": "10.1007/s10661-024-13294-7",
+    "pmc": "PMC11541371",
+    "name": "Spatiotemporal trends and drivers of forest cover change in Metekel Zone forest areas, Northwest Ethiopia.",
+    "day": "2024-11-06"
+  },
+  {
+    "id": "L290",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0224136",
+    "pmc": "PMC6894779",
+    "name": "Influence of traffic accessibility on land use based on Landsat imagery and internet map: A case study of the Pearl River Delta urban agglomeration.",
+    "day": "2019-12-05"
+  },
+  {
+    "id": "L291",
+    "period": 5,
+    "doi": "10.1155/2023/6905404",
+    "pmc": "PMC10762379",
+    "name": "Land Use and Land Cover Dynamics: Deriving Forces and Perceptions of Local Community in Derashe, Southern Ethiopia.",
+    "day": "2023-12-26"
+  },
+  {
+    "id": "L292",
+    "period": 6,
+    "doi": "10.3390/microorganisms13071539",
+    "pmc": "PMC12299355",
+    "name": "Challenges and Potential of Remote Sensing for Assessing &lt;i&gt;Salmonella&lt;/i&gt; Risk in Water Sources: Evidence from Chile.",
+    "day": "2025-06-30"
+  },
+  {
+    "id": "L293",
+    "period": 2,
+    "doi": "10.1007/s10113-016-1068-2",
+    "pmc": "PMC7064035",
+    "name": "Dynamics and determinants of land change in India: integrating satellite data with village socioeconomics.",
+    "day": "2016-10-27"
+  },
+  {
+    "id": "L294",
+    "period": 5,
+    "doi": "10.1016/j.dib.2024.110316",
+    "pmc": "PMC10973569",
+    "name": "Bridging the national data gap with Google earth engine and landsat imagery by developing annual land cover for Afghanistan.",
+    "day": "2024-03-16"
+  },
+  {
+    "id": "L295",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0169428",
+    "pmc": "PMC5287482",
+    "name": "Forest Connectivity Regions of Canada Using Circuit Theory and Image Analysis.",
+    "day": "2017-02-01"
+  },
+  {
+    "id": "L296",
+    "period": 5,
+    "doi": "10.1016/j.isprsjprs.2022.12.011",
+    "pmc": "PMC9939933",
+    "name": "Enabling country-scale land cover mapping with meter-resolution satellite imagery.",
+    "day": "2023-02-01"
+  },
+  {
+    "id": "L297",
+    "period": 4,
+    "doi": "10.3390/s22155587",
+    "pmc": "PMC9370941",
+    "name": "Landslide Susceptibility Mapping with Integrated SBAS-InSAR Technique: A Case Study of Dongchuan District, Yunnan (China).",
+    "day": "2022-07-26"
+  },
+  {
+    "id": "L298",
+    "period": 2,
+    "doi": "10.1016/j.rse.2015.12.031",
+    "pmc": "PMC5268347",
+    "name": "Detection of changes in semi-natural grasslands by cross correlation analysis with WorldView-2 images and new Landsat 8 data.",
+    "day": "2016-03-01"
+  },
+  {
+    "id": "L299",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e19654",
+    "pmc": "PMC10558908",
+    "name": "Mapping and spatiotemporal dynamics of land-use and land-cover change based on the Google Earth Engine cloud platform from Landsat imagery: A case study of Zhoushan Island, China.",
+    "day": "2023-09-04"
+  },
+  {
+    "id": "L300",
+    "period": 1,
+    "doi": "10.3390/s8053299",
+    "pmc": "PMC3675545",
+    "name": "Hyperspectral Sensor Data Capability for Retrieving Complex Urban Land Cover in Comparison with Multispectral Data: Venice City Case Study (Italy).",
+    "day": "2008-05-20"
+  },
+  {
+    "id": "L301",
+    "period": 2,
+    "doi": "10.1098/rsos.171120",
+    "pmc": "PMC5717671",
+    "name": "Remote sensing appraisal of Lake Chad shrinkage connotes severe impacts on green economics and socio-economics of the catchment area.",
+    "day": "2017-11-08"
+  },
+  {
+    "id": "L302",
+    "period": 1,
+    "doi": "10.1016/j.prevetmed.2009.05.009",
+    "pmc": "PMC2722901",
+    "name": "The impact of habitat fragmentation on tsetse abundance on the plateau of eastern Zambia.",
+    "day": "2009-06-11"
+  },
+  {
+    "id": "L303",
+    "period": 6,
+    "doi": "10.1007/s10661-025-14514-4",
+    "pmc": "PMC12441091",
+    "name": "Charcoal production in the tropical woodlands of southern Mozambique leads to land cover changes-the case of Combomune.",
+    "day": "2025-09-16"
+  },
+  {
+    "id": "L304",
+    "period": 6,
+    "doi": "10.1038/s41598-025-26881-6",
+    "pmc": "PMC12594876",
+    "name": "Exploring the relationship between annual soil loss and formation rate in different land use scenarios using support vector machine (SVM) learning models in Tigray Highlands.",
+    "day": "2025-11-07"
+  },
+  {
+    "id": "L305",
+    "period": 4,
+    "doi": "10.1038/s41597-022-01260-2",
+    "pmc": "PMC8975943",
+    "name": "A global map of planting years of plantations.",
+    "day": "2022-04-01"
+  },
+  {
+    "id": "L306",
+    "period": 2,
+    "doi": "10.1186/2193-1801-3-702",
+    "pmc": "PMC4447732",
+    "name": "Land cover transformation in two post-mining landscapes subjected to different ages of reclamation since dumping of spoils.",
+    "day": "2014-11-28"
+  },
+  {
+    "id": "L307",
+    "period": 6,
+    "doi": "10.1007/s10661-025-14749-1",
+    "pmc": "PMC12594746",
+    "name": "Synergistic use of ICESat-2 lidar data and Sentinel-2 imagery for assessing hurricane-driven forest changes.",
+    "day": "2025-11-07"
+  },
+  {
+    "id": "L308",
+    "period": 4,
+    "doi": "10.1038/s41597-022-01701-y",
+    "pmc": "PMC9509366",
+    "name": "A 10 m resolution urban green space map for major Latin American cities from Sentinel-2 remote sensing images and OpenStreetMap.",
+    "day": "2022-09-24"
+  },
+  {
+    "id": "L309",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e30704",
+    "pmc": "PMC11089369",
+    "name": "Impacts of Land use Land cover dynamics on Ecosystem services in maze national park and its environs, southwestern Ethiopia.",
+    "day": "2024-05-03"
+  },
+  {
+    "id": "L310",
+    "period": 3,
+    "doi": "10.1016/j.dib.2020.105737",
+    "pmc": "PMC7262415",
+    "name": "A global cloud free pixel- based image composite from Sentinel-2 data.",
+    "day": "2020-05-21"
+  },
+  {
+    "id": "L311",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0228090",
+    "pmc": "PMC7001943",
+    "name": "Vegetation trends associated with urban development: The role of golf courses.",
+    "day": "2020-02-05"
+  },
+  {
+    "id": "L312",
+    "period": 6,
+    "doi": "10.1038/s41597-025-06373-y",
+    "pmc": "PMC12816714",
+    "name": "A 1.5 m resolution land cover map of Southern China created with Superpixel U-Net.",
+    "day": "2025-12-09"
+  },
+  {
+    "id": "L313",
+    "period": 6,
+    "doi": "10.1371/journal.pone.0320428",
+    "pmc": "PMC12043153",
+    "name": "Modeling land use and land cover dynamics of Bale Mountains National Park using Google Earth Engine and cellular automata-artificial neural network (CA-ANN) model.",
+    "day": "2025-04-30"
+  },
+  {
+    "id": "L314",
+    "period": 3,
+    "doi": "10.3390/ijerph17186437",
+    "pmc": "PMC7560017",
+    "name": "Quantitative Analysis of Different Environmental Factor Impacts on Land Cover in Nisos Elafonisos, Crete, Greece.",
+    "day": "2020-09-04"
+  },
+  {
+    "id": "L315",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0200493",
+    "pmc": "PMC6044539",
+    "name": "Monitoring and predicting land use and land cover changes using remote sensing and GIS techniques-A case study of a hilly area, Jiangle, China.",
+    "day": "2018-07-13"
+  },
+  {
+    "id": "L316",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e19128",
+    "pmc": "PMC10472002",
+    "name": "Trend analysis, past dynamics and future prediction of land use and land cover change in upper Wabe-Shebele river basin.",
+    "day": "2023-08-19"
+  },
+  {
+    "id": "L317",
+    "period": 5,
+    "doi": "10.1038/s41598-023-34030-0",
+    "pmc": "PMC10170121",
+    "name": "Landslide detection and inventory updating using the time-series InSAR approach along the Karakoram Highway, Northern Pakistan.",
+    "day": "2023-05-09"
+  },
+  {
+    "id": "L318",
+    "period": 3,
+    "doi": "10.1016/j.dib.2019.103880",
+    "pmc": "PMC6454099",
+    "name": "Data on land use and land cover changes in Adama Wereda, Ethiopia, on ETM+, TM and OLI- TIRS landsat sensor using PCC and CDM techniques.",
+    "day": "2019-03-28"
+  },
+  {
+    "id": "L319",
+    "period": 3,
+    "doi": "10.7717/peerj.8622",
+    "pmc": "PMC7035871",
+    "name": "'Remote' behavioural ecology: do megaherbivores consume vegetation in proportion to its presence in the landscape?",
+    "day": "2020-02-19"
+  },
+  {
+    "id": "L320",
+    "period": 3,
+    "doi": "10.3390/ijerph16060971",
+    "pmc": "PMC6466230",
+    "name": "Effect of Land Cover Fractions on Changes in Surface Urban Heat Islands Using Landsat Time-Series Images.",
+    "day": "2019-03-18"
+  },
+  {
+    "id": "L321",
+    "period": 6,
+    "doi": "10.1038/s41598-025-11222-4",
+    "pmc": "PMC12284198",
+    "name": "Satellite-based analysis uncovers uneven solar PV distribution across Japan and its consumption of forest and agricultural lands.",
+    "day": "2025-07-22"
+  },
+  {
+    "id": "L322",
+    "period": 3,
+    "doi": "10.1016/j.heliyon.2019.e01478",
+    "pmc": "PMC6479096",
+    "name": "Multi-temporal Land Use Land Cover (LULC) change analysis of a dry semi-arid river basin in western India following a robust multi-sensor satellite image calibration strategy.",
+    "day": "2019-04-19"
+  },
+  {
+    "id": "L323",
+    "period": 5,
+    "doi": "10.1371/journal.pone.0271897",
+    "pmc": "PMC9897520",
+    "name": "Long short term memory deep net performance on fused Planet-Scope and Sentinel-2 imagery for detection of agricultural crop.",
+    "day": "2023-02-03"
+  },
+  {
+    "id": "L324",
+    "period": 4,
+    "doi": "10.3390/s22228750",
+    "pmc": "PMC9695710",
+    "name": "Land-Use and Land-Cover Classification in Semi-Arid Areas from Medium-Resolution Remote-Sensing Imagery: A Deep Learning Approach.",
+    "day": "2022-11-12"
+  },
+  {
+    "id": "L325",
+    "period": 4,
+    "doi": "10.3390/s22134729",
+    "pmc": "PMC9268769",
+    "name": "Mapping of Land Cover with Optical Images, Supervised Algorithms, and Google Earth Engine.",
+    "day": "2022-06-23"
+  },
+  {
+    "id": "L326",
+    "period": 6,
+    "doi": "10.1038/s41598-025-32312-3",
+    "pmc": "PMC12820123",
+    "name": "Spatio-temporal variation and dynamic scenario simulation of ecological risk in a typical artificial Oasis in Northwestern China.",
+    "day": "2025-12-29"
+  },
+  {
+    "id": "L327",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0225398",
+    "pmc": "PMC6922392",
+    "name": "Changing landscape configuration demands ecological planning: Retrospect and prospect for megaherbivores of North Bengal.",
+    "day": "2019-12-19"
+  },
+  {
+    "id": "L328",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e35179",
+    "pmc": "PMC11334619",
+    "name": "Effects of participatory forest management programs on Land use/land cover change and its Determinants in Alle District, southwest Ethiopia.",
+    "day": "2024-07-25"
+  },
+  {
+    "id": "L329",
+    "period": 5,
+    "doi": "10.1038/s41598-024-76730-1",
+    "pmc": "PMC11535353",
+    "name": "SAR image integration for multi-temporal analysis of Lake Manchar Wetland dynamics using machine learning.",
+    "day": "2024-11-04"
+  },
+  {
+    "id": "L330",
+    "period": 6,
+    "doi": "10.1038/s41598-025-87796-w",
+    "pmc": "PMC11762839",
+    "name": "Predicting land use and land cover changes for sustainable land management using CA-Markov modelling and GIS techniques.",
+    "day": "2025-01-25"
+  },
+  {
+    "id": "L331",
+    "period": 5,
+    "doi": "10.7717/peerj.15027",
+    "pmc": "PMC10117385",
+    "name": "A rapid and accurate method of mapping invasive <i>Tamarix</i> genotypes using Sentinel-2 images.",
+    "day": "2023-04-17"
+  },
+  {
+    "id": "L332",
+    "period": 3,
+    "doi": "10.7717/peerj.7841",
+    "pmc": "PMC6814064",
+    "name": "Evaluating remote sensing datasets and machine learning algorithms for mapping plantations and successional forests in Phnom Kulen National Park of Cambodia.",
+    "day": "2019-10-22"
+  },
+  {
+    "id": "L333",
+    "period": 6,
+    "doi": "10.1016/j.heliyon.2025.e42549",
+    "pmc": "PMC11869009",
+    "name": "Enhancing climate resilience: A data-driven north rift weather prediction system for real-time forecasting and agricultural decision support.",
+    "day": "2025-02-07"
+  },
+  {
+    "id": "L334",
+    "period": 6,
+    "doi": "10.1038/s41598-025-13075-3",
+    "pmc": "PMC12319109",
+    "name": "Impact of anthropogenic disturbance and climate on bamboo distribution in shifting cultivation landscapes of Northeast India.",
+    "day": "2025-08-03"
+  },
+  {
+    "id": "L335",
+    "period": 5,
+    "doi": "10.1016/j.dib.2023.109829",
+    "pmc": "PMC10716785",
+    "name": "Mapping past land cover on Poitiers in 1993 at very high resolution using GEOBIA approach and open data.",
+    "day": "2023-11-26"
+  },
+  {
+    "id": "L336",
+    "period": 2,
+    "doi": "10.1038/srep10088",
+    "pmc": "PMC4428029",
+    "name": "Mapping paddy rice planting area in wheat-rice double-cropped areas through integration of Landsat-8 OLI, MODIS, and PALSAR images.",
+    "day": "2015-05-12"
+  },
+  {
+    "id": "L337",
+    "period": 3,
+    "doi": "10.1186/s13071-018-2693-z",
+    "pmc": "PMC5824458",
+    "name": "Spatiotemporal patterns and environmental drivers of human echinococcoses over a twenty-year period in Ningxia Hui Autonomous Region, China.",
+    "day": "2018-02-22"
+  },
+  {
+    "id": "L338",
+    "period": 3,
+    "doi": "10.3390/e22111198",
+    "pmc": "PMC7712113",
+    "name": "FASTENER Feature Selection for Inference from Earth Observation Data.",
+    "day": "2020-10-23"
+  },
+  {
+    "id": "L339",
+    "period": 2,
+    "doi": "10.1186/s13717-016-0049-1",
+    "pmc": "PMC4986346",
+    "name": "Conversion of savanna rangelands to bush dominated landscape in Borana, Southern Ethiopia.",
+    "day": "2016-05-04"
+  },
+  {
+    "id": "L340",
+    "period": 5,
+    "doi": "10.1016/j.dib.2024.111054",
+    "pmc": "PMC11546790",
+    "name": "Global overview of usable Landsat and Sentinel-2 data for 1982-2023.",
+    "day": "2024-10-21"
+  },
+  {
+    "id": "L341",
+    "period": 5,
+    "doi": "10.1029/2024gh001079",
+    "pmc": "PMC11372823",
+    "name": "Synergy of Urban Heat, Pollution, and Social Vulnerability in One of America's Most Rapidly Growing Cities: Houston, We Have a Problem.",
+    "day": "2024-09-04"
+  },
+  {
+    "id": "L342",
+    "period": 4,
+    "doi": "10.1016/j.dib.2021.107488",
+    "pmc": "PMC8545689",
+    "name": "Pan-tropical Sentinel-2 cloud-free annual composite datasets.",
+    "day": "2021-10-18"
+  },
+  {
+    "id": "L343",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e18587",
+    "pmc": "PMC10415667",
+    "name": "Analyze of spatial extent and current condition of land use land cover dynamics for the period 1990-2020 Wayu-Tuka district, western Ethiopia.",
+    "day": "2023-07-28"
+  },
+  {
+    "id": "L344",
+    "period": 2,
+    "doi": "10.1002/geo2.4",
+    "pmc": "PMC5020581",
+    "name": "A contemporary decennial examination of changing agricultural field sizes using Landsat time series data.",
+    "day": "2015-01-01"
+  },
+  {
+    "id": "L345",
+    "period": 6,
+    "doi": "10.1093/inteam/vjae002",
+    "pmc": "PMC11804876",
+    "name": "Assessing the role of Alnus nepalensis D. Don in stabilizing landslide and its potential distribution: a case study from Uttarakhand, Western Himalaya.",
+    "day": "2025-01-01"
+  },
+  {
+    "id": "L346",
+    "period": 4,
+    "doi": "10.1038/s41598-021-97784-5",
+    "pmc": "PMC8440582",
+    "name": "Spectral responses in rangelands and land cover change by livestock in regions of the Caatinga biome, Brazil.",
+    "day": "2021-09-14"
+  },
+  {
+    "id": "L347",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0204889",
+    "pmc": "PMC6171885",
+    "name": "Determining fuel moisture thresholds to assess wildfire hazard: A contribution to an operational early warning system.",
+    "day": "2018-10-04"
+  },
+  {
+    "id": "L348",
+    "period": 6,
+    "doi": "10.1038/s41598-025-91260-0",
+    "pmc": "PMC11928614",
+    "name": "An inclusive classification optimization model for land use and land cover classification.",
+    "day": "2025-03-21"
+  },
+  {
+    "id": "L349",
+    "period": 5,
+    "doi": "10.1038/s41597-024-03884-y",
+    "pmc": "PMC11436679",
+    "name": "European Union crop map 2022: Earth observation's 10-meter dive into Europe's crop tapestry.",
+    "day": "2024-09-27"
+  },
+  {
+    "id": "L350",
+    "period": 3,
+    "doi": "10.3390/s20247010",
+    "pmc": "PMC7762557",
+    "name": "Extraction of Land Information, Future Landscape Changes and Seismic Hazard Assessment: A Case Study of Tabriz, Iran.",
+    "day": "2020-12-08"
+  },
+  {
+    "id": "L351",
+    "period": 4,
+    "doi": "10.1371/journal.pone.0250208",
+    "pmc": "PMC8189459",
+    "name": "The 'wickedness' of governing land subsidence: Policy perspectives from urban Southeast Asia.",
+    "day": "2021-06-09"
+  },
+  {
+    "id": "L352",
+    "period": 6,
+    "doi": "10.1016/j.heliyon.2025.e41689",
+    "pmc": "PMC11782958",
+    "name": "Dynamics of land use land cover change and its effect on urban heat island in Halaba Kulito Town.",
+    "day": "2025-01-05"
+  },
+  {
+    "id": "L353",
+    "period": 3,
+    "doi": "10.1029/2019wr024932",
+    "pmc": "PMC6988483",
+    "name": "Cloud Masking for Landsat 8 and MODIS Terra Over Snow-Covered Terrain: Error Analysis and Spectral Similarity Between Snow and Cloud.",
+    "day": "2019-07-29"
+  },
+  {
+    "id": "L354",
+    "period": 6,
+    "doi": "10.1038/s41597-025-04703-8",
+    "pmc": "PMC12056200",
+    "name": "OSMlanduse a dataset of European Union land use at 10 m resolution derived from OpenStreetMap and Sentinel-2.",
+    "day": "2025-05-06"
+  },
+  {
+    "id": "L355",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e21253",
+    "pmc": "PMC10638604",
+    "name": "Quantitative assessment of Land use/land cover changes in a developing region using machine learning algorithms: A case study in the Kurdistan Region, Iraq.",
+    "day": "2023-10-24"
+  },
+  {
+    "id": "L356",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0086908",
+    "pmc": "PMC3900690",
+    "name": "High-resolution satellite imagery is an important yet underutilized resource in conservation biology.",
+    "day": "2014-01-23"
+  },
+  {
+    "id": "L357",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e18648",
+    "pmc": "PMC10404682",
+    "name": "Assessment of soil erosion hazard and its relation to land use land cover changes: Case study from alage watershed, central Rift Valley of Ethiopia.",
+    "day": "2023-07-27"
+  },
+  {
+    "id": "L358",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e23125",
+    "pmc": "PMC10755273",
+    "name": "Assessment of the solar energy-agriculture-water nexus in the expanding solar energy industry of India: An initiative for sustainable resource management.",
+    "day": "2023-11-30"
+  },
+  {
+    "id": "L359",
+    "period": 1,
+    "doi": "10.3390/s8020681",
+    "pmc": "PMC3927500",
+    "name": "Analysis of Urban-Rural Land-Use Change during 1995-2006 and Its Policy Dimensional Driving Forces in Chongqing, China.",
+    "day": "2008-02-04"
+  },
+  {
+    "id": "L360",
+    "period": 6,
+    "doi": "10.1371/journal.pone.0317391",
+    "pmc": "PMC12530554",
+    "name": "Mapping of shore area wetlands in Lake Tana Biosphere Reserve, Northwest Ethiopia using Sentinel-1A SAR and multi-source data.",
+    "day": "2025-10-16"
+  },
+  {
+    "id": "L361",
+    "period": 4,
+    "doi": "10.3390/ijerph182211863",
+    "pmc": "PMC8618191",
+    "name": "Analysis of the Spatial and Temporal Changes of NDVI and Its Driving Factors in the Wei and Jing River Basins.",
+    "day": "2021-11-12"
+  },
+  {
+    "id": "L362",
+    "period": 6,
+    "doi": "10.1038/s41598-025-91381-6",
+    "pmc": "PMC11861280",
+    "name": "Evaluation of future land use change impacts on soil erosion for holota watershed, Ethiopia.",
+    "day": "2025-02-25"
+  },
+  {
+    "id": "L363",
+    "period": 3,
+    "doi": "10.3390/s19163456",
+    "pmc": "PMC6720620",
+    "name": "Integrating Surface-Based Temperature and Vegetation Abundance Estimates into Land Cover Classifications for Conservation Efforts in Savanna Landscapes.",
+    "day": "2019-08-07"
+  },
+  {
+    "id": "L364",
+    "period": 5,
+    "doi": "10.1038/s41598-023-32087-5",
+    "pmc": "PMC10049981",
+    "name": "Identification of illegally dumped plastic waste in a highly polluted river in Indonesia using Sentinel-2 satellite imagery.",
+    "day": "2023-03-28"
+  },
+  {
+    "id": "L365",
+    "period": 1,
+    "doi": "10.3390/s90200830",
+    "pmc": "PMC3280833",
+    "name": "Detection of seagrass distribution changes from 1991 to 2006 in xincun bay, hainan, with satellite remote sensing.",
+    "day": "2009-02-05"
+  },
+  {
+    "id": "L366",
+    "period": 4,
+    "doi": "10.1016/j.dib.2021.107545",
+    "pmc": "PMC8603027",
+    "name": "Woody species diversity and land-use change legacy: Dataset across Uruguay.",
+    "day": "2021-11-07"
+  },
+  {
+    "id": "L367",
+    "period": 3,
+    "doi": "10.3390/jimaging6040024",
+    "pmc": "PMC8321049",
+    "name": "Classification of Compressed Remote Sensing Multispectral Images via Convolutional Neural Networks.",
+    "day": "2020-04-18"
+  },
+  {
+    "id": "L368",
+    "period": 4,
+    "doi": "10.1016/j.ecolind.2021.107863",
+    "pmc": "PMC8329934",
+    "name": "Detecting cocoa plantations in Côte d'Ivoire and Ghana and their implications on protected areas.",
+    "day": "2021-10-01"
+  },
+  {
+    "id": "L369",
+    "period": 5,
+    "doi": "10.1016/j.dib.2024.111160",
+    "pmc": "PMC11648187",
+    "name": "Dataset of Sentinel-1 SAR and Sentinel-2 RGB-NDVI imagery.",
+    "day": "2024-11-20"
+  },
+  {
+    "id": "L370",
+    "period": 2,
+    "doi": "10.1002/2014wr015634",
+    "pmc": "PMC4303930",
+    "name": "Multisensor earth observations to characterize wetlands and malaria epidemiology in Ethiopia.",
+    "day": "2014-11-17"
+  },
+  {
+    "id": "L371",
+    "period": 3,
+    "doi": "10.1038/s41598-018-22311-y",
+    "pmc": "PMC5834460",
+    "name": "Geotechnology in the analysis of forest fragments in northern Mato Grosso, Brazil.",
+    "day": "2018-03-02"
+  },
+  {
+    "id": "L372",
+    "period": 5,
+    "doi": "10.1371/journal.pone.0285535",
+    "pmc": "PMC10174567",
+    "name": "Actual evapotranspiration by machine learning and remote sensing without the thermal spectrum.",
+    "day": "2023-05-11"
+  },
+  {
+    "id": "L373",
+    "period": 6,
+    "doi": "10.1038/s41598-025-17014-0",
+    "pmc": "PMC12394559",
+    "name": "Geospatial analysis of vegetation and land surface temperature for urban heat island mitigation in Hawassa City, Ethiopia.",
+    "day": "2025-08-28"
+  },
+  {
+    "id": "L374",
+    "period": 6,
+    "doi": "10.1038/s41598-025-07443-2",
+    "pmc": "PMC12378196",
+    "name": "Monitoring LULC dynamics and detecting transformation hotspots in sylhet, Bangladesh (2000-2023) using Google Earth Engine.",
+    "day": "2025-08-25"
+  },
+  {
+    "id": "L375",
+    "period": 6,
+    "doi": "10.1007/s00267-025-02218-x",
+    "pmc": "PMC12457501",
+    "name": "Understanding encroachment typologies through remote sensing and socio-economic analysis: enhancing national park management in Kerinci Seblat National Park, Indonesia.",
+    "day": "2025-07-11"
+  },
+  {
+    "id": "L376",
+    "period": 4,
+    "doi": "10.1016/j.mex.2021.101596",
+    "pmc": "PMC8720888",
+    "name": "A protocol of comprehensive assessment of exposure to greenspace in school children.",
+    "day": "2021-12-03"
+  },
+  {
+    "id": "L377",
+    "period": 4,
+    "doi": "10.3390/rs14061347",
+    "pmc": "PMC7613398",
+    "name": "Quantifying Fundamental Vegetation Traits over Europe Using the Sentinel-3 OLCI Catalogue in Google Earth Engine.",
+    "day": "2022-03-01"
+  },
+  {
+    "id": "L378",
+    "period": 3,
+    "doi": "10.1016/j.heliyon.2019.e01773",
+    "pmc": "PMC6535582",
+    "name": "Evaluation of Land Cover Change and Agricultural Protection Sites: A GIS and Remote Sensing Approach for Ho Chi Minh City, Vietnam.",
+    "day": "2019-05-23"
+  },
+  {
+    "id": "L379",
+    "period": 6,
+    "doi": "10.1038/s41598-025-17019-9",
+    "pmc": "PMC12394652",
+    "name": "Decades of land use change and its impact on air quality in Egypt's Middle Nile Delta observed from space.",
+    "day": "2025-08-28"
+  },
+  {
+    "id": "L380",
+    "period": 6,
+    "doi": "10.3390/plants14172696",
+    "pmc": "PMC12430435",
+    "name": "Integrating Knowledge-Based and Machine Learning for Betel Palm Mapping on Hainan Island Using Sentinel-1/2 and Google Earth Engine.",
+    "day": "2025-08-28"
+  },
+  {
+    "id": "L381",
+    "period": 2,
+    "doi": "10.1186/s13071-016-1646-7",
+    "pmc": "PMC4928341",
+    "name": "Ecological niche modeling of mosquito vectors of West Nile virus in St. John's County, Florida, USA.",
+    "day": "2016-06-29"
+  },
+  {
+    "id": "L382",
+    "period": 3,
+    "doi": "10.1007/s10661-018-6919-5",
+    "pmc": "PMC6105204",
+    "name": "Identifying hotspots in land use land cover change and the drivers in a semi-arid region of India.",
+    "day": "2018-08-20"
+  },
+  {
+    "id": "L383",
+    "period": 5,
+    "doi": "10.1002/ajp.23615",
+    "pmc": "PMC11650950",
+    "name": "Losing lemurs: Declining populations and land cover changes over space and time.",
+    "day": "2024-03-11"
+  },
+  {
+    "id": "L384",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0229298",
+    "pmc": "PMC7032735",
+    "name": "Evidence and impact of map error on land use and land cover dynamics in Ashi River watershed using intensity analysis.",
+    "day": "2020-02-20"
+  },
+  {
+    "id": "L385",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e34200",
+    "pmc": "PMC11292265",
+    "name": "Land use and land cover changes, and woody vegetation status of the Tsimur Gebriel Monastery in Northern Ethiopia.",
+    "day": "2024-07-06"
+  },
+  {
+    "id": "L386",
+    "period": 6,
+    "doi": "10.1007/s00267-025-02206-1",
+    "pmc": "PMC12259746",
+    "name": "Past and Present in the Ecological Connectivity of Protected Areas Through Land Cover and Graph-Based Metrics.",
+    "day": "2025-06-17"
+  },
+  {
+    "id": "L387",
+    "period": 5,
+    "doi": "10.1007/s10661-023-11783-9",
+    "pmc": "PMC10522741",
+    "name": "Monitoring and simulating landscape changes: how do long-term changes in land use and long-term average climate affect regional biophysical conditions in southern Malawi?",
+    "day": "2023-09-26"
+  },
+  {
+    "id": "L388",
+    "period": 6,
+    "doi": "10.1038/s41598-025-27845-6",
+    "pmc": "PMC12722746",
+    "name": "Comparison of machine learning models for mapping Arecanut based agroforestry system in Goa by enhancing precision and efficiency.",
+    "day": "2025-11-21"
+  },
+  {
+    "id": "L389",
+    "period": 6,
+    "doi": "10.1038/s41597-025-05771-6",
+    "pmc": "PMC12370968",
+    "name": "30 Years of simultaneous crop &amp; land cover land use maps for Middle Rio Grande from 1994 to 2024.",
+    "day": "2025-08-22"
+  },
+  {
+    "id": "L390",
+    "period": 5,
+    "doi": "10.1016/j.mex.2024.102719",
+    "pmc": "PMC11041907",
+    "name": "Development of a convolutional neural network to accurately detect land use and land cover.",
+    "day": "2024-04-21"
+  },
+  {
+    "id": "L391",
+    "period": 2,
+    "doi": "10.1002/eap.1615",
+    "pmc": "PMC6084292",
+    "name": "Roads to ruin: conservation threats to a sentinel species across an urban gradient.",
+    "day": "2017-10-18"
+  },
+  {
+    "id": "L392",
+    "period": 4,
+    "doi": "10.3390/s22134965",
+    "pmc": "PMC9269704",
+    "name": "Modelling of Land Use/Cover and LST Variations by Using GIS and Remote Sensing: A Case Study of the Northern Pakhtunkhwa Mountainous Region, Pakistan.",
+    "day": "2022-06-30"
+  },
+  {
+    "id": "L393",
+    "period": 4,
+    "doi": "10.3390/s22207862",
+    "pmc": "PMC9609143",
+    "name": "Sub-Block Urban Function Recognition with the Integration of Multi-Source Data.",
+    "day": "2022-10-16"
+  },
+  {
+    "id": "L394",
+    "period": 3,
+    "doi": "10.3390/s18114012",
+    "pmc": "PMC6264080",
+    "name": "Mapping Mangrove Forests of Dongzhaigang Nature Reserve in China Using Landsat 8 and Radarsat-2 Polarimetric SAR Data.",
+    "day": "2018-11-17"
+  },
+  {
+    "id": "L395",
+    "period": 3,
+    "doi": "10.1016/j.rse.2020.111810",
+    "pmc": "PMC7294740",
+    "name": "Mapping urban-rural gradients of settlements and vegetation at national scale using Sentinel-2 spectral-temporal metrics and regression-based unmixing with synthetic training data.",
+    "day": "2020-09-01"
+  },
+  {
+    "id": "L396",
+    "period": 5,
+    "doi": "10.3389/frai.2022.964279",
+    "pmc": "PMC9853425",
+    "name": "Classification of land use/land cover using artificial intelligence (ANN-RF).",
+    "day": "2023-01-06"
+  },
+  {
+    "id": "L397",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2023.e13322",
+    "pmc": "PMC9942242",
+    "name": "Analysis of the relationship among land surface temperature (LST), land use land cover (LULC), and normalized difference vegetation index (NDVI) with topographic elements in the lower Himalayan region.",
+    "day": "2023-02-03"
+  },
+  {
+    "id": "L398",
+    "period": 1,
+    "doi": "10.1186/1476-072x-9-46",
+    "pmc": "PMC2949750",
+    "name": "Using Landsat satellite data to support pesticide exposure assessment in California.",
+    "day": "2010-09-16"
+  },
+  {
+    "id": "L399",
+    "period": 5,
+    "doi": "10.3390/jimaging10060143",
+    "pmc": "PMC11205200",
+    "name": "U-Net Convolutional Neural Network for Mapping Natural Vegetation and Forest Types from Landsat Imagery in Southeastern Australia.",
+    "day": "2024-06-13"
+  },
+  {
+    "id": "L400",
+    "period": 6,
+    "doi": "10.1038/s41598-025-30976-5",
+    "pmc": "PMC12789423",
+    "name": "Machine learning prediction of future land surface temperature from SAR optical fusion under urban expansion in Changsha, China.",
+    "day": "2025-12-02"
+  },
+  {
+    "id": "L401",
+    "period": 4,
+    "doi": "10.1016/j.heliyon.2021.e07943",
+    "pmc": "PMC8441168",
+    "name": "Geospatial Analysis of Wetland Dynamics on Lake Abaya-Chamo, The Main Rift Valley of Ethiopia.",
+    "day": "2021-09-08"
+  },
+  {
+    "id": "L402",
+    "period": 2,
+    "doi": "10.3390/s18010018",
+    "pmc": "PMC5796274",
+    "name": "Comparison of Random Forest, k-Nearest Neighbor, and Support Vector Machine Classifiers for Land Cover Classification Using Sentinel-2 Imagery.",
+    "day": "2017-12-22"
+  },
+  {
+    "id": "L403",
+    "period": 4,
+    "doi": "10.7717/peerj.12898",
+    "pmc": "PMC8877395",
+    "name": "Land use and land cover dynamics and traditional agroforestry practices in Wonchi District, Ethiopia.",
+    "day": "2022-02-22"
+  },
+  {
+    "id": "L404",
+    "period": 4,
+    "doi": "10.1371/journal.pone.0266677",
+    "pmc": "PMC9098095",
+    "name": "Tropical wetlands and land use changes: The case of oil palm in neotropical riverine floodplains.",
+    "day": "2022-05-12"
+  },
+  {
+    "id": "L405",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0078438",
+    "pmc": "PMC3981667",
+    "name": "A practical and automated approach to large area forest disturbance mapping with remote sensing.",
+    "day": "2014-04-09"
+  },
+  {
+    "id": "L406",
+    "period": 4,
+    "doi": "10.1515/biol-2022-0534",
+    "pmc": "PMC9816458",
+    "name": "Monitoring of hourly carbon dioxide concentration under different land use types in arid ecosystem.",
+    "day": "2022-12-31"
+  },
+  {
+    "id": "L407",
+    "period": 2,
+    "doi": "10.3390/s17030437",
+    "pmc": "PMC5375723",
+    "name": "The Influence of Land Use on the Grassland Fire Occurrence in the Northeastern Inner Mongolia Autonomous Region, China.",
+    "day": "2017-02-23"
+  },
+  {
+    "id": "L408",
+    "period": 4,
+    "doi": "10.1007/s11356-022-20900-z",
+    "pmc": "PMC9124063",
+    "name": "Monitoring of land use land cover dynamics and prediction of urban growth using Land Change Modeler in Delhi and its environs, India.",
+    "day": "2022-05-22"
+  },
+  {
+    "id": "L409",
+    "period": 3,
+    "doi": "10.7717/peerj.6617",
+    "pmc": "PMC6431549",
+    "name": "Spatial near future modeling of land use and land cover changes in the temperate forests of Mexico.",
+    "day": "2019-03-21"
+  },
+  {
+    "id": "L410",
+    "period": 2,
+    "doi": "10.1038/srep45769",
+    "pmc": "PMC5374709",
+    "name": "Land cover changes induced by the great east Japan earthquake in 2011.",
+    "day": "2017-03-31"
+  },
+  {
+    "id": "L411",
+    "period": 5,
+    "doi": "10.1038/s41597-024-04139-6",
+    "pmc": "PMC11634896",
+    "name": "Annual 30-m maps of global grassland class and extent (2000-2022) based on spatiotemporal Machine Learning.",
+    "day": "2024-12-11"
+  },
+  {
+    "id": "L412",
+    "period": 6,
+    "doi": "10.1038/s41598-025-19234-w",
+    "pmc": "PMC12457642",
+    "name": "A modified vision transformer framework for image-based land cover segmentation in rural architectural design and planning.",
+    "day": "2025-09-23"
+  },
+  {
+    "id": "L413",
+    "period": 3,
+    "doi": "10.1038/s41598-018-36225-2",
+    "pmc": "PMC6363750",
+    "name": "Effects of Land cover change on Great Apes distribution at the Lobéké National Park and its surrounding Forest Management Units, South-East Cameroon. A 13 year time series analysis.",
+    "day": "2019-02-05"
+  },
+  {
+    "id": "L414",
+    "period": 4,
+    "doi": "10.1016/j.heliyon.2022.e09071",
+    "pmc": "PMC8917296",
+    "name": "Land-use/land-cover changes and implications in Southern Ethiopia: evidence from remote sensing and informants.",
+    "day": "2022-03-07"
+  },
+  {
+    "id": "L415",
+    "period": 5,
+    "doi": "10.1038/s41598-024-73355-2",
+    "pmc": "PMC11457740",
+    "name": "Evaluating land use and climate change impacts on Ravi river flows using GIS and hydrological modeling approach.",
+    "day": "2024-09-27"
+  },
+  {
+    "id": "L416",
+    "period": 5,
+    "doi": "10.1038/s41598-024-54811-5",
+    "pmc": "PMC10876951",
+    "name": "War drives forest fire risks and highlights the need for more ecologically-sound forest management in post-war Ukraine.",
+    "day": "2024-02-19"
+  },
+  {
+    "id": "L417",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e33921",
+    "pmc": "PMC11283135",
+    "name": "Wildlife habitat suitability analysis and mapping the former dhidhessa wildlife sanctuary using GIS-based analytical hierarchal process and weighted linear combination methods.",
+    "day": "2024-07-02"
+  },
+  {
+    "id": "L418",
+    "period": 4,
+    "doi": "10.1016/j.ejrh.2021.100945",
+    "pmc": "PMC9067400",
+    "name": "Drivers and extent of surface water occurrence in the Selenga River Delta, Russia.",
+    "day": "2021-12-01"
+  },
+  {
+    "id": "L419",
+    "period": 4,
+    "doi": "10.1038/s41598-021-92299-5",
+    "pmc": "PMC8213712",
+    "name": "Scenario simulation of land use and land cover change in mining area.",
+    "day": "2021-06-18"
+  },
+  {
+    "id": "L420",
+    "period": 4,
+    "doi": "10.1093/jme/tjac145",
+    "pmc": "PMC9667728",
+    "name": "Comparing Satellite and Ground-Based Measurements of Environmental Suitability for Vector Mosquitoes in an Urban Landscape.",
+    "day": "2022-11-01"
+  },
+  {
+    "id": "L421",
+    "period": 5,
+    "doi": "10.1016/j.heliyon.2024.e34710",
+    "pmc": "PMC11325051",
+    "name": "Assessing forest fragmentation due to land use changes from 1992 to 2023: A spatio-temporal analysis using remote sensing data.",
+    "day": "2024-07-16"
+  },
+  {
+    "id": "L422",
+    "period": 5,
+    "doi": "10.1038/s41598-024-51660-0",
+    "pmc": "PMC10786884",
+    "name": "Quantifying peatland land use and CO<sub>2</sub> emissions in Irish raised bogs: mapping insights using Sentinel-2 data and Google Earth Engine.",
+    "day": "2024-01-12"
+  },
+  {
+    "id": "L423",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0211095",
+    "pmc": "PMC6336337",
+    "name": "Mapping and quantification of ferruginous outcrop savannas in the Brazilian Amazon: A challenge for biodiversity conservation.",
+    "day": "2019-01-17"
+  },
+  {
+    "id": "L424",
+    "period": 4,
+    "doi": "10.3390/rs13050876",
+    "pmc": "PMC7616265",
+    "name": "Application of the Random Forest Classifier to Map Irrigated Areas Using Google Earth Engine.",
+    "day": "2021-02-01"
+  },
+  {
+    "id": "L425",
+    "period": 6,
+    "doi": "10.1371/journal.pone.0338920",
+    "pmc": "PMC12714270",
+    "name": "Geospatial modeling and forecasting of urban land use change using Google Earth Engine and machine learning.",
+    "day": "2025-12-18"
+  },
+  {
+    "id": "L426",
+    "period": 5,
+    "doi": "10.1038/s41467-024-49699-8",
+    "pmc": "PMC11336083",
+    "name": "Assessing flash flood erosion following storm Daniel in Libya.",
+    "day": "2024-08-20"
+  }
+]

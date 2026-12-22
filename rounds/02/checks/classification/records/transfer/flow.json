@@ -1,0 +1,30 @@
+[
+  {
+    "period": 1,
+    "total": 62,
+    "counts": {
+      "taken": 62
+    },
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2026-01-01+TO+2026-12-31%5D+AND+%28TITLE_ABS%3A%22land+use%22+OR+TITLE_ABS%3A%22land+cover%22+OR+TITLE_ABS%3ALULC%29+AND+%28TITLE_ABS%3ALandsat+OR+TITLE_ABS%3ASentinel%29+AND+%28TITLE_ABS%3Aclassif%2A+OR+TITLE_ABS%3Amap%2A%29+AND+OPEN_ACCESS%3AY+AND+IN_EPMC%3AY&resultType=lite&pageSize=1000&format=json",
+    "digest": "3d11acbddcb715ccc4f409efe9da6983e9bd4c863ed00d06e4cb1f1c26c40214"
+  },
+  {
+    "period": 2,
+    "total": 119,
+    "counts": {
+      "taken": 119
+    },
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2021-01-01+TO+2025-12-31%5D+AND+%28TITLE_ABS%3A%22vehicle+classification%22+OR+TITLE_ABS%3A%22traffic+sign%22+OR+TITLE_ABS%3A%22vehicle+type%22+OR+TITLE_ABS%3A%22pavement+distress%22%29+AND+%28TITLE_ABS%3Aclassif%2A+OR+TITLE_ABS%3Arecogn%2A%29+AND+OPEN_ACCESS%3AY+AND+IN_EPMC%3AY&resultType=lite&pageSize=1000&format=json",
+    "digest": "41249842e3230d38c766a7f5fef847610c38bddb9776c36842b23ddf919783be"
+  },
+  {
+    "period": 3,
+    "total": 62,
+    "counts": {
+      "taken": 59,
+      "fields": 3
+    },
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2000-01-01+TO+2025-12-31%5D+AND+%28TITLE_ABS%3Aastronomy+OR+TITLE_ABS%3Agalaxy+OR+TITLE_ABS%3Avariable-star+OR+TITLE_ABS%3Aquasar%29+AND+%28TITLE_ABS%3Aclassification+OR+TITLE_ABS%3Aclassifier+OR+TITLE_ABS%3Aclassifying%29+AND+OPEN_ACCESS%3AY+AND+IN_EPMC%3AY&resultType=lite&pageSize=1000&format=json",
+    "digest": "afe3622ffaf76416389ce687d6bb6ff06f1238af71384bb0f51d6ac1aacb6f4d"
+  }
+]

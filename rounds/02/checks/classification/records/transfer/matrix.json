@@ -1,0 +1,892 @@
+[
+  {
+    "id": "J007",
+    "locator": "7.2",
+    "table": "Table 2",
+    "row0": 1,
+    "starts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "step": 1,
+    "flags": "rc",
+    "tag": "1994–2024表，正文另称逐年验证，按表内指标",
+    "matrix": [
+      [
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        17,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        56,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "N": 100,
+    "D": 96,
+    "S": 3950,
+    "printed_oa": "0.96",
+    "printed_k": "0.93",
+    "computed_oa": "24/25",
+    "computed_k": "113/121",
+    "reported_rows": [
+      5,
+      17,
+      60,
+      15,
+      3
+    ],
+    "reported_cols": [
+      6,
+      19,
+      56,
+      15,
+      4
+    ],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "24/25",
+    "oa_ok": true,
+    "k_ok": true
+  },
+  {
+    "id": "J059",
+    "locator": "59.4",
+    "table": "Table 4",
+    "row0": 2,
+    "starts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "step": 1,
+    "flags": "-",
+    "tag": "1988年RF，表下注；另提176个地面控制点，不能确认口径",
+    "matrix": [
+      [
+        45,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        48,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        43,
+        3,
+        3
+      ],
+      [
+        1,
+        0,
+        0,
+        43,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        4,
+        43
+      ]
+    ],
+    "N": 243,
+    "D": 222,
+    "S": 11802,
+    "printed_oa": "91.36%",
+    "printed_k": "0.865",
+    "computed_oa": "74/81",
+    "computed_k": "14048/15749",
+    "reported_rows": [],
+    "reported_cols": [],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "74/81",
+    "oa_ok": true,
+    "k_ok": false
+  },
+  {
+    "id": "J061",
+    "locator": "61.2",
+    "table": "Table 2",
+    "row0": 1,
+    "starts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "step": 1,
+    "flags": "rc",
+    "tag": "2020年，表注一位小数；正文和摘要0.90另做精度敏感性",
+    "matrix": [
+      [
+        28,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        39,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        33,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        25,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        26,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        41
+      ]
+    ],
+    "N": 227,
+    "D": 211,
+    "S": 7582,
+    "printed_oa": "92.95%",
+    "printed_k": "0.9",
+    "computed_oa": "211/227",
+    "computed_k": "40315/43947",
+    "reported_rows": [
+      29,
+      8,
+      43,
+      11,
+      36,
+      27,
+      26,
+      47
+    ],
+    "reported_cols": [
+      37,
+      10,
+      41,
+      11,
+      33,
+      26,
+      28,
+      41
+    ],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "211/227",
+    "oa_ok": true,
+    "k_ok": true
+  },
+  {
+    "id": "J065",
+    "locator": "65.10",
+    "table": "Table 10",
+    "row0": 1,
+    "starts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "step": 1,
+    "flags": "-",
+    "tag": "表10 SVMRBF-RF，κ按相同分项数值的表9，有另处消融基线",
+    "matrix": [
+      [
+        52,
+        1,
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        69,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        43,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        13,
+        9
+      ],
+      [
+        8,
+        6,
+        3,
+        3,
+        8
+      ]
+    ],
+    "N": 229,
+    "D": 185,
+    "S": 12599,
+    "printed_oa": "80.79%",
+    "printed_k": "0.75",
+    "computed_oa": "185/229",
+    "computed_k": "1353/1811",
+    "reported_rows": [],
+    "reported_cols": [],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "185/229",
+    "oa_ok": true,
+    "k_ok": true
+  },
+  {
+    "id": "J077",
+    "locator": "77.5",
+    "table": "Table 5",
+    "row0": 2,
+    "starts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "step": 1,
+    "flags": "-",
+    "tag": "表5a，未加DEM的基线",
+    "matrix": [
+      [
+        84,
+        22,
+        12,
+        2,
+        5,
+        0,
+        10
+      ],
+      [
+        19,
+        90,
+        20,
+        0,
+        0,
+        3,
+        13
+      ],
+      [
+        13,
+        18,
+        99,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        11,
+        3,
+        2,
+        138,
+        0,
+        0,
+        2
+      ],
+      [
+        5,
+        2,
+        1,
+        0,
+        135,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        2,
+        0,
+        0,
+        135,
+        0
+      ],
+      [
+        6,
+        5,
+        4,
+        0,
+        0,
+        2,
+        109
+      ]
+    ],
+    "N": 980,
+    "D": 790,
+    "S": 137200,
+    "printed_oa": "80.6%",
+    "printed_k": "-",
+    "computed_oa": "79/98",
+    "computed_k": "65/84",
+    "reported_rows": [],
+    "reported_cols": [],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "79/98",
+    "oa_ok": true,
+    "k_ok": null
+  },
+  {
+    "id": "J083",
+    "locator": "83.4",
+    "table": "Table 4",
+    "row0": 3,
+    "starts": [
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "step": 1,
+    "flags": "-",
+    "tag": "表3训练不计，表4首个验证SVM，表2同列按百分数",
+    "matrix": [
+      [
+        2243,
+        4,
+        2,
+        12,
+        13
+      ],
+      [
+        0,
+        2260,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2118,
+        104,
+        4
+      ],
+      [
+        0,
+        5,
+        305,
+        1909,
+        1
+      ],
+      [
+        10,
+        0,
+        4,
+        42,
+        2254
+      ]
+    ],
+    "N": 11292,
+    "D": 10784,
+    "S": 25504254,
+    "printed_oa": "95.50%",
+    "printed_k": "0.944",
+    "computed_oa": "2696/2823",
+    "computed_k": "16044779/17000835",
+    "reported_rows": [],
+    "reported_cols": [],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "2696/2823",
+    "oa_ok": true,
+    "k_ok": true
+  },
+  {
+    "id": "J088",
+    "locator": "88.6",
+    "table": "Table 6",
+    "row0": 2,
+    "starts": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "step": 1,
+    "flags": "-",
+    "tag": "视频1首个全帧表，OA在提及表6–7的正文",
+    "matrix": [
+      [
+        474,
+        18,
+        0,
+        31
+      ],
+      [
+        29,
+        191,
+        4,
+        33
+      ],
+      [
+        5,
+        2,
+        119,
+        3
+      ],
+      [
+        6,
+        3,
+        0,
+        90
+      ]
+    ],
+    "N": 1008,
+    "D": 874,
+    "S": 355230,
+    "printed_oa": "86.71%",
+    "printed_k": "-",
+    "computed_oa": "437/504",
+    "computed_k": "29209/36713",
+    "reported_rows": [],
+    "reported_cols": [],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "437/504",
+    "oa_ok": true,
+    "k_ok": null
+  },
+  {
+    "id": "J107",
+    "locator": "107.10",
+    "table": "Table 10",
+    "row0": 4,
+    "starts": [
+      1,
+      1
+    ],
+    "step": 1,
+    "flags": "-",
+    "tag": "首表同一格局从表10开始，原始巡天图像",
+    "matrix": [
+      [
+        711,
+        5
+      ],
+      [
+        1,
+        104
+      ]
+    ],
+    "N": 821,
+    "D": 815,
+    "S": 521237,
+    "printed_oa": "0.9937",
+    "printed_k": "-",
+    "computed_oa": "815/821",
+    "computed_k": "73939/76402",
+    "reported_rows": [],
+    "reported_cols": [],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "815/821",
+    "oa_ok": false,
+    "k_ok": null
+  },
+  {
+    "id": "J170",
+    "locator": "170.5",
+    "table": "Table 5",
+    "row0": 2,
+    "starts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "step": 1,
+    "flags": "-",
+    "tag": "2021年Landsat 8，取表5上半",
+    "matrix": [
+      [
+        2654,
+        49,
+        0,
+        0,
+        1,
+        236
+      ],
+      [
+        22,
+        2581,
+        0,
+        239,
+        0,
+        0
+      ],
+      [
+        0,
+        49,
+        730,
+        103,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        46,
+        2894,
+        0,
+        0
+      ],
+      [
+        87,
+        0,
+        0,
+        0,
+        2853,
+        0
+      ],
+      [
+        81,
+        0,
+        0,
+        0,
+        0,
+        2859
+      ]
+    ],
+    "N": 15484,
+    "D": 14571,
+    "S": 43663410,
+    "printed_oa": "94%",
+    "printed_k": "-",
+    "computed_oa": "14571/15484",
+    "computed_k": "1856673/2000927",
+    "reported_rows": [],
+    "reported_cols": [],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "14571/15484",
+    "oa_ok": true,
+    "k_ok": null
+  },
+  {
+    "id": "J217",
+    "locator": "217.8",
+    "table": "Table 8",
+    "row0": 1,
+    "starts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "step": 1,
+    "flags": "rc",
+    "tag": "表8标题写2000，摘要写2005等。指标均取表格内部",
+    "matrix": [
+      [
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        27,
+        0,
+        1,
+        1
+      ],
+      [
+        3,
+        0,
+        6,
+        153,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        1,
+        29
+      ]
+    ],
+    "N": 250,
+    "D": 225,
+    "S": 27979,
+    "printed_oa": "0.90",
+    "printed_k": "0.82",
+    "computed_oa": "9/10",
+    "computed_k": "28271/34521",
+    "reported_rows": [
+      4,
+      5,
+      32,
+      165,
+      10,
+      34
+    ],
+    "reported_cols": [
+      9,
+      6,
+      35,
+      155,
+      13,
+      32
+    ],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "9/10",
+    "oa_ok": true,
+    "k_ok": true
+  },
+  {
+    "id": "J228",
+    "locator": "228.6",
+    "table": "Table 5",
+    "row0": 1,
+    "starts": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "step": 1,
+    "flags": "rc",
+    "tag": "地下水潜力分区图与140口井对照，取论文表5–6而非另一次350口井验证",
+    "matrix": [
+      [
+        14,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        10,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        35,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        46,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        17
+      ]
+    ],
+    "N": 140,
+    "D": 122,
+    "S": 5097,
+    "printed_oa": "0.87",
+    "printed_k": "-",
+    "computed_oa": "61/70",
+    "computed_k": "11983/14503",
+    "reported_rows": [
+      15,
+      13,
+      41,
+      52,
+      19
+    ],
+    "reported_cols": [
+      16,
+      14,
+      41,
+      51,
+      18
+    ],
+    "reported_corner": [],
+    "bad_rows": [],
+    "bad_cols": [],
+    "corner_role": "",
+    "weights": [],
+    "comparison_oa": "61/70",
+    "oa_ok": true,
+    "k_ok": null
+  }
+]

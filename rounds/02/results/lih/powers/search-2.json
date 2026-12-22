@@ -1,0 +1,67 @@
+[
+  {
+    "key": "tcx1",
+    "query": "covering the ternary cube by translates binary hypercube asymptotic efficiency covering 2026 powers",
+    "results": [
+      "Covering the ternary cube by binary subcubes (https://arxiv.org/abs/2608.13252",
+      "Determine the exact asymptotic constant for ternary-cube covers (https://www.emergentmind.com/open-problems/determine-exact-asymptotic-constant-ternary-cube-covers",
+      "Peiru Kuang | Search arXiv (https://searcharxiv.org/authors/Peiru%20Kuang",
+      "Covering the ternary cube by binary subcubes (https://www.researchgate.net/publication/412249012_Covering_the_ternary_cube_by_binary_subcubes"
+    ],
+    "original_count": 4
+  },
+  {
+    "key": "tcx2",
+    "query": "covering high dimensional discrete torus product of finite sets asymptotic covering multiplicity tensor power finite hypergraph",
+    "results": [
+      "fgt.dvi (https://www.ams.jhu.edu/ers/wp-content/uploads/2015/12/fgt.pdf#page=19",
+      "Rudolf Ahlswede · Vladimir Blinovsky (https://nzdr.ru/data/media/biblio/kolxoz/M/MA/MAc/Ahlswede%20R.%2C%20Blinovsky%20V.%20Lectures%20on%20advances%20in%20combinatorics%20%28Springer%2C%202008%29%28ISBN%203540786015%29%28323s%29_MAc_.pdf#page=92",
+      "Fractional Graph Theory: A Rational Approach to the Theory of Graphs (https://scispace.com/pdf/fractional-graph-theory-a-rational-approach-to-the-theory-of-157bznenje.pdf#page=19"
+    ],
+    "original_count": 4
+  },
+  {
+    "key": "tcx3",
+    "query": "constant factor OR powers chromatic fractional chromatic number product graph disjunctive integer rounding conjecture asymptotic",
+    "results": [
+      "On the chromatic number of powers of subdivisions of graphs (https://research-explorer.ista.ac.at/download/18478/18836/2025_DiscreteApplMath_Anastos.pdf#page=2",
+      "On the chromatic number of powers of subdivisions of graphs (https://upcommons.upc.edu/entities/publication/3e852da1-2ac8-4764-8fb5-60b641b21924",
+      "Ph.D. Thesis Booklet (https://www.cs.bme.hu/~tothagi/research/totha_thesis.pdf#page=6",
+      "Nov-2005.dvi (https://www.math.nsysu.edu.tw/~zhu/papers/circ/nov-2005.pdf#page=13"
+    ],
+    "original_count": 4
+  },
+  {
+    "key": "tcx4",
+    "query": "combinatorial boxes piercing all 2 x 2 rectangles product [q]^n size hitting set intersects every box vertex use (q/2)^n",
+    "results": [
+      "A note on piercing discrete rectangles (https://arxiv.org/abs/2604.04024",
+      "Approximation Algorithms for Rectangle Piercing (https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/db7b761e-61eb-4249-9633-9002cc53622a/content#page=9",
+      "Lower bounds for piercing and coloring boxes (https://www.diva-portal.org/smash/get/diva2%3A1807786/FULLTEXT01.pdf#page=2",
+      "Piercing axis-parallel boxes (https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/76abce42-8322-4592-94dd-7b8ecb855fdf/content#page=2"
+    ],
+    "original_count": 4
+  },
+  {
+    "key": "tcx5",
+    "query": "partition into edges covering complete graph power vertex cover graph hypergraph tensor product fractional duality asymptotic integrality Aharoni",
+    "results": [
+      "fgt.dvi (https://www.ams.jhu.edu/ers/wp-content/uploads/2015/12/fgt.pdf#page=18",
+      "fgt.dvi (https://www.ams.jhu.edu/ers/wp-content/uploads/2015/12/fgt.pdf#page=12",
+      "Fractional Graph Theory: A Rational Approach to the Theory of Graphs (https://scispace.com/pdf/fractional-graph-theory-a-rational-approach-to-the-theory-of-157bznenje.pdf#page=18",
+      "EDGE-COVERS IN d-INTERVAL HYPERGRAPHS (https://holzman.technion.ac.il/files/2017/07/dual_tardos_july19.pdf#page=1"
+    ],
+    "original_count": 4
+  },
+  {
+    "key": "tcx6",
+    "query": "2026 arxiv translate subsets G^n cartesian powers covering efficiency Kuperberg Bollobas filling density cube 2 3 logarithmic",
+    "results": [
+      "On covering by translates of a set (https://arxiv.org/abs/0910.3815",
+      "On covering by translates of a set (https://onlinelibrary.wiley.com/doi/abs/10.1002/rsa.20346",
+      "ON COVERING BY TRANSLATES OF A SET (https://www2.math.uu.se/~svantejs/papers/sj240.pdf#page=1",
+      "2  BÉLA BOLLOBÁS, SVANTE JANSON, AND OLIVER RIORDAN (https://www2.math.uu.se/~svantejs/papers/sj240.pdf#page=2"
+    ],
+    "original_count": 4
+  }
+]

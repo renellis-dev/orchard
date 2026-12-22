@@ -1,0 +1,567 @@
+{
+  "arxiv": "1704.05018",
+  "sha256": [
+    "9a8b04169f03fced71725a835c595fae89cba8499d2beb1556c14cfbfec34a78",
+    "4d10c445059b197a4dd50d0494ce7c57b0e8c0dc524cd43e5072f663aa63c0a9"
+  ],
+  "pages": [
+    21,
+    22,
+    23
+  ],
+  "items": {
+    "2": {
+      "coefficients_millionths": {
+        "ZZ": 11280,
+        "ZI": 397936,
+        "IZ": 397936,
+        "XX": 180931
+      },
+      "reported": 2,
+      "block_count": 2,
+      "whole_compatible": [],
+      "joined": []
+    },
+    "4": {
+      "coefficients_millionths": {
+        "ZIII": -96022,
+        "ZZII": -206128,
+        "IZII": 364746,
+        "IIZI": 96022,
+        "IIZZ": -206128,
+        "IIIZ": -364746,
+        "ZIZI": -145438,
+        "ZIZZ": 56040,
+        "ZIIZ": 110811,
+        "ZZZI": -56040,
+        "ZZZZ": 80334,
+        "ZZIZ": 63673,
+        "IZZI": 110811,
+        "IZZZ": -63673,
+        "IZIZ": -95216,
+        "XZII": -12585,
+        "XIII": 12585,
+        "IIXZ": 12585,
+        "IIXI": 12585,
+        "XZXZ": -2667,
+        "XZXI": -2667,
+        "XIXZ": 2667,
+        "XIXI": 2667,
+        "XZIZ": 7265,
+        "XIIZ": -7265,
+        "IZXZ": 7265,
+        "IZXI": 7265,
+        "XXII": -29640,
+        "IXII": 2792,
+        "IIXX": -29640,
+        "IIIX": 2792,
+        "XIXX": -8195,
+        "XIIX": -1271,
+        "XXXI": -8195,
+        "XXXX": 28926,
+        "XXIX": 7499,
+        "IXXI": -1271,
+        "IXXX": 7499,
+        "IXIX": 9327,
+        "YYII": 29640,
+        "IIYY": 29640,
+        "YYYY": 28926,
+        "ZXII": 2792,
+        "IIZX": -2792,
+        "ZIZX": -16781,
+        "ZIIX": 16781,
+        "ZXZI": -16781,
+        "IXZI": -16781,
+        "ZXZX": -9327,
+        "ZXIX": 9327,
+        "IXZX": -9327,
+        "ZIXZ": -11962,
+        "ZIXI": -11962,
+        "ZZXZ": 247,
+        "ZZXI": 247,
+        "ZIXX": 39155,
+        "ZZXX": -2895,
+        "ZZIX": -9769,
+        "IZXX": -24280,
+        "IZIX": -8025,
+        "ZIYY": -39155,
+        "ZZYY": 2895,
+        "IZYY": 24280,
+        "XZZI": -11962,
+        "XIZI": 11962,
+        "XZZZ": -247,
+        "XIZZ": 247,
+        "XZXX": 8195,
+        "XZIX": 1271,
+        "XZYY": -8195,
+        "XIYY": 8195,
+        "XZZX": -1271,
+        "XIZX": 1271,
+        "IZZX": 8025,
+        "XXZI": -39155,
+        "XXZZ": -2895,
+        "XXIZ": 24280,
+        "IXZZ": -9769,
+        "IXIZ": 8025,
+        "YYZI": 39155,
+        "YYZZ": 2895,
+        "YYIZ": -24280,
+        "XXXZ": -8195,
+        "IXXZ": -1271,
+        "YYXZ": 8195,
+        "YYXI": 8195,
+        "XXYY": -28926,
+        "IXYY": -7499,
+        "YYXX": -28926,
+        "YYIX": -7499,
+        "XXZX": -7499,
+        "YYZX": 7499,
+        "ZZZX": 9769,
+        "ZXXZ": -1271,
+        "ZXXI": -1271,
+        "ZXIZ": 8025,
+        "ZXXX": 7499,
+        "ZXYY": -7499,
+        "ZXZZ": -9769
+      },
+      "reported": 25,
+      "block_count": 25,
+      "whole_compatible": [],
+      "joined": []
+    },
+    "6": {
+      "coefficients_millionths": {
+        "ZIIIII": -143021,
+        "ZZIIII": 104962,
+        "IZZIII": 38195,
+        "IIZIII": -325651,
+        "IIIZII": -143021,
+        "IIIZZI": 104962,
+        "IIIIZZ": 38195,
+        "IIIIIZ": -325651,
+        "IZIIII": 172191,
+        "ZZZIII": 174763,
+        "ZIZIII": 136055,
+        "ZIIZII": 116134,
+        "ZIIZZI": 94064,
+        "ZIIIZZ": 99152,
+        "ZIIIIZ": 123367,
+        "ZZIZII": 94064,
+        "ZZIZZI": 98003,
+        "ZZIIZZ": 102525,
+        "ZZIIIZ": 97795,
+        "IZZZII": 99152,
+        "IZZZZI": 102525,
+        "IZZIZZ": 112045,
+        "IZZIIZ": 105708,
+        "IIZZII": 123367,
+        "IIZZZI": 97795,
+        "IIZIZZ": 105708,
+        "IIZIIZ": 133557,
+        "IIIIZI": 172191,
+        "IIIZZZ": 174763,
+        "IIIZIZ": 136055,
+        "XZIIII": 59110,
+        "XIIIII": -59110,
+        "IZXIII": 161019,
+        "IIXIII": -161019,
+        "IIIXZI": 59110,
+        "IIIXII": -59110,
+        "IIIIZX": 161019,
+        "IIIIIX": -161019,
+        "XIXIII": -38098,
+        "XZXIII": -3300,
+        "XZIXZI": 13745,
+        "XZIXII": -13745,
+        "XIIXZI": -13745,
+        "XIIXII": 13745,
+        "XZIIZX": 11986,
+        "XZIIIX": -11986,
+        "XIIIZX": -11986,
+        "XIIIIX": 11986,
+        "IZXXZI": 11986,
+        "IZXXII": -11986,
+        "IIXXZI": -11986,
+        "IIXXII": 11986,
+        "IZXIZX": 13836,
+        "IZXIIX": -13836,
+        "IIXIZX": -13836,
+        "IIXIIX": 13836,
+        "IIIXIX": -38098,
+        "IIIXZX": -3300,
+        "ZZXIII": -2246,
+        "ZIXIII": 2246,
+        "ZIIXZI": 14815,
+        "ZIIXII": -14815,
+        "ZIIIZX": 9922,
+        "ZIIIIX": -9922,
+        "ZZIXZI": -2038,
+        "ZZIXII": 2038,
+        "ZZIIZX": -7016,
+        "ZZIIIX": 7016,
+        "XIZIII": -6154,
+        "XZZIII": 6154,
+        "XZIZII": 14815,
+        "XIIZII": -14815,
+        "XZIZZI": -2038,
+        "XIIZZI": 2038,
+        "XZIIZZ": 1124,
+        "XIIIZZ": -1124,
+        "XZIIIZ": 17678,
+        "XIIIIZ": -17678,
+        "YIYIII": -41398,
+        "YYIXXZ": 11583,
+        "YYIIXI": -11094,
+        "IYYXXZ": 10336,
+        "IYYIXI": -5725,
+        "IIIXIZ": -6154,
+        "XXZXXZ": 11583,
+        "XXZIXI": -11094,
+        "IXIXXZ": -11094,
+        "IXIIXI": 26631,
+        "IIZXII": -17678,
+        "XXZYYI": 11583,
+        "XXZIYY": 10336,
+        "IXIYYI": -11094,
+        "IXIIYY": -5725,
+        "IIIYIY": -41398,
+        "YYIYYI": 11583,
+        "YYIIYY": 10336,
+        "IYYYYI": 10336,
+        "IYYIYY": 10600,
+        "XXZXXX": 24909,
+        "IXIXXX": -31035,
+        "IIZIIX": -10064,
+        "XXZYXY": 24909,
+        "IXIYXY": -31035,
+        "YYIXXX": 24909,
+        "IYYXXX": 21494,
+        "YYIYXY": 24909,
+        "IYYYXY": 21494,
+        "XXZZXZ": 11094,
+        "IXIZXZ": -26631,
+        "YYIZXZ": 11094,
+        "IYYZXZ": 5725,
+        "XXZZXX": 10336,
+        "IXIZXX": -5725,
+        "IIIZIX": 2246,
+        "YYIZXX": 10336,
+        "IYYZXX": 10600,
+        "XXXXXZ": 24909,
+        "XXXIXI": -31035,
+        "IIXIIZ": -10064,
+        "XXXYYI": 24909,
+        "XXXIYY": 21494,
+        "YXYXXZ": 24909,
+        "YXYIXI": -31035,
+        "YXYYYI": 24909,
+        "YXYIYY": 21494,
+        "XXXXXX": 63207,
+        "XXXYXY": 63207,
+        "YXYXXX": 63207,
+        "YXYYXY": 63207,
+        "XXXZXZ": 31035,
+        "IIXZII": -9922,
+        "YXYZXZ": 31035,
+        "XXXZXX": 21494,
+        "YXYZXX": 21494,
+        "ZXZXXZ": 11094,
+        "ZXZIXI": -26631,
+        "ZXZYYI": 11094,
+        "ZXZIYY": 5725,
+        "ZXZXXX": 31035,
+        "ZXZYXY": 31035,
+        "ZXZZXZ": 26631,
+        "ZXZZXX": 5725,
+        "ZXXXXZ": 10336,
+        "ZXXIXI": -5725,
+        "ZXXYYI": 10336,
+        "ZXXIYY": 10600,
+        "ZXXXXX": 21494,
+        "ZXXYXY": 21494,
+        "ZXXZXZ": 5725,
+        "ZXXZXX": 10600,
+        "IZZXZI": 1124,
+        "IZZXII": -1124,
+        "IZZIZX": -7952,
+        "IZZIIX": 7952,
+        "IIZXZI": 17678,
+        "IIZIZX": 10064,
+        "IZXZII": 9922,
+        "IZXZZI": -7016,
+        "IIXZZI": 7016,
+        "IZXIZZ": -7952,
+        "IIXIZZ": 7952,
+        "IZXIIZ": 10064,
+        "IIIZZX": -2246,
+        "IIIXZZ": 6154
+      },
+      "reported": 44,
+      "block_count": 46,
+      "whole_compatible": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "joined": [
+        [
+          "ZIIIII",
+          "ZZIIII",
+          "IZZIII",
+          "IIZIII",
+          "IIIZII",
+          "IIIZZI",
+          "IIIIZZ",
+          "IIIIIZ",
+          "IZIIII",
+          "ZZZIII",
+          "ZIZIII",
+          "ZIIZII",
+          "ZIIZZI",
+          "ZIIIZZ",
+          "ZIIIIZ",
+          "ZZIZII",
+          "ZZIZZI",
+          "ZZIIZZ",
+          "ZZIIIZ",
+          "IZZZII",
+          "IZZZZI",
+          "IZZIZZ",
+          "IZZIIZ",
+          "IIZZII",
+          "IIZZZI",
+          "IIZIZZ",
+          "IIZIIZ",
+          "IIIIZI",
+          "IIIZZZ",
+          "IIIZIZ"
+        ],
+        [
+          "XZIIII",
+          "XIIIII",
+          "IZXIII",
+          "IIXIII",
+          "IIIXZI",
+          "IIIXII",
+          "IIIIZX",
+          "IIIIIX",
+          "XIXIII",
+          "XZXIII",
+          "XZIXZI",
+          "XZIXII",
+          "XIIXZI",
+          "XIIXII",
+          "XZIIZX",
+          "XZIIIX",
+          "XIIIZX",
+          "XIIIIX",
+          "IZXXZI",
+          "IZXXII",
+          "IIXXZI",
+          "IIXXII",
+          "IZXIZX",
+          "IZXIIX",
+          "IIXIZX",
+          "IIXIIX",
+          "IIIXIX",
+          "IIIXZX"
+        ],
+        [
+          "ZZXIII",
+          "ZIXIII",
+          "ZIIXZI",
+          "ZIIXII",
+          "ZIIIZX",
+          "ZIIIIX",
+          "ZZIXZI",
+          "ZZIXII",
+          "ZZIIZX",
+          "ZZIIIX"
+        ],
+        [
+          "XIZIII",
+          "XZZIII",
+          "XZIZII",
+          "XIIZII",
+          "XZIZZI",
+          "XIIZZI",
+          "XZIIZZ",
+          "XIIIZZ",
+          "XZIIIZ",
+          "XIIIIZ"
+        ],
+        [
+          "YIYIII",
+          "YYIXXZ",
+          "YYIIXI",
+          "IYYXXZ",
+          "IYYIXI",
+          "IIIXIZ"
+        ],
+        [
+          "XXZXXZ",
+          "XXZIXI",
+          "IXIXXZ",
+          "IXIIXI",
+          "IIZXII"
+        ],
+        [
+          "XXZYYI",
+          "XXZIYY",
+          "IXIYYI",
+          "IXIIYY",
+          "IIIYIY"
+        ],
+        [
+          "YYIYYI",
+          "YYIIYY",
+          "IYYYYI",
+          "IYYIYY"
+        ],
+        [
+          "XXZXXX",
+          "IXIXXX",
+          "IIZIIX"
+        ],
+        [
+          "XXZYXY",
+          "IXIYXY"
+        ],
+        [
+          "YYIXXX",
+          "IYYXXX"
+        ],
+        [
+          "YYIYXY",
+          "IYYYXY"
+        ],
+        [
+          "XXZZXZ",
+          "IXIZXZ"
+        ],
+        [
+          "YYIZXZ",
+          "IYYZXZ"
+        ],
+        [
+          "XXZZXX",
+          "IXIZXX",
+          "IIIZIX"
+        ],
+        [
+          "YYIZXX",
+          "IYYZXX"
+        ],
+        [
+          "XXXXXZ",
+          "XXXIXI",
+          "IIXIIZ"
+        ],
+        [
+          "XXXYYI",
+          "XXXIYY"
+        ],
+        [
+          "YXYXXZ",
+          "YXYIXI"
+        ],
+        [
+          "YXYYYI",
+          "YXYIYY"
+        ],
+        [
+          "XXXXXX"
+        ],
+        [
+          "XXXYXY"
+        ],
+        [
+          "YXYXXX"
+        ],
+        [
+          "YXYYXY"
+        ],
+        [
+          "XXXZXZ",
+          "IIXZII"
+        ],
+        [
+          "YXYZXZ"
+        ],
+        [
+          "XXXZXX"
+        ],
+        [
+          "YXYZXX"
+        ],
+        [
+          "ZXZXXZ",
+          "ZXZIXI"
+        ],
+        [
+          "ZXZYYI",
+          "ZXZIYY"
+        ],
+        [
+          "ZXZXXX"
+        ],
+        [
+          "ZXZYXY"
+        ],
+        [
+          "ZXZZXZ"
+        ],
+        [
+          "ZXZZXX"
+        ],
+        [
+          "ZXXXXZ",
+          "ZXXIXI"
+        ],
+        [
+          "ZXXYYI",
+          "ZXXIYY"
+        ],
+        [
+          "ZXXXXX"
+        ],
+        [
+          "ZXXYXY"
+        ],
+        [
+          "ZXXZXZ"
+        ],
+        [
+          "ZXXZXX"
+        ],
+        [
+          "IZZXZI",
+          "IZZXII",
+          "IZZIZX",
+          "IZZIIX",
+          "IIZXZI",
+          "IIZIZX"
+        ],
+        [
+          "IZXZII",
+          "IZXZZI",
+          "IIXZZI",
+          "IZXIZZ",
+          "IIXIZZ",
+          "IZXIIZ"
+        ],
+        [
+          "IIIZZX"
+        ],
+        [
+          "IIIXZZ"
+        ]
+      ]
+    }
+  }
+}

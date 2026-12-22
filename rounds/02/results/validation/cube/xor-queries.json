@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-21T21:42:21+00:00",
+  "provider": "web search",
+  "queries": [
+    {
+      "q": "\"LiH\" \"tensor powers\" \"Pauli\" grouping chromatic 16 17 commuting measurements graph 630 lithium hydride",
+      "results_with_links": 6
+    },
+    {
+      "q": "\"Pauli\" commutation graph XOR product fractional chromatic number tensor power commuting partition parity quantum measurements",
+      "results_with_links": 24
+    },
+    {
+      "q": "\"XOR product\" graphs chromatic number powers disjunctive product finite asymptotic OR colouring independence",
+      "results_with_links": 5
+    },
+    {
+      "q": "\"XOR product\" graphs chromatic number anticommuting Pauli colour tensor powers symplectic graph",
+      "results_with_links": 14
+    },
+    {
+      "q": "\"630\" \"LiH\" clique cover graph coloring minimum GC \"17\" grouping Zahariev measurement JW full commutativity",
+      "results_with_links": 11
+    },
+    {
+      "q": "\"LiH\" \"seventeen\" full commutativity partition optimality clique covering 17 groups Pauli operators LiH 630 16",
+      "results_with_links": 7
+    },
+    {
+      "q": "\"Pauli\" \"chromatic\" collective measurements entangled copies powers anticommutation graph Bell two copies joint measurements clique cover",
+      "results_with_links": 17
+    },
+    {
+      "q": "\"symplectic\" graphs odd product XOR Shannon capacity asymptotic chromatic number power independence number graph sum mod 2",
+      "results_with_links": 15
+    },
+    {
+      "q": "\"Pauli\" coloring chromatic number \"Pauli strings\" tensor products measurement grouping 2026 exact cover lower bound finite geometry",
+      "results_with_links": 9
+    },
+    {
+      "q": "\"Codes and Xor graph products\" K_4 independence even Hamming distance K4 Alon Lubetzky 2^n",
+      "results_with_links": 18
+    },
+    {
+      "q": "even Hamming distances alphabet four maximum 2^n words 4-ary independent Xor graph powers Berlekamp Oddtown rank",
+      "results_with_links": 17
+    },
+    {
+      "q": "\"Xor powers\" \"chromatic number\" graph odd edge mod 2 chromatic power fractional graph theory",
+      "results_with_links": 7
+    },
+    {
+      "q": "\"Xor products\" chromatic number lower bound chromatic number graph products XOR-power colorings Alon",
+      "results_with_links": 11
+    },
+    {
+      "q": "\"630\" \"LiH\" 17 commuting group \"Zahariev\" graphs \"Glezakou\" optimal grouping tensor rank partition",
+      "results_with_links": 1
+    },
+    {
+      "q": "\"17 groups\" \"LiH\" Pauli simultaneous measurements grouping lithium hydride 630 JW Gokhale graph coloring observables",
+      "results_with_links": 6
+    },
+    {
+      "q": "\"Pauli\" \"XOR product\" graph string commuting clique covering graph measurements quantum powers chromatic numbers parity",
+      "results_with_links": 8
+    },
+    {
+      "q": "symplectic graph tensor power \"Pauli\" graph chromatic number XOR powers entanglement graph invariants multiplicative tensor",
+      "results_with_links": 20
+    }
+  ],
+  "retrieved_full_pdf_checked_selected_sections": [
+    "https://cims.nyu.edu/~eyal/papers/xor4.pdf"
+  ]
+}

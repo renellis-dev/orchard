@@ -1,0 +1,70 @@
+[
+  {
+    "query": "LiH 630 Pauli grouping",
+    "urls": [
+      "https://github.com/Doragd/Algorithm-Practice-in-Industry/blob/0b4f536343dcc9291d3b010eb9c9b4c8b348f03c/papers/www/www2015.md",
+      "https://github.com/huawei-noah/Pretrained-Language-Model/blob/0598f02d7fc4eaa7b4cbc1e9d7ab18bc875c24f9/PMLM/en_vocab.txt",
+      "https://github.com/Doragd/Algorithm-Practice-in-Industry/blob/0b4f536343dcc9291d3b010eb9c9b4c8b348f03c/papers/kdd/kdd2012.md",
+      "https://github.com/north/north/blob/231eddef4703541932c2463617ac1851f7b3a937/README.md",
+      "https://github.com/joisino/wordtour/blob/de6c20e3e6c26f61a5b7cb0a5317cff582e53637/wordtour.txt",
+      "https://github.com/joisino/wordtour/blob/de6c20e3e6c26f61a5b7cb0a5317cff582e53637/order_pca4.txt",
+      "https://github.com/joisino/wordtour/blob/de6c20e3e6c26f61a5b7cb0a5317cff582e53637/order_pca1.txt",
+      "https://github.com/joisino/wordtour/blob/de6c20e3e6c26f61a5b7cb0a5317cff582e53637/wordtour_opt.txt",
+      "https://github.com/joisino/wordtour/blob/de6c20e3e6c26f61a5b7cb0a5317cff582e53637/order_randproj.txt",
+      "https://github.com/yao8839836/text_gcn/blob/962223652e9bb164ac2d83cd09fc7b8845ce860b/data/corpus/20ng_vocab.txt",
+      "https://github.com/alibaba/AliceMind/blob/a6d5afe5c272960ce61dc73adb0877bc94b5d664/StructBERT/config/vocab.txt",
+      "https://github.com/yarkable/Awesome-Computer-Vision-Paper-List/blob/040ee9fe3f567e648f9ff3f7630bd38304ef6cbe/IJCAI/ijcai2022.md"
+    ],
+    "failed": false
+  },
+  {
+    "query": "lih_jw.json",
+    "urls": [
+      "https://github.com/Qiskit/qiskit-fulqrum/blob/a49e5db71154c7ac3d94e661b1f8335fb999d981/fulqrum/test/test_operator_io.py"
+    ],
+    "failed": false
+  },
+  {
+    "query": "LiH 17 FC commuting",
+    "urls": [
+      "https://github.com/ProjectQ-Framework/FermiLib/blob/9aef7d5a912ebe759a2877c8aea5754a4db93543/docs/examples.rst",
+      "https://github.com/iopwsy/arXiv_cond-mat/blob/7499e3f501c27c8627dfbd704ed939bcb848fb1b/data/2026-04-17_origin.md",
+      "https://github.com/JDerekLomas/quantuminspire/blob/08396a50516dc9ed0d4a329a061a7d717c1d36e4/experiments/lih_vqe.py",
+      "https://github.com/CDL-Quantum/CohortProject_2021/blob/3e605a2b1a81e7db02432620ecaef02bdb4af4bf/Week3_VQE/README.md",
+      "https://github.com/cirosantilli/expired-domain-names-by-day-2015/blob/c76c12b5ef5d29bba61d9db33746e200e7de7704/01/17/38",
+      "https://github.com/joisino/wordtour/blob/de6c20e3e6c26f61a5b7cb0a5317cff582e53637/wordtour.txt",
+      "https://github.com/joisino/wordtour/blob/de6c20e3e6c26f61a5b7cb0a5317cff582e53637/order_pca4.txt",
+      "https://github.com/joisino/wordtour/blob/de6c20e3e6c26f61a5b7cb0a5317cff582e53637/order_pca1.txt",
+      "https://github.com/joisino/wordtour/blob/de6c20e3e6c26f61a5b7cb0a5317cff582e53637/wordtour_opt.txt",
+      "https://github.com/joisino/wordtour/blob/de6c20e3e6c26f61a5b7cb0a5317cff582e53637/order_randproj.txt",
+      "https://github.com/terror/usernames/blob/9270086f4f1a115e77f9a7cef31dba3b9968b414/wordlists/all.txt",
+      "https://github.com/Alice-Shimada/daily-arXiv-ai-enhanced/blob/8a32f542ebf6b1226975d80fca329b8c2d410e5f/data/2025-10-17.md"
+    ],
+    "failed": false
+  },
+  {
+    "query": "2607.16869 LiH",
+    "urls": [
+      "https://github.com/ehijano/rss_fetch/blob/987e630930ffc37b71697a11884850ad88487d75/rss_data/quant-ph/2026-10-12_quant-ph.xml"
+    ],
+    "failed": false
+  },
+  {
+    "query": "LiH 630 commutativity",
+    "urls": [
+      "https://github.com/CDL-Quantum/CohortProject_2020/blob/f0539220df285eabf5d7aac7471175e9466db699/Project_2_VQE_Molecules/Research_Files/S3_Unitary_Ansatz_LiH.ipynb",
+      "https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code/blob/bcbbc7d03a7ee608189d8ae707c1fdae5d5ea9dd/ICLR/2024/open_code_stats/summary.md",
+      "https://github.com/Doragd/Algorithm-Practice-in-Industry/blob/0b4f536343dcc9291d3b010eb9c9b4c8b348f03c/papers/www/www2022.md",
+      "https://github.com/quket/quket/blob/b343f0fbd0818fe5cc1d3c6d98228b4595967904/samples/RDM/uccd_LiH.log",
+      "https://github.com/heidihoward/distributed-consensus-reading-list/blob/6aaf68ee93d8e3df3b78849a9dfe82fc0a1de9c1/README.md",
+      "https://github.com/Doragd/Algorithm-Practice-in-Industry/blob/0b4f536343dcc9291d3b010eb9c9b4c8b348f03c/paperBotV2/conf_summary/data/papers/www/www2022.md",
+      "https://github.com/AlexisRalli/VQE-code/blob/1913f9967ea6363d59209c569ef80fa3be097eb1/old_projects/misc_projects/LCU_LiH.ipynb",
+      "https://github.com/AlexisRalli/VQE-code/blob/1913f9967ea6363d59209c569ef80fa3be097eb1/old_projects/misc_projects/LCU_LiH-Copy1.ipynb",
+      "https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code/blob/bcbbc7d03a7ee608189d8ae707c1fdae5d5ea9dd/ICLR/2024/ICLR2024.md",
+      "https://github.com/yinizhilian/ICLR2025-Papers-with-Code/blob/982a14982edcadc7d10ccd6d8be53606e92a391e/ICLR2024-Papers-with-Code.md",
+      "https://github.com/AlexisRalli/VQE-code/blob/1913f9967ea6363d59209c569ef80fa3be097eb1/old_projects/misc_projects/VQE_LiH_BK_STO_6G.ipynb",
+      "https://github.com/Jhy1993/HAN/blob/71bac29a07fb8fab908d50a806a7bc38aa6c6611/data/DBLP_four_area/term.txt"
+    ],
+    "failed": false
+  }
+]

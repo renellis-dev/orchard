@@ -1,0 +1,212 @@
+{
+  "criterion": "all 3-machine 5-job instances",
+  "items": [
+    {
+      "input": "33_3_5_L.dzn",
+      "n": 462,
+      "lex": [
+        677,
+        569,
+        314
+      ],
+      "n_optimal": 1,
+      "order_by_machine": [
+        [
+          4,
+          1,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "archive": {
+        "lex-makespan_15min_solution-table.csv": {
+          "rows": 18,
+          "numeric": 18,
+          "minimum": [
+            677,
+            569,
+            314
+          ],
+          "matching_optimum": 16,
+          "below_lex_optimum": []
+        },
+        "lex-makespan_5min_solution-table.csv": {
+          "rows": 17,
+          "numeric": 17,
+          "minimum": [
+            677,
+            569,
+            314
+          ],
+          "matching_optimum": 15,
+          "below_lex_optimum": []
+        },
+        "makespan_15min_solution-table.csv": {
+          "rows": 11,
+          "numeric": 11,
+          "minimum": [
+            677,
+            569,
+            314
+          ],
+          "matching_optimum": 2,
+          "below_lex_optimum": []
+        },
+        "makespan_5min_solution-table.csv": {
+          "rows": 11,
+          "numeric": 11,
+          "minimum": [
+            677,
+            569,
+            314
+          ],
+          "matching_optimum": 2,
+          "below_lex_optimum": []
+        }
+      }
+    },
+    {
+      "input": "4_3_5_L.dzn",
+      "n": 294,
+      "lex": [
+        665,
+        650,
+        490
+      ],
+      "n_optimal": 1,
+      "order_by_machine": [
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          4
+        ]
+      ],
+      "archive": {
+        "lex-makespan_15min_solution-table.csv": {
+          "rows": 18,
+          "numeric": 18,
+          "minimum": [
+            665,
+            650,
+            490
+          ],
+          "matching_optimum": 18,
+          "below_lex_optimum": []
+        },
+        "lex-makespan_5min_solution-table.csv": {
+          "rows": 18,
+          "numeric": 18,
+          "minimum": [
+            665,
+            650,
+            490
+          ],
+          "matching_optimum": 17,
+          "below_lex_optimum": []
+        },
+        "makespan_15min_solution-table.csv": {
+          "rows": 11,
+          "numeric": 11,
+          "minimum": [
+            665,
+            650,
+            490
+          ],
+          "matching_optimum": 11,
+          "below_lex_optimum": []
+        },
+        "makespan_5min_solution-table.csv": {
+          "rows": 11,
+          "numeric": 11,
+          "minimum": [
+            665,
+            650,
+            490
+          ],
+          "matching_optimum": 11,
+          "below_lex_optimum": []
+        }
+      }
+    },
+    {
+      "input": "75_3_5_H.dzn",
+      "n": 168,
+      "lex": [
+        1049,
+        82,
+        0
+      ],
+      "n_optimal": 1,
+      "order_by_machine": [
+        [],
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          1,
+          4
+        ]
+      ],
+      "archive": {
+        "lex-makespan_15min_solution-table.csv": {
+          "rows": 18,
+          "numeric": 18,
+          "minimum": [
+            1049,
+            82,
+            0
+          ],
+          "matching_optimum": 17,
+          "below_lex_optimum": []
+        },
+        "lex-makespan_5min_solution-table.csv": {
+          "rows": 18,
+          "numeric": 18,
+          "minimum": [
+            1049,
+            82,
+            0
+          ],
+          "matching_optimum": 18,
+          "below_lex_optimum": []
+        },
+        "makespan_15min_solution-table.csv": {
+          "rows": 11,
+          "numeric": 11,
+          "minimum": [
+            1049,
+            82,
+            0
+          ],
+          "matching_optimum": 5,
+          "below_lex_optimum": []
+        },
+        "makespan_5min_solution-table.csv": {
+          "rows": 11,
+          "numeric": 11,
+          "minimum": [
+            1049,
+            82,
+            0
+          ],
+          "matching_optimum": 5,
+          "below_lex_optimum": []
+        }
+      }
+    }
+  ],
+  "source_sha256": "d500223b6e200ae41455fe43f25ec70915f301d45b32324100ba1c714a2f356a"
+}

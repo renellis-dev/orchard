@@ -1,0 +1,3931 @@
+{
+  "asof": "2019-07-31",
+  "patterns": {
+    "degree": "argsort|degree_order|degree_sequence|greedy.colou?r|graph_colou?r|colou?red.graph|pauligraph",
+    "clique": "clique_removal|clique_cover|approximation\\.clique|ramsey_R2",
+    "color": "(?:coloring|colouring|color_graph|graph_color|color_nodes|\\.greedy_color)",
+    "lf": "largest.degree|largest.first|\\blf\\b",
+    "tpb": "group_pauli|grouped_paulis|pauli_group|tpb_group|group_experiment",
+    "dsat": "saturation_largest|dsatur|largest_saturation",
+    "rlf": "\\brlf\\b|recursive.largest"
+  },
+  "records": [
+    {
+      "name": "openfermion",
+      "version": "0.1a0",
+      "date": "2017-09-22T22:18:31.716952Z",
+      "file": "openfermion-0.1a0.tar.gz",
+      "sha": "5e0a3c6529c8858d08a9d820f28cc1957b05ca3f061f55856fdae8dc3954c602",
+      "url": "https://files.pythonhosted.org/packages/f1/8e/854d185162c46c0a3f36496bd9e1bace3f1befb034b6a0d2c2f31198ce58/openfermion-0.1a0.tar.gz",
+      "size": 1923009,
+      "hits": [
+        {
+          "path": "openfermion-0.1a0/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "c3e558db20b874457cbeee2cbafaaf067b2ec053c1a21d193b45b4e6f3c44ce8",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.1a1",
+      "date": "2017-10-05T23:43:43.209376Z",
+      "file": "openfermion-0.1a1.tar.gz",
+      "sha": "f8f963583ac90aa49c3631fc10ab52ba5edd2609c39d5018ff289cff66ef8e58",
+      "url": "https://files.pythonhosted.org/packages/cd/14/03d228ee2f34bfb6f9385fa25b14c279aeb904e9083521837932dcb03094/openfermion-0.1a1.tar.gz",
+      "size": 230577,
+      "hits": [
+        {
+          "path": "openfermion-0.1a1/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "51aff8f452a308170c728572e5fd3acfb80c45e819cace5e8a6cee43d039f3c6",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.1a1/src/openfermion/utils/_sparse_tools.py",
+          "sha": "a7a1b85e937e9539882ed15187079165629dac6b02cb9c730333f907808d137f",
+          "features": {
+            "degree": [
+              285
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.1a2",
+      "date": "2017-10-16T21:37:56.377717Z",
+      "file": "openfermion-0.1a2.tar.gz",
+      "sha": "a19d7a74c51ef3b408d06e53f7135c4e9f67c2d0fcb700e71686c54d804461ad",
+      "url": "https://files.pythonhosted.org/packages/9c/71/218899006c47a0c5b3df53e9aec8d17665a4a115415469cbc611128211b6/openfermion-0.1a2.tar.gz",
+      "size": 237778,
+      "hits": [
+        {
+          "path": "openfermion-0.1a2/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "63241b05328c3c55f5d47ebad31e3cc166ae98d6baed3046b2c5a02bcd36b67f",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.1a2/src/openfermion/utils/_sparse_tools.py",
+          "sha": "9a1008814bc6402f243441238c6e32fa4687c9984bc1086a5f14ebd1e2b0ceca",
+          "features": {
+            "degree": [
+              379
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.1a3",
+      "date": "2017-10-16T22:08:45.528924Z",
+      "file": "openfermion-0.1a3.tar.gz",
+      "sha": "b666d8eba9db4078d6d0d215e8f8c5be87f5db8125192a791abfc4619bc51c46",
+      "url": "https://files.pythonhosted.org/packages/04/9f/4ac1508c4974585678a2a19436fc9b7b0b0c4a315fc861838e42da6aae41/openfermion-0.1a3.tar.gz",
+      "size": 237784,
+      "hits": [
+        {
+          "path": "openfermion-0.1a3/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "63241b05328c3c55f5d47ebad31e3cc166ae98d6baed3046b2c5a02bcd36b67f",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.1a3/src/openfermion/utils/_sparse_tools.py",
+          "sha": "9a1008814bc6402f243441238c6e32fa4687c9984bc1086a5f14ebd1e2b0ceca",
+          "features": {
+            "degree": [
+              379
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.1a4",
+      "date": "2017-10-18T17:32:50.703252Z",
+      "file": "openfermion-0.1a4.tar.gz",
+      "sha": "ee4fa5fd71df96571da13968b0b1ebb94227ee71f61cf71f246df3ee99b54552",
+      "url": "https://files.pythonhosted.org/packages/9a/a0/d08338fdbfb56ee2cb807becc2675be1e566882cd2b4622e358665ee0754/openfermion-0.1a4.tar.gz",
+      "size": 1955047,
+      "hits": [
+        {
+          "path": "openfermion-0.1a4/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "63241b05328c3c55f5d47ebad31e3cc166ae98d6baed3046b2c5a02bcd36b67f",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.1a4/src/openfermion/utils/_sparse_tools.py",
+          "sha": "9a1008814bc6402f243441238c6e32fa4687c9984bc1086a5f14ebd1e2b0ceca",
+          "features": {
+            "degree": [
+              379
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.1a5",
+      "date": "2017-10-20T20:21:34.613700Z",
+      "file": "openfermion-0.1a5.tar.gz",
+      "sha": "5ba8c525792439df48238358f897d5b20b4511406aaa1989fbeac4f173467e2c",
+      "url": "https://files.pythonhosted.org/packages/41/1e/0246797a9b2a52ec24c7354080fda3306d5ce83bca80187f5e5019c0d712/openfermion-0.1a5.tar.gz",
+      "size": 1958202,
+      "hits": [
+        {
+          "path": "openfermion-0.1a5/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "63241b05328c3c55f5d47ebad31e3cc166ae98d6baed3046b2c5a02bcd36b67f",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.1a5/src/openfermion/utils/_sparse_tools.py",
+          "sha": "9a1008814bc6402f243441238c6e32fa4687c9984bc1086a5f14ebd1e2b0ceca",
+          "features": {
+            "degree": [
+              379
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.1",
+      "date": "2017-10-20T20:59:19.608523Z",
+      "file": "openfermion-0.1.tar.gz",
+      "sha": "ee0e93cb5560f270f2713f88609f7de56a03e51a13faa2c51b287cef245cfba5",
+      "url": "https://files.pythonhosted.org/packages/22/84/e376ab5357868d466309a765f591026a0bd637d8639d7276dabac594d0d1/openfermion-0.1.tar.gz",
+      "size": 1958143,
+      "hits": [
+        {
+          "path": "openfermion-0.1/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "63241b05328c3c55f5d47ebad31e3cc166ae98d6baed3046b2c5a02bcd36b67f",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.1/src/openfermion/utils/_sparse_tools.py",
+          "sha": "9a1008814bc6402f243441238c6e32fa4687c9984bc1086a5f14ebd1e2b0ceca",
+          "features": {
+            "degree": [
+              379
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.2",
+      "date": "2017-12-04T19:16:43.627224Z",
+      "file": "openfermion-0.2.tar.gz",
+      "sha": "68b84b106398b682801fdcd4d8749e87e30b4c590cddbdd1cc398688d8ac9f97",
+      "url": "https://files.pythonhosted.org/packages/de/cd/ded4fc81fb661218686893978edc37e3b949ce68fa1abc7e9941b32daacb/openfermion-0.2.tar.gz",
+      "size": 260578,
+      "hits": [
+        {
+          "path": "openfermion-0.2/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "63241b05328c3c55f5d47ebad31e3cc166ae98d6baed3046b2c5a02bcd36b67f",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.2/src/openfermion/utils/_sparse_tools.py",
+          "sha": "3514c2f72aa8848b89701635fac4c0c861ebecd23efd56c459cdcc34e913f744",
+          "features": {
+            "degree": [
+              504
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.3",
+      "date": "2018-01-05T00:15:47.649282Z",
+      "file": "openfermion-0.3.tar.gz",
+      "sha": "0a16d05b602d14033df31af2043776dfa84460a63b049aea5cdd5009a396a0e9",
+      "url": "https://files.pythonhosted.org/packages/7f/24/de8cd47d089cbba6e09093fa2674f2dea2fff7b972b8190ca98a5ce1a04e/openfermion-0.3.tar.gz",
+      "size": 268291,
+      "hits": [
+        {
+          "path": "openfermion-0.3/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "63241b05328c3c55f5d47ebad31e3cc166ae98d6baed3046b2c5a02bcd36b67f",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.3/src/openfermion/utils/_sparse_tools.py",
+          "sha": "334e76dc585821b22a72cbe5c9a81b4a2ec3804092539c777d814f9a5b92fc00",
+          "features": {
+            "degree": [
+              505
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.4",
+      "date": "2018-03-06T06:42:57.885813Z",
+      "file": "openfermion-0.4.tar.gz",
+      "sha": "48aad523a3b7663efc721a0fdd41f79ebc1a0a4abff439af7956da000038137a",
+      "url": "https://files.pythonhosted.org/packages/39/24/de71ee2439163c815840ee320f49b65ef574f7e7ed0cdf7e2543717d3fc3/openfermion-0.4.tar.gz",
+      "size": 292898,
+      "hits": [
+        {
+          "path": "openfermion-0.4/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "63241b05328c3c55f5d47ebad31e3cc166ae98d6baed3046b2c5a02bcd36b67f",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.4/src/openfermion/utils/_sparse_tools.py",
+          "sha": "1c8dabf952249639a99c240694ef1e74f19766471ed8dbc857359ab2fa9f443e",
+          "features": {
+            "degree": [
+              721
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.5",
+      "date": "2018-03-29T18:03:28.443678Z",
+      "file": "openfermion-0.5.tar.gz",
+      "sha": "57896846f774dbb16c0543ab42993e3e523fcd542241619236a22cd6bc30e53a",
+      "url": "https://files.pythonhosted.org/packages/49/b5/2299ae5e75ee64b8cd0719996ad94efbc924bcc749c86565448216aa95e3/openfermion-0.5.tar.gz",
+      "size": 303774,
+      "hits": [
+        {
+          "path": "openfermion-0.5/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "63241b05328c3c55f5d47ebad31e3cc166ae98d6baed3046b2c5a02bcd36b67f",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.5/src/openfermion/utils/_sparse_tools.py",
+          "sha": "4ddb420772680b2655f568d6475251cb8b21c687fb3537c64cc70e274b1e9187",
+          "features": {
+            "degree": [
+              692
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.6",
+      "date": "2018-03-29T23:03:13.670124Z",
+      "file": "openfermion-0.6.tar.gz",
+      "sha": "0214253dbc03c24e4cd70a7f4415d54ed035b4a974dc18b3a4c747071f71bb08",
+      "url": "https://files.pythonhosted.org/packages/14/18/f13216299a30bef569da284195577667b8ed02715701ddf3c04c5a48fc71/openfermion-0.6.tar.gz",
+      "size": 303741,
+      "hits": [
+        {
+          "path": "openfermion-0.6/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "63241b05328c3c55f5d47ebad31e3cc166ae98d6baed3046b2c5a02bcd36b67f",
+          "features": {
+            "degree": [
+              42
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.6/src/openfermion/utils/_sparse_tools.py",
+          "sha": "4ddb420772680b2655f568d6475251cb8b21c687fb3537c64cc70e274b1e9187",
+          "features": {
+            "degree": [
+              692
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.7",
+      "date": "2018-06-22T03:43:06.346434Z",
+      "file": "openfermion-0.7.tar.gz",
+      "sha": "ee2a7e412b80e09d9914de1ac4b93d0a605900dd5151b9fe40b91b7d64925685",
+      "url": "https://files.pythonhosted.org/packages/59/19/bd54a7d9c59eeab50c277e56be548291a7eebc7d75f3f3938e6e708e7bfc/openfermion-0.7.tar.gz",
+      "size": 521614,
+      "hits": [
+        {
+          "path": "openfermion-0.7/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "af9df14a613fa1cc814a157b4c8d63bf487a36d90e60ba216ca63b81a4b42d52",
+          "features": {
+            "degree": [
+              43
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.7/src/openfermion/utils/_davidson.py",
+          "sha": "c3fb0a03baf587af36b3a0e8449b8c2656f3773a1e3d1cc7b8f5c1e3a4b2de84",
+          "features": {
+            "degree": [
+              260
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.7/src/openfermion/utils/_sparse_tools.py",
+          "sha": "7801af5048472f7df81799e612ec5b5f69e4afd84f1cd62b0cfee1701f6dd793",
+          "features": {
+            "degree": [
+              684
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.8",
+      "date": "2018-07-17T04:53:42.431124Z",
+      "file": "openfermion-0.8.tar.gz",
+      "sha": "6f178d92dca14a0c210ad96ab2207887b52a3b1fc2c8cb11c69213e476c0e281",
+      "url": "https://files.pythonhosted.org/packages/db/e5/1508be2f09140ebc54cce646a91a7750e6c87288fd4512a5f1aca0a49fd3/openfermion-0.8.tar.gz",
+      "size": 578396,
+      "hits": [
+        {
+          "path": "openfermion-0.8/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "9e08ed13e68df52a8f07c8e152ff5b333cd4f679284cbeeae39e6d6fd7db042d",
+          "features": {
+            "degree": [
+              43
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.8/src/openfermion/utils/_low_rank.py",
+          "sha": "bd698f49e6bfacbc508fe58a84809508cd3e56f0425987a692b1e29da90f916b",
+          "features": {
+            "degree": [
+              172
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.8/src/openfermion/utils/_davidson.py",
+          "sha": "c3fb0a03baf587af36b3a0e8449b8c2656f3773a1e3d1cc7b8f5c1e3a4b2de84",
+          "features": {
+            "degree": [
+              260
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.8/src/openfermion/utils/_sparse_tools.py",
+          "sha": "afa02486eeaf17f9261382f56599a7f297a5b23118617e39e5c9e7432acae425",
+          "features": {
+            "degree": [
+              684
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.8.1",
+      "date": "2018-09-07T23:37:42.620374Z",
+      "file": "openfermion-0.8.1.tar.gz",
+      "sha": "09be9ea60a1e731f1c873d31adaddf6b5157e23c128ffe2213904f0e9d5ec45b",
+      "url": "https://files.pythonhosted.org/packages/67/84/020ecc5e87f80efe0a92fe5e1ec4e037ebb63be000a38da4bb27f21469ab/openfermion-0.8.1.tar.gz",
+      "size": 589127,
+      "hits": [
+        {
+          "path": "openfermion-0.8.1/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "9e08ed13e68df52a8f07c8e152ff5b333cd4f679284cbeeae39e6d6fd7db042d",
+          "features": {
+            "degree": [
+              43
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.8.1/src/openfermion/utils/_low_rank.py",
+          "sha": "b1252efb1fbb8949cbe0cc378b3804f5632d85c5fb1b551cda1c8b96d25eb5a3",
+          "features": {
+            "degree": [
+              149
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.8.1/src/openfermion/utils/_davidson.py",
+          "sha": "c3fb0a03baf587af36b3a0e8449b8c2656f3773a1e3d1cc7b8f5c1e3a4b2de84",
+          "features": {
+            "degree": [
+              260
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.8.1/src/openfermion/utils/_sparse_tools.py",
+          "sha": "afa02486eeaf17f9261382f56599a7f297a5b23118617e39e5c9e7432acae425",
+          "features": {
+            "degree": [
+              684
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.8.2.dev20181113234539",
+      "date": "2018-11-14T07:45:42.599432Z",
+      "file": "openfermion-0.8.2.dev20181113234539.tar.gz",
+      "sha": "109b7529b98d5177f295c1d0158b3e3d6dafabb06b4f89e885ad27c619ce7248",
+      "url": "https://files.pythonhosted.org/packages/b9/76/40928d8a407a9f7c180fc6e95639d6c8129f2d228d8ceb1264607122cfb6/openfermion-0.8.2.dev20181113234539.tar.gz",
+      "size": 603019,
+      "hits": [
+        {
+          "path": "openfermion-0.8.2.dev20181113234539/src/openfermion/utils/_sparse_tools.py",
+          "sha": "1112e74d65c0ececd263c8f7a9c7bd785e13077443c9d212fad4eae2c3409b19",
+          "features": {
+            "degree": [
+              711
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.8.2.dev20181113234539/src/openfermion/utils/_low_rank.py",
+          "sha": "b1252efb1fbb8949cbe0cc378b3804f5632d85c5fb1b551cda1c8b96d25eb5a3",
+          "features": {
+            "degree": [
+              149
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.8.2.dev20181113234539/src/openfermion/utils/_davidson.py",
+          "sha": "c3fb0a03baf587af36b3a0e8449b8c2656f3773a1e3d1cc7b8f5c1e3a4b2de84",
+          "features": {
+            "degree": [
+              260
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.8.2.dev20181113234539/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "9e08ed13e68df52a8f07c8e152ff5b333cd4f679284cbeeae39e6d6fd7db042d",
+          "features": {
+            "degree": [
+              43
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.9.0.dev20181207145009",
+      "date": "2018-12-07T22:50:11.735158Z",
+      "file": "openfermion-0.9.0.dev20181207145009.tar.gz",
+      "sha": "091a456c1479fc4828db405fb03bd64772592b62ad6c288e82f60f86a5419279",
+      "url": "https://files.pythonhosted.org/packages/28/a0/b2ebd3b7fe40e69c6dc85fe7a7b673632538e10ef6673369a77bb4bec9f5/openfermion-0.9.0.dev20181207145009.tar.gz",
+      "size": 607986,
+      "hits": [
+        {
+          "path": "openfermion-0.9.0.dev20181207145009/src/openfermion/utils/_low_rank.py",
+          "sha": "b1252efb1fbb8949cbe0cc378b3804f5632d85c5fb1b551cda1c8b96d25eb5a3",
+          "features": {
+            "degree": [
+              149
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.9.0.dev20181207145009/src/openfermion/utils/_sparse_tools.py",
+          "sha": "1112e74d65c0ececd263c8f7a9c7bd785e13077443c9d212fad4eae2c3409b19",
+          "features": {
+            "degree": [
+              711
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.9.0.dev20181207145009/src/openfermion/utils/_davidson.py",
+          "sha": "c3fb0a03baf587af36b3a0e8449b8c2656f3773a1e3d1cc7b8f5c1e3a4b2de84",
+          "features": {
+            "degree": [
+              260
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.9.0.dev20181207145009/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "9e08ed13e68df52a8f07c8e152ff5b333cd4f679284cbeeae39e6d6fd7db042d",
+          "features": {
+            "degree": [
+              43
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.9.0",
+      "date": "2018-12-19T00:56:37.787170Z",
+      "file": "openfermion-0.9.0.tar.gz",
+      "sha": "e1ea3af3657300ffcde47cdd58ca7f4280c3c8bb9d92e3a826e1327ac5777724",
+      "url": "https://files.pythonhosted.org/packages/6b/29/0090647a45677f44734c8aab0ec55671416be4ef3c0657c24fb40f5abd14/openfermion-0.9.0.tar.gz",
+      "size": 608752,
+      "hits": [
+        {
+          "path": "openfermion-0.9.0/src/openfermion/utils/_low_rank.py",
+          "sha": "b1252efb1fbb8949cbe0cc378b3804f5632d85c5fb1b551cda1c8b96d25eb5a3",
+          "features": {
+            "degree": [
+              149
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.9.0/src/openfermion/utils/_sparse_tools.py",
+          "sha": "1112e74d65c0ececd263c8f7a9c7bd785e13077443c9d212fad4eae2c3409b19",
+          "features": {
+            "degree": [
+              711
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.9.0/src/openfermion/utils/_davidson.py",
+          "sha": "c3fb0a03baf587af36b3a0e8449b8c2656f3773a1e3d1cc7b8f5c1e3a4b2de84",
+          "features": {
+            "degree": [
+              260
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.9.0/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "9e08ed13e68df52a8f07c8e152ff5b333cd4f679284cbeeae39e6d6fd7db042d",
+          "features": {
+            "degree": [
+              43
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.10.0.dev20190416194415",
+      "date": "2019-04-17T02:44:17.793466Z",
+      "file": "openfermion-0.10.0.dev20190416194415.tar.gz",
+      "sha": "5128505c7d633c8060cd40bbb4183a2abbc9ebf75258ca5c980afe95c51e5165",
+      "url": "https://files.pythonhosted.org/packages/c6/79/3fb24838c46e4f89a1204dbe81302112d8822b53e8597ea8c58585d079a3/openfermion-0.10.0.dev20190416194415.tar.gz",
+      "size": 615851,
+      "hits": [
+        {
+          "path": "openfermion-0.10.0.dev20190416194415/src/openfermion/utils/_low_rank.py",
+          "sha": "b1252efb1fbb8949cbe0cc378b3804f5632d85c5fb1b551cda1c8b96d25eb5a3",
+          "features": {
+            "degree": [
+              149
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.10.0.dev20190416194415/src/openfermion/utils/_sparse_tools.py",
+          "sha": "1112e74d65c0ececd263c8f7a9c7bd785e13077443c9d212fad4eae2c3409b19",
+          "features": {
+            "degree": [
+              711
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.10.0.dev20190416194415/src/openfermion/utils/_davidson.py",
+          "sha": "c3fb0a03baf587af36b3a0e8449b8c2656f3773a1e3d1cc7b8f5c1e3a4b2de84",
+          "features": {
+            "degree": [
+              260
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.10.0.dev20190416194415/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "9e08ed13e68df52a8f07c8e152ff5b333cd4f679284cbeeae39e6d6fd7db042d",
+          "features": {
+            "degree": [
+              43
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermion",
+      "version": "0.10.0",
+      "date": "2019-07-22T21:46:05.133187Z",
+      "file": "openfermion-0.10.0.tar.gz",
+      "sha": "0ca6f7e49e19c76fb4a0ed76f21ae1cb1eabd0d83fbd60b2e54d855a94abf943",
+      "url": "https://files.pythonhosted.org/packages/66/72/e058e3d8ececd54212bb98848e8e8227d4887fed6fe8d87f425a034add8b/openfermion-0.10.0.tar.gz",
+      "size": 625864,
+      "hits": [
+        {
+          "path": "openfermion-0.10.0/src/openfermion/utils/_low_rank.py",
+          "sha": "b1252efb1fbb8949cbe0cc378b3804f5632d85c5fb1b551cda1c8b96d25eb5a3",
+          "features": {
+            "degree": [
+              149
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.10.0/src/openfermion/utils/_sparse_tools.py",
+          "sha": "1112e74d65c0ececd263c8f7a9c7bd785e13077443c9d212fad4eae2c3409b19",
+          "features": {
+            "degree": [
+              711
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.10.0/src/openfermion/utils/_davidson.py",
+          "sha": "c3fb0a03baf587af36b3a0e8449b8c2656f3773a1e3d1cc7b8f5c1e3a4b2de84",
+          "features": {
+            "degree": [
+              260
+            ]
+          }
+        },
+        {
+          "path": "openfermion-0.10.0/src/openfermion/utils/_jellium_hf_state.py",
+          "sha": "9e08ed13e68df52a8f07c8e152ff5b333cd4f679284cbeeae39e6d6fd7db042d",
+          "features": {
+            "degree": [
+              43
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "openfermionprojectq",
+      "version": "0.1a0",
+      "date": "2017-09-22T22:33:24.447632Z",
+      "file": "openfermionprojectq-0.1a0.tar.gz",
+      "sha": "c7354d7cc604ae7500aeb37d2c09c8e8487d019c918e7823c84424af11d2c6a5",
+      "url": "https://files.pythonhosted.org/packages/5f/55/c1aadc38619e7e9817f0b383070a625f6de5fee5b20fe9d5a40b366633f5/openfermionprojectq-0.1a0.tar.gz",
+      "size": 7271,
+      "hits": []
+    },
+    {
+      "name": "openfermionprojectq",
+      "version": "0.1a1",
+      "date": "2017-09-27T22:08:42.373989Z",
+      "file": "openfermionprojectq-0.1a1.tar.gz",
+      "sha": "0a48c876e28d120bc921bc59452e04192125464fe2a58995adf933c8ce66f2eb",
+      "url": "https://files.pythonhosted.org/packages/2d/82/d31f538ce7c244e6a923e00f3cd24752c60d09c29d585aaf217b5147087a/openfermionprojectq-0.1a1.tar.gz",
+      "size": 36313,
+      "hits": []
+    },
+    {
+      "name": "openfermionprojectq",
+      "version": "0.1a2",
+      "date": "2017-10-06T21:33:08.602800Z",
+      "file": "openfermionprojectq-0.1a2.tar.gz",
+      "sha": "b0efb56d723bb2e3f5ce6df20b35c6115ad8a9b00f4610fc609497b5c601b16e",
+      "url": "https://files.pythonhosted.org/packages/56/b8/802ecdec59bf170328c54899976f55bde14b4f5f8e9a67735e5066f8da97/openfermionprojectq-0.1a2.tar.gz",
+      "size": 35596,
+      "hits": []
+    },
+    {
+      "name": "openfermionprojectq",
+      "version": "0.1a3",
+      "date": "2017-10-16T22:29:34.296444Z",
+      "file": "openfermionprojectq-0.1a3.tar.gz",
+      "sha": "cd1387bb265acb4a3478f19a85e2d3ad5eb39e2548648e6cdf0fa3edede77a88",
+      "url": "https://files.pythonhosted.org/packages/07/43/73736f23ae37479b3585e006221d0f8f2ce56e6deb8ecd14c238a51f1c31/openfermionprojectq-0.1a3.tar.gz",
+      "size": 35929,
+      "hits": []
+    },
+    {
+      "name": "openfermionprojectq",
+      "version": "0.1a4",
+      "date": "2017-10-16T22:35:22.903711Z",
+      "file": "openfermionprojectq-0.1a4.tar.gz",
+      "sha": "c361e789c658149d4af60977b8038e5d5c83791329bc242a0a1ad03f842a844c",
+      "url": "https://files.pythonhosted.org/packages/46/d1/f8f8a5b85238f26eb87a365778869f38ba25d7d60a7af36f6b42150e29ba/openfermionprojectq-0.1a4.tar.gz",
+      "size": 35942,
+      "hits": []
+    },
+    {
+      "name": "openfermionprojectq",
+      "version": "0.1a5",
+      "date": "2017-10-18T22:07:03.209027Z",
+      "file": "openfermionprojectq-0.1a5.tar.gz",
+      "sha": "ed56085204bfe725a539972c9fe98d1bf484a63d7700e3b5c5741bababb6ddef",
+      "url": "https://files.pythonhosted.org/packages/c0/50/fd291561e7b8cc5f41de56a00e8859bc26cf4725eff9c590bb3eeac57d1b/openfermionprojectq-0.1a5.tar.gz",
+      "size": 33192,
+      "hits": []
+    },
+    {
+      "name": "openfermionprojectq",
+      "version": "0.1a6",
+      "date": "2017-10-20T20:26:18.046586Z",
+      "file": "openfermionprojectq-0.1a6.tar.gz",
+      "sha": "608c852d13a2fc445a852c9ce88d4e531d1a9a3dd84e2e3132d9820f119155a2",
+      "url": "https://files.pythonhosted.org/packages/6a/a4/b43be0c79dee189528c5bbc89ba3a940021926051a3f1b9b07d6bb7915c5/openfermionprojectq-0.1a6.tar.gz",
+      "size": 33958,
+      "hits": []
+    },
+    {
+      "name": "openfermionprojectq",
+      "version": "0.1",
+      "date": "2017-10-20T21:22:43.881551Z",
+      "file": "openfermionprojectq-0.1.tar.gz",
+      "sha": "2a7d41c9cb23ef443118f0ce2c5e6f6b373107359cb549c0068d731862147db5",
+      "url": "https://files.pythonhosted.org/packages/20/34/5ae72c13e6a6b2cad105b2b0e15adc4268e36edf5599275f341167057608/openfermionprojectq-0.1.tar.gz",
+      "size": 33950,
+      "hits": []
+    },
+    {
+      "name": "openfermionprojectq",
+      "version": "0.2",
+      "date": "2018-03-29T23:37:16.740693Z",
+      "file": "openfermionprojectq-0.2.tar.gz",
+      "sha": "bbaf9d2906a2f5893fa4ea49ce16a3dad640063ec365b21c8970bc88216820fd",
+      "url": "https://files.pythonhosted.org/packages/18/6d/b85cb3a80b9a2367a4c026ef4efdba96bfb61e3197f460114ce3c328246e/openfermionprojectq-0.2.tar.gz",
+      "size": 35368,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.1.0",
+      "date": "2016-12-28T09:54:28.972363Z",
+      "file": "projectq-0.1.0.tar.gz",
+      "sha": "1801165e9a6160c9b5281f979f4fbaf8c9b8328a1a35f6493924a5df13df24c5",
+      "url": "https://files.pythonhosted.org/packages/7c/3a/6814f6dd138bc2f4c771655f74fe67232511319e310561c581ddf0ce86fa/projectq-0.1.0.tar.gz",
+      "size": 79170,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.1.1",
+      "date": "2017-01-01T22:35:44.738905Z",
+      "file": "projectq-0.1.1.tar.gz",
+      "sha": "886210e1f8c3cad872b0ca5725d41e440a402ce8f3bbb98184f3ccf6f7d5c946",
+      "url": "https://files.pythonhosted.org/packages/75/f2/503b5422685459436235bf87579f429cfe88c11e937281d2ade7348e613e/projectq-0.1.1.tar.gz",
+      "size": 103491,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.1.2",
+      "date": "2017-01-03T17:23:14.619232Z",
+      "file": "projectq-0.1.2.tar.gz",
+      "sha": "5bc2bab4e6cd7e9e332d2c8062d65e22279fa4b3e76b14bed0af0edb723be88c",
+      "url": "https://files.pythonhosted.org/packages/e4/c6/b401ae477eb79744369b32cc76ad9707fcb4d35749c0a584dc61306611a0/projectq-0.1.2.tar.gz",
+      "size": 103706,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.1.3",
+      "date": "2017-01-19T16:41:10.093955Z",
+      "file": "projectq-0.1.3.tar.gz",
+      "sha": "0b08cbe58243fdd1470fefd07b446d37c8fc69635099a73a35a302a4bb938d74",
+      "url": "https://files.pythonhosted.org/packages/c3/fa/287d297487659e9ab04115776398926cbd5134dfcfe0f4bc1694effe317c/projectq-0.1.3.tar.gz",
+      "size": 104339,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.2.0",
+      "date": "2017-04-20T18:27:33.898158Z",
+      "file": "projectq-0.2.0.tar.gz",
+      "sha": "0d1f6cb949bc713ffee4efc86d0b97d7b50ca0e1e4a7d5a6bcafa00080de9441",
+      "url": "https://files.pythonhosted.org/packages/8d/64/8dbe75329561e62de53c104ab9c8cdedd7b0fee3b6a8a1475f9cd7447c0c/projectq-0.2.0.tar.gz",
+      "size": 164928,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.3.0",
+      "date": "2017-05-05T05:28:44.757589Z",
+      "file": "projectq-0.3.0.tar.gz",
+      "sha": "9c2219b66b3a808ce1f5c42845d98f4c4f0e14622805ebc3d5eb9c9f9b6831fa",
+      "url": "https://files.pythonhosted.org/packages/6e/cb/6ab7d4c45424098292ea66493cd74990a8a046ad36cdaa50e3fef864557d/projectq-0.3.0.tar.gz",
+      "size": 181619,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.3.1",
+      "date": "2017-06-13T03:52:25.337781Z",
+      "file": "projectq-0.3.1.tar.gz",
+      "sha": "ff8fad76736b09f80a65799aeb9cd16aa3c2e5cd469dc36050d95245421f4ea3",
+      "url": "https://files.pythonhosted.org/packages/03/d5/bca49b0149f36f952441c3fbbbe5b420394433f1ce55ca1d0c1e3e732f82/projectq-0.3.1.tar.gz",
+      "size": 184385,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.3.2",
+      "date": "2017-06-29T05:17:11.766456Z",
+      "file": "projectq-0.3.2.tar.gz",
+      "sha": "25460609e4bcdb65304d9388241babac6c49416d610ee9c607ebf1b4636a5910",
+      "url": "https://files.pythonhosted.org/packages/7c/bd/956f384e62ba376e98d3654d715c0ecd9bdfdeb17a9a92db3dab701c3a17/projectq-0.3.2.tar.gz",
+      "size": 194631,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.3.3",
+      "date": "2017-09-01T13:31:05.134474Z",
+      "file": "projectq-0.3.3.tar.gz",
+      "sha": "6a584a81644fb57f2b306f08507232f8954dca6cc79af37a2266fd65bd616005",
+      "url": "https://files.pythonhosted.org/packages/bc/d6/40467fedc83f38dcbed9cfb6f451aaa70368cc5cdc62735902bd7e1d3ccb/projectq-0.3.3.tar.gz",
+      "size": 194733,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.3.4",
+      "date": "2017-09-11T15:20:06.149646Z",
+      "file": "projectq-0.3.4.tar.gz",
+      "sha": "64d117b8113773225c70f91e3b9f9401048655ad014bc50f69e4ddfd38dd3098",
+      "url": "https://files.pythonhosted.org/packages/36/8e/ff25a0dfcfdbc67c1d6863fd99873a1be874a35ee89e6452a241b4ef5207/projectq-0.3.4.tar.gz",
+      "size": 205004,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.3.5",
+      "date": "2017-10-03T14:12:07.186236Z",
+      "file": "projectq-0.3.5.tar.gz",
+      "sha": "39aa63c5164d27c4762cdf187269f502f86120a8473a1e57214bfe2725e87871",
+      "url": "https://files.pythonhosted.org/packages/59/4d/f73664a546779bd27ebdb854d46e93043f7a07a9de79b6c2c0024cd82ac4/projectq-0.3.5.tar.gz",
+      "size": 205338,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.3.6",
+      "date": "2018-02-06T09:43:02.478060Z",
+      "file": "projectq-0.3.6.tar.gz",
+      "sha": "9cb610679d8ca166d537386e7851fc426cf5551feaed6b66737fb05f656d28e7",
+      "url": "https://files.pythonhosted.org/packages/17/45/78a85a35648fde6f00dcc372779731d8b8123d9b1b12fcc80f4a89d85ac3/projectq-0.3.6.tar.gz",
+      "size": 143006,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.4",
+      "date": "2018-07-23T11:46:47.270762Z",
+      "file": "projectq-0.4.tar.gz",
+      "sha": "d419bb8b217b8d0cb4981d173420ec0e59bc30df8c470731066a59a41d12608b",
+      "url": "https://files.pythonhosted.org/packages/36/85/cd4a3e2f413980768508fd41ccc2ec77b924721302f2ff6fff9a4fb4b73c/projectq-0.4.tar.gz",
+      "size": 180765,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.4.1",
+      "date": "2018-08-26T13:59:37.882196Z",
+      "file": "projectq-0.4.1.tar.gz",
+      "sha": "0b314b33407b58d09bb66bd5b934845bceeed6678357192e376e4ecf4afa66a6",
+      "url": "https://files.pythonhosted.org/packages/95/59/1b2dfd77e1c4ed6cf18a320786f9c36cef2abeef2dc6f945d82cb9940fe6/projectq-0.4.1.tar.gz",
+      "size": 189196,
+      "hits": []
+    },
+    {
+      "name": "projectq",
+      "version": "0.4.2",
+      "date": "2019-01-31T21:22:36.034853Z",
+      "file": "projectq-0.4.2.tar.gz",
+      "sha": "45a45fb51f6961754fee0cb2baabcc2969fa8c882b8288627a6bbdfe2f695717",
+      "url": "https://files.pythonhosted.org/packages/2a/3e/138ed37bcc17a5a6903369ce22f665481685b4c66edbfeb1217e593a6f1e/projectq-0.4.2.tar.gz",
+      "size": 191158,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.2",
+      "date": "2017-08-24T18:48:25.045080Z",
+      "file": "qiskit-0.3.2.tar.gz",
+      "sha": "9b8ab5e6851ecd61ca53de0233d7a53cd865973726a147e66cb5b1855704a6fe",
+      "url": "https://files.pythonhosted.org/packages/71/2c/dac8005762bb1f793314b9c3ed28d6eb1f8a451d7ff437b19af5d1226cec/qiskit-0.3.2.tar.gz",
+      "size": 86086,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.3",
+      "date": "2017-08-25T09:21:43.366171Z",
+      "file": "qiskit-0.3.3-py3-none-any.whl",
+      "sha": "b255afb31d6931e5c1fa4d7b5d5f687449f55ab8dabc9e7876ee646b32f5c7c5",
+      "url": "https://files.pythonhosted.org/packages/82/35/230279700566973a48646d1c9d3f2ab1baff4f44d6452046fa7cc5fd799d/qiskit-0.3.3-py3-none-any.whl",
+      "size": 183937,
+      "hits": [
+        {
+          "path": "tools/visualization.py",
+          "sha": "bfe673ef9fa6a5bd7b03170a2556a0eeeca20ae162b42e6c5d13d34c48c00a6b",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "tools/qi/qi.py",
+          "sha": "f892666a951f516290cf6d51509d5226402a087ab2d2a32865d1acc981b5409d",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.4",
+      "date": "2017-08-28T11:53:10.656562Z",
+      "file": "qiskit-0.3.4-py3-none-any.whl",
+      "sha": "164e084faad97d10f3aeb1c45c9d555a54b2dc56e25570bd6ba6230f0dedcc46",
+      "url": "https://files.pythonhosted.org/packages/29/ee/87c299b4db0f761fb5a0b38ab170b02a9cafbad571b61354ed3324ce7ad8/qiskit-0.3.4-py3-none-any.whl",
+      "size": 184221,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "bfe673ef9fa6a5bd7b03170a2556a0eeeca20ae162b42e6c5d13d34c48c00a6b",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "f892666a951f516290cf6d51509d5226402a087ab2d2a32865d1acc981b5409d",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.5",
+      "date": "2017-08-31T08:48:14.146417Z",
+      "file": "qiskit-0.3.5-py3-none-any.whl",
+      "sha": "557ce1734957629487c398df7905e0cdc859b33a64ec952290ed5c39b53e30a8",
+      "url": "https://files.pythonhosted.org/packages/58/1c/34ccd76c02cdbfc3f562229c5513e58147cba32addf5b8b3b44473ac8fba/qiskit-0.3.5-py3-none-any.whl",
+      "size": 184246,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.6",
+      "date": "2017-09-15T12:54:15.289651Z",
+      "file": "qiskit-0.3.6-py3-none-any.whl",
+      "sha": "a08193801197fe59660f50f6947b875fa61cfca78f5f5ca328086fbee50dd340",
+      "url": "https://files.pythonhosted.org/packages/7e/55/c682ad03f6cad0c772bcac0200520f75eb8a7097fd217b51f608fdb04852/qiskit-0.3.6-py3-none-any.whl",
+      "size": 179398,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.7",
+      "date": "2017-10-17T15:42:11.410653Z",
+      "file": "qiskit-0.3.7-py3-none-any.whl",
+      "sha": "d168a65f8dc3be8f2711e641820522e13631a8deeb2b363a3b148a127210e180",
+      "url": "https://files.pythonhosted.org/packages/79/02/db0319d95a1d7244f4a67b62c7d8f989d862adb1bda5a6eaaec44a72d6a2/qiskit-0.3.7-py3-none-any.whl",
+      "size": 185101,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.8",
+      "date": "2017-10-25T08:58:02.701548Z",
+      "file": "qiskit-0.3.8-py3-none-any.whl",
+      "sha": "dd47d1e17e7ae46c522011e7e8add77f7deae4bbe732bba99ea11965c778393d",
+      "url": "https://files.pythonhosted.org/packages/23/74/4baa6902a1109f483c8dd97f68786d5190bf71d1135df4f160aa296fd40f/qiskit-0.3.8-py3-none-any.whl",
+      "size": 185779,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "200226e647198ac3a4038fb8b2a4d598ab76baad20f9cd8b047f53291657f745",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.9",
+      "date": "2017-11-03T10:30:17.563839Z",
+      "file": "qiskit-0.3.9-py3-none-any.whl",
+      "sha": "8cf64d09a8f4d1d37605190d9cb8ae3ec5cac8f6ad199f58e8510f1aeeea2684",
+      "url": "https://files.pythonhosted.org/packages/7e/2c/d6187125411211d05edc8f658fc982ea2174d6ccdd60dd30b9b0303c9495/qiskit-0.3.9-py3-none-any.whl",
+      "size": 181997,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "200226e647198ac3a4038fb8b2a4d598ab76baad20f9cd8b047f53291657f745",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.10",
+      "date": "2017-11-17T17:21:21.194174Z",
+      "file": "qiskit-0.3.10-py3-none-any.whl",
+      "sha": "c6f8893a25d74d59f8153ab70d45d9545d41cf61b0c4adc721bb59957e15b92b",
+      "url": "https://files.pythonhosted.org/packages/b3/76/8620b14422f4e6a1bc7dfd3eab0e3d4978fcf38f9fa7ccaf3d09c73f727b/qiskit-0.3.10-py3-none-any.whl",
+      "size": 180937,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "200226e647198ac3a4038fb8b2a4d598ab76baad20f9cd8b047f53291657f745",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.11",
+      "date": "2017-12-04T20:50:31.670899Z",
+      "file": "qiskit-0.3.11-py3-none-any.whl",
+      "sha": "ed35800fce3f8389cfcfbaa993fdfdf500b93711b5888b46f129ad0058d7e9fc",
+      "url": "https://files.pythonhosted.org/packages/46/eb/444629339909f74f8a2bf2a5f497ed2e07b77fe6916361da8b62d3858f8a/qiskit-0.3.11-py3-none-any.whl",
+      "size": 180946,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.12",
+      "date": "2017-12-07T20:42:10.472108Z",
+      "file": "qiskit-0.3.12-py3-none-any.whl",
+      "sha": "e8f11d5314cbc141ea8acacb46cc1e31566f97ac5416d9e089645219964347b3",
+      "url": "https://files.pythonhosted.org/packages/9c/52/9a54b6dff4d55330286881f3ad97caf5ff9e95b78942d0849df3e0d333f4/qiskit-0.3.12-py3-none-any.whl",
+      "size": 181272,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.13",
+      "date": "2017-12-18T10:18:58.822720Z",
+      "file": "qiskit-0.3.13-py3-none-any.whl",
+      "sha": "834b75aa7ad9b8d73ce0fe68b950ac7aa69f38531fe58b7dd19640b2a78e9deb",
+      "url": "https://files.pythonhosted.org/packages/9e/69/b094b3a4c34f613b7345e97c01771ffa25c21ad7527441a3b34eba001497/qiskit-0.3.13-py3-none-any.whl",
+      "size": 181552,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.14",
+      "date": "2017-12-20T09:54:50.828319Z",
+      "file": "qiskit-0.3.14-py3-none-any.whl",
+      "sha": "cd6f9a745038e4a329d10f1c93cc19cf5ae8fae0503f207488cb016c3f46ea9f",
+      "url": "https://files.pythonhosted.org/packages/bc/15/69b9f05a8982b5a2949349c9d6ae09cd15625e16ec32d6fef90be5297d7e/qiskit-0.3.14-py3-none-any.whl",
+      "size": 181624,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.15",
+      "date": "2017-12-22T20:33:59.316290Z",
+      "file": "qiskit-0.3.15-py3-none-any.whl",
+      "sha": "0f92e08ee77d9fd4132ba460c5c93da65cc3ab2d32fb2e93135589e5b05f02bf",
+      "url": "https://files.pythonhosted.org/packages/2e/8f/1ac4c96f071f14bdddc86f3d46d9a6ee4e10798146cff2a66b8bd6939c0f/qiskit-0.3.15-py3-none-any.whl",
+      "size": 182143,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.3.16",
+      "date": "2017-12-22T21:13:42.211811Z",
+      "file": "qiskit-0.3.16-py3-none-any.whl",
+      "sha": "0301f6de4e434845cecbb3abdbe8d38cd91630fd88e2a85b7c69b1de2ab14b69",
+      "url": "https://files.pythonhosted.org/packages/9c/62/61d683abf74de1f4bfe1297f870f080b171215d389f3c6b4421a1de26629/qiskit-0.3.16-py3-none-any.whl",
+      "size": 182231,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "a3c0dd8b34f60e221af4b86df17d28a607a2af5245fbeefda8079a041aa67911",
+          "features": {
+            "tpb": [
+              28,
+              237,
+              239
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "92237982b5be48e1e4d291cdc234753699f84d8f600d92ae7784b247b8acaba9",
+          "features": {
+            "tpb": [
+              178,
+              192
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "116fbda88bbfed6333d55c4769db7413dc1198db7d0c111028fc167cdd2031ba",
+          "features": {
+            "tpb": [
+              27,
+              173,
+              175,
+              210,
+              212,
+              244
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.0",
+      "date": "2018-01-08T11:39:00.969703Z",
+      "file": "qiskit-0.4.0-py3-none-manylinux1_x86_64.whl",
+      "sha": "751c7b313b5e8160564412ce826b72fcf8d3168d9a445ed3e9f4035a5ccba343",
+      "url": "https://files.pythonhosted.org/packages/b6/4a/a6098526474ca9b695eb54812f100acf0f879d2efbfba0ef389ec1152ee8/qiskit-0.4.0-py3-none-manylinux1_x86_64.whl",
+      "size": 1432961,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "17016b8ecd94448bf13722ca272609bc14b5d533f3a02c4b481e911170af969a",
+          "features": {
+            "tpb": [
+              33,
+              244,
+              246
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "37470331efa4fa394f230ca47e83945e274ed1c576b816f5e82c21022aba0936",
+          "features": {
+            "tpb": [
+              27,
+              199,
+              201,
+              237,
+              239,
+              271
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "9b9f6a28a8dbefe56599aa39015f1801834b2564390e0021be547d338bc6fa87",
+          "features": {
+            "tpb": [
+              188,
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.1",
+      "date": "2018-01-08T11:58:25.910870Z",
+      "file": "qiskit-0.4.1-py3-none-manylinux1_x86_64.whl",
+      "sha": "ef37f5fb36aa5241f15423172ad4da8dc3454ccf4b842abaaaf9fbf63f80a93f",
+      "url": "https://files.pythonhosted.org/packages/b9/a8/88215f1caf4507bad9e285b2b4c7b719d1baa7bcfccff7be2ce698345d07/qiskit-0.4.1-py3-none-manylinux1_x86_64.whl",
+      "size": 1433875,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "17016b8ecd94448bf13722ca272609bc14b5d533f3a02c4b481e911170af969a",
+          "features": {
+            "tpb": [
+              33,
+              244,
+              246
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "37470331efa4fa394f230ca47e83945e274ed1c576b816f5e82c21022aba0936",
+          "features": {
+            "tpb": [
+              27,
+              199,
+              201,
+              237,
+              239,
+              271
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "9b9f6a28a8dbefe56599aa39015f1801834b2564390e0021be547d338bc6fa87",
+          "features": {
+            "tpb": [
+              188,
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.2",
+      "date": "2018-01-08T12:27:26.741730Z",
+      "file": "qiskit-0.4.2-py3-none-manylinux1_x86_64.whl",
+      "sha": "00ba7d59b46a0ad40c8b7fd5807ef41c9800218d767eadcb48579d19a337b5e2",
+      "url": "https://files.pythonhosted.org/packages/06/cd/87c1cafed4d0bcffc5ddac6fa803630245ffd45a1977f89eb68b57aa34f9/qiskit-0.4.2-py3-none-manylinux1_x86_64.whl",
+      "size": 1446521,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "17016b8ecd94448bf13722ca272609bc14b5d533f3a02c4b481e911170af969a",
+          "features": {
+            "tpb": [
+              33,
+              244,
+              246
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "37470331efa4fa394f230ca47e83945e274ed1c576b816f5e82c21022aba0936",
+          "features": {
+            "tpb": [
+              27,
+              199,
+              201,
+              237,
+              239,
+              271
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "9b9f6a28a8dbefe56599aa39015f1801834b2564390e0021be547d338bc6fa87",
+          "features": {
+            "tpb": [
+              188,
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.3",
+      "date": "2018-01-08T16:57:36.160633Z",
+      "file": "qiskit-0.4.3-py3-none-manylinux1_x86_64.whl",
+      "sha": "b50e9eafd4a607ceea1162da999a3d8079e121ededca045675668cfb61986336",
+      "url": "https://files.pythonhosted.org/packages/4e/27/0c2c53e12e1ffa618f38f5415b5d6310117df901a8f7acf28467c8aadb33/qiskit-0.4.3-py3-none-manylinux1_x86_64.whl",
+      "size": 1446521,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "17016b8ecd94448bf13722ca272609bc14b5d533f3a02c4b481e911170af969a",
+          "features": {
+            "tpb": [
+              33,
+              244,
+              246
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "37470331efa4fa394f230ca47e83945e274ed1c576b816f5e82c21022aba0936",
+          "features": {
+            "tpb": [
+              27,
+              199,
+              201,
+              237,
+              239,
+              271
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "9b9f6a28a8dbefe56599aa39015f1801834b2564390e0021be547d338bc6fa87",
+          "features": {
+            "tpb": [
+              188,
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.4",
+      "date": "2018-01-09T18:41:52.143647Z",
+      "file": "qiskit-0.4.4-py3-none-manylinux1_x86_64.whl",
+      "sha": "f731d714625bb812766dd5bd8a1fc1ecc0951e826e4a7397dd895d8146f5c5d3",
+      "url": "https://files.pythonhosted.org/packages/b1/fe/258be9af2d91c311b7ab8b466048ed1b06286879b327e802954bfb22e44b/qiskit-0.4.4-py3-none-manylinux1_x86_64.whl",
+      "size": 1484636,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "17016b8ecd94448bf13722ca272609bc14b5d533f3a02c4b481e911170af969a",
+          "features": {
+            "tpb": [
+              33,
+              244,
+              246
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "9b9f6a28a8dbefe56599aa39015f1801834b2564390e0021be547d338bc6fa87",
+          "features": {
+            "tpb": [
+              188,
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "37470331efa4fa394f230ca47e83945e274ed1c576b816f5e82c21022aba0936",
+          "features": {
+            "tpb": [
+              27,
+              199,
+              201,
+              237,
+              239,
+              271
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.5",
+      "date": "2018-01-12T16:34:30.651962Z",
+      "file": "qiskit-0.4.5-py3-none-manylinux1_x86_64.whl",
+      "sha": "9b0d31ac4a70c2fe7fd1a78e93de8b5c73982ec14f92cea17b37a4ccf33eb6d9",
+      "url": "https://files.pythonhosted.org/packages/e3/7b/6521e9ce2431d9e5fd4c701962e32c350915728c5ec37f66ddf9af42e018/qiskit-0.4.5-py3-none-manylinux1_x86_64.whl",
+      "size": 1446588,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "17016b8ecd94448bf13722ca272609bc14b5d533f3a02c4b481e911170af969a",
+          "features": {
+            "tpb": [
+              33,
+              244,
+              246
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "37470331efa4fa394f230ca47e83945e274ed1c576b816f5e82c21022aba0936",
+          "features": {
+            "tpb": [
+              27,
+              199,
+              201,
+              237,
+              239,
+              271
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "9b9f6a28a8dbefe56599aa39015f1801834b2564390e0021be547d338bc6fa87",
+          "features": {
+            "tpb": [
+              188,
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.6",
+      "date": "2018-01-22T14:26:55.804287Z",
+      "file": "qiskit-0.4.6-py3-none-manylinux1_x86_64.whl",
+      "sha": "0a31665f161efd754f0be4c29715edb88e021c9e44ecd75c9a91188233a88431",
+      "url": "https://files.pythonhosted.org/packages/14/f7/1908498e206ec127c351105217d97c174e2a01df4d86fb8d9a1ee126ab01/qiskit-0.4.6-py3-none-manylinux1_x86_64.whl",
+      "size": 1446617,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "17016b8ecd94448bf13722ca272609bc14b5d533f3a02c4b481e911170af969a",
+          "features": {
+            "tpb": [
+              33,
+              244,
+              246
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "37470331efa4fa394f230ca47e83945e274ed1c576b816f5e82c21022aba0936",
+          "features": {
+            "tpb": [
+              27,
+              199,
+              201,
+              237,
+              239,
+              271
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "9b9f6a28a8dbefe56599aa39015f1801834b2564390e0021be547d338bc6fa87",
+          "features": {
+            "tpb": [
+              188,
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.7",
+      "date": "2018-01-26T11:59:04.475912Z",
+      "file": "qiskit-0.4.7-py3-none-manylinux1_x86_64.whl",
+      "sha": "f923c686b40954e7992be273936240466ddbc4466142e767d271f5433f69382c",
+      "url": "https://files.pythonhosted.org/packages/45/ff/830db39c9eba1dd6bbaf8582e057060f8e200751cc4562f4f991aacabfb1/qiskit-0.4.7-py3-none-manylinux1_x86_64.whl",
+      "size": 1446671,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "17016b8ecd94448bf13722ca272609bc14b5d533f3a02c4b481e911170af969a",
+          "features": {
+            "tpb": [
+              33,
+              244,
+              246
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "37470331efa4fa394f230ca47e83945e274ed1c576b816f5e82c21022aba0936",
+          "features": {
+            "tpb": [
+              27,
+              199,
+              201,
+              237,
+              239,
+              271
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "9b9f6a28a8dbefe56599aa39015f1801834b2564390e0021be547d338bc6fa87",
+          "features": {
+            "tpb": [
+              188,
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.8",
+      "date": "2018-01-29T09:58:23.959082Z",
+      "file": "qiskit-0.4.8-py3-none-manylinux1_x86_64.whl",
+      "sha": "a3dabe6efc7253364dcfac70cb336ff183b1d7ae91e0dd5d3a32e68a928a1904",
+      "url": "https://files.pythonhosted.org/packages/54/69/856dcfe6bec6bdf2c8d03b7e708f60f7ec75f08494044bb9862093a857a4/qiskit-0.4.8-py3-none-manylinux1_x86_64.whl",
+      "size": 1446676,
+      "hits": [
+        {
+          "path": "qiskit/tools/visualization.py",
+          "sha": "17016b8ecd94448bf13722ca272609bc14b5d533f3a02c4b481e911170af969a",
+          "features": {
+            "tpb": [
+              33,
+              244,
+              246
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/apps/optimization.py",
+          "sha": "46baf281da93c33ecd2a1a64b4bad49b9a7bf17d78b97dcb298e7003033474b9",
+          "features": {
+            "tpb": [
+              202
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "37470331efa4fa394f230ca47e83945e274ed1c576b816f5e82c21022aba0936",
+          "features": {
+            "tpb": [
+              27,
+              199,
+              201,
+              237,
+              239,
+              271
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/pauli.py",
+          "sha": "9b9f6a28a8dbefe56599aa39015f1801834b2564390e0021be547d338bc6fa87",
+          "features": {
+            "tpb": [
+              188,
+              202
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.9",
+      "date": "2018-02-12T14:52:46.992215Z",
+      "file": "qiskit-0.4.9-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "a6d79ba3aa2cdfc1bb6a46c300742a71349293536f5c9d2f039d29bea4a684be",
+      "url": "https://files.pythonhosted.org/packages/0d/23/87634cf61666436c6a5a12c53539f7ea5d9d039679ce3a4f5ba70310e6fb/qiskit-0.4.9-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1461640,
+      "hits": [
+        {
+          "path": "qiskit-0.4.9.data/purelib/qiskit/tools/visualization.py",
+          "sha": "fee772755d193d19b9f8f36e535b7d0cd6f65b2dbf9ffe92319598d7a60aec29",
+          "features": {
+            "tpb": [
+              38,
+              236,
+              238
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.9.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "1ee532b12201020cd83b6f642bb8c73f52d32eddbfb60d6f3043eeb2b29a52e8",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.9.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.9.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "b4037f45bd4cc0fcbe16d84d378d90ba85cbafaa1f30aa07d0c35db895577c07",
+          "features": {
+            "tpb": [
+              201,
+              221
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.10",
+      "date": "2018-03-06T14:34:22.506890Z",
+      "file": "qiskit-0.4.10-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "3a8df18c35b458cbb095e40bf4f0e0281b76c2aa97c8e2222f8602ac7895b41a",
+      "url": "https://files.pythonhosted.org/packages/1f/7a/0c6dd8a625acfb6b9d3bd421652677afdd3a76e5c5981cfe2764b138b16e/qiskit-0.4.10-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1463778,
+      "hits": [
+        {
+          "path": "qiskit-0.4.10.data/purelib/qiskit/tools/visualization.py",
+          "sha": "ae0b45061b5bdeed6303f0fb4d5acc5bc36e3f9a32a64f6927005b420ef8de72",
+          "features": {
+            "tpb": [
+              46,
+              245,
+              247
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.10.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "737489165fa5dbb8f21d878baaad5b921f37418b5b4a6274ae6a634b3a1b03fc",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.10.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.10.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "b4037f45bd4cc0fcbe16d84d378d90ba85cbafaa1f30aa07d0c35db895577c07",
+          "features": {
+            "tpb": [
+              201,
+              221
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.11",
+      "date": "2018-03-13T19:15:51.181007Z",
+      "file": "qiskit-0.4.11-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "43481e08fcbe27f6bec56ed0c649913983ba7d816fd9c76b3337c2f4ccb95199",
+      "url": "https://files.pythonhosted.org/packages/ec/44/c711018579345f26a4cf83dffcab769d1938dfc3d00ac948890d5e32e405/qiskit-0.4.11-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1464055,
+      "hits": [
+        {
+          "path": "qiskit-0.4.11.data/purelib/qiskit/tools/visualization.py",
+          "sha": "9bf532d93e7df6875ccb7d83fca5c515262166419c03bac645d8b7f1c5a313c0",
+          "features": {
+            "tpb": [
+              46,
+              245,
+              247
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.11.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "046d264dc92886d1a9f5803367cd9c50cdd30f6358f8ad0120d243ccc18fa56c",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.11.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.11.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "40ea20c4b12664811365b095f3181bc17e74a109fb3d1f71c415cb17817c17be",
+          "features": {
+            "tpb": [
+              236,
+              256
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.12",
+      "date": "2018-04-11T10:22:12.389794Z",
+      "file": "qiskit-0.4.12-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "db49cd8bf5ba62bf881b3c169573d8dcd651a6c55dba4b9460809d74701b5563",
+      "url": "https://files.pythonhosted.org/packages/a4/8c/3b50686a178f9fcc5a5fbed09bcb9a9ea61c7b48987f83149182db137b13/qiskit-0.4.12-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1480764,
+      "hits": [
+        {
+          "path": "qiskit-0.4.12.data/purelib/qiskit/tools/visualization.py",
+          "sha": "21b967a928c0c1e5515c5307589d817076f36274a0ac1f820dca07d4f4f44a37",
+          "features": {
+            "tpb": [
+              47,
+              246,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.12.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "046d264dc92886d1a9f5803367cd9c50cdd30f6358f8ad0120d243ccc18fa56c",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.12.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.12.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "40ea20c4b12664811365b095f3181bc17e74a109fb3d1f71c415cb17817c17be",
+          "features": {
+            "tpb": [
+              236,
+              256
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.13",
+      "date": "2018-04-16T18:29:46.504518Z",
+      "file": "qiskit-0.4.13-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "4f655d8aff6e93fe6cee49c84ebdce055fe447d4c119b7e98f4322ed16c2667d",
+      "url": "https://files.pythonhosted.org/packages/3d/cd/6a0dc6a352931aea7b5d1f1f0e1cf15fd20b338473f936b69c8e56c50fc7/qiskit-0.4.13-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1499770,
+      "hits": [
+        {
+          "path": "qiskit-0.4.13.data/purelib/qiskit/tools/visualization.py",
+          "sha": "21b967a928c0c1e5515c5307589d817076f36274a0ac1f820dca07d4f4f44a37",
+          "features": {
+            "tpb": [
+              47,
+              246,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.13.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "046d264dc92886d1a9f5803367cd9c50cdd30f6358f8ad0120d243ccc18fa56c",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.13.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.13.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "40ea20c4b12664811365b095f3181bc17e74a109fb3d1f71c415cb17817c17be",
+          "features": {
+            "tpb": [
+              236,
+              256
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.14",
+      "date": "2018-04-18T16:22:42.093723Z",
+      "file": "qiskit-0.4.14-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "7533e9b686e38a4b36819aad36f6527a595da8caaff85774b09ce045a4056e50",
+      "url": "https://files.pythonhosted.org/packages/8e/b4/9560c825a3527cbc05053d8625f5612801ddb95020302aad4c2c256fd27a/qiskit-0.4.14-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1496054,
+      "hits": [
+        {
+          "path": "qiskit-0.4.14.data/purelib/qiskit/tools/visualization.py",
+          "sha": "21b967a928c0c1e5515c5307589d817076f36274a0ac1f820dca07d4f4f44a37",
+          "features": {
+            "tpb": [
+              47,
+              246,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.14.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "046d264dc92886d1a9f5803367cd9c50cdd30f6358f8ad0120d243ccc18fa56c",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.14.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.14.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "40ea20c4b12664811365b095f3181bc17e74a109fb3d1f71c415cb17817c17be",
+          "features": {
+            "tpb": [
+              236,
+              256
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.4.15",
+      "date": "2018-05-07T18:07:28.701547Z",
+      "file": "qiskit-0.4.15-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "15f2c041e1b3ea8a33de1b11db27b8f4ac577cc0f17e40f9543ddc8f577aab4d",
+      "url": "https://files.pythonhosted.org/packages/0e/16/9b45699d4b4800276e3d7883dd0be936a46e7ba8b9c9a34742c7dc035dd2/qiskit-0.4.15-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1632976,
+      "hits": [
+        {
+          "path": "qiskit-0.4.15.data/purelib/qiskit/tools/visualization.py",
+          "sha": "21b967a928c0c1e5515c5307589d817076f36274a0ac1f820dca07d4f4f44a37",
+          "features": {
+            "tpb": [
+              47,
+              246,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.15.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "046d264dc92886d1a9f5803367cd9c50cdd30f6358f8ad0120d243ccc18fa56c",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.15.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "40ea20c4b12664811365b095f3181bc17e74a109fb3d1f71c415cb17817c17be",
+          "features": {
+            "tpb": [
+              236,
+              256
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.4.15.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.5.0",
+      "date": "2018-05-11T20:17:00.453029Z",
+      "file": "qiskit-0.5.0-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "dd33b615b9bcabe110b98f3d69a5888f61172839f40d067f1b60fe1976c38ae7",
+      "url": "https://files.pythonhosted.org/packages/40/99/d4f755379ecf0b7d714e4e29f1487cfdd80517dbfc6b0ff31a1d8e467b2a/qiskit-0.5.0-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 3239652,
+      "hits": [
+        {
+          "path": "qiskit-0.5.0.data/purelib/qiskit/tools/visualization.py",
+          "sha": "df0ba2e76b31faca6ed748e7f7e90794e232b27eb5832d4d22aadb109a26f95a",
+          "features": {
+            "tpb": [
+              47,
+              246,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.0.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "173fa753e934b7f092bbaf3f00648b8e2b83dda22d288583e513f32272ebaaf1",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.0.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.0.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "40ea20c4b12664811365b095f3181bc17e74a109fb3d1f71c415cb17817c17be",
+          "features": {
+            "tpb": [
+              236,
+              256
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.5.1",
+      "date": "2018-05-15T08:43:46.515383Z",
+      "file": "qiskit-0.5.1-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "d35ea23384988c25771dcadfd0c8b8666f4d2dcd9baf34ee18ba1f49c4bd13c8",
+      "url": "https://files.pythonhosted.org/packages/f2/51/59c4620cb817ff8d21671a387d3bdb21e13d35c30c1ea72ffbb66eedef28/qiskit-0.5.1-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 3239658,
+      "hits": [
+        {
+          "path": "qiskit-0.5.1.data/purelib/qiskit/tools/visualization.py",
+          "sha": "df0ba2e76b31faca6ed748e7f7e90794e232b27eb5832d4d22aadb109a26f95a",
+          "features": {
+            "tpb": [
+              47,
+              246,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.1.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "173fa753e934b7f092bbaf3f00648b8e2b83dda22d288583e513f32272ebaaf1",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.1.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.1.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "40ea20c4b12664811365b095f3181bc17e74a109fb3d1f71c415cb17817c17be",
+          "features": {
+            "tpb": [
+              236,
+              256
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.5.2",
+      "date": "2018-05-21T13:08:36.684570Z",
+      "file": "qiskit-0.5.2-cp36-cp36m-macosx_10_6_intel.whl",
+      "sha": "6f1df557ce5cb77c675f39a6349cfca7c47da2032cc656136b8962281d852183",
+      "url": "https://files.pythonhosted.org/packages/05/67/68a757e2b65c46881782ed1e1d710be5f50dbfa3a70620025de32898f768/qiskit-0.5.2-cp36-cp36m-macosx_10_6_intel.whl",
+      "size": 1090998,
+      "hits": [
+        {
+          "path": "qiskit-0.5.2.data/purelib/qiskit/tools/visualization.py",
+          "sha": "df0ba2e76b31faca6ed748e7f7e90794e232b27eb5832d4d22aadb109a26f95a",
+          "features": {
+            "tpb": [
+              47,
+              246,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.2.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "173fa753e934b7f092bbaf3f00648b8e2b83dda22d288583e513f32272ebaaf1",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.2.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "40ea20c4b12664811365b095f3181bc17e74a109fb3d1f71c415cb17817c17be",
+          "features": {
+            "tpb": [
+              236,
+              256
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.2.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.5.3",
+      "date": "2018-05-29T10:25:54.000162Z",
+      "file": "qiskit-0.5.3-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "4dc93b817e666bf4aa3e9525f4680f41e3fda82b6cbff97b7f68efe01749f242",
+      "url": "https://files.pythonhosted.org/packages/8b/92/d3058902a3eb72ab73a749001c9ee10ca94d1dd440bf9eaa91a2db9c02aa/qiskit-0.5.3-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1826455,
+      "hits": [
+        {
+          "path": "qiskit-0.5.3.data/purelib/qiskit/tools/visualization.py",
+          "sha": "df0ba2e76b31faca6ed748e7f7e90794e232b27eb5832d4d22aadb109a26f95a",
+          "features": {
+            "tpb": [
+              47,
+              246,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.3.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "173fa753e934b7f092bbaf3f00648b8e2b83dda22d288583e513f32272ebaaf1",
+          "features": {
+            "tpb": [
+              207
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.3.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "91588362cd8c3198d99e68e2d833fdd92488570746b7bd1daa4339feed5b0e33",
+          "features": {
+            "tpb": [
+              31,
+              206,
+              208,
+              246,
+              248,
+              281
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.3.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "40ea20c4b12664811365b095f3181bc17e74a109fb3d1f71c415cb17817c17be",
+          "features": {
+            "tpb": [
+              236,
+              256
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.5.4",
+      "date": "2018-06-11T13:07:40.391628Z",
+      "file": "qiskit-0.5.4-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "a6aef6d720b0872329c0d56a870b16fbf89f95205d8f6b3c2d87db3193abb48f",
+      "url": "https://files.pythonhosted.org/packages/bd/5b/7e9c27d2d74ac270240387cd5ca729c179c90eebf1b204d75c7b69fd38da/qiskit-0.5.4-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1784824,
+      "hits": [
+        {
+          "path": "qiskit-0.5.4.data/purelib/qiskit/tools/visualization.py",
+          "sha": "a005e2297c30c60ed54a95fe2656983c9dc6e069986a8d50b6439b1fc87be937",
+          "features": {
+            "tpb": [
+              39,
+              238,
+              240
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.4.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "89c7dd11839d1b688680244bcb518d03aa1b3cd1626d71b6713e63520316fc05",
+          "features": {
+            "tpb": [
+              199
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.4.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "5f046558cdc8159129713be86e301e85fa652f860d36121502b9c7f413c15c8c",
+          "features": {
+            "tpb": [
+              23,
+              198,
+              200,
+              238,
+              240,
+              273
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.4.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "ed42084d494572cfbe8844543715ce78faac940bdc0b16ee2202ef2d2e98300f",
+          "features": {
+            "tpb": [
+              228,
+              248
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.5.5",
+      "date": "2018-07-02T09:56:39.681178Z",
+      "file": "qiskit-0.5.5-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "4431433069e980701b67dfa277ec65827ff24d0c828e0e5237124eb53c4cdf9e",
+      "url": "https://files.pythonhosted.org/packages/46/a7/f8683cedece12f15bb034e2d7c8cc5562e43caf6bd63e9a9abe690af4ed4/qiskit-0.5.5-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 510086,
+      "hits": [
+        {
+          "path": "qiskit-0.5.5.data/purelib/qiskit/tools/visualization.py",
+          "sha": "ce3e65c2e6fbcad8acb85946fc2b3de079c819bd6f5142e27a2d99dce6e3f09c",
+          "features": {
+            "tpb": [
+              39,
+              238,
+              240
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.5.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "89c7dd11839d1b688680244bcb518d03aa1b3cd1626d71b6713e63520316fc05",
+          "features": {
+            "tpb": [
+              199
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.5.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "7f06ff155e7351dcacf74907a891cff4a21d9ce99572a07dfca3f5ae3d14b8fc",
+          "features": {
+            "tpb": [
+              23,
+              198,
+              200,
+              238,
+              240,
+              273
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.5.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "ed42084d494572cfbe8844543715ce78faac940bdc0b16ee2202ef2d2e98300f",
+          "features": {
+            "tpb": [
+              228,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.5.data/purelib/qiskit/tools/visualization/_state_visualization.py",
+          "sha": "d7b854d1c03dc50a9ebb8db054ba1c190abea9675946a0306167935c6cd458ba",
+          "features": {
+            "tpb": [
+              22,
+              177,
+              179
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.5.data/purelib/qiskit/tools/visualization/_circuit_visualization.py",
+          "sha": "80db1861fb32612fea7c56bd4f9f71ad443225c4f97957ffe80963ffd7622e51",
+          "features": {
+            "lf": [
+              1637
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.5.6",
+      "date": "2018-07-06T10:33:01.592733Z",
+      "file": "qiskit-0.5.6-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "d34402f7e79ac74c23dc57f296edc95f6409572c3c3950f60e0531f9f64a8d25",
+      "url": "https://files.pythonhosted.org/packages/b1/e4/758e391671d236a58b842dd427015057f3fa21d98633951c13c4913ab949/qiskit-0.5.6-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1824651,
+      "hits": [
+        {
+          "path": "qiskit-0.5.6.data/purelib/qiskit/tools/visualization.py",
+          "sha": "ce3e65c2e6fbcad8acb85946fc2b3de079c819bd6f5142e27a2d99dce6e3f09c",
+          "features": {
+            "tpb": [
+              39,
+              238,
+              240
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.6.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "89c7dd11839d1b688680244bcb518d03aa1b3cd1626d71b6713e63520316fc05",
+          "features": {
+            "tpb": [
+              199
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.6.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "7f06ff155e7351dcacf74907a891cff4a21d9ce99572a07dfca3f5ae3d14b8fc",
+          "features": {
+            "tpb": [
+              23,
+              198,
+              200,
+              238,
+              240,
+              273
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.6.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "ed42084d494572cfbe8844543715ce78faac940bdc0b16ee2202ef2d2e98300f",
+          "features": {
+            "tpb": [
+              228,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.6.data/purelib/qiskit/tools/visualization/_state_visualization.py",
+          "sha": "e1d47ca3da5933b116edd43ca33347517f5ed5c004d6e2d1319c84bbb84e9b0e",
+          "features": {
+            "tpb": [
+              21,
+              130,
+              132
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.6.data/purelib/qiskit/tools/visualization/_circuit_visualization.py",
+          "sha": "80db1861fb32612fea7c56bd4f9f71ad443225c4f97957ffe80963ffd7622e51",
+          "features": {
+            "lf": [
+              1637
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.5.7",
+      "date": "2018-07-19T13:26:17.044850Z",
+      "file": "qiskit-0.5.7-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "f7c0e92703b3ba3e70594b5424f6da07151b44a6cee60933dc121a26c0f04446",
+      "url": "https://files.pythonhosted.org/packages/df/29/844e9200bbd230f087700e1b1adcf4a2b7ea9c6aef56fe31a218e863d691/qiskit-0.5.7-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 1802909,
+      "hits": [
+        {
+          "path": "qiskit-0.5.7.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "89c7dd11839d1b688680244bcb518d03aa1b3cd1626d71b6713e63520316fc05",
+          "features": {
+            "tpb": [
+              199
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.7.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "ed42084d494572cfbe8844543715ce78faac940bdc0b16ee2202ef2d2e98300f",
+          "features": {
+            "tpb": [
+              228,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.7.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "7f06ff155e7351dcacf74907a891cff4a21d9ce99572a07dfca3f5ae3d14b8fc",
+          "features": {
+            "tpb": [
+              23,
+              198,
+              200,
+              238,
+              240,
+              273
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.7.data/purelib/qiskit/tools/visualization/_circuit_visualization.py",
+          "sha": "80db1861fb32612fea7c56bd4f9f71ad443225c4f97957ffe80963ffd7622e51",
+          "features": {
+            "lf": [
+              1637
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.5.7.data/purelib/qiskit/tools/visualization/_state_visualization.py",
+          "sha": "e1d47ca3da5933b116edd43ca33347517f5ed5c004d6e2d1319c84bbb84e9b0e",
+          "features": {
+            "tpb": [
+              21,
+              130,
+              132
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.6.0",
+      "date": "2018-10-04T09:57:29.153080Z",
+      "file": "qiskit-0.6.0-cp36-cp36m-macosx_10_6_intel.whl",
+      "sha": "f3365c32f2c34109e2901e65e0d08f79131b63abd24477500f813760a6af13f7",
+      "url": "https://files.pythonhosted.org/packages/12/1e/d9b731b38a27871ad46b416c9386822c2b6fbbeed0eacb61ab547673a794/qiskit-0.6.0-cp36-cp36m-macosx_10_6_intel.whl",
+      "size": 1950215,
+      "hits": [
+        {
+          "path": "qiskit-0.6.0.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "dea56beec1b2da163138d2b27743644154b5493a846ebc708936cffafd300121",
+          "features": {
+            "tpb": [
+              208
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.6.0.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "ed42084d494572cfbe8844543715ce78faac940bdc0b16ee2202ef2d2e98300f",
+          "features": {
+            "tpb": [
+              228,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.6.0.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "c85cb9ce896bfee97342e4e3d779b17bd77ba025c2e2c1e28a73b51dff5a02e7",
+          "features": {
+            "tpb": [
+              24,
+              199,
+              201,
+              239,
+              241,
+              274
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.6.0.data/purelib/qiskit/tools/visualization/_circuit_visualization.py",
+          "sha": "2c39dde36dcc95edc2d7f81d18ff63ff7652cdfb6b7512ad8f55c209748bec2c",
+          "features": {
+            "lf": [
+              1801
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.6.0.data/purelib/qiskit/tools/visualization/_state_visualization.py",
+          "sha": "43dc2c2d14fc778b5e3167cbea33b486ca8fe54c0e96f7129ad4c7621bf2f6b1",
+          "features": {
+            "tpb": [
+              21,
+              131,
+              133
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.6.0.data/purelib/qiskit/tools/visualization/interactive/_iplot_paulivec.py",
+          "sha": "29e0c49e154cbd799fd5829f1c519a258e0286822ad80990d0d4fd44a66c4012",
+          "features": {
+            "tpb": [
+              16,
+              29,
+              31
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.6.1",
+      "date": "2018-10-05T12:00:21.233403Z",
+      "file": "qiskit-0.6.1-cp36-cp36m-manylinux1_x86_64.whl",
+      "sha": "0a8e15b7b5d2992f9e01e88c3ba8ad643688f251fbc8ea2eb6dccbf5ab9c4f89",
+      "url": "https://files.pythonhosted.org/packages/b0/83/5aee99f9e958700ca1c4af2c5509b9bf0f012796d4aca5df680e6e7e827c/qiskit-0.6.1-cp36-cp36m-manylinux1_x86_64.whl",
+      "size": 7240109,
+      "hits": [
+        {
+          "path": "qiskit-0.6.1.data/purelib/qiskit/tools/apps/optimization.py",
+          "sha": "dea56beec1b2da163138d2b27743644154b5493a846ebc708936cffafd300121",
+          "features": {
+            "tpb": [
+              208
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.6.1.data/purelib/qiskit/tools/qi/pauli.py",
+          "sha": "ed42084d494572cfbe8844543715ce78faac940bdc0b16ee2202ef2d2e98300f",
+          "features": {
+            "tpb": [
+              228,
+              248
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.6.1.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "c85cb9ce896bfee97342e4e3d779b17bd77ba025c2e2c1e28a73b51dff5a02e7",
+          "features": {
+            "tpb": [
+              24,
+              199,
+              201,
+              239,
+              241,
+              274
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.6.1.data/purelib/qiskit/tools/visualization/_circuit_visualization.py",
+          "sha": "2c39dde36dcc95edc2d7f81d18ff63ff7652cdfb6b7512ad8f55c209748bec2c",
+          "features": {
+            "lf": [
+              1801
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.6.1.data/purelib/qiskit/tools/visualization/_state_visualization.py",
+          "sha": "43dc2c2d14fc778b5e3167cbea33b486ca8fe54c0e96f7129ad4c7621bf2f6b1",
+          "features": {
+            "tpb": [
+              21,
+              131,
+              133
+            ]
+          }
+        },
+        {
+          "path": "qiskit-0.6.1.data/purelib/qiskit/tools/visualization/interactive/_iplot_paulivec.py",
+          "sha": "29e0c49e154cbd799fd5829f1c519a258e0286822ad80990d0d4fd44a66c4012",
+          "features": {
+            "tpb": [
+              16,
+              29,
+              31
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit",
+      "version": "0.7.0",
+      "date": "2018-12-19T14:15:38.219747Z",
+      "file": "qiskit-0.7.0-py3-none-any.whl",
+      "sha": "4a49b960e39b4fecb9f133c55b3c1f7191f25789ed14968da2474f3b5ad087cb",
+      "url": "https://files.pythonhosted.org/packages/af/97/adfa7fea33e953c1bba2e0983c58fbc461b24490742415ce947b74b575d8/qiskit-0.7.0-py3-none-any.whl",
+      "size": 5507,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.7.1",
+      "date": "2019-01-17T14:16:18.889022Z",
+      "file": "qiskit-0.7.1.tar.gz",
+      "sha": "7b1bb3321e61e1f621b561c31296a5cf4f092e3a63b3e7c0af396b839a7dea63",
+      "url": "https://files.pythonhosted.org/packages/9e/4e/e1bc4d6879f1d53d7d97c6b4c87eac3951be67ea3bbda274da53cac9e25e/qiskit-0.7.1.tar.gz",
+      "size": 4214,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.7.2",
+      "date": "2019-01-23T12:11:57.503608Z",
+      "file": "qiskit-0.7.2.tar.gz",
+      "sha": "08c7f7ccd32a5cb0c0a0c4f63d6ff068d659c9c0b51e2df6f2054e586e8bfa19",
+      "url": "https://files.pythonhosted.org/packages/7a/4a/bc00cc835794bb5247146d895586284759fe8e726648cfbb2f977e484bec/qiskit-0.7.2.tar.gz",
+      "size": 4353,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.7.3",
+      "date": "2019-02-20T07:00:04.476817Z",
+      "file": "qiskit-0.7.3.tar.gz",
+      "sha": "63e7a7c3033fe955d715cc825b3fb61d27c25ad66e1761493ca2243b5dbfb4f9",
+      "url": "https://files.pythonhosted.org/packages/37/a9/1268fcc048c29f5c779d3c56873ca449b317e3e35bacdcaca5c8c33a3e20/qiskit-0.7.3.tar.gz",
+      "size": 4246,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.8.0",
+      "date": "2019-03-05T17:00:40.890314Z",
+      "file": "qiskit-0.8.0.tar.gz",
+      "sha": "3029ff3732e28940df50ed78724ff8125b8b0a796b86823ebec7b8a902e2cc50",
+      "url": "https://files.pythonhosted.org/packages/37/13/62c8421098faf49cbd380911986b1c9eebead08518084faa9a0dbbfc71c1/qiskit-0.8.0.tar.gz",
+      "size": 4218,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.8.1",
+      "date": "2019-05-01T16:24:51.549135Z",
+      "file": "qiskit-0.8.1.tar.gz",
+      "sha": "4ebb275a09f4f23b26f09fad5da5220c21378eed5cbe45071263ead8620693e7",
+      "url": "https://files.pythonhosted.org/packages/10/40/649695b08abcd5174e41d960ce7937a51743a731d8b2f4c527cded0e259b/qiskit-0.8.1.tar.gz",
+      "size": 4359,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.9.0",
+      "date": "2019-05-03T02:35:45.189173Z",
+      "file": "qiskit-0.9.0.tar.gz",
+      "sha": "575fb387259c305f15b573ac3a360972e0bcb9c372575e2dc4ef2e7392d221dd",
+      "url": "https://files.pythonhosted.org/packages/4e/67/2d9be26e9ffa93928a96c31fd089f5b4aaf71c7b70e638ad1299283d0513/qiskit-0.9.0.tar.gz",
+      "size": 4393,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.10.0",
+      "date": "2019-05-06T18:48:08.973655Z",
+      "file": "qiskit-0.10.0.tar.gz",
+      "sha": "9a305b53c9166fc44a95390cedaa131b045edd5b7ad23260d0e9ed602b13e921",
+      "url": "https://files.pythonhosted.org/packages/3b/5e/8ea241de09defee1d449dfc236816a745f98565414643080778171a1f4c2/qiskit-0.10.0.tar.gz",
+      "size": 4349,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.10.1",
+      "date": "2019-05-07T18:32:32.310779Z",
+      "file": "qiskit-0.10.1.tar.gz",
+      "sha": "b86893287ec154e0a9422fd773915afee138cb3ac716a5303973dc99429f2fed",
+      "url": "https://files.pythonhosted.org/packages/80/e6/8b0b5a0e75d0a05060ce16a6e986051e9ee60c3ff58ff1088c983fc9aaea/qiskit-0.10.1.tar.gz",
+      "size": 4350,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.10.2",
+      "date": "2019-05-24T20:10:11.569502Z",
+      "file": "qiskit-0.10.2.tar.gz",
+      "sha": "2edf12323241f57cb368f7fbe826873b77b81f1bb4cf1be3f39808e63d9c8fdc",
+      "url": "https://files.pythonhosted.org/packages/b4/3c/c741c16ac0cca3ec58d344cffc0a9f9e5a185abb86257dc9ce72fe47c6c3/qiskit-0.10.2.tar.gz",
+      "size": 4349,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.10.3",
+      "date": "2019-05-30T01:10:19.309502Z",
+      "file": "qiskit-0.10.3.tar.gz",
+      "sha": "397ce8ebff0a1f1582e92e34567342749d7594dacef5f4b1f6944477f214f227",
+      "url": "https://files.pythonhosted.org/packages/49/db/79e953e4353a00a85b478dac37fe6b5523ecaf2cee5193dc9de4a0c767d2/qiskit-0.10.3.tar.gz",
+      "size": 4351,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.10.4",
+      "date": "2019-06-17T16:20:48.328191Z",
+      "file": "qiskit-0.10.4.tar.gz",
+      "sha": "c071576fc5cdfe3f65e99dbc4dce5f0d1fa4af779ca4808d3ad15c1f0102018b",
+      "url": "https://files.pythonhosted.org/packages/63/f4/a9058912291c4f4d580d6f785330c4b1f1da8f934e43fd6e1f02b90e661e/qiskit-0.10.4.tar.gz",
+      "size": 4346,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.10.5",
+      "date": "2019-06-27T19:09:22.426783Z",
+      "file": "qiskit-0.10.5.tar.gz",
+      "sha": "23352ee1472b3b18afbcdf8bc7a5ece790d92432ad0c92dc6055ec6f1b3684d2",
+      "url": "https://files.pythonhosted.org/packages/a0/d0/a880e3681b354a27fb40aea658c275635534667a41fab9da7895cb62286a/qiskit-0.10.5.tar.gz",
+      "size": 4342,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.11.0",
+      "date": "2019-07-15T16:01:19.738969Z",
+      "file": "qiskit-0.11.0.tar.gz",
+      "sha": "244cd76785a70eb9c0ec066487ac1a68972194825438352e89f0aa68ef7d1b3b",
+      "url": "https://files.pythonhosted.org/packages/69/3d/e8f748f6e1b54714c691f6bb95c986c236576386d7a86c6b737dd84b281b/qiskit-0.11.0.tar.gz",
+      "size": 4344,
+      "hits": []
+    },
+    {
+      "name": "qiskit",
+      "version": "0.11.1",
+      "date": "2019-07-24T10:14:37.369584Z",
+      "file": "qiskit-0.11.1.tar.gz",
+      "sha": "d911949b9247653e4a42ad811dd69e309fdcb0a44bf5f846baa3c237b9a99b0b",
+      "url": "https://files.pythonhosted.org/packages/f7/fc/196a47ecabf3e79c5d2e473e1ed913e5391fa3a65bd7a723966936d8d248/qiskit-0.11.1.tar.gz",
+      "size": 3835,
+      "hits": []
+    },
+    {
+      "name": "qiskit-terra",
+      "version": "0.7.0",
+      "date": "2018-12-19T13:56:14.326837Z",
+      "file": "qiskit_terra-0.7.0-cp35-cp35m-manylinux1_x86_64.whl",
+      "sha": "ce4fc7493a0ffc41b97fb65375e0936b43382639078d3bbb81ab653e579b5cf3",
+      "url": "https://files.pythonhosted.org/packages/4e/b0/55f29dddadfac65ba17d03424246f1769b4ca0401a2613a6c77459e9bd82/qiskit_terra-0.7.0-cp35-cp35m-manylinux1_x86_64.whl",
+      "size": 7311589,
+      "hits": [
+        {
+          "path": "qiskit_terra-0.7.0.data/purelib/qiskit/quantum_info/__init__.py",
+          "sha": "40af940d7fa356cd5a581b5f8e435aaf4982352ea390312af8c23869df4b1b32",
+          "features": {
+            "tpb": [
+              10
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.0.data/purelib/qiskit/quantum_info/operators/pauli.py",
+          "sha": "5c77f6fe35c762c6fade1ff0ccd4bf0794f64d19d6abb6068dfe2a7d8f6bd796",
+          "features": {
+            "tpb": [
+              513,
+              544
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.0.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "8c158a0ad39d67c45ac4ad95b9bc4763ae4050a6f82151f2c09c3abdd3696f5f",
+          "features": {
+            "tpb": [
+              26,
+              202,
+              204,
+              242,
+              244,
+              282
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.0.data/purelib/qiskit/tools/visualization/_gate_map.py",
+          "sha": "7f13ea2ec926c5d70b69d024010866fd7fb75a13b3dc1aa038ddccbc7a61ce61",
+          "features": {
+            "color": [
+              136
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.0.data/purelib/qiskit/tools/visualization/_matplotlib.py",
+          "sha": "6378ed892e67691c2a71ae1f444026042cfff3b534110b170de0f78c7bbcead8",
+          "features": {
+            "lf": [
+              453
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.0.data/purelib/qiskit/tools/visualization/_state_visualization.py",
+          "sha": "6c601ec58659e5ae51024d2fdd907ee50ac0ca26c94d0f09e8856b6dc118cc25",
+          "features": {
+            "tpb": [
+              18,
+              355,
+              357
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.0.data/purelib/qiskit/tools/visualization/interactive/_iplot_paulivec.py",
+          "sha": "b3ff09fc6bc41954ac0eeecd9c173387a9578dd657fa1563e3da62887f751d0f",
+          "features": {
+            "tpb": [
+              16,
+              30,
+              32
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit-terra",
+      "version": "0.7.1",
+      "date": "2019-03-04T21:14:03.376305Z",
+      "file": "qiskit_terra-0.7.1-cp35-cp35m-manylinux1_x86_64.whl",
+      "sha": "69c4cd97e386c99c4a8eabd2782db4cc6fd93c23d6c9b294160b5e8aa5b69fb1",
+      "url": "https://files.pythonhosted.org/packages/4d/29/c99a8d6690f95658fab1d8d241bc4b8667521c540c9dc7bb7c2cfbb53463/qiskit_terra-0.7.1-cp35-cp35m-manylinux1_x86_64.whl",
+      "size": 6590772,
+      "hits": [
+        {
+          "path": "qiskit_terra-0.7.1.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "8c158a0ad39d67c45ac4ad95b9bc4763ae4050a6f82151f2c09c3abdd3696f5f",
+          "features": {
+            "tpb": [
+              26,
+              202,
+              204,
+              242,
+              244,
+              282
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.1.data/purelib/qiskit/tools/visualization/_gate_map.py",
+          "sha": "7f13ea2ec926c5d70b69d024010866fd7fb75a13b3dc1aa038ddccbc7a61ce61",
+          "features": {
+            "color": [
+              136
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.1.data/purelib/qiskit/tools/visualization/_state_visualization.py",
+          "sha": "6c601ec58659e5ae51024d2fdd907ee50ac0ca26c94d0f09e8856b6dc118cc25",
+          "features": {
+            "tpb": [
+              18,
+              355,
+              357
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.1.data/purelib/qiskit/tools/visualization/_matplotlib.py",
+          "sha": "6378ed892e67691c2a71ae1f444026042cfff3b534110b170de0f78c7bbcead8",
+          "features": {
+            "lf": [
+              453
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.1.data/purelib/qiskit/tools/visualization/interactive/_iplot_paulivec.py",
+          "sha": "b3ff09fc6bc41954ac0eeecd9c173387a9578dd657fa1563e3da62887f751d0f",
+          "features": {
+            "tpb": [
+              16,
+              30,
+              32
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.1.data/purelib/qiskit/quantum_info/__init__.py",
+          "sha": "40af940d7fa356cd5a581b5f8e435aaf4982352ea390312af8c23869df4b1b32",
+          "features": {
+            "tpb": [
+              10
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.1.data/purelib/qiskit/quantum_info/operators/pauli.py",
+          "sha": "5c77f6fe35c762c6fade1ff0ccd4bf0794f64d19d6abb6068dfe2a7d8f6bd796",
+          "features": {
+            "tpb": [
+              513,
+              544
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit-terra",
+      "version": "0.7.2",
+      "date": "2019-05-01T15:07:20.370309Z",
+      "file": "qiskit_terra-0.7.2-cp35-cp35m-manylinux1_x86_64.whl",
+      "sha": "962fc270f33194db7b420955caa76d8ff046afddc3533e4444ab5325c048db8d",
+      "url": "https://files.pythonhosted.org/packages/1b/6e/b330127b165ca697c049ab02053975af8885728adc16beeafde384dde0a2/qiskit_terra-0.7.2-cp35-cp35m-manylinux1_x86_64.whl",
+      "size": 6590782,
+      "hits": [
+        {
+          "path": "qiskit_terra-0.7.2.data/purelib/qiskit/tools/qi/qi.py",
+          "sha": "8c158a0ad39d67c45ac4ad95b9bc4763ae4050a6f82151f2c09c3abdd3696f5f",
+          "features": {
+            "tpb": [
+              26,
+              202,
+              204,
+              242,
+              244,
+              282
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.2.data/purelib/qiskit/tools/visualization/_gate_map.py",
+          "sha": "7f13ea2ec926c5d70b69d024010866fd7fb75a13b3dc1aa038ddccbc7a61ce61",
+          "features": {
+            "color": [
+              136
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.2.data/purelib/qiskit/tools/visualization/_state_visualization.py",
+          "sha": "6c601ec58659e5ae51024d2fdd907ee50ac0ca26c94d0f09e8856b6dc118cc25",
+          "features": {
+            "tpb": [
+              18,
+              355,
+              357
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.2.data/purelib/qiskit/tools/visualization/_matplotlib.py",
+          "sha": "6378ed892e67691c2a71ae1f444026042cfff3b534110b170de0f78c7bbcead8",
+          "features": {
+            "lf": [
+              453
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.2.data/purelib/qiskit/tools/visualization/interactive/_iplot_paulivec.py",
+          "sha": "b3ff09fc6bc41954ac0eeecd9c173387a9578dd657fa1563e3da62887f751d0f",
+          "features": {
+            "tpb": [
+              16,
+              30,
+              32
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.2.data/purelib/qiskit/quantum_info/__init__.py",
+          "sha": "40af940d7fa356cd5a581b5f8e435aaf4982352ea390312af8c23869df4b1b32",
+          "features": {
+            "tpb": [
+              10
+            ]
+          }
+        },
+        {
+          "path": "qiskit_terra-0.7.2.data/purelib/qiskit/quantum_info/operators/pauli.py",
+          "sha": "5c77f6fe35c762c6fade1ff0ccd4bf0794f64d19d6abb6068dfe2a7d8f6bd796",
+          "features": {
+            "tpb": [
+              513,
+              544
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit-terra",
+      "version": "0.8.0",
+      "date": "2019-05-02T22:24:20.653269Z",
+      "file": "qiskit_terra-0.8.0-cp35-cp35m-macosx_10_6_intel.whl",
+      "sha": "4ae4155978dc54fa92bb0a967d806e72615a82000105c327eda66d6b9cc1db55",
+      "url": "https://files.pythonhosted.org/packages/87/26/db3221b872bfb82d7a82dacdae316dc5034a3ed503315a694a7e491860a8/qiskit_terra-0.8.0-cp35-cp35m-macosx_10_6_intel.whl",
+      "size": 1217374,
+      "hits": [
+        {
+          "path": "qiskit/visualization/state_visualization.py",
+          "sha": "10adaecc00416ea5b734f5335d1d6017e6482382678fda30450c7ade3b3d93f8",
+          "features": {
+            "tpb": [
+              25,
+              372,
+              374
+            ]
+          }
+        },
+        {
+          "path": "qiskit/visualization/matplotlib.py",
+          "sha": "75a1be52ab611a18473406d796ed430152af774112b8d562883e0636945e330f",
+          "features": {
+            "lf": [
+              532
+            ]
+          }
+        },
+        {
+          "path": "qiskit/visualization/gate_map.py",
+          "sha": "ad85757b33e4584b55709d88f905067335d8230e3aeebb6a75a0aa7b55e357cd",
+          "features": {
+            "color": [
+              138
+            ]
+          }
+        },
+        {
+          "path": "qiskit/visualization/interactive/iplot_paulivec.py",
+          "sha": "d651c76f97983d2bbead01704448a1f49b8a14bca14c85e18ec0e099aab2a031",
+          "features": {
+            "tpb": [
+              23,
+              37,
+              39
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "c8c5e86e8af5f2bddc70f5b928e05bc674763f14b3071b529c8315b2610819fb",
+          "features": {
+            "tpb": [
+              31,
+              208,
+              210,
+              248,
+              250,
+              288
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/__init__.py",
+          "sha": "9dd2b5590e954cf5341f0d7b1f494636d770fd7fe8576d28f0819968cf6a952e",
+          "features": {
+            "tpb": [
+              18
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/operators/__init__.py",
+          "sha": "46ad87b66feb3855a5803b792ee90c21759306e2297804a0e80253e65fc8a097",
+          "features": {
+            "tpb": [
+              11
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/operators/pauli.py",
+          "sha": "52595e5b0025d804425caa331a020a2ec6ff85c529c612ae3626ee2403746b56",
+          "features": {
+            "tpb": [
+              524,
+              546
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/synthesis/two_qubit_decompose.py",
+          "sha": "73877a281e83d6c50d736d82e9a3200bbef7a74fe0753efc946d3342373161a0",
+          "features": {
+            "degree": [
+              173
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit-terra",
+      "version": "0.8.1",
+      "date": "2019-05-29T18:50:18.451075Z",
+      "file": "qiskit_terra-0.8.1-cp35-cp35m-macosx_10_6_intel.whl",
+      "sha": "1433898f50c50fcaf8479abf0fee5ddaf58600e7039b74dc2e5cd2b4c0d91cc0",
+      "url": "https://files.pythonhosted.org/packages/0d/d6/9b4c3b61379ef8d1b62782f3a4ad3326ac1a53300b8597bd7afff98441e4/qiskit_terra-0.8.1-cp35-cp35m-macosx_10_6_intel.whl",
+      "size": 1109068,
+      "hits": [
+        {
+          "path": "qiskit/quantum_info/__init__.py",
+          "sha": "9dd2b5590e954cf5341f0d7b1f494636d770fd7fe8576d28f0819968cf6a952e",
+          "features": {
+            "tpb": [
+              18
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/operators/__init__.py",
+          "sha": "46ad87b66feb3855a5803b792ee90c21759306e2297804a0e80253e65fc8a097",
+          "features": {
+            "tpb": [
+              11
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/operators/pauli.py",
+          "sha": "52595e5b0025d804425caa331a020a2ec6ff85c529c612ae3626ee2403746b56",
+          "features": {
+            "tpb": [
+              524,
+              546
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/synthesis/two_qubit_decompose.py",
+          "sha": "73877a281e83d6c50d736d82e9a3200bbef7a74fe0753efc946d3342373161a0",
+          "features": {
+            "degree": [
+              173
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "c8c5e86e8af5f2bddc70f5b928e05bc674763f14b3071b529c8315b2610819fb",
+          "features": {
+            "tpb": [
+              31,
+              208,
+              210,
+              248,
+              250,
+              288
+            ]
+          }
+        },
+        {
+          "path": "qiskit/visualization/gate_map.py",
+          "sha": "ad85757b33e4584b55709d88f905067335d8230e3aeebb6a75a0aa7b55e357cd",
+          "features": {
+            "color": [
+              138
+            ]
+          }
+        },
+        {
+          "path": "qiskit/visualization/matplotlib.py",
+          "sha": "75a1be52ab611a18473406d796ed430152af774112b8d562883e0636945e330f",
+          "features": {
+            "lf": [
+              532
+            ]
+          }
+        },
+        {
+          "path": "qiskit/visualization/state_visualization.py",
+          "sha": "10adaecc00416ea5b734f5335d1d6017e6482382678fda30450c7ade3b3d93f8",
+          "features": {
+            "tpb": [
+              25,
+              372,
+              374
+            ]
+          }
+        },
+        {
+          "path": "qiskit/visualization/interactive/iplot_paulivec.py",
+          "sha": "d651c76f97983d2bbead01704448a1f49b8a14bca14c85e18ec0e099aab2a031",
+          "features": {
+            "tpb": [
+              23,
+              37,
+              39
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "qiskit-terra",
+      "version": "0.8.2",
+      "date": "2019-06-14T21:00:53.455242Z",
+      "file": "qiskit_terra-0.8.2-cp35-cp35m-manylinux1_i686.whl",
+      "sha": "7a9def629d4dd3c6ed8a72185bc90cca53a40f291c8a1786d5d7e75239da4b47",
+      "url": "https://files.pythonhosted.org/packages/ed/0d/3888b4e57a385e52424171db1eb2a118ff7869eb932b84d7d8a2bd5796f2/qiskit_terra-0.8.2-cp35-cp35m-manylinux1_i686.whl",
+      "size": 1437294,
+      "hits": [
+        {
+          "path": "qiskit/visualization/state_visualization.py",
+          "sha": "10adaecc00416ea5b734f5335d1d6017e6482382678fda30450c7ade3b3d93f8",
+          "features": {
+            "tpb": [
+              25,
+              372,
+              374
+            ]
+          }
+        },
+        {
+          "path": "qiskit/visualization/matplotlib.py",
+          "sha": "75a1be52ab611a18473406d796ed430152af774112b8d562883e0636945e330f",
+          "features": {
+            "lf": [
+              532
+            ]
+          }
+        },
+        {
+          "path": "qiskit/visualization/gate_map.py",
+          "sha": "ad85757b33e4584b55709d88f905067335d8230e3aeebb6a75a0aa7b55e357cd",
+          "features": {
+            "color": [
+              138
+            ]
+          }
+        },
+        {
+          "path": "qiskit/visualization/interactive/iplot_paulivec.py",
+          "sha": "d651c76f97983d2bbead01704448a1f49b8a14bca14c85e18ec0e099aab2a031",
+          "features": {
+            "tpb": [
+              23,
+              37,
+              39
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/__init__.py",
+          "sha": "9dd2b5590e954cf5341f0d7b1f494636d770fd7fe8576d28f0819968cf6a952e",
+          "features": {
+            "tpb": [
+              18
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/operators/pauli.py",
+          "sha": "52595e5b0025d804425caa331a020a2ec6ff85c529c612ae3626ee2403746b56",
+          "features": {
+            "tpb": [
+              524,
+              546
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/operators/__init__.py",
+          "sha": "46ad87b66feb3855a5803b792ee90c21759306e2297804a0e80253e65fc8a097",
+          "features": {
+            "tpb": [
+              11
+            ]
+          }
+        },
+        {
+          "path": "qiskit/quantum_info/synthesis/two_qubit_decompose.py",
+          "sha": "73877a281e83d6c50d736d82e9a3200bbef7a74fe0753efc946d3342373161a0",
+          "features": {
+            "degree": [
+              173
+            ]
+          }
+        },
+        {
+          "path": "qiskit/tools/qi/qi.py",
+          "sha": "c8c5e86e8af5f2bddc70f5b928e05bc674763f14b3071b529c8315b2610819fb",
+          "features": {
+            "tpb": [
+              31,
+              208,
+              210,
+              248,
+              250,
+              288
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "first_match": {
+    "openfermion-degree": "0.1a0",
+    "qiskit-tpb": "0.3.3",
+    "qiskit-lf": "0.5.5",
+    "qiskit-terra-color": "0.7.0",
+    "qiskit-terra-lf": "0.7.0",
+    "qiskit-terra-tpb": "0.7.0",
+    "qiskit-terra-degree": "0.8.0"
+  }
+}

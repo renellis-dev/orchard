@@ -1,0 +1,74 @@
+{
+  "key": "lhp9",
+  "query": "\"Pauli\" measurement \"LiH\" 17 分组 下界 全对易 630 项 Jordan-Wigner 精确分组 氢化锂",
+  "results": [
+    {
+      "title": "Pauli String Partitioning Algorithm with the Ising Model for Simultaneous Measurements",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9900592/"
+    },
+    {
+      "title": "GALIC: hybrid multi-qubitwise pauli grouping for quantum computing measurement",
+      "url": "https://iopscience.iop.org/article/10.1088/2058-9565/ad9d74"
+    },
+    {
+      "title": "Model for Simultaneous Measurements",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.jpca.2c06453"
+    },
+    {
+      "title": "GALIC: hybrid multi-qubitwise pauli grouping for quantum computing measurement",
+      "url": "https://iopscience.iop.org/article/10.1088/2058-9565/ad9d74/meta"
+    },
+    {
+      "title": "GALIC: hybrid multi-qubitwise pauli grouping for quantum computing measurement",
+      "url": "https://iopscience.iop.org/article/10.1088/2058-9565/ad9d74/pdf#page=13"
+    },
+    {
+      "title": "the Calculation of Molecular Excited States",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.jctc.3c01378?src=IC004_ST0004D_T000549_OA_Microsite_LP"
+    },
+    {
+      "title": "Efficient quantum measurement of Pauli operators",
+      "url": "https://www.researchgate.net/publication/335258457_Efficient_quantum_measurement_of_Pauli_operators"
+    },
+    {
+      "title": "jp2c06453 1..13",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9900592/pdf/#page=7"
+    },
+    {
+      "title": "Fast and shot-efficient Pauli-basis measurement design for Hamiltonian expectation values",
+      "url": "https://arxiv.cnoctave.top/pdf/2612.11980#page=17"
+    },
+    {
+      "title": "ct3c01378 1..14",
+      "url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jctc.3c01378#page=12"
+    },
+    {
+      "title": "Efficient quantum measurement of Pauli operators",
+      "url": "https://www.academia.edu/108675106/Efficient_quantum_measurement_of_Pauli_operators"
+    },
+    {
+      "title": "Efficient estimation of Pauli observables by derandomization",
+      "url": "https://www.researchgate.net/publication/350088084_Efficient_estimation_of_Pauli_observables_by_derandomization"
+    },
+    {
+      "title": "Efficient evaluation of quantum observables using entangled measurements",
+      "url": "https://inspirehep.net/files/96019af9b5150b647694c0a4d4ff9d24#page=3"
+    },
+    {
+      "title": "Efficient evaluation of quantum observables using entangled measurements",
+      "url": "https://www.researchgate.net/publication/342310532_Efficient_evaluation_of_quantum_observables_using_entangled_measurements"
+    },
+    {
+      "title": "Beyond Orbital Rotations: Correlation-Rank Limits and Clifford-Accessible Measurement, from Algebra and Global Optimization",
+      "url": "https://www.researchgate.net/publication/410636320_Beyond_Orbital_Rotations_Correlation-Rank_Limits_and_Clifford-Accessible_Measurement_from_Algebra_and_Global_Optimization"
+    },
+    {
+      "title": "What a hardware measurement costs - Mandacaru",
+      "url": "https://mandacaru.readthedocs.io/en/latest/guide/measurement_cost.html"
+    },
+    {
+      "title": "Efficient evaluation of quantum observables using entangled measurements",
+      "url": "https://www.nature.com/articles/s41534-020-0284-2"
+    }
+  ]
+}

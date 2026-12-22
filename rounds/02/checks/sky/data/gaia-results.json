@@ -1,0 +1,7030 @@
+{
+  "lines": 59489,
+  "sources": 59267,
+  "ids": 5149,
+  "profiles": {
+    "main": {
+      "stats": {
+        "one_to_many": 0,
+        "many_to_one": 0,
+        "sources": 468
+      },
+      "hit_count": 428,
+      "out": {
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 94,
+          "ids": 41,
+          "three": 13,
+          "same": 106,
+          "different": 46,
+          "individual": [
+            {
+              "g": 1,
+              "n": 10,
+              "hits": 4,
+              "three": true,
+              "same": 6,
+              "different": 0,
+              "names": [
+                [
+                  "Melotte_22",
+                  4
+                ]
+              ]
+            },
+            {
+              "g": 2,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "CWNU_1142",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 3,
+              "n": 23,
+              "hits": 6,
+              "three": true,
+              "same": 10,
+              "different": 5,
+              "names": [
+                [
+                  "ASCC_20",
+                  5
+                ],
+                [
+                  "Briceno_1",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 4,
+              "n": 9,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "ASCC_19",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 5,
+              "n": 23,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 6,
+              "n": 23,
+              "hits": 3,
+              "three": false,
+              "same": 0,
+              "different": 3,
+              "names": [
+                [
+                  "OCSN_61",
+                  1
+                ],
+                [
+                  "Theia_13",
+                  1
+                ],
+                [
+                  "UBC_17a",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 7,
+              "n": 7,
+              "hits": 3,
+              "three": true,
+              "same": 3,
+              "different": 0,
+              "names": [
+                [
+                  "Sigma_Orionis",
+                  3
+                ]
+              ]
+            },
+            {
+              "g": 8,
+              "n": 9,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "NGC_2232",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 9,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 10,
+              "n": 21,
+              "hits": 3,
+              "three": true,
+              "same": 3,
+              "different": 0,
+              "names": [
+                [
+                  "HSC_1865",
+                  3
+                ]
+              ]
+            },
+            {
+              "g": 11,
+              "n": 19,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "OC_0395",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 12,
+              "n": 32,
+              "hits": 4,
+              "three": false,
+              "same": 1,
+              "different": 5,
+              "names": [
+                [
+                  "Alessi_33",
+                  2
+                ],
+                [
+                  "CWNU_340",
+                  1
+                ],
+                [
+                  "Gulliver_21",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 13,
+              "n": 7,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 14,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "CWNU_45",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 15,
+              "n": 15,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "CWNU_45",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 16,
+              "n": 9,
+              "hits": 5,
+              "three": true,
+              "same": 6,
+              "different": 4,
+              "names": [
+                [
+                  "Alessi_21",
+                  4
+                ],
+                [
+                  "HXHWL_22",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 17,
+              "n": 11,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "Collinder_132",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 18,
+              "n": 16,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "HSC_1902",
+                  1
+                ],
+                [
+                  "NGC_2362",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 19,
+              "n": 10,
+              "hits": 6,
+              "three": true,
+              "same": 15,
+              "different": 0,
+              "names": [
+                [
+                  "Collinder_140",
+                  6
+                ]
+              ]
+            },
+            {
+              "g": 20,
+              "n": 9,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "Theia_2267",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 21,
+              "n": 6,
+              "hits": 3,
+              "three": true,
+              "same": 3,
+              "different": 0,
+              "names": [
+                [
+                  "NGC_2422",
+                  3
+                ]
+              ]
+            },
+            {
+              "g": 22,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Theia_3397",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 23,
+              "n": 8,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "HSC_1942",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 24,
+              "n": 14,
+              "hits": 6,
+              "three": true,
+              "same": 10,
+              "different": 5,
+              "names": [
+                [
+                  "NGC_2451A",
+                  5
+                ],
+                [
+                  "NGC_2451B",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 25,
+              "n": 10,
+              "hits": 4,
+              "three": true,
+              "same": 6,
+              "different": 0,
+              "names": [
+                [
+                  "OC_0470",
+                  4
+                ]
+              ]
+            },
+            {
+              "g": 26,
+              "n": 21,
+              "hits": 6,
+              "three": true,
+              "same": 10,
+              "different": 5,
+              "names": [
+                [
+                  "NGC_2547",
+                  5
+                ],
+                [
+                  "Pozzo_1",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 27,
+              "n": 11,
+              "hits": 5,
+              "three": true,
+              "same": 4,
+              "different": 6,
+              "names": [
+                [
+                  "BH_23",
+                  3
+                ],
+                [
+                  "Gulliver_2",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 28,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 29,
+              "n": 10,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "CWNU_1044",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 30,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Pismis_4",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 31,
+              "n": 7,
+              "hits": 4,
+              "three": true,
+              "same": 6,
+              "different": 0,
+              "names": [
+                [
+                  "IC_2391",
+                  4
+                ]
+              ]
+            },
+            {
+              "g": 32,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "IC_2395",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 33,
+              "n": 10,
+              "hits": 8,
+              "three": true,
+              "same": 16,
+              "different": 12,
+              "names": [
+                [
+                  "Trumpler_10",
+                  6
+                ],
+                [
+                  "Alessi_43",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 34,
+              "n": 8,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "HSC_601",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 35,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "UBC_159",
+                  2
+                ]
+              ]
+            }
+          ]
+        },
+        "S": {
+          "count": 47,
+          "stars": 540,
+          "matched": 131,
+          "ids": 58,
+          "three": 17,
+          "same": 145,
+          "different": 107,
+          "individual": [
+            {
+              "g": 1,
+              "n": 10,
+              "hits": 4,
+              "three": true,
+              "same": 6,
+              "different": 0,
+              "names": [
+                [
+                  "Melotte_22",
+                  4
+                ]
+              ]
+            },
+            {
+              "g": 2,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "CWNU_1142",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 3,
+              "n": 23,
+              "hits": 6,
+              "three": true,
+              "same": 10,
+              "different": 5,
+              "names": [
+                [
+                  "ASCC_20",
+                  5
+                ],
+                [
+                  "Briceno_1",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 4,
+              "n": 9,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "ASCC_19",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 5,
+              "n": 23,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 6,
+              "n": 23,
+              "hits": 3,
+              "three": false,
+              "same": 0,
+              "different": 3,
+              "names": [
+                [
+                  "OCSN_61",
+                  1
+                ],
+                [
+                  "Theia_13",
+                  1
+                ],
+                [
+                  "UBC_17a",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 7,
+              "n": 7,
+              "hits": 3,
+              "three": true,
+              "same": 3,
+              "different": 0,
+              "names": [
+                [
+                  "Sigma_Orionis",
+                  3
+                ]
+              ]
+            },
+            {
+              "g": 8,
+              "n": 9,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "NGC_2232",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 9,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 10,
+              "n": 42,
+              "hits": 5,
+              "three": true,
+              "same": 4,
+              "different": 6,
+              "names": [
+                [
+                  "HSC_1865",
+                  3
+                ],
+                [
+                  "OC_0395",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 11,
+              "n": 37,
+              "hits": 7,
+              "three": false,
+              "same": 1,
+              "different": 20,
+              "names": [
+                [
+                  "Alessi_33",
+                  2
+                ],
+                [
+                  "CWNU_45",
+                  1
+                ],
+                [
+                  "CWNU_340",
+                  1
+                ],
+                [
+                  "Gulliver_21",
+                  1
+                ],
+                [
+                  "HSC_1894",
+                  1
+                ],
+                [
+                  "OC_0407",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 12,
+              "n": 7,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 13,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 14,
+              "n": 14,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "CWNU_45",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 15,
+              "n": 9,
+              "hits": 5,
+              "three": true,
+              "same": 6,
+              "different": 4,
+              "names": [
+                [
+                  "Alessi_21",
+                  4
+                ],
+                [
+                  "HXHWL_22",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 16,
+              "n": 11,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "Collinder_132",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 17,
+              "n": 18,
+              "hits": 3,
+              "three": false,
+              "same": 0,
+              "different": 3,
+              "names": [
+                [
+                  "HSC_1902",
+                  1
+                ],
+                [
+                  "NGC_2362",
+                  1
+                ],
+                [
+                  "Theia_35",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 18,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "Collinder_135",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 19,
+              "n": 12,
+              "hits": 6,
+              "three": true,
+              "same": 15,
+              "different": 0,
+              "names": [
+                [
+                  "Collinder_140",
+                  6
+                ]
+              ]
+            },
+            {
+              "g": 20,
+              "n": 10,
+              "hits": 3,
+              "three": true,
+              "same": 3,
+              "different": 0,
+              "names": [
+                [
+                  "Theia_2267",
+                  3
+                ]
+              ]
+            },
+            {
+              "g": 21,
+              "n": 6,
+              "hits": 3,
+              "three": true,
+              "same": 3,
+              "different": 0,
+              "names": [
+                [
+                  "NGC_2422",
+                  3
+                ]
+              ]
+            },
+            {
+              "g": 22,
+              "n": 7,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Theia_3397",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 23,
+              "n": 8,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "HSC_1942",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 24,
+              "n": 15,
+              "hits": 6,
+              "three": true,
+              "same": 10,
+              "different": 5,
+              "names": [
+                [
+                  "NGC_2451A",
+                  5
+                ],
+                [
+                  "NGC_2451B",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 25,
+              "n": 11,
+              "hits": 4,
+              "three": true,
+              "same": 6,
+              "different": 0,
+              "names": [
+                [
+                  "OC_0470",
+                  4
+                ]
+              ]
+            },
+            {
+              "g": 26,
+              "n": 7,
+              "hits": 4,
+              "three": false,
+              "same": 1,
+              "different": 5,
+              "names": [
+                [
+                  "OC_0450",
+                  2
+                ],
+                [
+                  "CWNU_1069",
+                  1
+                ],
+                [
+                  "LISC-III_3668",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 27,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 28,
+              "n": 49,
+              "hits": 10,
+              "three": true,
+              "same": 16,
+              "different": 29,
+              "names": [
+                [
+                  "NGC_2547",
+                  6
+                ],
+                [
+                  "CWNU_1044",
+                  2
+                ],
+                [
+                  "OC_0479",
+                  1
+                ],
+                [
+                  "Pozzo_1",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 29,
+              "n": 8,
+              "hits": 3,
+              "three": false,
+              "same": 1,
+              "different": 2,
+              "names": [
+                [
+                  "LISC-III_3668",
+                  2
+                ],
+                [
+                  "OC_0450",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 30,
+              "n": 11,
+              "hits": 5,
+              "three": true,
+              "same": 4,
+              "different": 6,
+              "names": [
+                [
+                  "BH_23",
+                  3
+                ],
+                [
+                  "Gulliver_2",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 31,
+              "n": 7,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "CWNU_1044",
+                  1
+                ],
+                [
+                  "Gulliver_9",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 32,
+              "n": 8,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Pismis_4",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 33,
+              "n": 9,
+              "hits": 4,
+              "three": true,
+              "same": 6,
+              "different": 0,
+              "names": [
+                [
+                  "IC_2391",
+                  4
+                ]
+              ]
+            },
+            {
+              "g": 34,
+              "n": 7,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "IC_2395",
+                  1
+                ],
+                [
+                  "Theia_110",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 35,
+              "n": 11,
+              "hits": 8,
+              "three": true,
+              "same": 16,
+              "different": 12,
+              "names": [
+                [
+                  "Trumpler_10",
+                  6
+                ],
+                [
+                  "Alessi_43",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 36,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 37,
+              "n": 6,
+              "hits": 3,
+              "three": false,
+              "same": 1,
+              "different": 2,
+              "names": [
+                [
+                  "Theia_1170",
+                  2
+                ],
+                [
+                  "Platais_8",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 38,
+              "n": 7,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 39,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 40,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 41,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 42,
+              "n": 10,
+              "hits": 7,
+              "three": true,
+              "same": 21,
+              "different": 0,
+              "names": [
+                [
+                  "IC_2602",
+                  7
+                ]
+              ]
+            },
+            {
+              "g": 43,
+              "n": 6,
+              "hits": 4,
+              "three": true,
+              "same": 3,
+              "different": 3,
+              "names": [
+                [
+                  "NGC_3532",
+                  3
+                ],
+                [
+                  "HSC_2408",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 44,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "ASCC_79",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 45,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "Alessi_24",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 46,
+              "n": 8,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "HSC_601",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 47,
+              "n": 9,
+              "hits": 3,
+              "three": true,
+              "same": 3,
+              "different": 0,
+              "names": [
+                [
+                  "UBC_159",
+                  3
+                ]
+              ]
+            }
+          ]
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 99,
+          "ids": 42,
+          "three": 13,
+          "same": 126,
+          "different": 48,
+          "individual": [
+            {
+              "g": 1,
+              "n": 10,
+              "hits": 4,
+              "three": true,
+              "same": 6,
+              "different": 0,
+              "names": [
+                [
+                  "Melotte_22",
+                  4
+                ]
+              ]
+            },
+            {
+              "g": 2,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "CWNU_1142",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 3,
+              "n": 20,
+              "hits": 6,
+              "three": true,
+              "same": 10,
+              "different": 5,
+              "names": [
+                [
+                  "ASCC_20",
+                  5
+                ],
+                [
+                  "Briceno_1",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 4,
+              "n": 9,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "ASCC_19",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 5,
+              "n": 7,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 6,
+              "n": 20,
+              "hits": 3,
+              "three": false,
+              "same": 0,
+              "different": 3,
+              "names": [
+                [
+                  "OCSN_61",
+                  1
+                ],
+                [
+                  "Theia_13",
+                  1
+                ],
+                [
+                  "UBC_17a",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 7,
+              "n": 7,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 8,
+              "n": 7,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 9,
+              "n": 6,
+              "hits": 3,
+              "three": true,
+              "same": 3,
+              "different": 0,
+              "names": [
+                [
+                  "Sigma_Orionis",
+                  3
+                ]
+              ]
+            },
+            {
+              "g": 10,
+              "n": 8,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "NGC_2232",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 11,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 12,
+              "n": 18,
+              "hits": 3,
+              "three": true,
+              "same": 3,
+              "different": 0,
+              "names": [
+                [
+                  "HSC_1865",
+                  3
+                ]
+              ]
+            },
+            {
+              "g": 13,
+              "n": 19,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "OC_0395",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 14,
+              "n": 27,
+              "hits": 3,
+              "three": false,
+              "same": 1,
+              "different": 2,
+              "names": [
+                [
+                  "Alessi_33",
+                  2
+                ],
+                [
+                  "CWNU_340",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 15,
+              "n": 7,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 16,
+              "n": 16,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "CWNU_45",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 17,
+              "n": 11,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "Collinder_132",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 18,
+              "n": 11,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "HSC_1902",
+                  1
+                ],
+                [
+                  "NGC_2362",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 19,
+              "n": 10,
+              "hits": 6,
+              "three": true,
+              "same": 15,
+              "different": 0,
+              "names": [
+                [
+                  "Collinder_140",
+                  6
+                ]
+              ]
+            },
+            {
+              "g": 20,
+              "n": 8,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Theia_2267",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 21,
+              "n": 6,
+              "hits": 3,
+              "three": true,
+              "same": 3,
+              "different": 0,
+              "names": [
+                [
+                  "NGC_2422",
+                  3
+                ]
+              ]
+            },
+            {
+              "g": 22,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "HSC_1942",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 23,
+              "n": 14,
+              "hits": 6,
+              "three": true,
+              "same": 10,
+              "different": 5,
+              "names": [
+                [
+                  "NGC_2451A",
+                  5
+                ],
+                [
+                  "NGC_2451B",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 24,
+              "n": 11,
+              "hits": 4,
+              "three": true,
+              "same": 6,
+              "different": 0,
+              "names": [
+                [
+                  "OC_0470",
+                  4
+                ]
+              ]
+            },
+            {
+              "g": 25,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "LISC-III_3668",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 26,
+              "n": 26,
+              "hits": 8,
+              "three": true,
+              "same": 15,
+              "different": 13,
+              "names": [
+                [
+                  "NGC_2547",
+                  6
+                ],
+                [
+                  "OC_0479",
+                  1
+                ],
+                [
+                  "Pozzo_1",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 27,
+              "n": 11,
+              "hits": 5,
+              "three": true,
+              "same": 4,
+              "different": 6,
+              "names": [
+                [
+                  "BH_23",
+                  3
+                ],
+                [
+                  "Gulliver_2",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 28,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 29,
+              "n": 11,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "CWNU_1044",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 30,
+              "n": 7,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "CWNU_1044",
+                  1
+                ],
+                [
+                  "Gulliver_9",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 31,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Pismis_4",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 32,
+              "n": 9,
+              "hits": 4,
+              "three": true,
+              "same": 6,
+              "different": 0,
+              "names": [
+                [
+                  "IC_2391",
+                  4
+                ]
+              ]
+            },
+            {
+              "g": 33,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "IC_2395",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 34,
+              "n": 11,
+              "hits": 8,
+              "three": true,
+              "same": 16,
+              "different": 12,
+              "names": [
+                [
+                  "Trumpler_10",
+                  6
+                ],
+                [
+                  "Alessi_43",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 35,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 36,
+              "n": 10,
+              "hits": 7,
+              "three": true,
+              "same": 21,
+              "different": 0,
+              "names": [
+                [
+                  "IC_2602",
+                  7
+                ]
+              ]
+            },
+            {
+              "g": 37,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "ASCC_79",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 38,
+              "n": 8,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "HSC_601",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 39,
+              "n": 7,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "UBC_159",
+                  2
+                ]
+              ]
+            }
+          ]
+        },
+        "new15": {
+          "count": 15,
+          "stars": 99,
+          "matched": 29,
+          "ids": 13,
+          "three": 2,
+          "same": 30,
+          "different": 13,
+          "individual": [
+            {
+              "g": 1,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "Collinder_135",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 2,
+              "n": 7,
+              "hits": 4,
+              "three": false,
+              "same": 1,
+              "different": 5,
+              "names": [
+                [
+                  "OC_0450",
+                  2
+                ],
+                [
+                  "CWNU_1069",
+                  1
+                ],
+                [
+                  "LISC-III_3668",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 3,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 4,
+              "n": 8,
+              "hits": 3,
+              "three": false,
+              "same": 1,
+              "different": 2,
+              "names": [
+                [
+                  "LISC-III_3668",
+                  2
+                ],
+                [
+                  "OC_0450",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 5,
+              "n": 7,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "CWNU_1044",
+                  1
+                ],
+                [
+                  "Gulliver_9",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 6,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 7,
+              "n": 6,
+              "hits": 3,
+              "three": false,
+              "same": 1,
+              "different": 2,
+              "names": [
+                [
+                  "Theia_1170",
+                  2
+                ],
+                [
+                  "Platais_8",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 8,
+              "n": 7,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 9,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 10,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 11,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 12,
+              "n": 10,
+              "hits": 7,
+              "three": true,
+              "same": 21,
+              "different": 0,
+              "names": [
+                [
+                  "IC_2602",
+                  7
+                ]
+              ]
+            },
+            {
+              "g": 13,
+              "n": 6,
+              "hits": 4,
+              "three": true,
+              "same": 3,
+              "different": 3,
+              "names": [
+                [
+                  "NGC_3532",
+                  3
+                ],
+                [
+                  "HSC_2408",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 14,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "ASCC_79",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 15,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "Alessi_24",
+                  2
+                ]
+              ]
+            }
+          ]
+        },
+        "new134": {
+          "count": 29,
+          "stars": 134,
+          "matched": 37,
+          "ids": 21,
+          "three": 2,
+          "same": 30,
+          "different": 15,
+          "individual": [
+            {
+              "g": 1,
+              "n": 2,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 2,
+              "n": 4,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "HSC_1894",
+                  1
+                ],
+                [
+                  "OC_0407",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 3,
+              "n": 2,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Theia_35",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 4,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "Collinder_135",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 5,
+              "n": 2,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 6,
+              "n": 1,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Theia_2267",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 7,
+              "n": 1,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 8,
+              "n": 1,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 9,
+              "n": 1,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 10,
+              "n": 7,
+              "hits": 4,
+              "three": false,
+              "same": 1,
+              "different": 5,
+              "names": [
+                [
+                  "OC_0450",
+                  2
+                ],
+                [
+                  "CWNU_1069",
+                  1
+                ],
+                [
+                  "LISC-III_3668",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 11,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 12,
+              "n": 12,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "NGC_2547",
+                  1
+                ],
+                [
+                  "OC_0479",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 13,
+              "n": 8,
+              "hits": 3,
+              "three": false,
+              "same": 1,
+              "different": 2,
+              "names": [
+                [
+                  "LISC-III_3668",
+                  2
+                ],
+                [
+                  "OC_0450",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 14,
+              "n": 7,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "CWNU_1044",
+                  1
+                ],
+                [
+                  "Gulliver_9",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 15,
+              "n": 2,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 16,
+              "n": 2,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 17,
+              "n": 1,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Theia_110",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 18,
+              "n": 1,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 19,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 20,
+              "n": 6,
+              "hits": 3,
+              "three": false,
+              "same": 1,
+              "different": 2,
+              "names": [
+                [
+                  "Theia_1170",
+                  2
+                ],
+                [
+                  "Platais_8",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 21,
+              "n": 7,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 22,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 23,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 24,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 25,
+              "n": 10,
+              "hits": 7,
+              "three": true,
+              "same": 21,
+              "different": 0,
+              "names": [
+                [
+                  "IC_2602",
+                  7
+                ]
+              ]
+            },
+            {
+              "g": 26,
+              "n": 6,
+              "hits": 4,
+              "three": true,
+              "same": 3,
+              "different": 3,
+              "names": [
+                [
+                  "NGC_3532",
+                  3
+                ],
+                [
+                  "HSC_2408",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 27,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "ASCC_79",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 28,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "Alessi_24",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 29,
+              "n": 3,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "UBC_159",
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "gain": {
+          "count": 11,
+          "stars": 46,
+          "matched": 14,
+          "ids": 7,
+          "three": 1,
+          "same": 22,
+          "different": 2,
+          "individual": [
+            {
+              "g": 1,
+              "n": 1,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 2,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "LISC-III_3668",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 3,
+              "n": 5,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "NGC_2547",
+                  1
+                ],
+                [
+                  "OC_0479",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 4,
+              "n": 1,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 5,
+              "n": 7,
+              "hits": 2,
+              "three": false,
+              "same": 0,
+              "different": 1,
+              "names": [
+                [
+                  "CWNU_1044",
+                  1
+                ],
+                [
+                  "Gulliver_9",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 6,
+              "n": 2,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 7,
+              "n": 1,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 8,
+              "n": 6,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 9,
+              "n": 10,
+              "hits": 7,
+              "three": true,
+              "same": 21,
+              "different": 0,
+              "names": [
+                [
+                  "IC_2602",
+                  7
+                ]
+              ]
+            },
+            {
+              "g": 10,
+              "n": 6,
+              "hits": 2,
+              "three": false,
+              "same": 1,
+              "different": 0,
+              "names": [
+                [
+                  "ASCC_79",
+                  2
+                ]
+              ]
+            },
+            {
+              "g": 11,
+              "n": 1,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            }
+          ]
+        },
+        "loss": {
+          "count": 13,
+          "stars": 46,
+          "matched": 9,
+          "ids": 6,
+          "three": 1,
+          "same": 6,
+          "different": 4,
+          "individual": [
+            {
+              "g": 1,
+              "n": 3,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 2,
+              "n": 2,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 3,
+              "n": 3,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 4,
+              "n": 1,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 5,
+              "n": 1,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "NGC_2232",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 6,
+              "n": 3,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 7,
+              "n": 5,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Gulliver_21",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 8,
+              "n": 5,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 9,
+              "n": 9,
+              "hits": 5,
+              "three": true,
+              "same": 6,
+              "different": 4,
+              "names": [
+                [
+                  "Alessi_21",
+                  4
+                ],
+                [
+                  "HXHWL_22",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 10,
+              "n": 5,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            },
+            {
+              "g": 11,
+              "n": 1,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Theia_2267",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 12,
+              "n": 6,
+              "hits": 1,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": [
+                [
+                  "Theia_3397",
+                  1
+                ]
+              ]
+            },
+            {
+              "g": 13,
+              "n": 2,
+              "hits": 0,
+              "three": false,
+              "same": 0,
+              "different": 0,
+              "names": []
+            }
+          ]
+        }
+      },
+      "matches": {
+        "91723": [
+          0.015674174291323596,
+          3876,
+          "HSC_2597",
+          "6359606595435265792",
+          1.0,
+          0,
+          6.252013
+        ],
+        "46928": [
+          0.017658195548081488,
+          3769,
+          "HSC_2458",
+          "5195896888895916288",
+          0.8925001669206608,
+          1,
+          5.059154
+        ],
+        "70248": [
+          0.12922422029472289,
+          3876,
+          "HSC_2597",
+          "5785028619357952000",
+          0.9925446147671447,
+          1,
+          4.977851
+        ],
+        "60000": [
+          0.039169529547835265,
+          7158,
+          "beta_Tuc_Group",
+          "5787534436419552896",
+          0.5518968917746474,
+          0,
+          4.167445
+        ],
+        "42637": [
+          0.024294616227413305,
+          4414,
+          "Mamajek_1",
+          "5209038595468151168",
+          1.0,
+          1,
+          5.442643
+        ],
+        "79830": [
+          0.03798869300240488,
+          3933,
+          "HSC_2664",
+          "5806734108464252288",
+          1.0,
+          1,
+          7.938234
+        ],
+        "81710": [
+          0.008437608504974842,
+          7132,
+          "UPK_612",
+          "5809244950650812032",
+          0.9556080676413107,
+          0,
+          5.857358
+        ],
+        "12394": [
+          0.010651353977538984,
+          7158,
+          "beta_Tuc_Group",
+          "4695167130257543424",
+          0.9339646609125465,
+          0,
+          4.112274
+        ],
+        "73494": [
+          0.02137721815837929,
+          3923,
+          "HSC_2653",
+          "5800304065711016576",
+          1.0,
+          1,
+          7.07231
+        ],
+        "49835": [
+          0.021250336828936154,
+          7120,
+          "UPK_569",
+          "5244774681883397504",
+          0.7382823380364383,
+          0,
+          7.074134
+        ],
+        "73020": [
+          0.028370273276842387,
+          161,
+          "BH_164",
+          "5848656944977036160",
+          0.9154158570431509,
+          1,
+          8.10777
+        ],
+        "72438": [
+          0.012778947594048134,
+          161,
+          "BH_164",
+          "5848625711974688384",
+          1.0,
+          1,
+          5.910399
+        ],
+        "38210": [
+          0.01842971654115526,
+          3730,
+          "HSC_2407",
+          "5275049837626917504",
+          0.9272443039849565,
+          0,
+          5.767255
+        ],
+        "72332": [
+          0.023200891235167862,
+          161,
+          "BH_164",
+          "5848927390480156928",
+          0.7102781821654283,
+          1,
+          7.328939
+        ],
+        "52059": [
+          0.012162412503207072,
+          4293,
+          "IC_2602",
+          "5239734932919731456",
+          0.8465936954246291,
+          1,
+          6.714546
+        ],
+        "52678": [
+          0.07052945810028668,
+          4293,
+          "IC_2602",
+          "5239810318189195776",
+          0.508008548547488,
+          1,
+          5.296893
+        ],
+        "52293": [
+          0.02116212825416025,
+          4293,
+          "IC_2602",
+          "5239869107704799744",
+          0.9303478095093713,
+          1,
+          6.703049
+        ],
+        "52370": [
+          0.008463044917150284,
+          4293,
+          "IC_2602",
+          "5239823134370969088",
+          0.9698562316337055,
+          1,
+          4.757889
+        ],
+        "52736": [
+          0.01107561015794511,
+          4293,
+          "IC_2602",
+          "5239835710037143296",
+          0.9729767992113417,
+          1,
+          4.806735
+        ],
+        "52701": [
+          0.02731497885144126,
+          4293,
+          "IC_2602",
+          "5239845949239370240",
+          0.7465461772817056,
+          1,
+          5.1973
+        ],
+        "52160": [
+          0.0032364065242996777,
+          4293,
+          "IC_2602",
+          "5239895633422585856",
+          0.7896677895900038,
+          1,
+          6.312764
+        ],
+        "2484": [
+          0.0350430203118984,
+          7158,
+          "beta_Tuc_Group",
+          "4900927434176620160",
+          0.936372467451056,
+          1,
+          4.329929
+        ],
+        "85147": [
+          0.026541452164536038,
+          82,
+          "Alessi_24",
+          "5910346625372278016",
+          1.0,
+          1,
+          5.653575
+        ],
+        "85113": [
+          0.04634136036060261,
+          82,
+          "Alessi_24",
+          "5910347450006036096",
+          1.0,
+          1,
+          8.167625
+        ],
+        "56592": [
+          0.053963134860643316,
+          4629,
+          "NGC_3766",
+          "5334206312013482880",
+          0.7893675872078164,
+          1,
+          9.40558
+        ],
+        "74784": [
+          0.033668809287185186,
+          40,
+          "ASCC_79",
+          "5875454826522013824",
+          0.8315437107017175,
+          1,
+          8.262229
+        ],
+        "38994": [
+          0.013364167384603474,
+          4585,
+          "NGC_2516",
+          "5290767631226220032",
+          0.8995673920822711,
+          1,
+          5.805288
+        ],
+        "120402": [
+          0.203872985550544,
+          4585,
+          "NGC_2516",
+          "5290832364972775808",
+          0.5904423945644209,
+          1,
+          8.347608
+        ],
+        "74941": [
+          0.020691025261064845,
+          40,
+          "ASCC_79",
+          "5875879684681370624",
+          0.6352502199966816,
+          0,
+          5.378384
+        ],
+        "47713": [
+          0.020236047737145702,
+          3640,
+          "HSC_2298",
+          "5257157278771358592",
+          1.0,
+          1,
+          8.669099
+        ],
+        "49123": [
+          0.02000327492211756,
+          4616,
+          "NGC_3114",
+          "5256597008888640640",
+          0.6073512288274104,
+          1,
+          8.55112
+        ],
+        "49149": [
+          0.00772064126708645,
+          4616,
+          "NGC_3114",
+          "5256713454040430336",
+          1.0,
+          1,
+          8.196094
+        ],
+        "42505": [
+          0.017553220074874063,
+          7114,
+          "UPK_545",
+          "5302526942447929344",
+          1.0,
+          1,
+          6.750797
+        ],
+        "52103": [
+          0.032629398071286154,
+          150,
+          "BH_99",
+          "5350582163304165760",
+          0.5042321351433411,
+          1,
+          6.469371
+        ],
+        "44684": [
+          0.045622335600005705,
+          7114,
+          "UPK_545",
+          "5303165758709219712",
+          0.5855080075068996,
+          0,
+          7.803989
+        ],
+        "51940": [
+          0.031533213098179066,
+          150,
+          "BH_99",
+          "5350632706482365184",
+          0.9057586523431443,
+          1,
+          7.527429
+        ],
+        "63007": [
+          0.010622010843449292,
+          3776,
+          "HSC_2468",
+          "6057088443681190272",
+          0.8978237144777925,
+          0,
+          4.571913
+        ],
+        "83338": [
+          0.033311706828370244,
+          117,
+          "Alessi-Teutsch_12",
+          "5915144447447423232",
+          1.0,
+          1,
+          7.537308
+        ],
+        "54902": [
+          0.042901407577995494,
+          5368,
+          "Stock_13",
+          "5339352438763921536",
+          0.9967904707591722,
+          0,
+          8.617427
+        ],
+        "83323": [
+          0.03418372833732416,
+          117,
+          "Alessi-Teutsch_12",
+          "5915146474672081024",
+          1.0,
+          1,
+          6.121644
+        ],
+        "54197": [
+          0.007749676279104982,
+          4624,
+          "NGC_3532",
+          "5338661425719301888",
+          0.8656683044244685,
+          1,
+          8.5574
+        ],
+        "54306": [
+          0.010238087192605732,
+          4624,
+          "NGC_3532",
+          "5338659505922421120",
+          0.8953191077191004,
+          1,
+          7.79215
+        ],
+        "42936": [
+          0.10214908828766052,
+          7114,
+          "UPK_545",
+          "5302669707156440576",
+          1.0,
+          1,
+          6.882867
+        ],
+        "54177": [
+          0.016990837336348277,
+          4624,
+          "NGC_3532",
+          "5338663216774252800",
+          0.7760891750267912,
+          1,
+          8.345016
+        ],
+        "37530": [
+          0.01778304429255111,
+          7112,
+          "UPK_540",
+          "5295126267115239680",
+          1.0,
+          1,
+          6.376882
+        ],
+        "54630": [
+          0.005905078062931305,
+          3731,
+          "HSC_2408",
+          "5339431294370079360",
+          0.846080007421488,
+          0,
+          6.871846
+        ],
+        "42129": [
+          0.02623518507481916,
+          3587,
+          "HSC_2226",
+          "5314867964037116800",
+          1.0,
+          1,
+          5.246487
+        ],
+        "57762": [
+          0.0013390005170318949,
+          3765,
+          "HSC_2452",
+          "5342124376273403648",
+          1.0,
+          1,
+          8.218402
+        ],
+        "79891": [
+          0.04882160347366781,
+          4683,
+          "NGC_6087",
+          "5835136972077408128",
+          1.0,
+          1,
+          9.250365
+        ],
+        "60379": [
+          0.02335414394338719,
+          3776,
+          "HSC_2468",
+          "6071548670839838848",
+          0.8447939612756933,
+          0,
+          5.355988
+        ],
+        "41954": [
+          0.03471989414555933,
+          7114,
+          "UPK_545",
+          "5316086257272710528",
+          0.6564531053138123,
+          0,
+          7.451852
+        ],
+        "44545": [
+          0.010760672111525585,
+          568,
+          "CWNU_1020",
+          "5304828426455193088",
+          1.0,
+          0,
+          7.22048
+        ],
+        "107690": [
+          0.03594621805372897,
+          3979,
+          "HSC_2718",
+          "6460530699028335360",
+          1.0,
+          0,
+          6.531351
+        ],
+        "54905": [
+          0.04129556363381724,
+          32,
+          "ASCC_66",
+          "5346152849435543296",
+          1.0,
+          1,
+          8.114899
+        ],
+        "33473": [
+          0.022174739709127277,
+          7107,
+          "UPK_524",
+          "5485065492062935808",
+          1.0,
+          0,
+          7.35346
+        ],
+        "50158": [
+          0.02223699972448346,
+          25,
+          "ASCC_58",
+          "5355292776039140352",
+          0.8784067822955547,
+          1,
+          8.141474
+        ],
+        "50135": [
+          0.005548508403535417,
+          25,
+          "ASCC_58",
+          "5355300408224824832",
+          1.0,
+          1,
+          7.461812
+        ],
+        "50232": [
+          0.01150211200536293,
+          25,
+          "ASCC_58",
+          "5355289859781429504",
+          1.0,
+          1,
+          6.123336
+        ],
+        "45451": [
+          0.019607891221027008,
+          5706,
+          "Theia_1170",
+          "5310301279953303168",
+          1.0,
+          0,
+          8.817375
+        ],
+        "44879": [
+          0.009729096109933246,
+          5706,
+          "Theia_1170",
+          "5311101861856076544",
+          0.9116194025205191,
+          1,
+          7.412882
+        ],
+        "34196": [
+          0.006153755062474541,
+          7107,
+          "UPK_524",
+          "5491409811594094080",
+          1.0,
+          0,
+          8.136492
+        ],
+        "45125": [
+          0.016174531443687877,
+          5197,
+          "Platais_8",
+          "5311129349648673664",
+          0.7031172087322596,
+          0,
+          6.723764
+        ],
+        "34929": [
+          0.04772915126726322,
+          3370,
+          "HSC_1964",
+          "5491666203962574080",
+          0.9955759916145701,
+          0,
+          6.686293
+        ],
+        "47126": [
+          0.02906162056360691,
+          3599,
+          "HSC_2239",
+          "5309166205987331584",
+          1.0,
+          1,
+          8.270242
+        ],
+        "42726": [
+          0.010060539657916466,
+          4289,
+          "IC_2391",
+          "5318486456810851072",
+          1.0,
+          1,
+          4.814144
+        ],
+        "42400": [
+          0.053021875722919935,
+          4289,
+          "IC_2391",
+          "5318169866178702976",
+          0.8349429276085811,
+          1,
+          6.432033
+        ],
+        "42504": [
+          0.04714448192393172,
+          4289,
+          "IC_2391",
+          "5318541982145960064",
+          1.0,
+          1,
+          5.158769
+        ],
+        "45063": [
+          0.03186512804160057,
+          5706,
+          "Theia_1170",
+          "5311742670970115328",
+          0.859009154309344,
+          0,
+          7.716531
+        ],
+        "42535": [
+          0.019668284817893466,
+          4289,
+          "IC_2391",
+          "5318543425255007872",
+          1.0,
+          1,
+          5.533117
+        ],
+        "46614": [
+          0.033137760342127315,
+          5519,
+          "Theia_149",
+          "5312454085036257664",
+          1.0,
+          0,
+          7.973577
+        ],
+        "35589": [
+          0.020913048887658287,
+          3370,
+          "HSC_1964",
+          "5492080582407617792",
+          0.9955759916145701,
+          0,
+          5.357598
+        ],
+        "50735": [
+          0.005932008903341909,
+          4618,
+          "NGC_3228",
+          "5357547603824325376",
+          0.9037948317207145,
+          1,
+          8.149077
+        ],
+        "42519": [
+          0.020589385698370127,
+          576,
+          "CWNU_1044",
+          "5321626009181506688",
+          1.0,
+          1,
+          7.433527
+        ],
+        "50702": [
+          0.0226165234115898,
+          4618,
+          "NGC_3228",
+          "5358308568949684992",
+          0.9524347185502594,
+          1,
+          8.360495
+        ],
+        "10602": [
+          0.028938980936011053,
+          7158,
+          "beta_Tuc_Group",
+          "4936685751336237056",
+          1.0,
+          0,
+          3.556011
+        ],
+        "41520": [
+          0.03966156423502373,
+          7110,
+          "UPK_535",
+          "5322355397702683264",
+          1.0,
+          0,
+          8.129407
+        ],
+        "83513": [
+          0.2588182293295678,
+          1402,
+          "DBSB_104",
+          "5937998243333783296",
+          0.906835092389946,
+          1,
+          11.25248
+        ],
+        "32148": [
+          0.010101050682741046,
+          601,
+          "CWNU_1121",
+          "5502920903766290816",
+          1.0,
+          1,
+          6.992048
+        ],
+        "38612": [
+          0.03536876366432554,
+          85,
+          "Alessi_34",
+          "5516978748341925760",
+          0.5758068323371196,
+          1,
+          7.437458
+        ],
+        "65223": [
+          0.03165198643587041,
+          7124,
+          "UPK_587",
+          "6082419129962400768",
+          1.0,
+          0,
+          7.758105
+        ],
+        "80208": [
+          0.017952552618501885,
+          4016,
+          "HSC_2765",
+          "5935408927794002048",
+          1.0,
+          1,
+          5.067946
+        ],
+        "40059": [
+          0.021470304104718972,
+          4590,
+          "NGC_2547",
+          "5514356069517647104",
+          0.981881201643335,
+          1,
+          7.865582
+        ],
+        "40336": [
+          0.007119874747455722,
+          4590,
+          "NGC_2547",
+          "5515810723399997184",
+          0.5669303435020763,
+          1,
+          8.193014
+        ],
+        "50248": [
+          0.01577389511940044,
+          3614,
+          "HSC_2263",
+          "5359135229887129344",
+          1.0,
+          1,
+          7.771776
+        ],
+        "39679": [
+          0.049574155971922995,
+          4590,
+          "NGC_2547",
+          "5514542127499951360",
+          0.7396390205065224,
+          1,
+          8.193956
+        ],
+        "40427": [
+          0.004642567414455654,
+          4590,
+          "NGC_2547",
+          "5515823367784203904",
+          0.5457595165742519,
+          1,
+          8.03826
+        ],
+        "40024": [
+          0.0011463851047068966,
+          4590,
+          "NGC_2547",
+          "5514369469816239232",
+          0.7664223218598899,
+          1,
+          7.898647
+        ],
+        "40011": [
+          0.007218885838648313,
+          4590,
+          "NGC_2547",
+          "5514561678191755904",
+          0.938153980445965,
+          1,
+          7.289064
+        ],
+        "39431": [
+          0.005521466371745761,
+          5025,
+          "OC_0479",
+          "5517517504739622016",
+          0.9979144474314957,
+          0,
+          9.037637
+        ],
+        "42698": [
+          0.07862139990256801,
+          4290,
+          "IC_2395",
+          "5329103272372395136",
+          0.6928153584448472,
+          1,
+          8.233726
+        ],
+        "41668": [
+          0.010224962701515595,
+          576,
+          "CWNU_1044",
+          "5515459154565888640",
+          0.7379164946265221,
+          0,
+          7.69992
+        ],
+        "42242": [
+          0.014474143406138857,
+          5513,
+          "Theia_110",
+          "5329253454477145088",
+          1.0,
+          0,
+          7.35799
+        ],
+        "39970": [
+          0.007248295299545303,
+          5201,
+          "Pozzo_1",
+          "5516167755443050368",
+          1.0,
+          1,
+          5.18087
+        ],
+        "41498": [
+          0.017653953162397054,
+          1755,
+          "Gulliver_9",
+          "5515664866317381376",
+          0.9154495032005194,
+          1,
+          8.388769
+        ],
+        "40851": [
+          0.03271960557297607,
+          576,
+          "CWNU_1044",
+          "5516418203578671232",
+          0.8346985035421148,
+          0,
+          8.273047
+        ],
+        "47306": [
+          0.03328425171544656,
+          3596,
+          "HSC_2235",
+          "5410542311928117504",
+          0.8168493712341566,
+          0,
+          8.59205
+        ],
+        "44462": [
+          0.018650547795827827,
+          3504,
+          "HSC_2126",
+          "5327147344251612160",
+          1.0,
+          0,
+          8.083367
+        ],
+        "38345": [
+          0.04401733966028554,
+          5020,
+          "OC_0470",
+          "5518565549780768384",
+          0.9304450173416775,
+          1,
+          6.497074
+        ],
+        "52230": [
+          0.008299672565122642,
+          7116,
+          "UPK_552",
+          "5366149804831820416",
+          0.5294814020923125,
+          0,
+          6.978889
+        ],
+        "40662": [
+          0.026426750947516894,
+          576,
+          "CWNU_1044",
+          "5516271693651928064",
+          0.8954009793717883,
+          0,
+          7.020869
+        ],
+        "44598": [
+          0.0568690506154931,
+          3504,
+          "HSC_2126",
+          "5327182249446925056",
+          0.9814417262873982,
+          0,
+          8.832017
+        ],
+        "38028": [
+          0.028273522736564916,
+          5020,
+          "OC_0470",
+          "5530581081569420800",
+          0.9589092082606786,
+          1,
+          6.95194
+        ],
+        "32342": [
+          0.04320325995226095,
+          5526,
+          "Theia_177",
+          "5552537671640268672",
+          1.0,
+          0,
+          7.743362
+        ],
+        "38159": [
+          0.034813175270004354,
+          5020,
+          "OC_0470",
+          "5530577267638216832",
+          1.0,
+          1,
+          5.782577
+        ],
+        "38294": [
+          0.016989705576080073,
+          5020,
+          "OC_0470",
+          "5530626848741111296",
+          1.0,
+          1,
+          8.546068
+        ],
+        "43536": [
+          0.016502604930520175,
+          612,
+          "CWNU_1150",
+          "5329657490638374272",
+          1.0,
+          0,
+          7.862224
+        ],
+        "39623": [
+          0.003060881093004998,
+          4379,
+          "LISC-III_3668",
+          "5520328032564432256",
+          0.9449254273228813,
+          0,
+          8.285314
+        ],
+        "45652": [
+          0.04260633676768846,
+          5512,
+          "Theia_105",
+          "5423494593260033792",
+          0.9111568100725752,
+          1,
+          8.768969
+        ],
+        "38650": [
+          0.009440226479443349,
+          5015,
+          "OC_0450",
+          "5531045865752057856",
+          1.0,
+          0,
+          7.312548
+        ],
+        "46470": [
+          0.022328401601445558,
+          5512,
+          "Theia_105",
+          "5423001462295754368",
+          0.7936448207739597,
+          0,
+          7.598906
+        ],
+        "39613": [
+          0.014716009815175735,
+          4379,
+          "LISC-III_3668",
+          "5520424377271978240",
+          1.0,
+          0,
+          7.049693
+        ],
+        "31647": [
+          0.032232874375514406,
+          3434,
+          "HSC_2037",
+          "5556125725975215744",
+          0.9876709135234947,
+          1,
+          8.053393
+        ],
+        "39314": [
+          0.023129146471337587,
+          4379,
+          "LISC-III_3668",
+          "5520668705071534208",
+          0.6352965376226339,
+          0,
+          9.012492
+        ],
+        "86788": [
+          0.013189239890514712,
+          4090,
+          "HSC_2865",
+          "5955144474325484800",
+          1.0,
+          0,
+          8.220748
+        ],
+        "42073": [
+          0.03282352681026782,
+          5176,
+          "Pismis_4",
+          "5523173740460510976",
+          1.0,
+          1,
+          9.233383
+        ],
+        "85827": [
+          0.08009298045727727,
+          7144,
+          "UPK_642",
+          "5958338108955287808",
+          1.0,
+          1,
+          9.059013
+        ],
+        "39581": [
+          0.01786041969140854,
+          5015,
+          "OC_0450",
+          "5520786872514480000",
+          0.679670684662035,
+          0,
+          8.529116
+        ],
+        "43520": [
+          0.006421517820658212,
+          6048,
+          "Trumpler_10",
+          "5331653142902187008",
+          0.5089167668689393,
+          0,
+          6.340314
+        ],
+        "74657": [
+          0.020252633702049754,
+          3994,
+          "HSC_2733",
+          "6000437721938768768",
+          0.7977558116272402,
+          1,
+          6.72913
+        ],
+        "45314": [
+          0.015103821781330115,
+          5198,
+          "Platais_9",
+          "5426888304621149440",
+          1.0,
+          1,
+          5.827728
+        ],
+        "39182": [
+          0.03289681253909334,
+          4379,
+          "LISC-III_3668",
+          "5532798865247821568",
+          0.817334345032597,
+          1,
+          8.29262
+        ],
+        "37823": [
+          0.005951216303750698,
+          571,
+          "CWNU_1031",
+          "5532461383893295104",
+          1.0,
+          1,
+          5.996739
+        ],
+        "45189": [
+          0.03687904326826326,
+          5198,
+          "Platais_9",
+          "5427054429650918528",
+          0.966693210808748,
+          1,
+          5.966046
+        ],
+        "38133": [
+          0.009615156715731477,
+          584,
+          "CWNU_1069",
+          "5532453549872367744",
+          0.9218909203684188,
+          0,
+          7.090043
+        ],
+        "45344": [
+          0.042220004380984076,
+          5198,
+          "Platais_9",
+          "5427085976191999616",
+          1.0,
+          1,
+          5.213465
+        ],
+        "38370": [
+          0.013834273934534024,
+          4379,
+          "LISC-III_3668",
+          "5532548142233447424",
+          0.6603266849326558,
+          0,
+          6.008785
+        ],
+        "74100": [
+          0.006946052462456934,
+          3994,
+          "HSC_2733",
+          "6003713579391234048",
+          0.9681986448873297,
+          1,
+          5.80913
+        ],
+        "43326": [
+          0.03874940194593411,
+          6048,
+          "Trumpler_10",
+          "5524127566787700224",
+          1.0,
+          1,
+          7.457785
+        ],
+        "43055": [
+          0.009289664406456932,
+          6048,
+          "Trumpler_10",
+          "5524175464262820352",
+          0.9371474947789925,
+          1,
+          8.696902
+        ],
+        "41599": [
+          0.021574253278811933,
+          5689,
+          "Theia_986",
+          "5526573774005244800",
+          0.8655340335150414,
+          0,
+          6.208296
+        ],
+        "43085": [
+          0.019710268191905637,
+          6048,
+          "Trumpler_10",
+          "5524181855171187584",
+          0.796366713247606,
+          1,
+          7.178465
+        ],
+        "43209": [
+          0.035452909033666144,
+          6048,
+          "Trumpler_10",
+          "5524197454496891904",
+          0.9775981042858702,
+          1,
+          6.389752
+        ],
+        "43240": [
+          0.03288356194236152,
+          6048,
+          "Trumpler_10",
+          "5524197901171788032",
+          1.0,
+          1,
+          7.365566
+        ],
+        "38408": [
+          0.03415293430515491,
+          5015,
+          "OC_0450",
+          "5532641291486459904",
+          0.9061910425417795,
+          1,
+          8.411852
+        ],
+        "38420": [
+          0.04070268848823274,
+          5015,
+          "OC_0450",
+          "5532647132642005632",
+          0.7383369069625128,
+          1,
+          7.49918
+        ],
+        "68245": [
+          0.007603394656546384,
+          3908,
+          "HSC_2636",
+          "6110381256839901440",
+          0.7791235760546558,
+          0,
+          3.808906
+        ],
+        "43392": [
+          0.010959440248471926,
+          89,
+          "Alessi_43",
+          "5524580737379318016",
+          0.6440770383350235,
+          1,
+          5.957699
+        ],
+        "43450": [
+          0.03492140184465898,
+          6048,
+          "Trumpler_10",
+          "5524589082494764288",
+          0.5562484868752509,
+          1,
+          8.652221
+        ],
+        "43346": [
+          0.026855548678221427,
+          89,
+          "Alessi_43",
+          "5524601593739814016",
+          0.7955686361586405,
+          1,
+          7.855122
+        ],
+        "42939": [
+          0.03595536294761449,
+          6048,
+          "Trumpler_10",
+          "5525059815207521280",
+          0.6488060275644928,
+          1,
+          8.760494
+        ],
+        "81972": [
+          0.01529744564118328,
+          7143,
+          "UPK_640",
+          "5968351361342059264",
+          0.6507593413784104,
+          1,
+          5.613902
+        ],
+        "74950": [
+          0.0027882833682840802,
+          3994,
+          "HSC_2733",
+          "6005849243285423104",
+          0.989601919014739,
+          0,
+          5.567989
+        ],
+        "43107": [
+          0.02120441892573807,
+          3474,
+          "HSC_2086",
+          "5525751408022984320",
+          1.0,
+          0,
+          7.040037
+        ],
+        "80066": [
+          0.023933061657645464,
+          5118,
+          "OCSN_99",
+          "5994200433011534464",
+          0.7733538995963087,
+          0,
+          6.109892
+        ],
+        "41848": [
+          0.024862423211298293,
+          5555,
+          "Theia_274",
+          "5529414637170945024",
+          1.0,
+          1,
+          7.610286
+        ],
+        "41774": [
+          0.011987186553647925,
+          5555,
+          "Theia_274",
+          "5529422780429017728",
+          0.9218442711778277,
+          1,
+          7.352643
+        ],
+        "43176": [
+          0.032049033560635196,
+          3474,
+          "HSC_2086",
+          "5525905683253229440",
+          1.0,
+          1,
+          6.948253
+        ],
+        "37697": [
+          0.025462325246151843,
+          4872,
+          "NGC_2451A",
+          "5538616518704768384",
+          0.630535676165315,
+          1,
+          7.40659
+        ],
+        "37450": [
+          0.011335971176135513,
+          4872,
+          "NGC_2451A",
+          "5586717403640706304",
+          0.9319097539795685,
+          1,
+          5.379207
+        ],
+        "38010": [
+          0.016433936655518625,
+          4873,
+          "NGC_2451B",
+          "5538726710386348160",
+          0.8807490872912863,
+          1,
+          5.025613
+        ],
+        "37297": [
+          0.018258714935752846,
+          4872,
+          "NGC_2451A",
+          "5585285049228526080",
+          0.7795971635252372,
+          1,
+          4.78793
+        ],
+        "66957": [
+          0.024980075987213673,
+          7127,
+          "UPK_599",
+          "6115173821867443712",
+          0.9627221269028485,
+          0,
+          8.904747
+        ],
+        "37666": [
+          0.012040242382609704,
+          4872,
+          "NGC_2451A",
+          "5538719460482758400",
+          0.5560060935405382,
+          1,
+          6.401563
+        ],
+        "37752": [
+          0.020561705849987417,
+          4872,
+          "NGC_2451A",
+          "5538816835981196288",
+          0.5603456217833298,
+          1,
+          5.8701
+        ],
+        "75210": [
+          0.014091763103969633,
+          5115,
+          "OCSN_92",
+          "6007352550557348352",
+          1.0,
+          0,
+          6.640193
+        ],
+        "21869": [
+          0.021239499386554145,
+          3340,
+          "HSC_1923",
+          "4866254747312280448",
+          0.9970364462234497,
+          0,
+          6.926996
+        ],
+        "40063": [
+          0.024782944127464214,
+          1750,
+          "Gulliver_2",
+          "5541472465805985024",
+          0.8471765515870063,
+          1,
+          6.393626
+        ],
+        "42923": [
+          0.014077278858044698,
+          5401,
+          "Teutsch_38",
+          "5625362694738036992",
+          0.8023958532133594,
+          0,
+          5.69474
+        ],
+        "40328": [
+          0.016386634403724988,
+          1750,
+          "Gulliver_2",
+          "5541462673279047168",
+          0.7288596188186136,
+          0,
+          7.094308
+        ],
+        "31457": [
+          0.011041836583601559,
+          3381,
+          "HSC_1977",
+          "5580229563477650304",
+          0.6035573179661529,
+          1,
+          5.935912
+        ],
+        "75647": [
+          0.03790938243312809,
+          5115,
+          "OCSN_92",
+          "6013454393412480384",
+          1.0,
+          1,
+          5.425261
+        ],
+        "37562": [
+          0.020876343513032726,
+          4873,
+          "NGC_2451B",
+          "5587199500827637120",
+          0.6830222580957334,
+          0,
+          7.570192
+        ],
+        "40255": [
+          0.005471328251626861,
+          132,
+          "BH_23",
+          "5541636739711787264",
+          0.6388289661148495,
+          1,
+          7.295997
+        ],
+        "40324": [
+          0.008223177667366518,
+          132,
+          "BH_23",
+          "5541624335846120192",
+          0.8860851258799728,
+          1,
+          6.072775
+        ],
+        "40268": [
+          0.01446415713738639,
+          132,
+          "BH_23",
+          "5541636945870181632",
+          0.7216888684886023,
+          1,
+          7.306846
+        ],
+        "79044": [
+          0.04099644816780092,
+          4054,
+          "HSC_2816",
+          "5998762478537677568",
+          0.9987076103542596,
+          0,
+          6.743593
+        ],
+        "35075": [
+          0.03273552271056934,
+          1323,
+          "Collinder_135",
+          "5590251367148078848",
+          0.9878192452279663,
+          1,
+          7.37078
+        ],
+        "35460": [
+          0.0210167012617774,
+          1323,
+          "Collinder_135",
+          "5589504871774695424",
+          1.0,
+          1,
+          8.130702
+        ],
+        "37623": [
+          0.01007424450682486,
+          4872,
+          "NGC_2451A",
+          "5587582508831567488",
+          0.6379765248906638,
+          1,
+          5.572542
+        ],
+        "91918": [
+          0.025121279626015118,
+          4191,
+          "HSC_2986",
+          "6733635914056263296",
+          0.8845884538074883,
+          0,
+          4.814851
+        ],
+        "60449": [
+          0.02277102828673942,
+          3642,
+          "HSC_2303",
+          "6157932866997543296",
+          0.9991584002598028,
+          0,
+          5.302303
+        ],
+        "60610": [
+          0.016551589058111098,
+          3642,
+          "HSC_2303",
+          "6157961866616797696",
+          0.9653746144241376,
+          0,
+          5.70008
+        ],
+        "87460": [
+          0.00927532992298763,
+          4753,
+          "NGC_6475",
+          "4040810720855068288",
+          0.9727416645316075,
+          1,
+          5.860088
+        ],
+        "56922": [
+          0.015873975217435693,
+          3642,
+          "HSC_2303",
+          "3476926526063978624",
+          0.9001026227638554,
+          0,
+          4.667739
+        ],
+        "18213": [
+          0.01809884130610739,
+          76,
+          "Alessi_13",
+          "4859106719140684800",
+          1.0,
+          0,
+          5.07183
+        ],
+        "44649": [
+          0.014261908332869699,
+          5111,
+          "OCSN_86",
+          "5624413025925151872",
+          0.6816040469368879,
+          0,
+          8.087035
+        ],
+        "34708": [
+          0.03524991460626206,
+          5110,
+          "OCSN_82",
+          "5602659600686542336",
+          1.0,
+          0,
+          7.798904
+        ],
+        "26634": [
+          0.04498942410076398,
+          3370,
+          "HSC_1964",
+          "2900546759663847168",
+          0.9950272498467124,
+          0,
+          2.653204
+        ],
+        "20042": [
+          0.020728233025220994,
+          7158,
+          "beta_Tuc_Group",
+          "4870527586937201408",
+          0.6679295616830488,
+          0,
+          3.551744
+        ],
+        "58272": [
+          0.015500992308366279,
+          3642,
+          "HSC_2303",
+          "3466791945137514368",
+          0.9149018921043445,
+          0,
+          6.189519
+        ],
+        "35700": [
+          0.022055316561163555,
+          1324,
+          "Collinder_140",
+          "5592762548628967680",
+          1.0,
+          1,
+          8.853725
+        ],
+        "40250": [
+          0.019476071149157725,
+          132,
+          "BH_23",
+          "5547961989592930816",
+          0.5804052949591312,
+          0,
+          7.614876
+        ],
+        "83336": [
+          0.042757693168988614,
+          5118,
+          "OCSN_99",
+          "6028158540520454144",
+          1.0,
+          0,
+          5.013706
+        ],
+        "35822": [
+          0.01212220686721683,
+          1324,
+          "Collinder_140",
+          "5592852575447289856",
+          1.0,
+          1,
+          8.241238
+        ],
+        "35761": [
+          0.03144206856084935,
+          1324,
+          "Collinder_140",
+          "5592859172517133696",
+          1.0,
+          1,
+          6.795203
+        ],
+        "35795": [
+          0.032034801032871055,
+          1324,
+          "Collinder_140",
+          "5592867453213998720",
+          1.0,
+          1,
+          5.373729
+        ],
+        "35905": [
+          0.09987648729060027,
+          1324,
+          "Collinder_140",
+          "5592878036014593408",
+          1.0,
+          1,
+          9.355141
+        ],
+        "36045": [
+          0.015549296562724526,
+          1324,
+          "Collinder_140",
+          "5592884323846408704",
+          0.8681381977465931,
+          1,
+          6.281385
+        ],
+        "41065": [
+          0.025343243153617485,
+          459,
+          "CWNU_301",
+          "5643317857061136128",
+          1.0,
+          1,
+          7.207988
+        ],
+        "31463": [
+          0.05058982629178938,
+          3337,
+          "HSC_1920",
+          "2893776551176980224",
+          1.0,
+          0,
+          7.870182
+        ],
+        "32292": [
+          0.04333321937569614,
+          3337,
+          "HSC_1920",
+          "5584343695472423296",
+          0.9959767096305453,
+          0,
+          5.071308
+        ],
+        "34898": [
+          0.014001071143637436,
+          1322,
+          "Collinder_132",
+          "5605882853385364352",
+          0.8809619454807536,
+          1,
+          7.857866
+        ],
+        "32385": [
+          0.007297576635557282,
+          3337,
+          "HSC_1920",
+          "5584339709742678528",
+          0.9894733939536431,
+          0,
+          5.738594
+        ],
+        "37524": [
+          0.018412679292179816,
+          4249,
+          "Haffner_13",
+          "5598894735444791808",
+          0.5997104286351004,
+          1,
+          6.917499
+        ],
+        "37388": [
+          0.019344627469885165,
+          4249,
+          "Haffner_13",
+          "5599286883135332864",
+          1.0,
+          1,
+          7.772612
+        ],
+        "34968": [
+          0.03098859545915267,
+          1322,
+          "Collinder_132",
+          "5606088663915514624",
+          0.9015582834316972,
+          0,
+          8.974101
+        ],
+        "35604": [
+          0.014599804537289198,
+          348,
+          "CWNU_45",
+          "5605661984683989120",
+          0.8310296891185276,
+          0,
+          7.843334
+        ],
+        "40730": [
+          0.08719141673429584,
+          4593,
+          "NGC_2571",
+          "5644532748694748928",
+          1.0,
+          1,
+          10.823972
+        ],
+        "349": [
+          0.042410937080717886,
+          281,
+          "Blanco_1",
+          "2320979852649326336",
+          0.896048497603419,
+          1,
+          7.756221
+        ],
+        "108908": [
+          0.003656052679117061,
+          564,
+          "CWNU_1012",
+          "6616821805854243456",
+          0.797381895999831,
+          0,
+          7.373888
+        ],
+        "108661": [
+          0.01092898154932421,
+          564,
+          "CWNU_1012",
+          "6617682865193265536",
+          0.797381895999831,
+          0,
+          5.751
+        ],
+        "36009": [
+          0.02537901155602893,
+          3350,
+          "HSC_1936",
+          "5612627429512844288",
+          1.0,
+          1,
+          7.858133
+        ],
+        "84175": [
+          0.010626884653911817,
+          5118,
+          "OCSN_99",
+          "4108553247114643456",
+          1.0,
+          0,
+          6.111473
+        ],
+        "36013": [
+          0.0716143629896801,
+          5813,
+          "Theia_2267",
+          "5612728717726638976",
+          0.7204654782385479,
+          0,
+          9.526742
+        ],
+        "40139": [
+          0.03340605160543047,
+          3390,
+          "HSC_1987",
+          "5693847352717158784",
+          0.9958923600756424,
+          0,
+          7.87362
+        ],
+        "31901": [
+          0.02346426964738118,
+          7161,
+          "vdBergh_83",
+          "2919687573478568320",
+          0.9661596200553715,
+          1,
+          9.189324
+        ],
+        "34528": [
+          0.012715610100505384,
+          348,
+          "CWNU_45",
+          "5610161323704708992",
+          1.0,
+          0,
+          8.490845
+        ],
+        "34924": [
+          0.01574175330439804,
+          348,
+          "CWNU_45",
+          "5610026397318774016",
+          0.8567081936881613,
+          0,
+          6.070602
+        ],
+        "33288": [
+          0.037726239597764326,
+          3315,
+          "HSC_1894",
+          "2919088958118050688",
+          1.0,
+          0,
+          8.208079
+        ],
+        "36222": [
+          0.023087139840504707,
+          5813,
+          "Theia_2267",
+          "5612867569727319296",
+          1.0,
+          0,
+          8.49698
+        ],
+        "35996": [
+          0.007284962004809917,
+          5813,
+          "Theia_2267",
+          "5613048679905576832",
+          0.6444359512154191,
+          0,
+          9.589787
+        ],
+        "37304": [
+          0.012531220281077365,
+          3355,
+          "HSC_1942",
+          "5612307128033860352",
+          1.0,
+          1,
+          6.772181
+        ],
+        "34331": [
+          0.01104988902921145,
+          478,
+          "CWNU_340",
+          "5611003897513501824",
+          0.7646312470358912,
+          1,
+          6.572214
+        ],
+        "33888": [
+          0.03142393740451956,
+          84,
+          "Alessi_33",
+          "5610840620033739136",
+          1.0,
+          1,
+          9.158025
+        ],
+        "33882": [
+          0.03502224860036144,
+          84,
+          "Alessi_33",
+          "5610901672989273728",
+          0.9651109509558988,
+          1,
+          9.611536
+        ],
+        "26725": [
+          0.039086155110320056,
+          5522,
+          "Theia_169",
+          "2909022031511164928",
+          1.0,
+          0,
+          8.817936
+        ],
+        "34371": [
+          0.01913346250114304,
+          1766,
+          "Gulliver_21",
+          "5611370790799068416",
+          0.5821710283232026,
+          1,
+          8.224165
+        ],
+        "36972": [
+          0.013748875502955548,
+          5909,
+          "Theia_3397",
+          "5614891457089541888",
+          0.7464219588110069,
+          1,
+          8.758418
+        ],
+        "26755": [
+          0.012459066288578007,
+          5522,
+          "Theia_169",
+          "2909025781020823424",
+          1.0,
+          1,
+          8.227688
+        ],
+        "34579": [
+          0.006539546702340772,
+          5004,
+          "OC_0407",
+          "5611395220573653504",
+          1.0,
+          1,
+          5.656799
+        ],
+        "35461": [
+          0.03163992776783031,
+          3320,
+          "HSC_1902",
+          "5616530558355526144",
+          1.0,
+          1,
+          6.789905
+        ],
+        "35370": [
+          0.010843805797932227,
+          4555,
+          "NGC_2362",
+          "5616547355957903488",
+          0.7830755553682005,
+          1,
+          8.883836
+        ],
+        "78246": [
+          0.025491111057249174,
+          5116,
+          "OCSN_96",
+          "6236109243250504576",
+          0.7406699458702087,
+          1,
+          5.394046
+        ],
+        "37680": [
+          0.06225073182229436,
+          4574,
+          "NGC_2448",
+          "5614612769560912896",
+          1.0,
+          1,
+          10.339107
+        ],
+        "37716": [
+          0.04013720021523936,
+          4574,
+          "NGC_2448",
+          "5614615376591944832",
+          0.9061858141930087,
+          1,
+          10.079623
+        ],
+        "32031": [
+          0.032220552070378654,
+          569,
+          "CWNU_1024",
+          "2923664266517743488",
+          0.8485356198188236,
+          0,
+          8.258354
+        ],
+        "33215": [
+          0.011960569705275747,
+          3293,
+          "HSC_1865",
+          "2921968132396737920",
+          0.8171297595449067,
+          1,
+          8.747035
+        ],
+        "33208": [
+          0.011580054389133423,
+          3293,
+          "HSC_1865",
+          "2922343920551624448",
+          0.8234040948687985,
+          1,
+          8.772256
+        ],
+        "33070": [
+          0.02198055239110551,
+          3293,
+          "HSC_1865",
+          "2921988297259486080",
+          1.0,
+          1,
+          8.234001
+        ],
+        "36707": [
+          0.0069505917916449,
+          5909,
+          "Theia_3397",
+          "5615379404040602240",
+          0.8092269084073379,
+          0,
+          7.712203
+        ],
+        "35609": [
+          0.02596520431960058,
+          5488,
+          "Theia_35",
+          "5617950165304144128",
+          0.8734845835203682,
+          0,
+          6.566396
+        ],
+        "32508": [
+          0.046244447830437546,
+          569,
+          "CWNU_1024",
+          "2925559240450378112",
+          0.8748373189221549,
+          0,
+          8.325387
+        ],
+        "88484": [
+          0.07396157285827491,
+          4760,
+          "NGC_6531",
+          "4069663589522760448",
+          0.8831589731693696,
+          1,
+          8.239204
+        ],
+        "33343": [
+          0.030489304925813428,
+          5000,
+          "OC_0395",
+          "2931875213199905024",
+          0.9505009201650706,
+          1,
+          9.177793
+        ],
+        "28486": [
+          0.031037471396517066,
+          5658,
+          "Theia_807",
+          "2917884821086132096",
+          0.9980188836337853,
+          0,
+          8.440722
+        ],
+        "33522": [
+          0.033870171079160474,
+          5000,
+          "OC_0395",
+          "2932056666982273280",
+          1.0,
+          1,
+          9.343439
+        ],
+        "32440": [
+          0.06886206671140692,
+          4537,
+          "NGC_2287",
+          "2926996061633792512",
+          0.5220904933402201,
+          1,
+          8.435285
+        ],
+        "78933": [
+          0.018649237855597158,
+          5116,
+          "OCSN_96",
+          "6244010505608714368",
+          0.7193586618646594,
+          1,
+          3.918366
+        ],
+        "106723": [
+          0.024270621981998742,
+          564,
+          "CWNU_1012",
+          "6830611400810571648",
+          0.9924852401162958,
+          1,
+          4.490808
+        ],
+        "106768": [
+          0.009555946306338308,
+          564,
+          "CWNU_1012",
+          "6830669812365746048",
+          1.0,
+          1,
+          7.435916
+        ],
+        "36275": [
+          0.06273461886075898,
+          3279,
+          "HSC_1850",
+          "2930413786143709696",
+          1.0,
+          1,
+          7.455212
+        ],
+        "34566": [
+          0.02947402984352796,
+          7102,
+          "UPK_470",
+          "2931128988403130624",
+          0.8416153783296614,
+          0,
+          7.991465
+        ],
+        "117629": [
+          0.01655261206518239,
+          583,
+          "CWNU_1066",
+          "2390144081839340288",
+          1.0,
+          1,
+          5.153671
+        ],
+        "26602": [
+          0.05232011026493828,
+          5658,
+          "Theia_807",
+          "2970394300970979840",
+          0.8034847406337533,
+          0,
+          6.670492
+        ],
+        "107594": [
+          0.012975123974016659,
+          564,
+          "CWNU_1012",
+          "6837329073258602880",
+          0.7747456002676483,
+          0,
+          7.65838
+        ],
+        "24618": [
+          0.032912316847759464,
+          5522,
+          "Theia_169",
+          "2982300396990771200",
+          0.7880911137830711,
+          0,
+          6.52253
+        ],
+        "37113": [
+          0.013631005464866985,
+          5229,
+          "Ruprecht_26",
+          "3029036852422983680",
+          0.8603615330432915,
+          1,
+          8.094173
+        ],
+        "105042": [
+          0.018486020955404615,
+          564,
+          "CWNU_1012",
+          "6884440535169053696",
+          0.8594605565376201,
+          0,
+          8.087099
+        ],
+        "36967": [
+          0.020297018233899757,
+          4566,
+          "NGC_2422",
+          "3029929316571646848",
+          0.6670451124299965,
+          1,
+          7.930826
+        ],
+        "37047": [
+          0.006483820355588334,
+          4566,
+          "NGC_2422",
+          "3030015731312285184",
+          0.5122431384743809,
+          1,
+          7.980832
+        ],
+        "37037": [
+          0.022885244215118863,
+          4566,
+          "NGC_2422",
+          "3030029303408846976",
+          0.9265909127575291,
+          1,
+          6.669691
+        ],
+        "34178": [
+          0.03687866515178168,
+          129,
+          "BDSB_96",
+          "3045713939855362944",
+          0.9476398211156736,
+          1,
+          7.945636
+        ],
+        "31212": [
+          0.04274864819689982,
+          7093,
+          "UPK_442",
+          "3000149593882691200",
+          1.0,
+          0,
+          7.858828
+        ],
+        "36296": [
+          0.02423048083362563,
+          5109,
+          "OCSN_77",
+          "3034965251622871040",
+          0.7956935928162727,
+          0,
+          7.473151
+        ],
+        "25404": [
+          0.03863360429993104,
+          3169,
+          "HSC_1714",
+          "3013331466985304576",
+          1.0,
+          0,
+          7.270657
+        ],
+        "34719": [
+          0.0185625546106267,
+          80,
+          "Alessi_21",
+          "3046384607585554944",
+          0.6327159442676752,
+          0,
+          7.270603
+        ],
+        "34818": [
+          0.01794705876089354,
+          80,
+          "Alessi_21",
+          "3047897226350359168",
+          0.6043370877920108,
+          1,
+          8.884871
+        ],
+        "34680": [
+          0.09617825463299062,
+          80,
+          "Alessi_21",
+          "3048200966437236736",
+          0.7822177337623927,
+          1,
+          8.725554
+        ],
+        "34669": [
+          0.06677250138691009,
+          80,
+          "Alessi_21",
+          "3048211411797568384",
+          0.8848694061394284,
+          1,
+          7.383194
+        ],
+        "35050": [
+          0.05747577087745357,
+          4206,
+          "HXHWL_22",
+          "3048278688166524032",
+          1.0,
+          1,
+          9.432392
+        ],
+        "106800": [
+          0.0337252327690923,
+          2146,
+          "HSC_448",
+          "6894600503646000512",
+          0.8111438498328161,
+          0,
+          8.439077
+        ],
+        "25187": [
+          0.009995679159594468,
+          580,
+          "CWNU_1057",
+          "3014913458059484928",
+          1.0,
+          1,
+          6.153103
+        ],
+        "21258": [
+          0.025084870131390827,
+          567,
+          "CWNU_1018",
+          "3197763616147796608",
+          1.0,
+          1,
+          6.61732
+        ],
+        "97966": [
+          0.006159986288006771,
+          5493,
+          "Theia_53",
+          "4195366939990617728",
+          1.0,
+          1,
+          5.682008
+        ],
+        "27658": [
+          0.016075938101165844,
+          7088,
+          "UPK_422",
+          "3018839092527305856",
+          0.9952927232595012,
+          1,
+          5.307643
+        ],
+        "30633": [
+          0.03417801168434029,
+          3172,
+          "HSC_1719",
+          "3007037862428507520",
+          0.9561798129118122,
+          0,
+          7.36313
+        ],
+        "29327": [
+          0.02689621894552342,
+          624,
+          "CWNU_1227",
+          "3006151656055288320",
+          1.0,
+          0,
+          7.585059
+        ],
+        "30867": [
+          0.045517055201758944,
+          15,
+          "ASCC_24",
+          "3006953165675574272",
+          1.0,
+          1,
+          4.539529
+        ],
+        "24674": [
+          0.033470755061521605,
+          3110,
+          "HSC_1644",
+          "3207534529304666240",
+          0.9044253229644532,
+          1,
+          3.58838
+        ],
+        "33175": [
+          0.0254663847019422,
+          7156,
+          "ZHBJZ_1",
+          "3101019168572026112",
+          1.0,
+          1,
+          7.269367
+        ],
+        "31101": [
+          0.029164812383433495,
+          4524,
+          "NGC_2232",
+          "3103496986743128576",
+          0.6559471894362863,
+          1,
+          7.441726
+        ],
+        "30789": [
+          0.013523670588720713,
+          4524,
+          "NGC_2232",
+          "3104244792087711360",
+          0.771773726059491,
+          1,
+          7.942313
+        ],
+        "29676": [
+          0.012548155288810101,
+          5106,
+          "OCSN_69",
+          "3020575595048200192",
+          1.0,
+          1,
+          8.044503
+        ],
+        "29629": [
+          0.0015820457274381408,
+          5106,
+          "OCSN_69",
+          "3020623531179542272",
+          1.0,
+          1,
+          5.808224
+        ],
+        "26579": [
+          0.04564219073395063,
+          5349,
+          "Sigma_Orionis",
+          "3216485103712446464",
+          1.0,
+          1,
+          8.058573
+        ],
+        "26551": [
+          0.07187712829197909,
+          5349,
+          "Sigma_Orionis",
+          "3216486478101982592",
+          0.8483219830404288,
+          1,
+          6.771705
+        ],
+        "34837": [
+          0.0228864094821785,
+          7090,
+          "UPK_431",
+          "3108184204820078592",
+          1.0,
+          1,
+          8.182152
+        ],
+        "26694": [
+          0.007036644505049014,
+          5349,
+          "Sigma_Orionis",
+          "3216449296569368448",
+          1.0,
+          1,
+          7.592227
+        ],
+        "25557": [
+          0.030885429664420597,
+          11,
+          "ASCC_19",
+          "3217081898008606464",
+          0.9399607658926071,
+          1,
+          7.488637
+        ],
+        "25552": [
+          0.015241012543766358,
+          11,
+          "ASCC_19",
+          "3220117409094677888",
+          1.0,
+          1,
+          7.795357
+        ],
+        "26020": [
+          0.03783083257870114,
+          5481,
+          "Theia_13",
+          "3217181124645104384",
+          0.7676070552082667,
+          1,
+          6.739796
+        ],
+        "26405": [
+          0.02050073325164951,
+          6925,
+          "UBC_17a",
+          "3217369179781083904",
+          1.0,
+          1,
+          7.863419
+        ],
+        "103889": [
+          0.0035546818763633097,
+          2095,
+          "HSC_390",
+          "6917226666239289600",
+          0.9533004604952652,
+          0,
+          6.475927
+        ],
+        "31707": [
+          0.031273490283843665,
+          3139,
+          "HSC_1677",
+          "3119383177417184640",
+          1.0,
+          0,
+          8.207054
+        ],
+        "25548": [
+          0.028203683033901347,
+          10,
+          "ASCC_18",
+          "3220988737699432832",
+          1.0,
+          0,
+          8.122035
+        ],
+        "26431": [
+          0.05053366522130413,
+          5102,
+          "OCSN_61",
+          "3217813657356240640",
+          1.0,
+          1,
+          8.329337
+        ],
+        "32928": [
+          0.00517590590844927,
+          4539,
+          "NGC_2301",
+          "3113575415260936064",
+          0.5961257678506083,
+          1,
+          8.629177
+        ],
+        "32940": [
+          0.04168387778094329,
+          4539,
+          "NGC_2301",
+          "3113590537848432640",
+          0.8634079945825538,
+          1,
+          10.547778
+        ],
+        "25582": [
+          0.014080385184016027,
+          12,
+          "ASCC_20",
+          "3222002384341073152",
+          1.0,
+          1,
+          6.366468
+        ],
+        "25648": [
+          0.026572341539661454,
+          12,
+          "ASCC_20",
+          "3222040558010296320",
+          1.0,
+          1,
+          6.878539
+        ],
+        "104389": [
+          0.039008173303417853,
+          2126,
+          "HSC_427",
+          "2690853296491467136",
+          1.0,
+          1,
+          7.033286
+        ],
+        "33731": [
+          0.028426566296771778,
+          3129,
+          "HSC_1666",
+          "3115466888799648640",
+          1.0,
+          0,
+          6.723626
+        ],
+        "25469": [
+          0.0429199589958865,
+          12,
+          "ASCC_20",
+          "3222304131563647616",
+          1.0,
+          1,
+          8.498371
+        ],
+        "25235": [
+          0.03301579527394529,
+          290,
+          "Briceno_1",
+          "3234302311683109120",
+          0.8695400409309935,
+          1,
+          7.881391
+        ],
+        "25752": [
+          0.021577450518793014,
+          12,
+          "ASCC_20",
+          "3223748919906701440",
+          0.8036259542777708,
+          1,
+          8.130109
+        ],
+        "25655": [
+          0.028618208541910002,
+          12,
+          "ASCC_20",
+          "3223760705295600768",
+          1.0,
+          1,
+          7.329853
+        ],
+        "38805": [
+          0.06398690959580933,
+          101,
+          "Alessi_145",
+          "3088105267061959168",
+          1.0,
+          0,
+          8.286053
+        ],
+        "23757": [
+          0.05606336342437283,
+          608,
+          "CWNU_1142",
+          "3235117908793644032",
+          1.0,
+          0,
+          7.476385
+        ],
+        "23295": [
+          0.035784966689637945,
+          608,
+          "CWNU_1142",
+          "3238389849239891712",
+          0.9348400131235076,
+          1,
+          8.145374
+        ],
+        "39458": [
+          0.044772160083895673,
+          101,
+          "Alessi_145",
+          "3094108188229244288",
+          0.9418368700237261,
+          0,
+          7.841942
+        ],
+        "35595": [
+          0.019669672701257298,
+          5524,
+          "Theia_172",
+          "3139234000862202112",
+          0.6749807807820258,
+          1,
+          6.844152
+        ],
+        "25493": [
+          0.029044628172790035,
+          13,
+          "ASCC_21",
+          "3236270643655976320",
+          1.0,
+          1,
+          6.7219
+        ],
+        "31015": [
+          0.04884759404999152,
+          4981,
+          "OC_0343",
+          "3131274086433523712",
+          1.0,
+          1,
+          7.346575
+        ],
+        "38987": [
+          0.017505197566028634,
+          101,
+          "Alessi_145",
+          "3095637127870898688",
+          1.0,
+          0,
+          6.96796
+        ],
+        "17563": [
+          0.05866523494302842,
+          2940,
+          "HSC_1426",
+          "3276605300008567296",
+          1.0,
+          1,
+          5.329274
+        ],
+        "23673": [
+          0.036112092853846776,
+          554,
+          "CWNU_522",
+          "3289915674240044160",
+          0.9928665186428111,
+          1,
+          7.565448
+        ],
+        "19860": [
+          0.009891907440065075,
+          2950,
+          "HSC_1438",
+          "3299306676068154752",
+          0.8945993509727301,
+          0,
+          4.259019
+        ],
+        "26414": [
+          0.04357652197069095,
+          1312,
+          "Collinder_69",
+          "3334856322238658432",
+          0.7489984564812184,
+          1,
+          6.072995
+        ],
+        "26792": [
+          0.012587346493095782,
+          1312,
+          "Collinder_69",
+          "3336144679286317824",
+          0.5042638260443629,
+          0,
+          7.444464
+        ],
+        "31038": [
+          0.0171090926526822,
+          1315,
+          "Collinder_95",
+          "3327312302381307776",
+          0.8266714682439603,
+          1,
+          9.403061
+        ],
+        "92548": [
+          0.05847225063852188,
+          4794,
+          "NGC_6709",
+          "4311549962915571456",
+          0.6359630382168757,
+          1,
+          10.514305
+        ],
+        "25826": [
+          0.050427680983420535,
+          1312,
+          "Collinder_69",
+          "3338238149425171968",
+          0.5870694565742267,
+          1,
+          7.907398
+        ],
+        "99295": [
+          0.03327210757711794,
+          5546,
+          "Theia_247",
+          "4299811611095296896",
+          1.0,
+          0,
+          7.549205
+        ],
+        "89665": [
+          0.027797969449359597,
+          78,
+          "Alessi_19",
+          "4484676108846235904",
+          1.0,
+          1,
+          7.026567
+        ],
+        "89767": [
+          0.03418803785745029,
+          78,
+          "Alessi_19",
+          "4484711602456021760",
+          1.0,
+          1,
+          7.077572
+        ],
+        "89776": [
+          0.007229873968690313,
+          78,
+          "Alessi_19",
+          "4484738433113277952",
+          0.7467032352630175,
+          0,
+          7.459258
+        ],
+        "29121": [
+          0.1195649840796206,
+          4512,
+          "NGC_2169",
+          "3345189880412734208",
+          1.0,
+          1,
+          8.737351
+        ],
+        "29126": [
+          0.056533308770873314,
+          4512,
+          "NGC_2169",
+          "3345191147426894336",
+          0.7917737505506403,
+          1,
+          7.287443
+        ],
+        "29434": [
+          0.014770495276006358,
+          3043,
+          "HSC_1553",
+          "3346050969815830784",
+          0.8405786726469359,
+          0,
+          4.911102
+        ],
+        "103537": [
+          0.34376524138788317,
+          5566,
+          "Theia_314",
+          "1763679945887985408",
+          1.0,
+          1,
+          7.546289
+        ],
+        "56473": [
+          0.01566630383107886,
+          581,
+          "CWNU_1062",
+          "3973470065974214784",
+          1.0,
+          1,
+          6.248478
+        ],
+        "87692": [
+          0.034531065260275655,
+          2087,
+          "HSC_381",
+          "4503410996708439168",
+          1.0,
+          0,
+          7.751802
+        ],
+        "57126": [
+          0.04227696961541746,
+          581,
+          "CWNU_1062",
+          "3974052600978768256",
+          1.0,
+          0,
+          7.377828
+        ],
+        "31880": [
+          0.040007379076106735,
+          3021,
+          "HSC_1528",
+          "3379251857288833664",
+          1.0,
+          0,
+          8.589196
+        ],
+        "100313": [
+          0.01703485161861881,
+          5538,
+          "Theia_228",
+          "1829454140222690176",
+          1.0,
+          0,
+          7.060826
+        ],
+        "95213": [
+          0.021568254940892918,
+          5489,
+          "Theia_38",
+          "2019248981246911360",
+          0.511397264539592,
+          0,
+          7.781058
+        ],
+        "90295": [
+          0.021020424550370037,
+          5086,
+          "OCSN_12",
+          "4530199188770233472",
+          1.0,
+          0,
+          6.766727
+        ],
+        "89898": [
+          0.024140420022691785,
+          2117,
+          "HSC_415",
+          "4530159812511308288",
+          0.9672114392789499,
+          1,
+          6.827145
+        ],
+        "17776": [
+          0.01651973660780613,
+          4423,
+          "Melotte_22",
+          "64940906245415808",
+          0.7320011470852089,
+          1,
+          5.428299
+        ],
+        "102374": [
+          0.00777797661677924,
+          75,
+          "Alessi_12",
+          "1842359172611715712",
+          1.0,
+          1,
+          8.118279
+        ],
+        "102277": [
+          0.012395273777934642,
+          75,
+          "Alessi_12",
+          "1843112617251911296",
+          0.5563744599791396,
+          1,
+          7.9814
+        ],
+        "17900": [
+          0.04806064601953166,
+          4423,
+          "Melotte_22",
+          "66453490649681280",
+          0.6281550732051728,
+          1,
+          6.159169
+        ],
+        "17573": [
+          0.02551215833292482,
+          4423,
+          "Melotte_22",
+          "65283232316451328",
+          0.7487936021430971,
+          1,
+          3.863349
+        ],
+        "17527": [
+          0.03710471807387589,
+          4423,
+          "Melotte_22",
+          "69812945346809600",
+          0.7195255093374744,
+          1,
+          5.640408
+        ],
+        "97730": [
+          0.03942432419911078,
+          7011,
+          "UPK_82",
+          "2027061256191492736",
+          1.0,
+          1,
+          7.453752
+        ],
+        "95260": [
+          0.07033392694157169,
+          2208,
+          "HSC_517",
+          "2024062956715014016",
+          0.9218506137972494,
+          0,
+          5.165268
+        ],
+        "90377": [
+          0.03278946880239623,
+          5442,
+          "Teutsch_179",
+          "4585303172501204480",
+          0.9369012600665029,
+          1,
+          7.071204
+        ],
+        "101716": [
+          0.027352044876075992,
+          2208,
+          "HSC_517",
+          "1855937763254222592",
+          0.9711399885223385,
+          0,
+          5.580162
+        ],
+        "99528": [
+          0.006811373763289521,
+          4825,
+          "NGC_6882",
+          "1836488124116102272",
+          1.0,
+          1,
+          7.57202
+        ],
+        "99520": [
+          0.007516668586440525,
+          4825,
+          "NGC_6882",
+          "1836503384147709056",
+          1.0,
+          1,
+          7.269694
+        ],
+        "99617": [
+          0.018067953424900474,
+          4825,
+          "NGC_6882",
+          "1836539942910451328",
+          1.0,
+          0,
+          7.771998
+        ],
+        "94592": [
+          0.01262626903891705,
+          5523,
+          "Theia_171",
+          "2036661504527318016",
+          0.8896991527526592,
+          0,
+          6.896645
+        ],
+        "95400": [
+          0.007445356112220029,
+          2140,
+          "HSC_442",
+          "2026023763905333760",
+          1.0,
+          0,
+          6.498595
+        ],
+        "98541": [
+          0.00829370783476147,
+          572,
+          "CWNU_1032",
+          "2029288660597361024",
+          0.7660262171260357,
+          0,
+          8.229795
+        ],
+        "96503": [
+          0.01289450376322553,
+          5088,
+          "OCSN_19",
+          "2032299295258677760",
+          1.0,
+          1,
+          6.423055
+        ],
+        "103775": [
+          0.006462666283016169,
+          5462,
+          "Teutsch_312",
+          "1852409297303706752",
+          1.0,
+          1,
+          7.992751
+        ],
+        "98467": [
+          0.03333594228307583,
+          572,
+          "CWNU_1032",
+          "2030170434577581696",
+          0.7560948916850734,
+          0,
+          7.757551
+        ],
+        "108864": [
+          0.04014764449197642,
+          2349,
+          "HSC_683",
+          "1896822557674613248",
+          0.9524447144274508,
+          0,
+          7.009644
+        ],
+        "95650": [
+          0.028115871330831068,
+          5523,
+          "Theia_171",
+          "2038715117383256448",
+          1.0,
+          0,
+          8.383395
+        ],
+        "104235": [
+          0.030001335331055545,
+          5462,
+          "Teutsch_312",
+          "1852570169601907328",
+          0.9520722239224602,
+          0,
+          7.516154
+        ],
+        "98869": [
+          0.01769225242173923,
+          572,
+          "CWNU_1032",
+          "2030617454761963776",
+          1.0,
+          0,
+          8.616584
+        ],
+        "1630": [
+          0.03733675409708724,
+          2562,
+          "HSC_921",
+          "2862328353955410048",
+          1.0,
+          1,
+          5.870776
+        ],
+        "91790": [
+          0.01969411174871749,
+          1749,
+          "Gaia_8",
+          "2089967958534476928",
+          0.8275922864316031,
+          0,
+          7.885656
+        ],
+        "98525": [
+          0.018225315647876224,
+          572,
+          "CWNU_1032",
+          "2030874981015862272",
+          0.9315346074659869,
+          0,
+          6.879918
+        ],
+        "84587": [
+          0.029821772902382446,
+          2169,
+          "HSC_474",
+          "1333316487590778368",
+          0.7326614547875936,
+          0,
+          7.051468
+        ],
+        "97778": [
+          0.04543631983085901,
+          2221,
+          "HSC_533",
+          "2033819301358898304",
+          1.0,
+          0,
+          8.814627
+        ],
+        "31485": [
+          0.04271864416436749,
+          5679,
+          "Theia_925",
+          "938228841240985728",
+          1.0,
+          0,
+          7.773115
+        ],
+        "2912": [
+          0.012014477948161633,
+          2562,
+          "HSC_921",
+          "364936228611467520",
+          1.0,
+          0,
+          4.30468
+        ],
+        "99415": [
+          0.023298662999846773,
+          5215,
+          "Roslund_5",
+          "2055306747831784960",
+          1.0,
+          1,
+          7.632411
+        ],
+        "87105": [
+          0.016535951680449038,
+          2169,
+          "HSC_474",
+          "4607515575120992640",
+          0.7235638686915983,
+          0,
+          6.590075
+        ],
+        "104491": [
+          0.023369117202436136,
+          7021,
+          "UPK_113",
+          "1867088494792104448",
+          1.0,
+          1,
+          8.794356
+        ],
+        "96340": [
+          0.010705914354366306,
+          5400,
+          "Teutsch_35",
+          "2048340925047674112",
+          0.9671299809951689,
+          1,
+          8.057075
+        ],
+        "85841": [
+          0.01671438638613782,
+          2169,
+          "HSC_474",
+          "1336116844924225536",
+          0.7992209182050918,
+          0,
+          7.789195
+        ],
+        "76669": [
+          0.017971055855064408,
+          2172,
+          "HSC_477",
+          "1374695306328813568",
+          1.0,
+          1,
+          4.985497
+        ],
+        "92769": [
+          0.01007513215644562,
+          5359,
+          "Stephenson_1",
+          "2093902938851438976",
+          1.0,
+          1,
+          7.586877
+        ],
+        "92728": [
+          0.015115480824687841,
+          5359,
+          "Stephenson_1",
+          "2093922180304989568",
+          0.9176596198622102,
+          1,
+          5.551799
+        ],
+        "111589": [
+          0.02942860661800486,
+          5402,
+          "Teutsch_39",
+          "1907891856628947712",
+          1.0,
+          1,
+          6.814448
+        ],
+        "97083": [
+          0.02784284873607522,
+          619,
+          "CWNU_1183",
+          "2073084682622845312",
+          1.0,
+          1,
+          7.646533
+        ],
+        "104699": [
+          0.007893473786629485,
+          59,
+          "ASCC_113",
+          "1965054985130539904",
+          1.0,
+          1,
+          7.321904
+        ],
+        "98612": [
+          0.02047172396586709,
+          587,
+          "CWNU_1075",
+          "2072419065786863232",
+          1.0,
+          1,
+          7.848515
+        ],
+        "102729": [
+          0.014386322441059765,
+          7022,
+          "UPK_116",
+          "2064903869427442560",
+          1.0,
+          0,
+          7.496239
+        ],
+        "100644": [
+          0.014982286335419316,
+          2280,
+          "HSC_601",
+          "2061215592033452032",
+          1.0,
+          0,
+          7.956397
+        ],
+        "111683": [
+          0.037398649409040315,
+          6155,
+          "UBC_159",
+          "1908308812054753408",
+          1.0,
+          1,
+          7.564288
+        ],
+        "111576": [
+          0.08065356666248935,
+          6155,
+          "UBC_159",
+          "1932413989585199488",
+          1.0,
+          1,
+          8.281285
+        ],
+        "111458": [
+          0.06572073196142936,
+          6155,
+          "UBC_159",
+          "1933195673633222144",
+          0.7364890391738566,
+          0,
+          8.502924
+        ],
+        "104647": [
+          0.025253444361209226,
+          2334,
+          "HSC_661",
+          "1968512601295936256",
+          0.9242918642542237,
+          1,
+          7.933019
+        ],
+        "15831": [
+          0.1044313561650157,
+          502,
+          "CWNU_405",
+          "236368100594488704",
+          0.7691770050083118,
+          0,
+          8.017079
+        ],
+        "9158": [
+          0.010968588944711883,
+          2676,
+          "HSC_1058",
+          "345791016754361088",
+          0.8482706491881882,
+          0,
+          6.742351
+        ],
+        "10086": [
+          0.027234594604095587,
+          2676,
+          "HSC_1058",
+          "345513596226645760",
+          0.9819779511963671,
+          0,
+          7.720228
+        ],
+        "12151": [
+          0.02641621093213621,
+          7071,
+          "UPK_303",
+          "340053936879395712",
+          1.0,
+          0,
+          6.782298
+        ],
+        "93231": [
+          0.007561719863255816,
+          2254,
+          "HSC_570",
+          "2104285833310481536",
+          1.0,
+          1,
+          7.533092
+        ],
+        "101323": [
+          0.037460356521132436,
+          2309,
+          "HSC_633",
+          "2068255902418555392",
+          1.0,
+          0,
+          9.110773
+        ],
+        "106235": [
+          0.03344365154914867,
+          7031,
+          "UPK_136",
+          "1967816649099689856",
+          0.9787315029686925,
+          1,
+          8.652985
+        ],
+        "113110": [
+          0.01734270471585894,
+          7043,
+          "UPK_168",
+          "1934637923651594240",
+          0.9819334840121997,
+          1,
+          7.739048
+        ],
+        "6848": [
+          0.02712122038633663,
+          2676,
+          "HSC_1058",
+          "396587148287748736",
+          0.8415445172138161,
+          0,
+          8.178449
+        ],
+        "99370": [
+          0.008042206287959937,
+          5206,
+          "RSG_5",
+          "2081986328756022144",
+          0.7694519312685566,
+          0,
+          7.760176
+        ],
+        "99827": [
+          0.019604428956195186,
+          5206,
+          "RSG_5",
+          "2081738698122520832",
+          1.0,
+          1,
+          7.091529
+        ],
+        "114174": [
+          0.03683514393604168,
+          5510,
+          "Theia_100",
+          "1935385797717254656",
+          1.0,
+          1,
+          6.628735
+        ],
+        "1671": [
+          0.042697009732451614,
+          97,
+          "Alessi_94",
+          "392034551673518464",
+          1.0,
+          1,
+          7.948817
+        ],
+        "28783": [
+          0.00017020789576319262,
+          5584,
+          "Theia_390",
+          "963550422228988288",
+          0.9834769802244628,
+          0,
+          7.27868
+        ],
+        "110953": [
+          0.028495776505325195,
+          7041,
+          "UPK_166",
+          "1986325484240116096",
+          0.6690007037530605,
+          0,
+          9.076009
+        ],
+        "99676": [
+          0.02021619394468316,
+          5206,
+          "RSG_5",
+          "2082600680879393408",
+          0.8061579575075445,
+          1,
+          6.982527
+        ],
+        "9508": [
+          0.022651893100718662,
+          7071,
+          "UPK_303",
+          "355993728746239104",
+          0.6042950311214873,
+          0,
+          7.075063
+        ],
+        "104962": [
+          0.025818108267192972,
+          5090,
+          "OCSN_27",
+          "2164856588864003072",
+          0.7394349202668474,
+          0,
+          6.422023
+        ],
+        "16826": [
+          0.030998357528637766,
+          4422,
+          "Melotte_20",
+          "249021589646744704",
+          0.7583709656370055,
+          1,
+          4.12316
+        ],
+        "36056": [
+          0.02739846627818709,
+          96,
+          "Alessi_84",
+          "976427971132363264",
+          0.7421823986506556,
+          0,
+          6.753415
+        ],
+        "100657": [
+          0.030150114379102814,
+          5509,
+          "Theia_96",
+          "2083893809634275840",
+          1.0,
+          1,
+          7.719484
+        ],
+        "16147": [
+          0.0354332141710081,
+          4422,
+          "Melotte_20",
+          "441416161501150848",
+          0.9229204979578896,
+          1,
+          4.954242
+        ],
+        "15988": [
+          0.02930614243371622,
+          4422,
+          "Melotte_20",
+          "441463612299313408",
+          0.6062220306735032,
+          1,
+          6.068375
+        ],
+        "15770": [
+          0.04329709023884357,
+          4422,
+          "Melotte_20",
+          "441641698824102528",
+          0.718142814211111,
+          1,
+          5.297275
+        ],
+        "16210": [
+          0.01409046389265707,
+          4422,
+          "Melotte_20",
+          "441592667477558912",
+          0.8634952806339918,
+          1,
+          5.550932
+        ],
+        "15444": [
+          0.026628940994771838,
+          4422,
+          "Melotte_20",
+          "442501619995081088",
+          0.7519045573688117,
+          1,
+          5.009382
+        ],
+        "15404": [
+          0.0218713626132807,
+          4422,
+          "Melotte_20",
+          "442550823139950080",
+          0.7111219499320035,
+          1,
+          5.124061
+        ],
+        "111147": [
+          0.013587054007083208,
+          5521,
+          "Theia_167",
+          "1988196200202346880",
+          1.0,
+          0,
+          7.712308
+        ],
+        "3684": [
+          0.015644931447872153,
+          4378,
+          "LISC_3534",
+          "415178992264005632",
+          1.0,
+          1,
+          8.480762
+        ],
+        "106658": [
+          0.014113212359301882,
+          5091,
+          "OCSN_28",
+          "2171363017641781504",
+          1.0,
+          1,
+          7.25251
+        ],
+        "5062": [
+          0.005191822470118352,
+          5541,
+          "Theia_232",
+          "404411032513620864",
+          1.0,
+          0,
+          6.509864
+        ],
+        "105650": [
+          0.02462172190206406,
+          4840,
+          "NGC_7058",
+          "2172128346446963200",
+          0.6576247482600975,
+          1,
+          7.07749
+        ],
+        "109157": [
+          0.011894960728261659,
+          5092,
+          "OCSN_31",
+          "1980169730967129728",
+          1.0,
+          0,
+          7.070744
+        ],
+        "98379": [
+          0.0028153843393349423,
+          2368,
+          "HSC_704",
+          "2089014299695630720",
+          0.9718232309530596,
+          0,
+          6.10915
+        ],
+        "347": [
+          0.019698898927505835,
+          5096,
+          "OCSN_41",
+          "420276126312352896",
+          1.0,
+          1,
+          7.765633
+        ],
+        "112641": [
+          0.023849792137282402,
+          5514,
+          "Theia_117",
+          "2002801150593176064",
+          0.9729709034736694,
+          1,
+          6.112235
+        ],
+        "113797": [
+          0.013582608441301755,
+          1,
+          "ADS_16795",
+          "2008712606139262592",
+          1.0,
+          0,
+          6.512475
+        ],
+        "35785": [
+          0.19665573915925813,
+          96,
+          "Alessi_84",
+          "987326158587778432",
+          1.0,
+          1,
+          5.776372
+        ],
+        "35783": [
+          0.2642117843016351,
+          96,
+          "Alessi_84",
+          "987326227307654016",
+          1.0,
+          1,
+          6.852714
+        ],
+        "103050": [
+          0.004386980586319105,
+          553,
+          "CWNU_519",
+          "2189932669514471680",
+          1.0,
+          1,
+          7.476863
+        ],
+        "103346": [
+          0.02289237183236683,
+          553,
+          "CWNU_519",
+          "2190023207424017280",
+          0.8712028055897532,
+          1,
+          6.195318
+        ],
+        "110497": [
+          0.008094135168828074,
+          1409,
+          "Delta_Cephei_Cluster",
+          "2007837910283337216",
+          1.0,
+          1,
+          6.152823
+        ],
+        "95520": [
+          0.010644158698283002,
+          5379,
+          "RSG_4",
+          "2142523441811425280",
+          0.738787852889173,
+          0,
+          6.577451
+        ],
+        "113255": [
+          0.03320116573329189,
+          1409,
+          "Delta_Cephei_Cluster",
+          "2013193665778362752",
+          0.8710678645400984,
+          0,
+          7.045577
+        ],
+        "113316": [
+          0.019437481838839876,
+          2523,
+          "HSC_878",
+          "2014304550472800128",
+          1.0,
+          0,
+          7.206374
+        ],
+        "113853": [
+          0.05611089797382637,
+          5207,
+          "RSG_8",
+          "2014431578426474112",
+          0.7677147413910074,
+          0,
+          6.706712
+        ],
+        "108226": [
+          0.021268555254846156,
+          579,
+          "CWNU_1055",
+          "2219161021474452736",
+          1.0,
+          1,
+          6.019566
+        ],
+        "108364": [
+          0.004753551806061576,
+          579,
+          "CWNU_1055",
+          "2219270491601601152",
+          1.0,
+          0,
+          6.381961
+        ],
+        "36211": [
+          0.017914232942364383,
+          2754,
+          "HSC_1169",
+          "1101876819022885504",
+          0.9989848995032514,
+          0,
+          6.459573
+        ],
+        "93187": [
+          0.014543611698037745,
+          2440,
+          "HSC_782",
+          "2262275415015759872",
+          1.0,
+          1,
+          6.477759
+        ],
+        "22508": [
+          0.02933044284043609,
+          5195,
+          "Platais_3",
+          "497413532787652736",
+          0.9389927139138385,
+          0,
+          6.344663
+        ],
+        "2142": [
+          0.033840080920118906,
+          2609,
+          "HSC_976",
+          "564884445348922752",
+          1.0,
+          1,
+          6.523393
+        ]
+      },
+      "extra_groups": [
+        18,
+        26,
+        27,
+        29,
+        31,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    "tight": {
+      "stats": {
+        "one_to_many": 0,
+        "many_to_one": 0,
+        "sources": 467
+      },
+      "hit_count": 427,
+      "out": {
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 94,
+          "ids": 41,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S": {
+          "count": 47,
+          "stars": 540,
+          "matched": 131,
+          "ids": 58,
+          "three": 17,
+          "same": 145,
+          "different": 107
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 99,
+          "ids": 42,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "new15": {
+          "count": 15,
+          "stars": 99,
+          "matched": 29,
+          "ids": 13,
+          "three": 2,
+          "same": 30,
+          "different": 13
+        },
+        "new134": {
+          "count": 29,
+          "stars": 134,
+          "matched": 37,
+          "ids": 21,
+          "three": 2,
+          "same": 30,
+          "different": 15
+        },
+        "gain": {
+          "count": 11,
+          "stars": 46,
+          "matched": 14,
+          "ids": 7,
+          "three": 1,
+          "same": 22,
+          "different": 2
+        },
+        "loss": {
+          "count": 13,
+          "stars": 46,
+          "matched": 9,
+          "ids": 6,
+          "three": 1,
+          "same": 6,
+          "different": 4
+        }
+      }
+    },
+    "broad": {
+      "stats": {
+        "one_to_many": 3,
+        "many_to_one": 0,
+        "sources": 472
+      },
+      "hit_count": 427,
+      "out": {
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 95,
+          "ids": 42,
+          "three": 13,
+          "same": 106,
+          "different": 48
+        },
+        "S": {
+          "count": 47,
+          "stars": 540,
+          "matched": 132,
+          "ids": 58,
+          "three": 17,
+          "same": 146,
+          "different": 109
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 100,
+          "ids": 43,
+          "three": 13,
+          "same": 126,
+          "different": 50
+        },
+        "new15": {
+          "count": 15,
+          "stars": 99,
+          "matched": 29,
+          "ids": 13,
+          "three": 2,
+          "same": 30,
+          "different": 13
+        },
+        "new134": {
+          "count": 29,
+          "stars": 134,
+          "matched": 37,
+          "ids": 21,
+          "three": 2,
+          "same": 30,
+          "different": 15
+        },
+        "gain": {
+          "count": 11,
+          "stars": 46,
+          "matched": 14,
+          "ids": 7,
+          "three": 1,
+          "same": 22,
+          "different": 2
+        },
+        "loss": {
+          "count": 13,
+          "stars": 46,
+          "matched": 9,
+          "ids": 6,
+          "three": 1,
+          "same": 6,
+          "different": 4
+        }
+      }
+    },
+    "p90": {
+      "stats": {
+        "one_to_many": 0,
+        "many_to_one": 0,
+        "sources": 468
+      },
+      "hit_count": 265,
+      "out": {
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 47,
+          "ids": 26,
+          "three": 5,
+          "same": 37,
+          "different": 3
+        },
+        "S": {
+          "count": 47,
+          "stars": 540,
+          "matched": 64,
+          "ids": 38,
+          "three": 6,
+          "same": 43,
+          "different": 18
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 51,
+          "ids": 28,
+          "three": 6,
+          "same": 40,
+          "different": 6
+        },
+        "new15": {
+          "count": 15,
+          "stars": 99,
+          "matched": 13,
+          "ids": 8,
+          "three": 1,
+          "same": 6,
+          "different": 1
+        },
+        "new134": {
+          "count": 29,
+          "stars": 134,
+          "matched": 17,
+          "ids": 12,
+          "three": 1,
+          "same": 6,
+          "different": 2
+        },
+        "gain": {
+          "count": 11,
+          "stars": 46,
+          "matched": 5,
+          "ids": 3,
+          "three": 1,
+          "same": 3,
+          "different": 0
+        },
+        "loss": {
+          "count": 13,
+          "stars": 46,
+          "matched": 1,
+          "ids": 1,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        }
+      }
+    },
+    "jacobi": {
+      "stats": {
+        "one_to_many": 0,
+        "many_to_one": 0,
+        "sources": 468
+      },
+      "hit_count": 259,
+      "out": {
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 84,
+          "ids": 37,
+          "three": 13,
+          "same": 99,
+          "different": 42
+        },
+        "S": {
+          "count": 47,
+          "stars": 540,
+          "matched": 105,
+          "ids": 46,
+          "three": 15,
+          "same": 131,
+          "different": 53
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 87,
+          "ids": 36,
+          "three": 13,
+          "same": 121,
+          "different": 37
+        },
+        "new15": {
+          "count": 15,
+          "stars": 99,
+          "matched": 19,
+          "ids": 8,
+          "three": 2,
+          "same": 27,
+          "different": 0
+        },
+        "new134": {
+          "count": 29,
+          "stars": 134,
+          "matched": 21,
+          "ids": 10,
+          "three": 2,
+          "same": 27,
+          "different": 0
+        },
+        "gain": {
+          "count": 11,
+          "stars": 46,
+          "matched": 10,
+          "ids": 4,
+          "three": 1,
+          "same": 21,
+          "different": 0
+        },
+        "loss": {
+          "count": 13,
+          "stars": 46,
+          "matched": 7,
+          "ids": 5,
+          "three": 1,
+          "same": 3,
+          "different": 3
+        }
+      }
+    },
+    "shift60": {
+      "stats": {
+        "one_to_many": 0,
+        "many_to_one": 0,
+        "sources": 0
+      },
+      "hit_count": 0,
+      "out": {
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "S": {
+          "count": 47,
+          "stars": 540,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "new15": {
+          "count": 15,
+          "stars": 99,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "new134": {
+          "count": 29,
+          "stars": 134,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "gain": {
+          "count": 11,
+          "stars": 46,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "loss": {
+          "count": 13,
+          "stars": 46,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        }
+      }
+    },
+    "shift-60": {
+      "stats": {
+        "one_to_many": 0,
+        "many_to_one": 0,
+        "sources": 0
+      },
+      "hit_count": 0,
+      "out": {
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "S": {
+          "count": 47,
+          "stars": 540,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "new15": {
+          "count": 15,
+          "stars": 99,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "new134": {
+          "count": 29,
+          "stars": 134,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "gain": {
+          "count": 11,
+          "stars": 46,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        },
+        "loss": {
+          "count": 13,
+          "stars": 46,
+          "matched": 0,
+          "ids": 0,
+          "three": 0,
+          "same": 0,
+          "different": 0
+        }
+      }
+    }
+  }
+}

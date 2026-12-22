@@ -2,6 +2,8 @@
 
 [简体中文](README.zh-CN.md) · [Orchard](../../README.md) · Follow-up study, 19 December 2026
 
+**22 December follow-up** · [Prior work, deletion threshold, load and multiple copies](../../rounds/02/README.md#lithium-hydride) · [Reproduce](../../rounds/02/verification.md)
+
 **Exactly 17 under full commutation.** [Table 6, p. 18 of Zahariev and Glezakou, v2](https://arxiv.org/pdf/2607.16869v2#page=18) reports a numerical lower bound giving 16 after rounding up, and a construction with 18 groups. For the 630 nonidentity Pauli words in [their public input](lih_jw.json), we give two partitions into 17 groups and rule out 16. The new lower bound uses finite combinatorics.
 
 ## From a lab question to a graph

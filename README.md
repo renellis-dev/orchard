@@ -1,6 +1,6 @@
 # Orchard · 果园
 
-[简体中文](README.zh-CN.md) · [Research plan](docs/method.md) · [Pilot](pilot/README.md) · [Updates](CHANGELOG.md) · [Contribute a question](CONTRIBUTING.md)
+[简体中文](README.zh-CN.md) · [Cross-disciplinary discovery](rounds/02/README.md) · [Knowledge diffusion](diffusion/README.md) · [Research design](docs/method.md) · [Pilot](pilot/README.md) · [Updates](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
 **How long does it take a solution to find its problem?**
 
@@ -10,13 +10,47 @@ We call these opportunities *fallen fruit*. The idea has already ripened in one 
 
 Orchard is an experiment in using AI to find these connections systematically. Our long-term goal is a research system that can read across fields, translate a problem into mathematics, try an existing method and hand a researcher **a claim they can check and a reason it might be wrong**.
 
-**Today** we have a human-guided pilot, a deliberately simple keyword baseline and offline experiments. The search and judgment still need people. We welcome corrections, prior work and independent reruns.
+## Two research programs
 
-**21 December · [Euclidean tensor geometry](cases/etg/README.md)**  Each side of a cubic bridge has ten optimal placements. How much freedom remains across the bridge? Every cross distance is forced. The normalized Ptolemaic maximum of its line graph is **64/3** with exactly **100 labelled optimizers**. The graph tensor application uses five external hypotheses. [See the graph](cases/etg/README.md#read-the-left-half-first) · [Proof](cases/etg/proof.md) · [Chinese PDF](cases/etg/paper.zh-CN.pdf) · [Verification](cases/etg/README.md#verification)
+**[Cross-disciplinary discovery](rounds/02/README.md)** asks where a mature tool from one field can change a result in another. We work with the original inputs, objectives and constraints, produce a solution, bound or counterexample, then test our search rules on fresh samples.
 
-**21 December · [Arithmetic tensor geometry](cases/atg/README.md)**  How much can four people extract using only local linear maps? Three copies of the signed tensor give **4 × 4** independent labels, with **4 × 5** impossible. In the limit, every nonzero rational parameter gives **two bits per copy**. [See the sixteen block sums](cases/atg/README.md#what-can-three-copies-do) · [Read the proof](cases/atg/proof.md) · [Chinese PDF](cases/atg/paper.zh-CN.pdf) · [Check the formal statements](cases/atg/README.md#reproduce-the-checks)
+**[The efficiency of knowledge diffusion](diffusion/README.md)** asks how long adoption takes once a method is available and the receiving field is ready. We reconstruct histories of use, publication and visibility. An earlier working program or a missed application can be a finding in its own right, even when no algorithm improves a baseline.
 
-## The first question is what counts
+The two programs can meet in one paper. Tracing DBSCAN into astronomy led us to a [2008 star catalogue](rounds/02/notes/11b.zh-CN.md). That suggested a new question. Can the published memberships of 406 stars tell us which distance the authors used?
+
+## 22 December 2026 · Round 2
+
+### What can we solve?
+
+* **[Lithium hydride](rounds/02/README.md#lithium-hydride)** still needs 17 groups after any deletion of up to 15 of its 630 terms. One specific deletion of 16 terms allows 16 groups. A [three-copy construction](rounds/02/notes/01n.zh-CN.md) uses 4,912 groups, one fewer than separate composition. [Priority on this instance](rounds/02/notes/02.zh-CN.md) remains open.
+* **[Yellow River Delta](rounds/02/README.md#yellow-river-delta)** has one optimal map under three hard 50% targets and boundary weight 10. Allow each plan to cost 0.1% more and the maximum distance between two plans lies between 574 and 591 units. This leaves the paper’s ranking of ecosystem values across targets open.
+* **[Testing discovery](rounds/02/README.md#testing-the-search-on-new-material)** yielded 27 checkable papers among 35 selected from 200. Both conservative numerical gains came from one delivery batch. In a [separate 240-paper holdout](rounds/02/tables/holdout.csv), two rules selected the same 12 papers. None crossed the preset conflict threshold in the primary pass. We report later retrievals separately.
+
+[Round 2 overview](rounds/02/README.md) · [Screening ledger](rounds/02/tables/screening.csv) · [58 technical notes in Chinese](rounds/02/README.zh-CN.md#全部札记) · [Verification guide](rounds/02/verification.md)
+
+### How much history can a search miss?
+
+![Eight methods in astronomy. In seven paired searches, the median title date was 1,133 days later. LOF has no qualifying title by the cutoff.](diffusion/astronomy.svg)
+
+Across seven methods, the earliest astronomy application found by searching titles alone was **a median of 1,133 days later** than the one found by searching both titles and abstracts. For an eighth, Local Outlier Factor, we found no qualifying title through 2025. Following citations into the full text uncovered a [2009 application](https://arxiv.org/pdf/0902.4764v1#page=4), 4,126 days before the [record found via abstracts](https://arxiv.org/pdf/2006.08238v1#page=9). These gaps measure missed history. They cannot estimate average adoption time across science.
+
+[How we measure diffusion](diffusion/README.md) · [Eight astronomy methods](diffusion/data/astronomy.csv) · [30 events and controls in quantum measurement](diffusion/data/events.csv) · [Early mapping programs](diffusion/data/forestry.csv)
+
+## Check the work
+
+With Python 3.10+ and assertions enabled, all three checks run offline after cloning.
+
+```sh
+git clone https://github.com/renellis-dev/orchard.git
+cd orchard
+python orchard.py verify diffusion
+python orchard.py verify round2
+python orchard.py verify cold-chain
+```
+
+`python orchard.py list` lists the checks. Use `python orchard.py verify round2 --full` for the complete second-round Python suite or `python orchard.py verify --full` for the standard-library checks across rounds. See the [verification guide](rounds/02/verification.md) for catalogue inputs, an additional exhaustive sweep and Lean replay. Open `rounds/02/notebook.zh-CN.html` in a browser after cloning for an offline interactive notebook in Chinese.
+
+## What counts as a better answer?
 
 A dairy cooperative can place seven cold stores. Move one from **H** to **E** and the volume at the chosen locations rises by **905 litres**. Would the network serve more milk?
 
@@ -24,13 +58,7 @@ A dairy cooperative can place seven cold stores. Move one from **H** to **E** an
 
 E was already within reach. Four collection points lose service, so the amount within 3 km **falls by 659 litres**. A perfectly good optimizer could have answered the wrong question. We kept the [failed proposal](cases/cold-chain/README.md) as a test for the next translator.
 
-Try all 137,980 choices locally. Python 3.10+ is enough.
-
-```sh
-git clone https://github.com/renellis-dev/orchard.git
-cd orchard
-python orchard.py verify cold-chain
-```
+The `cold-chain` command above tries all 137,980 choices.
 
 ## What else can a translation reveal?
 
@@ -44,7 +72,13 @@ python orchard.py verify cold-chain
 
 The [pilot ledger](pilot/index.csv) includes 100 deliberately selected papers. We fixed ten primary comparisons before computing alternatives. The cold-store example was an extra check within the 100. The measurement, wetland and both tensor geometry studies are separate follow-ups. **These numbers cannot estimate a discovery rate.**
 
-Use `python orchard.py list` to pick a subset or run `python orchard.py verify atg` and `python orchard.py verify etg --full` for the two tensor geometry studies. Run `python orchard.py verify --full` for all offline Python checks, including the second LiH checker, regeneration of three wetland certificates, the three-copy calculation from the path graph and independent interpolation of the bridge certificates. The [four-party](cases/atg/README.md#reproduce-the-checks) and [bridge](cases/etg/README.md#verification) Lean builds run separately. The [optional sampling analysis](cases/lih/diagnostic.py) uses NumPy.
+### Two studies in tensor geometry
+
+**21 December · [Euclidean tensor geometry](cases/etg/README.md)**  Each side of a cubic bridge has ten optimal placements. How much freedom remains across the bridge? Every cross distance is forced. The normalized Ptolemaic maximum of its line graph is **64/3** with exactly **100 labelled optimizers**. The graph tensor application uses five external hypotheses. [See the graph](cases/etg/README.md#read-the-left-half-first) · [Proof](cases/etg/proof.md) · [Chinese PDF](cases/etg/paper.zh-CN.pdf) · [Verification](cases/etg/README.md#verification)
+
+**21 December · [Arithmetic tensor geometry](cases/atg/README.md)**  How much can four people extract using only local linear maps? Three copies of the signed tensor give **4 × 4** independent labels, with **4 × 5** impossible. In the limit, every nonzero rational parameter gives **two bits per copy**. [See the sixteen block sums](cases/atg/README.md#what-can-three-copies-do) · [Read the proof](cases/atg/proof.md) · [Chinese PDF](cases/atg/paper.zh-CN.pdf) · [Check the formal statements](cases/atg/README.md#reproduce-the-checks)
+
+Run `python orchard.py verify atg` or `python orchard.py verify etg --full` for the finite checks. The [four-party](cases/atg/README.md#reproduce-the-checks) and [bridge](cases/etg/README.md#verification) Lean builds run separately. The [optional sampling analysis](cases/lih/diagnostic.py) uses NumPy.
 
 ## What we want to build
 
@@ -54,7 +88,7 @@ Use `python orchard.py list` to pick a subset or run `python orchard.py verify a
 4. **Test** the best comparable baseline and the proposed method on the same instance. Keep failures and ties.
 5. **Challenge** the result with a separate checker, a search for prior work and a domain expert's judgment.
 
-The next experiment is a [blind comparison under equal review budgets](docs/method.md). Can structural translation find more verifiable opportunities than keyword search? In the longer run we want to measure the delay between a method becoming usable and its first documented use in another field.
+The inner loop solves one problem. The outer loop uses missed cases, false positives and failed experiments to change the next search. Round 2 compared rules with equal numbers of review slots. One assistant still designed, judged and checked the studies. Our next test is an [independent blind comparison under equal reading budgets](docs/method.md), tracking checkable claims, comparable gains and new research questions separately.
 
 **Bring one problem.** A table, a definition of success and one constraint that outsiders tend to miss are enough to [start a discussion](CONTRIBUTING.md). A counterexample or an older reference can be just as valuable as a better score.
 

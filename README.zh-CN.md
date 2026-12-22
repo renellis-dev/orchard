@@ -1,6 +1,6 @@
 # 果园 · Orchard
 
-[English](README.md) · [研究计划](docs/method.zh-CN.md) · [首轮实验](pilot/README.zh-CN.md) · [更新记录](CHANGELOG.md) · [带一道题来](CONTRIBUTING.md)
+[English](README.md) · [跨学科发现](rounds/02/README.zh-CN.md) · [知识传播效率](diffusion/README.zh-CN.md) · [研究设计](docs/method.zh-CN.md) · [首轮](pilot/README.zh-CN.md) · [更新](CHANGELOG.md) · [参与](CONTRIBUTING.md)
 
 **一个解法，要等多久才能遇到它能解决的问题？**
 
@@ -10,11 +10,45 @@
 
 果园想用 AI 系统地寻找这样的机会。长远看，我们想做一套能持续运行的科研系统。它跨学科读论文，把具体问题翻译成数学结构，借来成熟方法做实验，最后交给研究者一条**自己能验算、也知道怎样推翻的结论**。
 
-**目前走到了哪一步？** 我们做了一轮有人参与筛选和判断的试验，留下了一个简单的关键词筛法和一组能离线复算的案例。自动检索、建模和独立审查还没有连成一套系统。
+## 两条研究线
 
-**12 月 21 日更新 · [欧氏张量几何](cases/etg/README.zh-CN.md)**　十顶点桥图的两侧各有十种最优布局，桥另一侧的距离还能任选吗？我们证明所有跨桥距离都被固定，线图的归一化托勒密极值为 **64/3**，最优距离矩阵恰有 **100 个**。相应张量指数有五项外部前提。[看图手算](cases/etg/README.zh-CN.md#先读半张图) · [证明](cases/etg/proof.zh-CN.md) · [17 页 PDF](cases/etg/paper.zh-CN.pdf) · [复核](cases/etg/README.zh-CN.md#怎样复核)
+**[跨学科发现](rounds/02/README.zh-CN.md)**　一个领域里已经成熟的工具，能在哪个具体问题上改变结果？我们在原始输入、目标和约束下给出解、界或反例，再换一批论文，检查这套找问题的方法能否重复奏效。
 
-**12 月 21 日更新 · [算术张量几何](cases/atg/README.zh-CN.md)**　四个人各做一次局部变换，从三份输入中能提取多大的两对独立标签？符号情形恰好能做到 **4 × 4**，做不到 **4 × 5**。份数增加时，每个非零有理参数的提取率都趋于 **2 比特/份**。[看 16 个分块怎样抵消](cases/atg/README.zh-CN.md#三份恰好能得到多少) · [手算证明](cases/atg/proof.zh-CN.md) · [16 页 PDF](cases/atg/paper.zh-CN.pdf) · [核验范围](cases/atg/README.zh-CN.md#两层复核)
+**[知识传播效率](diffusion/README.zh-CN.md)**　方法已经可用，另一个学科也具备使用条件后，它要走多久才会被采用？我们重建传播史，区分实际使用、公开记录与检索可见性。即便没有任何算法改进，一份更早的程序或一条被漏掉的应用也能独立构成研究结果。
+
+两条线会在同一篇论文相遇。追查 DBSCAN 何时走入天文学，我们找到了[一张 2008 年的星表](rounds/02/notes/11b.zh-CN.md)。它又带来一道新题。仅凭 406 颗星的分组名单，能反推出作者当时用了什么距离吗？
+
+## 2026 年 12 月 22 日 · 第二轮
+
+### 能解决哪些问题？
+
+* **[氢化锂](rounds/02/notes/01d.zh-CN.md)**　在这份 630 项的固定输入上，任意删掉至多 15 项仍需 17 组。存在恰好删 16 项就能降到 16 组的方案。三份联合处理已构造出[4,912 组的方案](rounds/02/notes/01n.zh-CN.md)，比逐份拼接少一组。[同图优先权仍待复核](rounds/02/notes/02.zh-CN.md)。
+* **[黄河三角洲](rounds/02/notes/03.zh-CN.md)**　三个保护目标各取 50%、边界权重为 10 的硬约束重建有唯一最优图。若每张图的规划分数允许比最优差 0.1%，[两图最多能相差 574 至 591 个地块](rounds/02/notes/03c.zh-CN.md)。原研究的跨档生态估值排名是另一个问题。
+* **[发现能力](rounds/02/notes/07.zh-CN.md)**　四批 200 篇里，35 篇入选，27 篇能实质核查。保守口径下的两项数值改善出自同一批配送研究。[另留出的 240 篇](rounds/02/notes/14.zh-CN.md)中，两种规则在主分析里挑中相同的 12 篇，无一达到预设冲突阈值。补取全文后的线索另记。
+
+[第二轮全览与 58 篇札记](rounds/02/README.zh-CN.md) · [筛选台账](rounds/02/tables/screening.csv) · [离线交互札记](rounds/02/notebook.zh-CN.html) · [复核指南](rounds/02/verification.md)
+
+### 改变检索方式，传播史会改写多少？
+
+![八种算法的天文应用日期。七种有两个日期，按题名搜中位晚 1,133 天。LOF 只有一端有日期。](diffusion/astronomy.zh-CN.svg)
+
+七种可配对的算法，单查题名找到的天文应用比同时查题名和摘要**中位晚 1,133 天**。另一个例子更能说明问题。LOF 在 2025 年末仍没有合格的题名命中。沿引文查全文，却发现[2009 年的实际应用](https://arxiv.org/pdf/0902.4764v1#page=4)，比[按摘要找到的记录](https://arxiv.org/pdf/2006.08238v1#page=9)早 4,126 天。这个差距衡量检索漏掉的历史，无法据此估计科学界的平均采用速度。
+
+[传播研究与测量方法](diffusion/README.zh-CN.md) · [天文八法](diffusion/data/astronomy.zh-CN.csv) · [量子测量的 30 条事件与对照](diffusion/data/events.zh-CN.csv) · [森林制图的早期程序](diffusion/data/forestry.csv)
+
+## 自己复算
+
+使用 Python 3.10 或更新版本，保留断言。下载仓库后，以下三项均可离线运行。
+
+```sh
+git clone https://github.com/renellis-dev/orchard.git
+cd orchard
+python orchard.py verify diffusion
+python orchard.py verify round2
+python orchard.py verify cold-chain
+```
+
+`python orchard.py list` 列出全部入口。`python orchard.py verify round2 --full` 运行第二轮完整 Python 检查，`python orchard.py verify --full` 覆盖历轮标准库检查。重建星表、额外穷举和 Lean 重放见[第二轮复核指南](rounds/02/verification.md)。克隆后用浏览器打开 `rounds/02/notebook.zh-CN.html` 可离线切换筛选条件与规划参数。
 
 ## 先弄明白，谁的奶算进去
 
@@ -24,13 +58,7 @@
 
 E 原本就有别的冷库可以服务。H 一撤，四个收奶点附近都没有冷库了。按 3 公里内能覆盖的奶量去算，反倒**少了 659 升**。就算把题解到了最优，也可能从翻译题目的那一步就走错了。我们把[这个失败的提案](cases/cold-chain/README.zh-CN.md)留下来，专门考下一版翻译器。
 
-只要有 Python 3.10 或更新版本，就能在自己电脑上把 137,980 种选法全算一遍。
-
-```sh
-git clone https://github.com/renellis-dev/orchard.git
-cd orchard
-python orchard.py verify cold-chain
-```
+上面的 `cold-chain` 命令会枚举全部 137,980 种选法。
 
 ## 把问题翻译好，还能看到什么？
 
@@ -44,7 +72,13 @@ python orchard.py verify cold-chain
 
 [首轮账本](pilot/screening.zh-CN.csv)收了 100 篇有意挑选的论文。我们先定下十篇主试和各自的比较指标，再求替代解。冷库题来自这 100 篇，属于筛查后加试。氢化锂、湿地和两项张量几何研究单列。**这批数字不能用来估计科研发现的命中率。**
 
-运行 `python orchard.py list` 查看单项入口。`python orchard.py verify atg` 与 `python orchard.py verify etg --full` 分别核验算术和欧氏张量几何。`python orchard.py verify --full` 用标准库离线跑全部 Python 检查，含氢化锂的第二套验算、湿地的三份证书重建，从路径图重算三份簇态的提取，以及重建桥图的整数证书恒等式。Lean 工程单独运行，见[四方提取](cases/atg/README.zh-CN.md#两层复核)和[桥图](cases/etg/README.zh-CN.md#怎样复核)。[采样代价分析](cases/lih/diagnostic.py)另需 NumPy。
+### 张量几何的两项研究
+
+**12 月 21 日更新 · [欧氏张量几何](cases/etg/README.zh-CN.md)**　十顶点桥图的两侧各有十种最优布局，桥另一侧的距离还能任选吗？我们证明所有跨桥距离都被固定，线图的归一化托勒密极值为 **64/3**，最优距离矩阵恰有 **100 个**。相应张量指数有五项外部前提。[看图手算](cases/etg/README.zh-CN.md#先读半张图) · [证明](cases/etg/proof.zh-CN.md) · [17 页 PDF](cases/etg/paper.zh-CN.pdf) · [复核](cases/etg/README.zh-CN.md#怎样复核)
+
+**12 月 21 日更新 · [算术张量几何](cases/atg/README.zh-CN.md)**　四个人各做一次局部变换，从三份输入中能提取多大的两对独立标签？符号情形恰好能做到 **4 × 4**，做不到 **4 × 5**。份数增加时，每个非零有理参数的提取率都趋于 **2 比特/份**。[看 16 个分块怎样抵消](cases/atg/README.zh-CN.md#三份恰好能得到多少) · [手算证明](cases/atg/proof.zh-CN.md) · [16 页 PDF](cases/atg/paper.zh-CN.pdf) · [核验范围](cases/atg/README.zh-CN.md#两层复核)
+
+运行 `python orchard.py verify atg` 或 `python orchard.py verify etg --full` 复核有限计算。Lean 项目见[四方提取](cases/atg/README.zh-CN.md#两层复核)和[桥图](cases/etg/README.zh-CN.md#怎样复核)。[采样代价分析](cases/lih/diagnostic.py)另需 NumPy。
 
 ## 从一次捡果子，到一套长期实验
 
@@ -54,7 +88,7 @@ python orchard.py verify cold-chain
 4. **实测**　在同一实例上复算最强可比基线和候选解。失败、持平、无法复现都留记录。
 5. **审查**　另写程序验解，另找人查先例，最后请领域研究者判断这个差别有没有意义。
 
-下一轮先做[同等审查预算下的盲测](docs/method.zh-CN.md)，看看按数学结构找问题，能否比搜关键词找到更多经得起复核的机会。再往后，我们希望量出一段时间——从一种方法具备应用条件，到另一个学科留下使用它的记录，究竟隔了多久？
+内循环解决一道题。外循环保留漏检、误判和失败，修改下一次选题规则。第二轮已经比较过等额名次下的规则，筛选、判读和多套复算仍由同一助手完成。下一步是[同等阅读预算下的独立盲审](docs/method.zh-CN.md)，分开评价可核查、同条件改善和衍生的新命题。
 
 **欢迎带一道题来。** 一张表、一句怎样算更好、一个外行最容易漏掉的限制，就足够[开始讨论](CONTRIBUTING.md)。能推翻现有解释的反例，或一篇更早的文献，也同样有价值。
 

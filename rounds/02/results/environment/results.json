@@ -1,0 +1,338 @@
+{
+  "F": {
+    "n": 10,
+    "auditable": 5,
+    "T": {
+      "hits": 3,
+      "size": 3,
+      "cases": [
+        "P11",
+        "P18",
+        "P21"
+      ],
+      "above": 0,
+      "limit": 11,
+      "tie": 4,
+      "open": 3,
+      "low": 3,
+      "high": 3
+    },
+    "G": {
+      "hits": 3,
+      "size": 3,
+      "cases": [
+        "P11",
+        "P18",
+        "P21"
+      ],
+      "above": 1,
+      "limit": 11,
+      "tie": 4,
+      "open": 2,
+      "low": 3,
+      "high": 3
+    },
+    "both": {
+      "hits": 3,
+      "size": 3,
+      "cases": [
+        "P11",
+        "P18",
+        "P21"
+      ]
+    },
+    "TorG": {
+      "hits": 3,
+      "size": 3,
+      "cases": [
+        "P11",
+        "P18",
+        "P21"
+      ]
+    },
+    "Tonly": {
+      "hits": 0,
+      "size": 0,
+      "cases": []
+    },
+    "Gonly": {
+      "hits": 0,
+      "size": 0,
+      "cases": []
+    },
+    "neither": {
+      "hits": 2,
+      "size": 7,
+      "cases": [
+        "P02",
+        "P06",
+        "P07",
+        "P09",
+        "P13",
+        "P23",
+        "P28"
+      ]
+    }
+  },
+  "G": {
+    "n": 10,
+    "auditable": 5,
+    "T": {
+      "hits": 3,
+      "size": 3,
+      "cases": [
+        "P16",
+        "P20",
+        "P24"
+      ],
+      "above": 2,
+      "limit": 11,
+      "tie": 3,
+      "open": 1,
+      "low": 2,
+      "high": 3
+    },
+    "G": {
+      "hits": 3,
+      "size": 3,
+      "cases": [
+        "P16",
+        "P20",
+        "P24"
+      ],
+      "above": 2,
+      "limit": 11,
+      "tie": 1,
+      "open": 1,
+      "low": 3,
+      "high": 3
+    },
+    "both": {
+      "hits": 3,
+      "size": 3,
+      "cases": [
+        "P16",
+        "P20",
+        "P24"
+      ]
+    },
+    "TorG": {
+      "hits": 3,
+      "size": 3,
+      "cases": [
+        "P16",
+        "P20",
+        "P24"
+      ]
+    },
+    "Tonly": {
+      "hits": 0,
+      "size": 0,
+      "cases": []
+    },
+    "Gonly": {
+      "hits": 0,
+      "size": 0,
+      "cases": []
+    },
+    "neither": {
+      "hits": 2,
+      "size": 7,
+      "cases": [
+        "P03",
+        "P08",
+        "P10",
+        "P12",
+        "P19",
+        "P22",
+        "P30"
+      ]
+    }
+  },
+  "S": {
+    "n": 10,
+    "auditable": 3,
+    "T": {
+      "hits": 2,
+      "size": 3,
+      "cases": [
+        "P14",
+        "P15",
+        "P17"
+      ],
+      "above": 1,
+      "limit": 11,
+      "tie": 2,
+      "open": 2,
+      "low": 2,
+      "high": 2
+    },
+    "G": {
+      "hits": 3,
+      "size": 3,
+      "cases": [
+        "P04",
+        "P14",
+        "P15"
+      ],
+      "above": 2,
+      "limit": 8,
+      "tie": 1,
+      "open": 1,
+      "low": 3,
+      "high": 3
+    },
+    "both": {
+      "hits": 2,
+      "size": 2,
+      "cases": [
+        "P14",
+        "P15"
+      ]
+    },
+    "TorG": {
+      "hits": 3,
+      "size": 4,
+      "cases": [
+        "P04",
+        "P14",
+        "P15",
+        "P17"
+      ]
+    },
+    "Tonly": {
+      "hits": 0,
+      "size": 1,
+      "cases": [
+        "P17"
+      ]
+    },
+    "Gonly": {
+      "hits": 1,
+      "size": 1,
+      "cases": [
+        "P04"
+      ]
+    },
+    "neither": {
+      "hits": 0,
+      "size": 6,
+      "cases": [
+        "P01",
+        "P05",
+        "P25",
+        "P26",
+        "P27",
+        "P29"
+      ]
+    }
+  },
+  "all": {
+    "n": 30,
+    "auditable": 13,
+    "T": {
+      "hits": 8,
+      "size": 9,
+      "cases": [
+        "P11",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P20",
+        "P21",
+        "P24"
+      ],
+      "low": 7,
+      "high": 8
+    },
+    "G": {
+      "hits": 9,
+      "size": 9,
+      "cases": [
+        "P04",
+        "P11",
+        "P14",
+        "P15",
+        "P16",
+        "P18",
+        "P20",
+        "P21",
+        "P24"
+      ],
+      "low": 9,
+      "high": 9
+    },
+    "both": {
+      "hits": 8,
+      "size": 8,
+      "cases": [
+        "P11",
+        "P14",
+        "P15",
+        "P16",
+        "P18",
+        "P20",
+        "P21",
+        "P24"
+      ]
+    },
+    "TorG": {
+      "hits": 9,
+      "size": 10,
+      "cases": [
+        "P04",
+        "P11",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P20",
+        "P21",
+        "P24"
+      ]
+    },
+    "Tonly": {
+      "hits": 0,
+      "size": 1,
+      "cases": [
+        "P17"
+      ]
+    },
+    "Gonly": {
+      "hits": 1,
+      "size": 1,
+      "cases": [
+        "P04"
+      ]
+    },
+    "neither": {
+      "hits": 4,
+      "size": 20,
+      "cases": [
+        "P01",
+        "P02",
+        "P03",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P12",
+        "P13",
+        "P19",
+        "P22",
+        "P23",
+        "P25",
+        "P26",
+        "P27",
+        "P28",
+        "P29",
+        "P30"
+      ]
+    }
+  }
+}

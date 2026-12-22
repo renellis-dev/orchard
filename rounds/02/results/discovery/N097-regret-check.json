@@ -1,0 +1,82 @@
+{
+  "False": {
+    "horizon": 1599,
+    "second_horizon": 1601,
+    "reference_floor": 1620,
+    "trials": 7,
+    "full_paths_visited": {
+      "BGFACDE": 9,
+      "BGFAECD": 17,
+      "BGFEACD": 10,
+      "CGFABED": 6,
+      "CGFAEBD": 6,
+      "CGFBAED": 6,
+      "CGFEABD": 6
+    },
+    "regret": 6,
+    "all_others_at_least": 7,
+    "two_adversaries": [
+      [
+        1598,
+        1592,
+        1592
+      ],
+      [
+        1591,
+        1598,
+        1591
+      ]
+    ]
+  },
+  "True": {
+    "horizon": 1598,
+    "second_horizon": 1601,
+    "reference_floor": 1620,
+    "trials": 7,
+    "full_paths_visited": {
+      "BGFACDE": 9,
+      "BGFAECD": 15,
+      "BGFEACD": 10,
+      "CGFABED": 5,
+      "CGFAEBD": 5,
+      "CGFBAED": 5,
+      "CGFEABD": 5
+    },
+    "regret": 5,
+    "all_others_at_least": 7,
+    "two_adversaries": [
+      [
+        1597,
+        1592,
+        1592
+      ],
+      [
+        1591,
+        1598,
+        1591
+      ]
+    ]
+  },
+  "four_tables": {
+    "BGFACED": [
+      [
+        79681,
+        "BGFAECD"
+      ],
+      [
+        79832,
+        "BGFACED"
+      ]
+    ],
+    "BGFAECD": [
+      [
+        79563,
+        "BGFACED"
+      ],
+      [
+        79763,
+        "BGFAECD"
+      ]
+    ]
+  }
+}

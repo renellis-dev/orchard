@@ -1,6 +1,6 @@
 # How would we know Orchard works?
 
-[简体中文](method.zh-CN.md) · [Orchard](../README.md) · Research agenda, 21 December 2026
+[简体中文](method.zh-CN.md) · [Orchard](../README.md) · [Discovery](../rounds/02/README.md) · [Knowledge diffusion](../diffusion/README.md) · 22 December 2026
 
 An old algorithm can supply a useful answer in a new setting. An extra visit to the appendix can also dissolve the entire opportunity. Orchard has to be good at both.
 
@@ -8,7 +8,7 @@ Our starting point is Don R. Swanson's [*Undiscovered Public Knowledge* (1986)](
 
 ## What we mean by a transfer
 
-Suppose a paper says “cover more farms with seven collection points.” The phrase suggests a facility-location model. Before searching for algorithms, write down which farms are served by each site. Would adding a second site that serves the same farm double its contribution? Would a closed road invalidate a radius based on straight-line distance? Is the volume at a selected point a proxy for the volume within reach?
+Suppose a paper says “cover more milk producers with seven collection points.” The phrase suggests a facility-location model. Before searching for algorithms, write down which producers are served by each site. Would adding a second site that serves the same producer double its contribution? Would a closed road invalidate a radius based on straight-line distance? Is the volume at a selected point a proxy for the volume within reach?
 
 Each answer changes the problem. A useful translation preserves both **the decisions a domain expert can make** and **the ordering of those decisions by the original criterion**.
 
@@ -58,11 +58,13 @@ The [Euclidean tensor geometry case](../cases/etg/README.md) illustrates an obse
 
 The results changed the next question. A positive definite remainder measured how far a placement could deviate from an optimizer. A zero of the mass polynomial determined all cross distances. Together these gave a family of graphs with exact optima and a [uniform stability theorem](../cases/etg/lean/Stability.lean).
 
-## The next experiment
+## Testing discovery
 
 **Hypothesis.** Given equal access to sources and equal review budgets, structural translation will deliver more verifiable transfers than the [keyword baseline](../pilot/screen.py). The first batch was used while designing the rules. It is training material for this question.
 
-The following is a design proposal. No results from this experiment are reported here.
+[Round 2](../rounds/02/README.md) tested explicit ranking rules. With equal numbers of review slots the winner depended on the sample, access and endpoint. Structure helped find computable tables in a set of 426 mapping papers. An arithmetic alert and a structural rule picked the same 12 records in the primary pass on a new holdout of 240. Later retrievals and new theorems are separate outcomes.
+
+The independent blind experiment below remains a proposal. It calls for independent readers, equal reading time and an explicit audit sample.
 
 1. **Calibrate on withheld cases.** Hide names and solutions of previously documented transfers. Pair each with a near miss where changing just one condition invalidates the method. Record recovery, abstention and false accepts. Keep calibration cases out of the field sample.
 2. **Freeze a new pool.** Before scoring, publish the window, sources, inclusion rules, duplicate handling, method versions, budgets, improvement thresholds and tie policy. Exclude known pilot instances and translated duplicates.
@@ -72,14 +74,13 @@ The following is a design proposal. No results from this experiment are reported
 
 Report the number of verified findings per human review hour, per CPU hour and per unit of spending, with each denominator recorded separately. Time spent on retrieval failures and unsuccessful trials counts. If the structure-first arm only improves plausible-sounding matches, or its advantage disappears under the same budget, revise the translator before expanding the search.
 
-## How long was the fruit on the ground?
+## Measuring the efficiency of knowledge diffusion
 
-A date on a methods paper is insufficient. For each documented transfer we would trace three events.
+[Knowledge diffusion](../diffusion/README.md) has its own sampling units, timing rules and falsifiable questions. Even an already optimal solution can inform a study of adoption. Begin with one method, receiving field and task. Define which versions are equivalent and what counts as an application. Retain negative searches and missed cases.
 
-1. The method and the assumptions it needs became public.
-2. The target problem had usable data, adequate compute and a sufficiently precise formulation.
-3. A compatible application first appeared in the record we could locate.
+1. Date method availability and target readiness, including data and compute. Use the later date as the candidate starting point.
+2. Track actual use, released code, worked reports, paper comparisons and the dates of applications located through each search separately. Use bounds or mark unknowns when appropriate.
+3. Hold the search window and review budget fixed. Compare names, equations, procedures and citations as ways of finding applications. Report days recovered, changes in order and records still missing at the cutoff.
+4. When an earlier source turns up, retain the old search output alongside the correction and how it surfaced. Analyze each frozen sample on its own terms.
 
-Measure from the **later** of the first two events. Keep ranges for uncertain dates. Treat an application still missing at the search cutoff as censored. The earliest located record can postdate actual use. Private adoption, translation choices and indexing all bias the observed delay.
-
-Only a prospective sample including failures could support a population estimate. For now we can ask which assumptions made a particular connection possible, and leave enough evidence for someone to tell us we missed an earlier one.
+[Astronomy](../diffusion/data/astronomy.csv), [quantum measurement](../diffusion/data/events.csv) and [forest mapping](../diffusion/data/forestry.csv) illustrate how fields searched, software versions and endpoints change the record. Estimating adoption delays for a broader population requires a representative design and explicit treatment of unobserved uses.

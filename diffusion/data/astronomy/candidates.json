@@ -1,0 +1,1093 @@
+[
+  {
+    "method": "DBSCAN",
+    "arm": "A",
+    "idx": 1,
+    "id": "0807.0895",
+    "pub": "2008-07-06T09:47:38Z",
+    "version": "0807.0895v1",
+    "title": "A revisit to agglomerates of early-type Hipparcos stars",
+    "cats": [
+      "astro-ph"
+    ]
+  },
+  {
+    "method": "DBSCAN",
+    "arm": "A",
+    "idx": 2,
+    "id": "1210.0522",
+    "pub": "2012-10-01T19:56:19Z",
+    "version": "1210.0522v1",
+    "title": "gamma-ray DBSCAN: a clustering algorithm applied to Fermi-LAT gamma-ray data. I. Detection performances with real and simulated data",
+    "cats": [
+      "astro-ph.IM",
+      "astro-ph.HE"
+    ]
+  },
+  {
+    "method": "DBSCAN",
+    "arm": "A",
+    "idx": 3,
+    "id": "1304.5524",
+    "pub": "2013-04-19T20:00:00Z",
+    "version": "1304.5524v1",
+    "title": "A Clustering Analysis of the Morphology of the 130 GeV Gamma-Ray Feature",
+    "cats": [
+      "astro-ph.HE",
+      "hep-ph"
+    ]
+  },
+  {
+    "method": "DBSCAN",
+    "arm": "A",
+    "idx": 4,
+    "id": "1312.5377",
+    "pub": "2013-12-19T00:38:46Z",
+    "version": "1312.5377v1",
+    "title": "Clusters, Groups, and Filaments in the Chandra Deep Field-South up to Redshift 1",
+    "cats": [
+      "astro-ph.CO"
+    ]
+  },
+  {
+    "method": "DBSCAN",
+    "arm": "A",
+    "idx": 5,
+    "id": "1506.06947",
+    "pub": "2015-06-23T11:24:12Z",
+    "version": "1506.06947v2",
+    "title": "The Detection of Fermi AGN above 100 GeV using Clustering Analysis",
+    "cats": [
+      "astro-ph.HE"
+    ]
+  },
+  {
+    "method": "DBSCAN",
+    "arm": "A",
+    "idx": 6,
+    "id": "1605.04309",
+    "pub": "2016-05-13T20:00:01Z",
+    "version": "1605.04309v1",
+    "title": "The PCA Lens-Finder: application to CFHTLS",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.CO"
+    ]
+  },
+  {
+    "method": "DBSCAN",
+    "arm": "T",
+    "idx": 1,
+    "id": "1210.0522",
+    "pub": "2012-10-01T19:56:19Z",
+    "version": "1210.0522v1",
+    "title": "gamma-ray DBSCAN: a clustering algorithm applied to Fermi-LAT gamma-ray data. I. Detection performances with real and simulated data",
+    "cats": [
+      "astro-ph.IM",
+      "astro-ph.HE"
+    ]
+  },
+  {
+    "method": "DBSCAN",
+    "arm": "T",
+    "idx": 2,
+    "id": "1902.08201",
+    "pub": "2019-02-21T19:00:00Z",
+    "version": "1902.08201v2",
+    "title": "Blind chemical tagging with DBSCAN: prospects for spectroscopic surveys",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "DBSCAN",
+    "arm": "T",
+    "idx": 3,
+    "id": "2011.10574",
+    "pub": "2020-11-20T13:17:30Z",
+    "version": "2011.10574v1",
+    "title": "S2D2: Small-scale Significant substructure DBSCAN Detection I. NESTs detection in 2D star-forming regions",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "DBSCAN",
+    "arm": "T",
+    "idx": 4,
+    "id": "2206.00249",
+    "pub": "2022-06-01T06:11:12Z",
+    "version": "2206.00249v1",
+    "title": "Low mass young stars in the Milky Way unveiled by DBSCAN and Gaia EDR3. Mapping the star forming regions within 1.5 Kpc",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "DBSCAN",
+    "arm": "T",
+    "idx": 5,
+    "id": "2404.10477",
+    "pub": "2024-04-16T11:38:55Z",
+    "version": "2404.10477v1",
+    "title": "Membership determination in open clusters using the DBSCAN Clustering Algorithm",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "A",
+    "idx": 1,
+    "id": "1805.09029",
+    "pub": "2018-05-23T09:35:20Z",
+    "version": "1805.09029v1",
+    "title": "Ultraviolet and optical view of galaxies in the Coma Supercluster",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "A",
+    "idx": 2,
+    "id": "1902.07600",
+    "pub": "2019-02-20T15:37:05Z",
+    "version": "1902.07600v2",
+    "title": "A census of $ρ$ Oph candidate members from Gaia DR2",
+    "cats": [
+      "astro-ph.EP",
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "A",
+    "idx": 3,
+    "id": "1908.02972",
+    "pub": "2019-08-08T08:22:57Z",
+    "version": "1908.02972v1",
+    "title": "Gaia DR2 white dwarfs in the Hercules stream",
+    "cats": [
+      "astro-ph.SR",
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "A",
+    "idx": 4,
+    "id": "1909.08924",
+    "pub": "2019-09-19T11:47:51Z",
+    "version": "1909.08924v1",
+    "title": "Multiple retrograde substructures in the Galactic halo: A shattered view of Galactic history",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "A",
+    "idx": 5,
+    "id": "1911.05107",
+    "pub": "2019-11-12T19:18:57Z",
+    "version": "1911.05107v1",
+    "title": "Unsupervised star, galaxy, qso classification: Application of HDBSCAN",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.CO",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "A",
+    "idx": 6,
+    "id": "2008.04666",
+    "pub": "2020-08-11T12:39:38Z",
+    "version": "2008.04666v1",
+    "title": "Unsupervised machine learning for transient discovery in Deeper, Wider, Faster light curves",
+    "cats": [
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "T",
+    "idx": 1,
+    "id": "1911.05107",
+    "pub": "2019-11-12T19:18:57Z",
+    "version": "1911.05107v1",
+    "title": "Unsupervised star, galaxy, qso classification: Application of HDBSCAN",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.CO",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "T",
+    "idx": 2,
+    "id": "2403.01030",
+    "pub": "2024-03-01T23:35:18Z",
+    "version": "2403.01030v3",
+    "title": "Bayesian characterization of the young open cluster NGC 6383 using HDBSCAN and Gaia DR3",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "T",
+    "idx": 3,
+    "id": "2406.11611",
+    "pub": "2024-06-17T14:58:23Z",
+    "version": "2406.11611v2",
+    "title": "Wide Area VISTA Extra-galactic Survey (WAVES): Unsupervised star-galaxy separation on the WAVES-Wide photometric input catalogue using UMAP and ${\\rm{\\scriptsize HDBSCAN}}$",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "T",
+    "idx": 4,
+    "id": "2507.01501",
+    "pub": "2025-07-02T09:04:44Z",
+    "version": "2507.01501v1",
+    "title": "Meteoroid stream identification with HDBSCAN unsupervised clustering algorithm",
+    "cats": [
+      "astro-ph.EP",
+      "astro-ph.IM",
+      "cs.LG"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "T",
+    "idx": 5,
+    "id": "2509.09839",
+    "pub": "2025-09-11T20:39:52Z",
+    "version": "2509.09839v2",
+    "title": "Optimized HDBSCAN clustering for reconstructing the merger history of the Milky Way: applications and limitations",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "HDBSCAN",
+    "arm": "T",
+    "idx": 6,
+    "id": "2510.21042",
+    "pub": "2025-10-23T22:52:19Z",
+    "version": "2510.21042v2",
+    "title": "Uncovering Solar Wind Phenomena with iSAX, HDBSCAN, Human-in-the-loop and PSP Observations",
+    "cats": [
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "A",
+    "idx": 1,
+    "id": "1612.02242",
+    "pub": "2016-12-07T13:44:27Z",
+    "version": "1612.02242v2",
+    "title": "The Galah Survey: Classification and diagnostics with t-SNE reduction of spectral information",
+    "cats": [
+      "astro-ph.SR",
+      "astro-ph.GA",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "A",
+    "idx": 2,
+    "id": "1703.09362",
+    "pub": "2017-03-28T01:07:55Z",
+    "version": "1703.09362v1",
+    "title": "Gaia Eclipsing Binary and Multiple Systems. A study of detectability and classification of eclipsing binaries with Gaia",
+    "cats": [
+      "astro-ph.IM",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "A",
+    "idx": 3,
+    "id": "1704.05695",
+    "pub": "2017-04-19T11:23:39Z",
+    "version": "1704.05695v1",
+    "title": "Very metal-poor stars observed by the RAVE survey",
+    "cats": [
+      "astro-ph.SR",
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "A",
+    "idx": 4,
+    "id": "1705.11049",
+    "pub": "2017-05-31T12:10:27Z",
+    "version": "1705.11049v2",
+    "title": "Climbing the cosmic ladder with stellar twins in RAVE with Gaia",
+    "cats": [
+      "astro-ph.SR",
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "A",
+    "idx": 5,
+    "id": "1709.00794",
+    "pub": "2017-09-04T02:57:18Z",
+    "version": "1709.00794v1",
+    "title": "The GALAH survey: Chemical Tagging of Star Clusters and New Members in the Pleiades",
+    "cats": [
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "A",
+    "idx": 6,
+    "id": "1803.09341",
+    "pub": "2018-03-25T21:11:17Z",
+    "version": "1803.09341v2",
+    "title": "Dissecting stellar chemical abundance space with t-SNE",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "T",
+    "idx": 1,
+    "id": "1612.02242",
+    "pub": "2016-12-07T13:44:27Z",
+    "version": "1612.02242v2",
+    "title": "The Galah Survey: Classification and diagnostics with t-SNE reduction of spectral information",
+    "cats": [
+      "astro-ph.SR",
+      "astro-ph.GA",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "T",
+    "idx": 2,
+    "id": "1803.09341",
+    "pub": "2018-03-25T21:11:17Z",
+    "version": "1803.09341v2",
+    "title": "Dissecting stellar chemical abundance space with t-SNE",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "T",
+    "idx": 3,
+    "id": "1901.09719",
+    "pub": "2019-01-28T14:57:30Z",
+    "version": "1901.09719v1",
+    "title": "A new metric to quantify the similarity between planetary systems - application to dimensionality reduction using T-SNE",
+    "cats": [
+      "astro-ph.EP"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "T",
+    "idx": 4,
+    "id": "2010.13037",
+    "pub": "2020-10-25T05:09:40Z",
+    "version": "2010.13037v1",
+    "title": "Powerful t-SNE technique leading to clear separation of type-2 AGN and HII galaxies in BPT diagrams",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "T",
+    "idx": 5,
+    "id": "2011.06103",
+    "pub": "2020-11-11T22:32:21Z",
+    "version": "2011.06103v1",
+    "title": "Sketch and Scale: Geo-distributed tSNE and UMAP",
+    "cats": [
+      "cs.DC",
+      "astro-ph.SR",
+      "cs.LG"
+    ]
+  },
+  {
+    "method": "tSNE",
+    "arm": "T",
+    "idx": 6,
+    "id": "2011.13214",
+    "pub": "2020-11-26T10:17:12Z",
+    "version": "2011.13214v1",
+    "title": "Classification of High-resolution Solar Hα Spectra using t-distributed Stochastic Neighbor Embedding",
+    "cats": [
+      "astro-ph.SR",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "A",
+    "idx": 1,
+    "id": "1909.10963",
+    "pub": "2019-09-24T14:43:21Z",
+    "version": "1909.10963v2",
+    "title": "Identifying galaxies, quasars, and stars with machine learning: A new catalogue of classifications for 111 million SDSS sources without spectra",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "A",
+    "idx": 2,
+    "id": "1910.03085",
+    "pub": "2019-10-04T08:43:56Z",
+    "version": "1910.03085v1",
+    "title": "Correlation of Auroral Dynamics and GNSS Scintillation with an Autoencoder",
+    "cats": [
+      "physics.space-ph",
+      "astro-ph.IM",
+      "cs.LG"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "A",
+    "idx": 3,
+    "id": "2006.07325",
+    "pub": "2020-06-12T17:06:05Z",
+    "version": "2006.07325v2",
+    "title": "Turbulence, Coherence and Collapse: Three Phases for Core Evolution",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "A",
+    "idx": 4,
+    "id": "2006.13948",
+    "pub": "2020-06-24T18:00:03Z",
+    "version": "2006.13948v1",
+    "title": "Extracting the main trend in a dataset: the Sequencer algorithm",
+    "cats": [
+      "cs.LG",
+      "astro-ph.IM",
+      "stat.ML"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "A",
+    "idx": 5,
+    "id": "2011.04346",
+    "pub": "2020-11-09T11:19:32Z",
+    "version": "2011.04346v1",
+    "title": "Wavelength Dependence of Image Quality Metrics and Seeing Parameters and their Relation to Adaptive Optics Performance",
+    "cats": [
+      "astro-ph.IM",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "A",
+    "idx": 6,
+    "id": "2011.06103",
+    "pub": "2020-11-11T22:32:21Z",
+    "version": "2011.06103v1",
+    "title": "Sketch and Scale: Geo-distributed tSNE and UMAP",
+    "cats": [
+      "cs.DC",
+      "astro-ph.SR",
+      "cs.LG"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "T",
+    "idx": 1,
+    "id": "2011.06103",
+    "pub": "2020-11-11T22:32:21Z",
+    "version": "2011.06103v1",
+    "title": "Sketch and Scale: Geo-distributed tSNE and UMAP",
+    "cats": [
+      "cs.DC",
+      "astro-ph.SR",
+      "cs.LG"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "T",
+    "idx": 2,
+    "id": "2406.11611",
+    "pub": "2024-06-17T14:58:23Z",
+    "version": "2406.11611v2",
+    "title": "Wide Area VISTA Extra-galactic Survey (WAVES): Unsupervised star-galaxy separation on the WAVES-Wide photometric input catalogue using UMAP and ${\\rm{\\scriptsize HDBSCAN}}$",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "T",
+    "idx": 3,
+    "id": "2406.15555",
+    "pub": "2024-06-21T18:00:03Z",
+    "version": "2406.15555v1",
+    "title": "Reconsidering the dynamical states of galaxy clusters using PCA and UMAP",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "T",
+    "idx": 4,
+    "id": "2408.01220",
+    "pub": "2024-08-02T12:17:37Z",
+    "version": "2408.01220v1",
+    "title": "A study of the dynamical structures in a Dark Matter Halo using UMAP",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.CO"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "T",
+    "idx": 5,
+    "id": "2512.09032",
+    "pub": "2025-12-09T19:00:03Z",
+    "version": "2512.09032v3",
+    "title": "Optimizing Photometric Redshift Training Sets I: Efficient Compression of the Galaxy Color-Redshift Relation with UMAP",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "UMAP",
+    "arm": "T",
+    "idx": 6,
+    "id": "2512.15137",
+    "pub": "2025-12-17T06:56:14Z",
+    "version": "2512.15137v2",
+    "title": "An updated efficient galaxy morphology classification model based on ConvNeXt encoding with UMAP dimensionality reduction",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "LOF",
+    "arm": "A",
+    "idx": 1,
+    "id": "2006.08238",
+    "pub": "2020-06-15T09:18:31Z",
+    "version": "2006.08238v1",
+    "title": "Comparison of outlier detection methods on astronomical image data",
+    "cats": [
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "LOF",
+    "arm": "A",
+    "idx": 2,
+    "id": "2107.02337",
+    "pub": "2021-07-06T01:23:44Z",
+    "version": "2107.02337v1",
+    "title": "Study on Outliers in the Big Stellar Spectral Dataset of the Fifth Data Release (DR5) of the Large Sky Area Multi-Object Fiber Spectroscopic Telescope (LAMOST)",
+    "cats": [
+      "astro-ph.SR",
+      "astro-ph.GA",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "LOF",
+    "arm": "A",
+    "idx": 3,
+    "id": "2107.08822",
+    "pub": "2021-07-15T00:35:37Z",
+    "version": "2107.08822v1",
+    "title": "The maximum mass of neutron stars may be higher than expected: an inference from binary systems",
+    "cats": [
+      "astro-ph.HE",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "LOF",
+    "arm": "A",
+    "idx": 4,
+    "id": "2107.11824",
+    "pub": "2021-07-25T15:07:30Z",
+    "version": "2107.11824v2",
+    "title": "Improved selection of extremely red quasars with boxy CIV lines in BOSS",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "LOF",
+    "arm": "A",
+    "idx": 5,
+    "id": "2308.07604",
+    "pub": "2023-08-15T07:19:54Z",
+    "version": "2308.07604v1",
+    "title": "Searching for Novel Chemistry in Exoplanetary Atmospheres using Machine Learning for Anomaly Detection",
+    "cats": [
+      "astro-ph.EP",
+      "astro-ph.IM",
+      "cs.LG",
+      "physics.data-an"
+    ]
+  },
+  {
+    "method": "LOF",
+    "arm": "A",
+    "idx": 6,
+    "id": "2505.18643",
+    "pub": "2025-05-24T11:08:41Z",
+    "version": "2505.18643v1",
+    "title": "Anomaly detection in radio galaxy data with trainable COSFIRE filters",
+    "cats": [
+      "astro-ph.IM",
+      "cs.AI"
+    ]
+  },
+  {
+    "method": "IF",
+    "arm": "A",
+    "idx": 1,
+    "id": "1811.02141",
+    "pub": "2018-11-06T03:02:13Z",
+    "version": "1811.02141v3",
+    "title": "Extended Isolation Forest",
+    "cats": [
+      "cs.LG",
+      "astro-ph.IM",
+      "stat.ML"
+    ]
+  },
+  {
+    "method": "IF",
+    "arm": "A",
+    "idx": 2,
+    "id": "1905.11516",
+    "pub": "2019-05-27T21:39:02Z",
+    "version": "1905.11516v2",
+    "title": "Anomaly Detection in the Open Supernova Catalog",
+    "cats": [
+      "astro-ph.HE",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "IF",
+    "arm": "A",
+    "idx": 3,
+    "id": "1909.13260",
+    "pub": "2019-09-29T11:25:15Z",
+    "version": "1909.13260v2",
+    "title": "Active Anomaly Detection for time-domain discoveries",
+    "cats": [
+      "astro-ph.IM",
+      "cs.LG",
+      "stat.ML"
+    ]
+  },
+  {
+    "method": "IF",
+    "arm": "A",
+    "idx": 4,
+    "id": "2002.11225",
+    "pub": "2020-02-25T23:42:48Z",
+    "version": "2002.11225v1",
+    "title": "A classification algorithm for time-domain novelties in preparation for LSST alerts: Application to variable stars and transients detected with DECam in the Galactic Bulge",
+    "cats": [
+      "astro-ph.SR",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "IF",
+    "arm": "A",
+    "idx": 5,
+    "id": "2006.08238",
+    "pub": "2020-06-15T09:18:31Z",
+    "version": "2006.08238v1",
+    "title": "Comparison of outlier detection methods on astronomical image data",
+    "cats": [
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "IF",
+    "arm": "A",
+    "idx": 6,
+    "id": "2008.04666",
+    "pub": "2020-08-11T12:39:38Z",
+    "version": "2008.04666v1",
+    "title": "Unsupervised machine learning for transient discovery in Deeper, Wider, Faster light curves",
+    "cats": [
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "IF",
+    "arm": "T",
+    "idx": 1,
+    "id": "1811.02141",
+    "pub": "2018-11-06T03:02:13Z",
+    "version": "1811.02141v3",
+    "title": "Extended Isolation Forest",
+    "cats": [
+      "cs.LG",
+      "astro-ph.IM",
+      "stat.ML"
+    ]
+  },
+  {
+    "method": "IF",
+    "arm": "T",
+    "idx": 2,
+    "id": "2509.18264",
+    "pub": "2025-09-22T18:00:08Z",
+    "version": "2509.18264v2",
+    "title": "Identification of Anomalous E+A Galaxies in GAMA Using an Isolation Forest",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "A",
+    "idx": 1,
+    "id": "1605.00711",
+    "pub": "2016-05-03T00:01:01Z",
+    "version": "1605.00711v1",
+    "title": "3FGL Demographics Outside the Galactic Plane using Supervised Machine Learning: Pulsar and Dark Matter Subhalo Interpretations",
+    "cats": [
+      "astro-ph.HE"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "A",
+    "idx": 2,
+    "id": "1608.05423",
+    "pub": "2016-08-18T20:18:54Z",
+    "version": "1608.05423v2",
+    "title": "Photometric classification of type Ia supernovae in the SuperNova Legacy Survey with supervised learning",
+    "cats": [
+      "astro-ph.IM",
+      "astro-ph.CO"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "A",
+    "idx": 3,
+    "id": "1610.05359",
+    "pub": "2016-10-17T21:12:01Z",
+    "version": "1610.05359v2",
+    "title": "A Machine Learns to Predict the Stability of Tightly Packed Planetary Systems",
+    "cats": [
+      "astro-ph.EP"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "A",
+    "idx": 4,
+    "id": "1704.04659",
+    "pub": "2017-04-15T16:45:09Z",
+    "version": "1704.04659v3",
+    "title": "Separation of pulsar signals from noise with supervised machine learning algorithms",
+    "cats": [
+      "astro-ph.IM",
+      "astro-ph.HE"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "A",
+    "idx": 5,
+    "id": "1811.06374",
+    "pub": "2018-11-13T15:40:16Z",
+    "version": "1811.06374v2",
+    "title": "Morpho-Photometric Redshifts",
+    "cats": [
+      "astro-ph.IM",
+      "astro-ph.CO"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "A",
+    "idx": 6,
+    "id": "1901.07544",
+    "pub": "2019-01-22T04:44:18Z",
+    "version": "1901.07544v1",
+    "title": "Photometric Redshift Analysis using Supervised Learning Algorithms and Deep Learning",
+    "cats": [
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "T",
+    "idx": 1,
+    "id": "2004.13299",
+    "pub": "2020-04-28T04:49:09Z",
+    "version": "2004.13299v2",
+    "title": "Solar Flares Forecasting Using Time Series and Extreme Gradient Boosting Ensembles",
+    "cats": [
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "T",
+    "idx": 2,
+    "id": "2106.05563",
+    "pub": "2021-06-10T07:42:53Z",
+    "version": "2106.05563v1",
+    "title": "Identification of BASS DR3 Sources as Stars, Galaxies and Quasars by XGBoost",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "T",
+    "idx": 3,
+    "id": "2305.02407",
+    "pub": "2023-05-03T20:01:15Z",
+    "version": "2305.02407v3",
+    "title": "Predicting Stellar Rotation Periods Using XGBoost",
+    "cats": [
+      "astro-ph.SR",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "T",
+    "idx": 4,
+    "id": "2306.15393",
+    "pub": "2023-06-27T11:33:43Z",
+    "version": "2306.15393v1",
+    "title": "Classification of the \\emph{Fermi}-LAT Blazar Candidates of Uncertain type using eXtreme Gradient Boosting",
+    "cats": [
+      "astro-ph.HE"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "T",
+    "idx": 5,
+    "id": "2504.03303",
+    "pub": "2025-04-04T09:28:46Z",
+    "version": "2504.03303v1",
+    "title": "Gaia GraL: Gaia gravitational lens systems IX. Using XGBoost to explore the Gaia Focused Product Release GravLens catalogue",
+    "cats": [
+      "astro-ph.GA"
+    ]
+  },
+  {
+    "method": "XGBoost",
+    "arm": "T",
+    "idx": 6,
+    "id": "2507.11611",
+    "pub": "2025-07-15T18:00:02Z",
+    "version": "2507.11611v1",
+    "title": "Efficient neutral-IGM inference from noisy 21-cm forest spectra with latent-space U-Net encoding and XGBoost",
+    "cats": [
+      "astro-ph.CO"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "A",
+    "idx": 1,
+    "id": "1906.01638",
+    "pub": "2019-06-04T16:26:26Z",
+    "version": "1906.01638v2",
+    "title": "KiDS-SQuaD II: Machine learning selection of bright extragalactic objects to search for new gravitationally lensed quasars",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "A",
+    "idx": 2,
+    "id": "2110.14951",
+    "pub": "2021-10-28T08:40:10Z",
+    "version": "2110.14951v1",
+    "title": "Photometric Redshift Estimation of BASS DR3 Quasars by Machine Learning",
+    "cats": [
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "A",
+    "idx": 3,
+    "id": "2204.02080",
+    "pub": "2022-04-05T09:45:23Z",
+    "version": "2204.02080v5",
+    "title": "Photometric redshift-aided classification using ensemble learning",
+    "cats": [
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "A",
+    "idx": 4,
+    "id": "2207.04725",
+    "pub": "2022-07-11T09:13:13Z",
+    "version": "2207.04725v1",
+    "title": "Classification of Fermi-LAT unidentified gamma-ray sources using CatBoost gradient boosting decision trees",
+    "cats": [
+      "astro-ph.HE",
+      "astro-ph.CO",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "A",
+    "idx": 5,
+    "id": "2210.05505",
+    "pub": "2022-10-11T14:58:36Z",
+    "version": "2210.05505v1",
+    "title": "Quasar and galaxy classification using Gaia EDR3 and CatWise2020",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "A",
+    "idx": 6,
+    "id": "2211.09492",
+    "pub": "2022-11-17T12:34:17Z",
+    "version": "2211.09492v1",
+    "title": "Photometric redshift estimation of galaxies in the DESI Legacy Imaging Surveys",
+    "cats": [
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "T",
+    "idx": 1,
+    "id": "2207.04725",
+    "pub": "2022-07-11T09:13:13Z",
+    "version": "2207.04725v1",
+    "title": "Classification of Fermi-LAT unidentified gamma-ray sources using CatBoost gradient boosting decision trees",
+    "cats": [
+      "astro-ph.HE",
+      "astro-ph.CO",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "T",
+    "idx": 2,
+    "id": "2303.07922",
+    "pub": "2023-03-14T14:07:11Z",
+    "version": "2303.07922v1",
+    "title": "Redshift prediction of Fermi-LAT gamma-ray sources using CatBoost gradient boosting decision trees",
+    "cats": [
+      "astro-ph.HE",
+      "astro-ph.CO",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "T",
+    "idx": 3,
+    "id": "2403.20291",
+    "pub": "2024-03-29T17:04:03Z",
+    "version": "2403.20291v1",
+    "title": "A catalogue of asteroseismically calibrated ages for APOGEE DR17. The predictions of a CatBoost machine learning model based on the [Mg/Ce] chemical clock and other stellar parameters",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "T",
+    "idx": 4,
+    "id": "2410.11436",
+    "pub": "2024-10-15T09:39:21Z",
+    "version": "2410.11436v1",
+    "title": "Search for young stellar objects within 4XMM-DR13 using CatBoost and SPE",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.SR"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "T",
+    "idx": 5,
+    "id": "2504.13020",
+    "pub": "2025-04-17T15:28:36Z",
+    "version": "2504.13020v1",
+    "title": "Euclid preparation. Estimating galaxy physical properties using CatBoost chained regressors with attention",
+    "cats": [
+      "astro-ph.GA",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "method": "CatBoost",
+    "arm": "T",
+    "idx": 6,
+    "id": "2507.04211",
+    "pub": "2025-07-06T01:56:46Z",
+    "version": "2507.04211v1",
+    "title": "Siberian radioheliograph image classification using ensemble of CLIP, EfficientNet and CatBoost models",
+    "cats": [
+      "astro-ph.SR",
+      "astro-ph.IM"
+    ]
+  }
+]

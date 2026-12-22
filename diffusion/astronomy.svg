@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="548" viewBox="0 0 1120 548" role="img" aria-labelledby="title desc">
+<title id="title">When a search first finds an astronomy application</title><desc id="desc">Median gap across 7 pairs   1,133 days</desc>
+<rect width="1120" height="548" rx="18" fill="#f8f7ef"/>
+<g font-family="Arial, Helvetica, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<text x="32" y="45" font-size="29" fill="#172f2a" text-anchor="start" font-weight="700">When a search first finds an astronomy application</text>
+<circle cx="42" cy="84" r="8.5" fill="#116447"/>
+<text x="62" y="91" font-size="21" fill="#172f2a" text-anchor="start" font-weight="500">Title or abstract</text>
+<rect x="273" y="77" width="14" height="14" fill="#ba4d20"/>
+<text x="301" y="91" font-size="21" fill="#172f2a" text-anchor="start" font-weight="500">Title only</text>
+<text x="1087" y="91" font-size="23" fill="#116447" text-anchor="end" font-weight="700">Median gap across 7 pairs   1,133 days</text>
+<text x="210.0" y="134" font-size="18" fill="#49625b" text-anchor="middle" font-weight="500">2008</text>
+<path d="M210.0 148 V487" stroke="#cdd8ce" stroke-width="1.2"/>
+<text x="330.7" y="134" font-size="18" fill="#49625b" text-anchor="middle" font-weight="500">2011</text>
+<path d="M330.7 148 V487" stroke="#cdd8ce" stroke-width="1.2"/>
+<text x="451.41" y="134" font-size="18" fill="#49625b" text-anchor="middle" font-weight="500">2014</text>
+<path d="M451.41 148 V487" stroke="#cdd8ce" stroke-width="1.2"/>
+<text x="572.11" y="134" font-size="18" fill="#49625b" text-anchor="middle" font-weight="500">2017</text>
+<path d="M572.11 148 V487" stroke="#cdd8ce" stroke-width="1.2"/>
+<text x="692.7" y="134" font-size="18" fill="#49625b" text-anchor="middle" font-weight="500">2020</text>
+<path d="M692.7 148 V487" stroke="#cdd8ce" stroke-width="1.2"/>
+<text x="813.41" y="134" font-size="18" fill="#49625b" text-anchor="middle" font-weight="500">2023</text>
+<path d="M813.41 148 V487" stroke="#cdd8ce" stroke-width="1.2"/>
+<text x="934.11" y="134" font-size="18" fill="#49625b" text-anchor="middle" font-weight="500">2026</text>
+<path d="M934.11 148 V487" stroke="#cdd8ce" stroke-width="1.2"/>
+<text x="1087" y="134" font-size="18" fill="#49625b" text-anchor="end" font-weight="500">Gap (days)</text>
+<text x="32" y="175" font-size="21" fill="#172f2a" text-anchor="start" font-weight="600">DBSCAN</text>
+<path d="M230.59 168 H401.08" stroke="#709b8b" stroke-width="4"/>
+<rect x="394.08" y="161" width="14" height="14" fill="#ba4d20"/>
+<circle cx="230.59" cy="168" r="8.5" fill="#116447"/>
+<text x="1087" y="175" font-size="21" fill="#172f2a" text-anchor="end" font-weight="600">1,548</text>
+<text x="32" y="218" font-size="21" fill="#172f2a" text-anchor="start" font-weight="600">XGBoost</text>
+<path d="M545.35 211 H705.7" stroke="#709b8b" stroke-width="4"/>
+<rect x="698.7" y="204" width="14" height="14" fill="#ba4d20"/>
+<circle cx="545.35" cy="211" r="8.5" fill="#116447"/>
+<text x="1087" y="218" font-size="21" fill="#172f2a" text-anchor="end" font-weight="600">1,456</text>
+<text x="32" y="261" font-size="21" fill="#172f2a" text-anchor="start" font-weight="600">t-SNE</text>
+<path d="M569.36 254 H569.36" stroke="#709b8b" stroke-width="4"/>
+<rect x="562.36" y="247" width="14" height="14" fill="#ba4d20"/>
+<circle cx="569.36" cy="254" r="12.5" fill="none" stroke="#116447" stroke-width="4"/>
+<text x="1087" y="261" font-size="21" fill="#172f2a" text-anchor="end" font-weight="600">0</text>
+<text x="32" y="304" font-size="21" fill="#172f2a" text-anchor="start" font-weight="600">HDBSCAN</text>
+<path d="M627.95 297 H687.2" stroke="#709b8b" stroke-width="4"/>
+<rect x="680.2" y="290" width="14" height="14" fill="#ba4d20"/>
+<circle cx="627.95" cy="297" r="8.5" fill="#116447"/>
+<text x="1087" y="304" font-size="21" fill="#172f2a" text-anchor="end" font-weight="600">538</text>
+<text x="32" y="347" font-size="21" fill="#172f2a" text-anchor="start" font-weight="600">Isolation Forest</text>
+<path d="M668.58 340 H922.99" stroke="#709b8b" stroke-width="4"/>
+<rect x="915.99" y="333" width="14" height="14" fill="#ba4d20"/>
+<circle cx="668.58" cy="340" r="8.5" fill="#116447"/>
+<text x="1087" y="347" font-size="21" fill="#172f2a" text-anchor="end" font-weight="600">2,310</text>
+<text x="32" y="390" font-size="21" fill="#172f2a" text-anchor="start" font-weight="600">CatBoost</text>
+<path d="M669.47 383 H794.24" stroke="#709b8b" stroke-width="4"/>
+<rect x="787.24" y="376" width="14" height="14" fill="#ba4d20"/>
+<circle cx="669.47" cy="383" r="8.5" fill="#116447"/>
+<text x="1087" y="390" font-size="21" fill="#172f2a" text-anchor="end" font-weight="600">1,133</text>
+<text x="32" y="433" font-size="21" fill="#172f2a" text-anchor="start" font-weight="600">UMAP</text>
+<path d="M681.8 426 H727.39" stroke="#709b8b" stroke-width="4"/>
+<rect x="720.39" y="419" width="14" height="14" fill="#ba4d20"/>
+<circle cx="681.8" cy="426" r="8.5" fill="#116447"/>
+<text x="1087" y="433" font-size="21" fill="#172f2a" text-anchor="end" font-weight="600">414</text>
+<text x="32" y="476" font-size="21" fill="#172f2a" text-anchor="start" font-weight="600">LOF</text>
+<path d="M710.99 469 H934.0" stroke="#709b8b" stroke-width="4" stroke-dasharray="7 6"/>
+<path d="M925.0 461 l9 8 -9 8" fill="none" stroke="#172f2a" stroke-width="3"/>
+<circle cx="710.99" cy="469" r="8.5" fill="#116447"/>
+<text x="1087" y="476" font-size="21" fill="#172f2a" text-anchor="end" font-weight="600">Open</text>
+<text x="32" y="522" font-size="20" fill="#435e54" text-anchor="start" font-weight="500">Dates use the first arXiv version. LOF had no qualifying title by 31 Dec 2025.</text>
+</g>
+</svg>

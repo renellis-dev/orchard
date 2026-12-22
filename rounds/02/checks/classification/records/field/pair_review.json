@@ -1,0 +1,486 @@
+{
+  "witnesses": 504,
+  "n": 8324530,
+  "checks": [
+    {
+      "key": "0/NS10-NS20",
+      "n": 1,
+      "below": 1,
+      "above": 1,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "0/NS10-MS",
+      "n": 1,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "0/NS20-MS",
+      "n": 1,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "1/NS10-NS20",
+      "n": 16,
+      "below": 16,
+      "above": 16,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "1/NS10-MS",
+      "n": 16,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "1/NS20-MS",
+      "n": 16,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "2/NS10-NS20",
+      "n": 100,
+      "below": 100,
+      "above": 100,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "2/NS10-MS",
+      "n": 100,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "2/NS20-MS",
+      "n": 100,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "3/NS10-NS20",
+      "n": 400,
+      "below": 400,
+      "above": 400,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "3/NS10-MS",
+      "n": 400,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "3/NS20-MS",
+      "n": 400,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "4/NS10-NS20",
+      "n": 1225,
+      "below": 1225,
+      "above": 1225,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "4/NS10-MS",
+      "n": 1225,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "4/NS20-MS",
+      "n": 1225,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "5/NS10-NS20",
+      "n": 3080,
+      "below": 3080,
+      "above": 3080,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "5/NS10-MS",
+      "n": 3080,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "5/NS20-MS",
+      "n": 3136,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "6/NS10-NS20",
+      "n": 6640,
+      "below": 6640,
+      "above": 6640,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "6/NS10-MS",
+      "n": 6640,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "6/NS20-MS",
+      "n": 6889,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "7/NS10-NS20",
+      "n": 12760,
+      "below": 12760,
+      "above": 12760,
+      "reverse_cross": 0,
+      "max_reverse": 0.07221345973591693
+    },
+    {
+      "key": "7/NS10-MS",
+      "n": 12760,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "7/NS20-MS",
+      "n": 13456,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "8/NS10-NS20",
+      "n": 22475,
+      "below": 22475,
+      "above": 22475,
+      "reverse_cross": 0,
+      "max_reverse": 0.20294501869413228
+    },
+    {
+      "key": "8/NS10-MS",
+      "n": 22475,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "8/NS20-MS",
+      "n": 24025,
+      "below": 3,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "9/NS10-NS20",
+      "n": 37000,
+      "below": 37000,
+      "above": 37000,
+      "reverse_cross": 0,
+      "max_reverse": 0.3357626426688258
+    },
+    {
+      "key": "9/NS10-MS",
+      "n": 37000,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "9/NS20-MS",
+      "n": 40000,
+      "below": 46,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "10/NS10-NS20",
+      "n": 57730,
+      "below": 57730,
+      "above": 57712,
+      "reverse_cross": 0,
+      "max_reverse": 0.47075930085257606
+    },
+    {
+      "key": "10/NS10-MS",
+      "n": 57730,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "10/NS20-MS",
+      "n": 63001,
+      "below": 255,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "11/NS10-NS20",
+      "n": 86240,
+      "below": 86240,
+      "above": 86116,
+      "reverse_cross": 0,
+      "max_reverse": 0.6080339423749506
+    },
+    {
+      "key": "11/NS10-MS",
+      "n": 86240,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "11/NS20-MS",
+      "n": 94864,
+      "below": 883,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "12/NS10-NS20",
+      "n": 124285,
+      "below": 124285,
+      "above": 123810,
+      "reverse_cross": 0,
+      "max_reverse": 0.7476920081873659
+    },
+    {
+      "key": "12/NS10-MS",
+      "n": 124285,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "12/NS20-MS",
+      "n": 137641,
+      "below": 2309,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "13/NS10-NS20",
+      "n": 173800,
+      "below": 173800,
+      "above": 172457,
+      "reverse_cross": 0,
+      "max_reverse": 0.8898459980409629
+    },
+    {
+      "key": "13/NS10-MS",
+      "n": 173800,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "13/NS20-MS",
+      "n": 193600,
+      "below": 5152,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "14/NS10-NS20",
+      "n": 236900,
+      "below": 236900,
+      "above": 233753,
+      "reverse_cross": 0,
+      "max_reverse": 1.0346160997405303
+    },
+    {
+      "key": "14/NS10-MS",
+      "n": 236440,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "14/NS20-MS",
+      "n": 264710,
+      "below": 10118,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "15/NS10-NS20",
+      "n": 315880,
+      "below": 315880,
+      "above": 309439,
+      "reverse_cross": 0,
+      "max_reverse": 1.1821308889636266
+    },
+    {
+      "key": "15/NS10-MS",
+      "n": 313760,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "15/NS20-MS",
+      "n": 352832,
+      "below": 17919,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "16/NS10-NS20",
+      "n": 413215,
+      "below": 413215,
+      "above": 401333,
+      "reverse_cross": 0,
+      "max_reverse": 1.3325281092376589
+    },
+    {
+      "key": "16/NS10-MS",
+      "n": 407165,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "16/NS20-MS",
+      "n": 459659,
+      "below": 29387,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "17/NS10-NS20",
+      "n": 531560,
+      "below": 531560,
+      "above": 511312,
+      "reverse_cross": 0,
+      "max_reverse": 1.485955543209095
+    },
+    {
+      "key": "17/NS10-MS",
+      "n": 517860,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "17/NS20-MS",
+      "n": 586656,
+      "below": 45248,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "18/NS10-NS20",
+      "n": 673750,
+      "below": 673750,
+      "above": 641333,
+      "reverse_cross": 0,
+      "max_reverse": 1.6425719881678438
+    },
+    {
+      "key": "18/NS10-MS",
+      "n": 646800,
+      "below": 1,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "18/NS10-MC",
+      "n": 770,
+      "below": 564,
+      "above": 0,
+      "reverse_cross": 770,
+      "max_reverse": 5.6721514003017335
+    },
+    {
+      "key": "18/NS20-MS",
+      "n": 735000,
+      "below": 66027,
+      "above": 0,
+      "reverse_cross": 0,
+      "max_reverse": null
+    },
+    {
+      "key": "18/NS20-MC",
+      "n": 875,
+      "below": 375,
+      "above": 0,
+      "reverse_cross": 875,
+      "max_reverse": 6.301344835653493
+    },
+    {
+      "key": "18/MS-MC",
+      "n": 840,
+      "below": 0,
+      "above": 0,
+      "reverse_cross": 840,
+      "max_reverse": 11.289169261593967
+    }
+  ]
+}

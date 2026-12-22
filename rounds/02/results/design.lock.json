@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-21T16:35:00+00:00",
+  "files": {
+    "ratings.py": "28a166d31d60d281f7c06601a91d20ddeaf5f3cba06d1ec4e97d1c34165bb90f",
+    "discovery.py": "03dc335c43d6534e0882bde9270bb223a4dbc072ae19762664f29a6723ee988f",
+    "excluded.json": "0dafdaea693e7520b98c37ab5eddd429888b6f1789237a2aff08654276642f50",
+    "sampling.json": "1023669cd0dda8381c8500460db663f64ff36ac105ae00b40d196ab2004d81ac",
+    "protocol.md": "aba27bdf90b69c72943801628ecf51dd6159cb1090fbec81ad2513518b3b5a5c",
+    "rules-2026a.json": "4d11944ef729e8213b4088d31511ed968d12b1f1bb6fc02129a268c531c45c28"
+  }
+}

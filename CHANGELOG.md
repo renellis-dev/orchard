@@ -2,6 +2,15 @@
 
 [中文首页](README.zh-CN.md) · [English home](README.md)
 
+## 2026-12-22 · 第二轮与知识传播效率 · Round 2 and knowledge diffusion
+
+[第二轮](rounds/02/README.zh-CN.md) · [Round 2](rounds/02/README.md) · [知识传播效率](diffusion/README.zh-CN.md) · [Knowledge diffusion](diffusion/README.md) · [复核指南 / Verification](rounds/02/verification.md)
+
+* **跨学科发现**　增加氢化锂的删项、负载和多份构造，黄河三角洲的目标与近优敏感性，以及排程、氢化铍、星表和分类指标的研究。四组不同抽样保留各自的分母、补查和阴性结果。首轮快照保持原样。
+* **知识传播效率**　独立归档天文检索对照、量子测量软件与论文的时间差、森林制图的技术报告与程序版本。保留漏检、右删失和事后查得的更早应用。中英文首页和研究计划同步更新。
+* **Discovery** adds LiH robustness and composition, wetland sensitivity, scheduling, measurement design, astronomy and classification. The new samples retain their own denominators and null results. The pilot snapshots remain unchanged.
+* **Diffusion** now has an independent research page, event ledgers and bilingual figures. Run `python orchard.py verify diffusion` and `python orchard.py verify round2 --full` from the root. Catalogue replay, Lean and a PowerShell sweep are separate.
+
 ## 2026-12-21 · 欧氏张量几何
 
 [十顶点桥图](cases/etg/README.zh-CN.md) · [17 页中文送审稿](cases/etg/paper.zh-CN.pdf) · [中文证明](cases/etg/proof.zh-CN.md) · [English proof](cases/etg/proof.md) · [原文与查新](cases/etg/sources.zh-CN.md)

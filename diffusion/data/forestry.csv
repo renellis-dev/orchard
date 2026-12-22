@@ -1,0 +1,7 @@
+id,year,event,source,interpretation,说明
+cohen,1960,method,https://doi.org/10.1177/001316446002000104,Anchor for the coefficient of agreement.,一致性系数的文献锚点。
+listing,1979,dated listing,https://ntrs.nasa.gov/api/citations/19810020961/downloads/19810020961.pdf#page=49,July 1979 revision noted in a later program header. Earlier access and use unknown.,后收录程序的改写署期。未确认当时已公开或实际使用。
+report,1981,applied report,https://ntrs.nasa.gov/api/citations/19810020961/downloads/19810020961.pdf#page=28,Table 6 of JSC-17123 reports four estimates for forest maps. Two archive copies count once.,JSC-17123 表 6 有四种森林制图结果。两个馆藏件只计一次。
+revision,1982,update,https://ntrs.nasa.gov/api/citations/19830010943/downloads/19830010943.pdf#page=17,RR-82-1 revisits the example and changes a significance decision.,RR-82-1 重算了例子并改变一项显著性判断。
+journal,1983,journal,https://www.asprs.org/wp-content/uploads/pers/1983journal/dec/1983_dec_1671-1678.pdf#page=5,Journal account refers back to earlier reports.,期刊论文回引此前报告。
+erratum,1987,correction discussion,https://www.asprs.org/wp-content/uploads/pers/1987journal/apr/1987_apr_421-422.pdf#page=1,Index problem in a variance formula. The actual date of the program correction is unknown.,方差公式下标问题。程序实际修复日未知。

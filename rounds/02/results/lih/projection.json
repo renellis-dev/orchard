@@ -1,0 +1,26 @@
+{
+  "distribution": {
+    "20": 414,
+    "28": 396,
+    "32": 144,
+    "16": 108,
+    "12": 18,
+    "24": 360
+  },
+  "success": 144,
+  "example": [
+    [
+      5250,
+      6180,
+      16920,
+      8520
+    ],
+    [
+      42405,
+      43605,
+      50115,
+      52275
+    ]
+  ],
+  "property": "All successful 4-H rows induce distinct 2+2 partitions on the two coordinates."
+}

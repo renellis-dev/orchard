@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-21T22:31:42+00:00",
+  "plan": "c1235d97ac4b3ff8ede3a83ad578ce61531373c4551a8550ef7f1f872787383a",
+  "script": "6b25d7b5ca1a3bf7c3d52b709bd20b0f9dd3ace270d3edf82152db7965a36f9e",
+  "query": {
+    "-source": "J/A+A/686/A42/members",
+    "-out.max": "unlimited",
+    "-out": "ID,Name,GaiaDR3,Prob,inrj,RA_ICRS,DE_ICRS,Gmag,Plx,pmRA,pmDE",
+    "Gmag": "<=13"
+  }
+}

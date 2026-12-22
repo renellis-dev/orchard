@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-22T01:24:49+00:00",
+  "queries": [
+    "FIRST_PDATE:[2026-01-01 TO 2026-12-31] AND (TITLE_ABS:\"land use\" OR TITLE_ABS:\"land cover\" OR TITLE_ABS:LULC) AND (TITLE_ABS:Landsat OR TITLE_ABS:Sentinel) AND (TITLE_ABS:classif* OR TITLE_ABS:map*) AND OPEN_ACCESS:Y AND IN_EPMC:Y",
+    "FIRST_PDATE:[2021-01-01 TO 2025-12-31] AND (TITLE_ABS:\"vehicle classification\" OR TITLE_ABS:\"traffic sign\" OR TITLE_ABS:\"vehicle type\" OR TITLE_ABS:\"pavement distress\") AND (TITLE_ABS:classif* OR TITLE_ABS:recogn*) AND OPEN_ACCESS:Y AND IN_EPMC:Y",
+    "FIRST_PDATE:[2000-01-01 TO 2025-12-31] AND (TITLE_ABS:astronomy OR TITLE_ABS:galaxy OR TITLE_ABS:variable-star OR TITLE_ABS:quasar) AND (TITLE_ABS:classification OR TITLE_ABS:classifier OR TITLE_ABS:classifying) AND OPEN_ACCESS:Y AND IN_EPMC:Y"
+  ],
+  "protocol": "d41e16bfa823e9cb207029ddba1c1760eb31a9b37ac4ebf2975fb045ef7323de",
+  "code": {
+    "field_scope.py": "3260facf464a90a5b2372db058a87f71415c09b80e4ca41a21838911a1bbab5e",
+    "field/proxy.py": "2d950845530598db93028488bb0267cc1173d60850de87d6f3cf0365c5ba55bd",
+    "field/screen.py": "8989e793f3a9a81975d714f2f0f6870de33dd964e6d34b6597f98fcae3ab9447",
+    "field/bounds.py": "a782276aab04d91e74a858012edd8078ddb2a7ccd705cb6a358d1e59453624a4",
+    "field/probe_scope.py": "d19d7421c77f99370e0c8a1389e52e206ee10eacff4184fcefc58fc6e488fc23"
+  }
+}

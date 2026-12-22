@@ -1,0 +1,40 @@
+Orchard.assemble.{u_1, u_2} {G : Type u_1} {R : Type u_2} [Fintype G] [Fintype R] (u : ℕ) (hu : 0 < u)
+  (tails : Fintype.card R = u * u) (c : G → ℕ) (lost missed : G → R → ℕ) (coverage : ∑ g, c g = 16 * u * (16 * u))
+  (localExclusion : ∀ (x : R), ∑ g, lost g x ≤ 1 → ∑ g, missed g x ≤ 1 → False)
+  (groups :
+    ∀ (g : G),
+      (∑ x, lost g x + c g = 16 * u ∧ ∀ (x : R), missed g x = 0) ∨
+        (∀ (x : R), lost g x = 0) ∧ (Orchard.sparseCase u (c g) (missed g) ∨ Orchard.middleCase u (c g) (missed g))) :
+  16 * u + (16 * u + 127) / 128 ≤ Fintype.card G
+'Orchard.capacity_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.count_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.section_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.small_fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.sparse_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.total_corr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.bias_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.signed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.pair_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.affine_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.affine_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.quadratic_three_quarters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.sub_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.span_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.ortho_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.ortho_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.core_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.compatible_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.projection_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.projection_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.one_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.no_eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.difference_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.tail_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.rank_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.centered_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.same_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.radical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.middle_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.middle_fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orchard.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]

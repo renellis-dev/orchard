@@ -1,0 +1,233 @@
+{
+  "scale": 1000000000000,
+  "original_44_completed": [
+    "ZZZZZZ",
+    "XZXXZX",
+    "ZZXXZX",
+    "XZZZZZ",
+    "YYYXXZ",
+    "XXZXXZ",
+    "XXZYYY",
+    "YYYYYY",
+    "XXZXXX",
+    "XXZYXY",
+    "YYYXXX",
+    "YYYYXY",
+    "XXZZXZ",
+    "YYYZXZ",
+    "XXZZXX",
+    "YYYZXX",
+    "XXXXXZ",
+    "XXXYYY",
+    "YXYXXZ",
+    "YXYYYY",
+    "XXXXXX",
+    "XXXYXY",
+    "YXYXXX",
+    "YXYYXY",
+    "XXXZXZ",
+    "YXYZXZ",
+    "XXXZXX",
+    "YXYZXX",
+    "ZXZXXZ",
+    "ZXZYYY",
+    "ZXZXXX",
+    "ZXZYXY",
+    "ZXZZXZ",
+    "ZXZZXX",
+    "ZXXXXZ",
+    "ZXXYYY",
+    "ZXXXXX",
+    "ZXXYXY",
+    "ZXXZXZ",
+    "ZXXZXX",
+    "ZZZXZX",
+    "ZZXZZZ",
+    "ZZZZZX",
+    "ZZZXZZ"
+  ],
+  "best_41": "0000",
+  "best_uniform": "1111",
+  "costs": {
+    "0000": {
+      "lower": 3977601822287,
+      "upper": 3977601838890,
+      "uniform": 12449959450593,
+      "round_low": 3977500568258,
+      "round_high": 3977703094503,
+      "assign_uniform": 32295339910161,
+      "min_count": 35831256
+    },
+    "1000": {
+      "lower": 4981875771964,
+      "upper": 4981875811908,
+      "uniform": 12408187674612,
+      "round_low": 4981761123266,
+      "round_high": 4981990462238,
+      "assign_uniform": 32295339910161,
+      "min_count": 36317249
+    },
+    "0100": {
+      "lower": 5026220275292,
+      "upper": 5026220317314,
+      "uniform": 12611372114488,
+      "round_low": 5026105101598,
+      "round_high": 5026335492652,
+      "assign_uniform": 32295339910161,
+      "min_count": 32319941
+    },
+    "1100": {
+      "lower": 4635818772206,
+      "upper": 4635818854856,
+      "uniform": 11929559776937,
+      "round_low": 4635706206552,
+      "round_high": 4635931422169,
+      "assign_uniform": 32295339910161,
+      "min_count": 33626237
+    },
+    "0010": {
+      "lower": 4981875771964,
+      "upper": 4981875811908,
+      "uniform": 12408187674612,
+      "round_low": 4981761123266,
+      "round_high": 4981990462238,
+      "assign_uniform": 32295339910161,
+      "min_count": 36317249
+    },
+    "1010": {
+      "lower": 4612108790230,
+      "upper": 4612108827875,
+      "uniform": 11786382258980,
+      "round_low": 4611997280279,
+      "round_high": 4612220339509,
+      "assign_uniform": 32295339910161,
+      "min_count": 33858599
+    },
+    "0110": {
+      "lower": 4638346826110,
+      "upper": 4638346912213,
+      "uniform": 11937744735892,
+      "round_low": 4638234817799,
+      "round_high": 4638458922193,
+      "assign_uniform": 32295339910161,
+      "min_count": 33367825
+    },
+    "1110": {
+      "lower": 4022044481967,
+      "upper": 4022044514055,
+      "uniform": 10675898758690,
+      "round_low": 4021942523778,
+      "round_high": 4022146473822,
+      "assign_uniform": 32295339910161,
+      "min_count": 34980704
+    },
+    "0001": {
+      "lower": 5026220275292,
+      "upper": 5026220317314,
+      "uniform": 12611372114488,
+      "round_low": 5026105101598,
+      "round_high": 5026335492652,
+      "assign_uniform": 32295339910161,
+      "min_count": 32319941
+    },
+    "1001": {
+      "lower": 4638346826110,
+      "upper": 4638346912213,
+      "uniform": 11937744735892,
+      "round_low": 4638234817799,
+      "round_high": 4638458922193,
+      "assign_uniform": 32295339910161,
+      "min_count": 33367825
+    },
+    "0101": {
+      "lower": 4626292965844,
+      "upper": 4626293022235,
+      "uniform": 12030486616571,
+      "round_low": 4626180304895,
+      "round_high": 4626405684871,
+      "assign_uniform": 32295339910161,
+      "min_count": 36472594
+    },
+    "1101": {
+      "lower": 4029367711835,
+      "upper": 4029367749971,
+      "uniform": 10716818676405,
+      "round_low": 4029264785342,
+      "round_high": 4029470678065,
+      "assign_uniform": 32295339910161,
+      "min_count": 35529809
+    },
+    "0011": {
+      "lower": 4635818772206,
+      "upper": 4635818854856,
+      "uniform": 11929559776937,
+      "round_low": 4635706206552,
+      "round_high": 4635931422169,
+      "assign_uniform": 32295339910161,
+      "min_count": 33626237
+    },
+    "1011": {
+      "lower": 4022044481967,
+      "upper": 4022044514055,
+      "uniform": 10675898758690,
+      "round_low": 4021942523778,
+      "round_high": 4022146473822,
+      "assign_uniform": 32295339910161,
+      "min_count": 34980704
+    },
+    "0111": {
+      "lower": 4029367711835,
+      "upper": 4029367749971,
+      "uniform": 10716818676405,
+      "round_low": 4029264785342,
+      "round_high": 4029470678065,
+      "assign_uniform": 32295339910161,
+      "min_count": 35529809
+    },
+    "1111": {
+      "lower": 4255361290092,
+      "upper": 4255361331535,
+      "uniform": 8823117096588,
+      "round_low": 4255257752561,
+      "round_high": 4255464870596,
+      "assign_uniform": 32295339910161,
+      "min_count": 35267463
+    },
+    "plus": {
+      "lower": 3972751173795,
+      "upper": 3972751217691,
+      "uniform": 12437817592842,
+      "round_low": 3972649426967,
+      "round_high": 3972852966132,
+      "assign_uniform": 33083031127482,
+      "min_count": 35935716
+    },
+    "table_z": {
+      "lower": 3969860215566,
+      "upper": 3969860266409,
+      "uniform": 6935407889480,
+      "round_low": 3969758632635,
+      "round_high": 3969961850961,
+      "assign_uniform": 34658413562124,
+      "min_count": 35825090
+    },
+    "plus_100k": {
+      "lower": 3967723042483,
+      "upper": 3972751336344,
+      "uniform": 12437817592842,
+      "round_low": 3967621291748,
+      "round_high": 3972853088692,
+      "assign_uniform": 33083031127482,
+      "min_count": 359
+    },
+    "table_z_100k": {
+      "lower": 3966221875784,
+      "upper": 3969860360565,
+      "uniform": 6935407889480,
+      "round_low": 3966120297079,
+      "round_high": 3969961940891,
+      "assign_uniform": 34658413562124,
+      "min_count": 358
+    }
+  }
+}

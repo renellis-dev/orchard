@@ -2,6 +2,8 @@
 
 [English](README.md) · [果园](../../README.zh-CN.md)
 
+**12 月 22 日续篇**　[查新](../../rounds/02/notes/02.zh-CN.md) · [任删阈值](../../rounds/02/notes/01d.zh-CN.md) · [负载](../../rounds/02/notes/01k.zh-CN.md) · [多份上界](../../rounds/02/notes/01p.zh-CN.md) · [复核](../../rounds/02/verification.md)
+
 Orchard · 2026-12-19 · 可复核的实例研究，未经同行评议
 
 对 [Zahariev 与 Glezakou 公开的 v2 数据](https://doi.org/10.5281/zenodo.23202274)里这 630 个非恒等泡利串，允许任意全对易分组时，最少恰为 **17 组**。[研究论文 v2 第 18 页表 6](https://arxiv.org/pdf/2607.16869v2#page=18)报告了构造上界 18 和由数值 θ 值得到的整数下界 16。我们核验了原始 18 行分组，给出两份 17 行分组，另从 424 个原串中证明 16 组不可能。这个结论不依赖分子名称、系数小数位或论文原求解器。

@@ -1,0 +1,15 @@
+{
+  "projections": {
+    "2": 9,
+    "0": 7
+  },
+  "pairs": {
+    "cost": 1627,
+    "tested": 87
+  },
+  "relaxed_gaps": {
+    "0:8": 40,
+    "0:24": 24
+  },
+  "found": []
+}

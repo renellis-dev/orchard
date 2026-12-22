@@ -1,0 +1,108 @@
+{
+  "input_sha": "86da70308552850a56045fdae64003b3760980d8b365056306802e18f9999d6f",
+  "upper": [
+    53,
+    55,
+    42,
+    78,
+    35,
+    51,
+    16,
+    34,
+    32,
+    33,
+    18,
+    32,
+    32,
+    31,
+    25,
+    33,
+    30
+  ],
+  "quotient": {
+    "vertices": 630,
+    "edges": 76272,
+    "pairs": 198135,
+    "masks": [
+      5591040,
+      11182080
+    ]
+  },
+  "witness": {
+    "copies": [
+      [
+        [
+          0,
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          5
+        ],
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ]
+    ],
+    "count_300": {
+      "core": 256,
+      "AC": 4,
+      "AD": 4,
+      "AB": 18,
+      "CD": 18
+    },
+    "unused": 330
+  },
+  "projection": {
+    "P": {
+      "histogram": {
+        "0": 4,
+        "8": 12
+      },
+      "removals_for_three_extra_cells": 12,
+      "min_violations_for_pair": 8
+    },
+    "U": {
+      "histogram": {
+        "6": 16
+      },
+      "removals_for_three_extra_cells": 12,
+      "min_violations_for_pair": 8
+    },
+    "H": {
+      "histogram": {
+        "4": 8,
+        "8": 8
+      },
+      "removals_for_three_extra_cells": 8,
+      "min_violations_for_pair": 8
+    }
+  }
+}

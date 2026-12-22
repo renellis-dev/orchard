@@ -1,0 +1,11 @@
+{
+  "feasible_unordered_partitions": 87906,
+  "lit_avoid_tenths": [
+    10490,
+    10540
+  ],
+  "num_min_partitions": [
+    2,
+    2
+  ]
+}

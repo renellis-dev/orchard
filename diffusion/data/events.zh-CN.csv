@@ -1,0 +1,31 @@
+id,方向,公开日期或卷期,事件,证据边界,来源,文内位置
+vqe,VQE,2013-04-10,背景,变分本征求解器公开稿，未将其计为逐位分组采纳,https://arxiv.org/abs/1304.3061,v1
+commuting,VQE,2015-09-14,问题,讨论对易分组和协方差，未指定本例的局部测量限制,https://arxiv.org/pdf/1509.04279v1#page=14,§ Commuting Groups and Correlated Sampling
+lf,VQE,1967,方法,按度数降序着色的可定位论文，同时谈课表,https://doi.org/10.1093/comjnl/10.1.85,85–86
+dsatur,VQE,1979-04,方法,饱和度排序,https://cse.unl.edu/~choueiry/Documents/brelaz.pdf#page=2,DSATUR
+rlf,VQE,1979,方法,递归最大优先,https://nvlpubs.nist.gov/nistpubs/jres/84/jresv84n6p489_A1b.pdf#page=3,RLF
+tpb,VQE,2017-04-17,问题,公开张量积测量组和小分子原始表，存在可直接计算的实例,https://arxiv.org/pdf/1704.05018v1#page=21,"pp. 11, 13–14, 21–23, 表 S2"
+qisgroup,量子测量,2017-08-25,QISKit 0.3.3 出现 pauli_group,枚举算符群。与为测量分组不同，作为检索反例。,https://pypi.org/project/qiskit/0.3.3/#files,tools/qi/pauli.py 178–224
+qisgreedy,量子测量,2017-10-25,QISKit 0.3.8 的 group_paulis,按表扫描逐位兼容性，未按冲突度排序。,https://pypi.org/project/qiskit/0.3.8/#files,qiskit/tools/apps/optimization.py 202–246
+acquacommit,量子测量,2018-05-24,历史提交已有 QWC 冲突图和静态 LF,可见的提交时间未必是当时能下载的时间。,https://github.com/qiskit-community/qiskit-aqua/blob/f17180df2ffdc787ce92d3c0469f4ea7063a3223/qiskit_acqua/utils/pauligraph.py#L56-L98,operator.py 794–795 调用
+acqua,量子测量,2018-06-15,QISKit ACQUA 0.1.0 的 GitHub Release,静态 LF 在所指版本的分组接口中可见。未核对是否已实际部署。,https://github.com/qiskit-community/qiskit-aqua/releases/tag/0.1.0,7a32ec8 · qiskit_acqua/utils/pauligraph.py 57–99 与 operator.py 829–830
+qiskit,VQE,2018-07-27,发行,Qiskit Aqua 0.2.0 可执行路径中含逐位冲突与静态最大度优先，未运行历史软件,https://pypi.org/project/qiskit-aqua/0.2.0/,qiskit_aqua/utils/pauligraph.py 57–105，operator.py 872–877
+pyquilpr,VQE,2018-11-09,提案,pyQuil 首次提交申请的时间，仅给出 PR 建立日期，当前差异不能回填至首日,https://github.com/rigetti/pyquil/pull/682,operator_estimation.py
+pyquil,VQE,2019-01-05,发行,pyQuil 2.2.0 兼容图的团移除，包含输入与输出两侧,https://pypi.org/project/pyquil/2.2.0/,pyquil/operator_estimation.py 309–347
+mcc,VQE,2019-07-07,应用,分组论文 v1 对 LF、DSATUR、RLF 有引用、有实测列，未指定为 2017 年 164 项实例,https://arxiv.org/pdf/1907.03358v1#page=5,pp. 3–6，表 I 与参考 22、24、25
+jena,VQE,2019-07-18,模型,按门集合表述的分组与图着色,https://arxiv.org/abs/1907.07859,v1
+gok,VQE,2019-07-31,应用,区分局部与全对易，164 项例子的数字为 44 与 8,https://arxiv.org/pdf/1907.13623#page=5,表 2
+truck,配送,1959,问题,加油站配送问题已有明确文献,https://ideas.repec.org/a/inm/ormnsc/v6y1959i1p80-91.html,摘要
+cw,配送,1964,方法,中心仓库配送的 Clarke–Wright 算法,https://doi.org/10.1287/opre.12.4.568,12(4)
+malang,配送,2013,应用,印尼 Malang 加油站，明指 Clarke–Wright、列步骤和 16 条建议路线,https://media.neliti.com/media/publications/127410-ID-penerapan-metode-saving-matrix-dalam-pen.pdf,17–26
+semarang,配送,2022,应用,Semarang 的应用，摘要有计算结果,https://ejournal3.undip.ac.id/index.php/ieoj/article/view/34385,摘要
+N069,配送,2024,应用,新样本中的同族方法，未证明实施,https://doi.org/10.53026/prosidingsntem.v4i1.82,4–8 页
+ilir,收运,2009,问题,Palembang 开放路径等模型，2009 年来自后文参考文献 2，仅作研究存在的间接证据,https://ejurnal.mipa.unsri.ac.id/index.php/jps/article/download/17/14,参考文献 2
+palembang,收运,2016-09,应用,垃圾收运有节约量公式、容量和合并算例,https://ejurnal.mipa.unsri.ac.id/index.php/jps/article/download/17/14#page=2,式 1–4 与第 4 节
+N098,收运,2025-07,应用,Medan 同族使用，城市及实例不同,https://doi.org/10.36418/syntax-literate.v10i7.60756,表 1–6
+cds,排程,1970,方法,CDS 可定位的期刊版本，未把期刊年当成发明日,https://ideas.repec.org/a/inm/ormnsc/v16y1970i10pb630-b637.html,16(10)
+N097,排程,2024-05,应用,能从工时表识别前缀与后缀合计的 CDS 型计算,https://doi.org/10.33884/jrsi.v9i2.8801,图 4–5
+N067,排程,2024-07,不计,工序有前后依赖，缺少相同机器路径上可自由排列的多项工件,https://doi.org/10.26877/asset.v6i3.731,表 1、6、8、9、11
+balanced,考试,1985,工具,二部多重图的均衡日程，未核为最早,https://ics-websites.science.uu.nl/docs/vakken/stt/De-Werra.pdf#page=2,第 2 节 CT3
+V096,考试,2023,不计,着色排天数，未把本文附加的到校集合约束视为已有目标,https://doi.org/10.30605/proximal.v6i1.2139,表 1、3、4，采用卷期年
+design,VQE,2026-12-07,近邻,比较测量组和次数分配的凸目标，参照的 BeH₂ 是 14 位 665 项,https://arxiv.org/pdf/2612.11980#page=12,S28–31 与第 17 页

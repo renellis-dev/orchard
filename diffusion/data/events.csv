@@ -1,0 +1,31 @@
+id,domain,date,event,interpretation,source,locator
+vqe,VQE,2013-04-10,background,Variational eigensolver preprint. No inference about local grouping.,https://arxiv.org/abs/1304.3061,v1
+commuting,VQE,2015-09-14,problem,Commuting groups and covariance. Local basis rotations are a narrower restriction.,https://arxiv.org/pdf/1509.04279v1#page=14,§ Commuting Groups and Correlated Sampling
+lf,VQE,1967,method,"Welsh and Powell, descending degree and a timetable application.",https://doi.org/10.1093/comjnl/10.1.85,85–86
+dsatur,VQE,1979-04,method,"Brélaz, ordering by saturation.",https://cse.unl.edu/~choueiry/Documents/brelaz.pdf#page=2,DSATUR
+rlf,VQE,1979,method,"Leighton, recursive largest first.",https://nvlpubs.nist.gov/nistpubs/jres/84/jresv84n6p489_A1b.pdf#page=3,RLF
+tpb,VQE,2017-04-17,problem,Local measurement groups and the explicit small-molecule table S2.,https://arxiv.org/pdf/1704.05018v1#page=21,"pp. 11, 13–14, 21–23, 表 S2"
+qisgroup,quantum measurement,2017-08-25,excluded,QISKit 0.3.3 enumerates the Pauli group. This is a keyword false hit.,https://pypi.org/project/qiskit/0.3.3/#files,tools/qi/pauli.py 178–224
+qisgreedy,quantum measurement,2017-10-25,control,QISKit 0.3.8 scans an input list for qubit-wise compatibility.,https://pypi.org/project/qiskit/0.3.8/#files,qiskit/tools/apps/optimization.py 202–246
+acquacommit,quantum measurement,2018-05-24,commit,Conflict graph and static largest first (LF). Public availability then is uncertain.,https://github.com/qiskit-community/qiskit-aqua/blob/f17180df2ffdc787ce92d3c0469f4ea7063a3223/qiskit_acqua/utils/pauligraph.py#L56-L98,operator.py 794–795 调用
+acqua,quantum measurement,2018-06-15,release,ACQUA 0.1.0 on GitHub calls LF for grouping. Deployment unknown.,https://github.com/qiskit-community/qiskit-aqua/releases/tag/0.1.0,7a32ec8 · qiskit_acqua/utils/pauligraph.py 57–99 与 operator.py 829–830
+qiskit,VQE,2018-07-27,release,Qiskit Aqua 0.2.0 on PyPI contains this path. Identified by reading the source.,https://pypi.org/project/qiskit-aqua/0.2.0/,qiskit_aqua/utils/pauligraph.py 57–105，operator.py 872–877
+pyquilpr,VQE,2018-11-09,proposal,pyQuil PR opened. The later diff cannot date the initial implementation.,https://github.com/rigetti/pyquil/pull/682,operator_estimation.py
+pyquil,VQE,2019-01-05,release,pyQuil 2.2.0 removes cliques in a compatibility graph with input and output conditions.,https://pypi.org/project/pyquil/2.2.0/,pyquil/operator_estimation.py 309–347
+mcc,VQE,2019-07-07,comparison,"One preprint compares LF, DSATUR and RLF quantitatively. Instances may differ from S2.",https://arxiv.org/pdf/1907.03358v1#page=5,pp. 3–6，表 I 与参考 22、24、25
+jena,VQE,2019-07-18,model,Measurement grouping and coloring relative to a gate set.,https://arxiv.org/abs/1907.07859,v1
+gok,VQE,2019-07-31,application,"Local versus full commutation, including 44 and 8 groups in the 164-term example.",https://arxiv.org/pdf/1907.13623#page=5,表 2
+truck,routing,1959,problem,Fuel distribution to service stations.,https://ideas.repec.org/a/inm/ormnsc/v6y1959i1p80-91.html,摘要
+cw,routing,1964,method,"Clarke and Wright, dispatching vehicles from a central depot.",https://doi.org/10.1287/opre.12.4.568,12(4)
+malang,routing,2013,application,"Fuel delivery in Malang, with a named algorithm, steps and 16 proposed routes.",https://media.neliti.com/media/publications/127410-ID-penerapan-metode-saving-matrix-dalam-pen.pdf,17–26
+semarang,routing,2022,application,Semarang route calculation reported in the abstract.,https://ejournal3.undip.ac.id/index.php/ieoj/article/view/34385,摘要
+N069,routing,2024,application,A later instance in the sample. Implementation in service unknown.,https://doi.org/10.53026/prosidingsntem.v4i1.82,4–8 页
+ilir,waste collection,2009,indirect,Palembang open routes. Year from reference 2 of a later article.,https://ejurnal.mipa.unsri.ac.id/index.php/jps/article/download/17/14,参考文献 2
+palembang,waste collection,2016-09,application,"Savings formula, capacity and a merge example in waste collection.",https://ejurnal.mipa.unsri.ac.id/index.php/jps/article/download/17/14#page=2,式 1–4 与第 4 节
+N098,waste collection,2025-07,application,Medan uses a related method in another city.,https://doi.org/10.36418/syntax-literate.v10i7.60756,表 1–6
+cds,scheduling,1970,method,The journal paper on CDS scheduling. Invention may predate it.,https://ideas.repec.org/a/inm/ormnsc/v16y1970i10pb630-b637.html,16(10)
+N097,scheduling,2024-05,application,Prefix and suffix sums in processing times support a CDS interpretation.,https://doi.org/10.33884/jrsi.v9i2.8801,图 4–5
+N067,scheduling,2024-07,excluded,Precedence alone does not supply a freely ordered set of jobs sharing a machine path.,https://doi.org/10.26877/asset.v6i3.731,表 1、6、8、9、11
+balanced,exams,1985,method,"Balanced scheduling on bipartite multigraphs, one reference point.",https://ics-websites.science.uu.nl/docs/vakken/stt/De-Werra.pdf#page=2,第 2 节 CT3
+V096,exams,2023,excluded,Coloring assigns exam days. The additional attendance condition is ours.,https://doi.org/10.30605/proximal.v6i1.2139,表 1、3、4，采用卷期年
+design,VQE,2026-12-07,comparison,"Different 14-qubit, 665-term BeH₂ example for variance and allocation.",https://arxiv.org/pdf/2612.11980#page=12,S28–31 与第 17 页

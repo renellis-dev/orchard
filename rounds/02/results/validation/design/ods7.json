@@ -1,0 +1,58 @@
+{
+  "key": "ods7",
+  "query": "\"BeH2\" \"41\" Pauli qubit-wise commuting groups Kandala Table S2 \"44\" measurements optimum assignments settings 164 6 qubit Pauli grouping hitting sets",
+  "results": [
+    {
+      "title": "Quantum Eigensolver",
+      "url": "https://pubs.acs.org/jctcce/article/20/14/5964/976464/Fighting-Noise-with-Noise-A-Stochastic-Projective"
+    },
+    {
+      "title": "Introduction to Quantum Computing | PDF | Mathematical Physics | Theoretical Computer Science",
+      "url": "https://www.scribd.com/document/755608482/QGSS-20-Lectures"
+    },
+    {
+      "title": "The Variational Quantum Eigensolver: a review of methods and best practices",
+      "url": "https://www.researchgate.net/publication/356083566_The_Variational_Quantum_Eigensolver_a_review_of_methods_and_best_practices"
+    },
+    {
+      "title": "Measurements as a roadblock to near-term practical quantum advantage in chemistry: Resource analysis",
+      "url": "https://www.researchgate.net/publication/362986153_Measurements_as_a_roadblock_to_near-term_practical_quantum_advantage_in_chemistry_Resource_analysis"
+    },
+    {
+      "title": "Ground State Energy Estimation on Current Quantum Hardware Through The Variational Quantum Eigensolver: A Comprehensive Study",
+      "url": "https://www.researchgate.net/publication/386419133_Ground_State_Energy_Estimation_on_Current_Quantum_Hardware_Through_The_Variational_Quantum_Eigensolver_A_Comprehensive_Study"
+    },
+    {
+      "title": "Minimizing State Preparations in Variational Quantum Eigensolver by Partitioning into Commuting Families",
+      "url": "https://www.academia.edu/44591472/Minimizing_State_Preparations_in_Variational_Quantum_Eigensolver_by_Partitioning_into_Commuting_Families?force_claim_to_highlight=true"
+    },
+    {
+      "title": "Hardware-efficient variational quantum eigensolver for small molecules and quantum magnets",
+      "url": "https://www.academia.edu/55518959/Hardware_efficient_variational_quantum_eigensolver_for_small_molecules_and_quantum_magnets"
+    },
+    {
+      "title": "Hardware-efficient fermionic simulation with a cavity–QED system",
+      "url": "https://www.academia.edu/53794920/Hardware_efficient_fermionic_simulation_with_a_cavity_QED_system"
+    },
+    {
+      "title": "STABSim: A Parallelized Clifford Simulator with Features Beyond Direct Simulation",
+      "url": "https://www.researchgate.net/publication/393478016_STABSim_A_Parallelized_Clifford_Simulator_with_Features_Beyond_Direct_Simulation"
+    },
+    {
+      "title": "Binary Optimization of Measurement Groupings for Quantum Energy Estimation — Valency Hub™",
+      "url": "https://hub.valency.io/works/W_xjyutypj"
+    },
+    {
+      "title": "Hardware-efficient fermionic simulation with a cavity-QED system",
+      "url": "https://www.academia.edu/34684063/Hardware_efficient_fermionic_simulation_with_a_cavity_QED_system"
+    },
+    {
+      "title": "Toward reliability in the NISQ era: Robust interval guarantee for quantum measurements on approximate states",
+      "url": "https://journals.aps.org/prresearch/pdf/10.1103/PhysRevResearch.4.033217#page=7"
+    },
+    {
+      "title": "Whitepaper: Governed Fault-Tolerant Quantum Computing on Commodity NISQ Hardware - AIX Global",
+      "url": "https://aix.us.com/2026/10/29/whitepaper-governed-fault-tolerant-quantum-computing-on-commodity-nisq-hardware/"
+    }
+  ]
+}

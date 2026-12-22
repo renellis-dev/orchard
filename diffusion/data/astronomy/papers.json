@@ -1,0 +1,275 @@
+{
+  "0807.0895": {
+    "source": "https://arxiv.org/pdf/0807.0895v1",
+    "tries": [
+      [
+        "2026-12-21T22:19:38+00:00",
+        200,
+        3071378
+      ]
+    ],
+    "sha": "28e7b69d748d1a8b04caac9f50e415f3cfffe5812a9a62cdd5423910d97e4d2d",
+    "pages": 27,
+    "bytes": 3071378
+  },
+  "1210.0522": {
+    "source": "https://arxiv.org/pdf/1210.0522v1",
+    "tries": [
+      [
+        "2026-12-21T22:19:42+00:00",
+        200,
+        1906939
+      ]
+    ],
+    "sha": "ab83278e66c54cc6fb7f047eccc7a0d8ebe4a931293933db3fcd996cfe384c13",
+    "pages": 15,
+    "bytes": 1906939
+  },
+  "1805.09029": {
+    "source": "https://arxiv.org/pdf/1805.09029v1",
+    "tries": [
+      [
+        "2026-12-21T22:19:46+00:00",
+        200,
+        952722
+      ]
+    ],
+    "sha": "97546324475cf91897ce6ecc700f88c8d42b62e881cb360ada3996a5651b8030",
+    "pages": 13,
+    "bytes": 952722
+  },
+  "1911.05107": {
+    "source": "https://arxiv.org/pdf/1911.05107v1",
+    "tries": [
+      [
+        "2026-12-21T22:19:52+00:00",
+        200,
+        4918502
+      ]
+    ],
+    "sha": "348918508a7e17f41a879e7f97b2e8731aa5e8966ad5947e99d2426cb20c1b29",
+    "pages": 24,
+    "bytes": 4918502
+  },
+  "1612.02242": {
+    "source": "https://arxiv.org/pdf/1612.02242v1",
+    "tries": [
+      [
+        "2026-12-21T22:19:59+00:00",
+        200,
+        5398629
+      ]
+    ],
+    "sha": "d9325f6bd1660a71f41f096c9dab9c85f62c109b6a30ed5d788457df3de61da8",
+    "pages": 22,
+    "bytes": 5398629
+  },
+  "1909.10963": {
+    "source": "https://arxiv.org/pdf/1909.10963v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:06+00:00",
+        200,
+        5863765
+      ]
+    ],
+    "sha": "c4d3c136bcf0c60e7f044745a5f7950d7af0463d67304454e71cbf5ef0e940d4",
+    "pages": 28,
+    "bytes": 5863765
+  },
+  "2011.06103": {
+    "source": "https://arxiv.org/pdf/2011.06103v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:11+00:00",
+        200,
+        1319947
+      ]
+    ],
+    "sha": "b40beafd14fbc08f3c8dbc02fedb50742ca43c947549d4d303fb6589e5b86cac",
+    "pages": 8,
+    "bytes": 1319947
+  },
+  "2006.08238": {
+    "source": "https://arxiv.org/pdf/2006.08238v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:16+00:00",
+        200,
+        1440824
+      ]
+    ],
+    "sha": "318bdc9c6785816414ad22cb9b4b92ec59df38c4eb77fd3382bb52747d53bc75",
+    "pages": 29,
+    "bytes": 1440824
+  },
+  "1811.02141": {
+    "source": "https://arxiv.org/pdf/1811.02141v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:21+00:00",
+        200,
+        4197229
+      ]
+    ],
+    "sha": "7d8f8a179ba3d0478db9d73aaf25a4ba7a3fd7b0a074a2afad7d44c4387fcd2f",
+    "pages": 11,
+    "bytes": 4197229
+  },
+  "1605.00711": {
+    "source": "https://arxiv.org/pdf/1605.00711v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:24+00:00",
+        200,
+        927832
+      ]
+    ],
+    "sha": "6dfc4c557a31dccff9a975ce1210f5bc6ecbbf49f7226c5d8c7e4d7b4004702b",
+    "pages": 9,
+    "bytes": 927832
+  },
+  "2004.13299": {
+    "source": "https://arxiv.org/pdf/2004.13299v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:28+00:00",
+        200,
+        914601
+      ]
+    ],
+    "sha": "a960b1feb4af21c83e51faa9e9fc5a4e5700d9b2b50c14c9b3ce2bb212daee27",
+    "pages": 32,
+    "bytes": 914601
+  },
+  "1906.01638": {
+    "source": "https://arxiv.org/pdf/1906.01638v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:34+00:00",
+        200,
+        3781728
+      ]
+    ],
+    "sha": "3b6af69d0c5b47d6d14d53490edb4761a8417271c2a59787dae17c301a4589f2",
+    "pages": 19,
+    "bytes": 3781728
+  },
+  "2207.04725": {
+    "source": "https://arxiv.org/pdf/2207.04725v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:38+00:00",
+        200,
+        1024746
+      ]
+    ],
+    "sha": "fd5697fb89944545753c06fd4c98162140b8ba341e006f07c8e94fcb41fc0fc7",
+    "pages": 8,
+    "bytes": 1024746
+  },
+  "1905.11516": {
+    "source": "https://arxiv.org/pdf/1905.11516v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:48+00:00",
+        200,
+        1286590
+      ]
+    ],
+    "sha": "3ea3d9f9e4adade3556dd1cd90ea249d2a2d47dada0b6da9667a08c7c9a76d33",
+    "pages": 31,
+    "bytes": 1286590
+  },
+  "2509.18264": {
+    "source": "https://arxiv.org/pdf/2509.18264v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:54+00:00",
+        200,
+        8742838
+      ]
+    ],
+    "sha": "f0dc78ebb8363ef792bb3e8d1e089fb369b31cbca1d37ba97e3aaf8313e6688e",
+    "pages": 17,
+    "bytes": 8742838
+  },
+  "1603.02754": {
+    "source": "https://arxiv.org/pdf/1603.02754v1",
+    "tries": [
+      [
+        "2026-12-21T22:20:58+00:00",
+        200,
+        944420
+      ]
+    ],
+    "sha": "6efbbcf077f2a0344bddb5777a6cd74263a2860e05e55d4be6ca1db911f7c2b5",
+    "pages": 13,
+    "bytes": 944420
+  },
+  "1706.09516": {
+    "source": "https://arxiv.org/pdf/1706.09516v1",
+    "tries": [
+      [
+        "2026-12-21T22:21:01+00:00",
+        200,
+        740433
+      ]
+    ],
+    "sha": "01231d56ad3cc8354dac2a39f4e2a2ee022dd6e2e713ad458349d7a7251769f3",
+    "pages": 11,
+    "bytes": 740433
+  },
+  "1802.03426": {
+    "source": "https://arxiv.org/pdf/1802.03426v1",
+    "tries": [
+      [
+        "2026-12-21T22:21:05+00:00",
+        200,
+        1215542
+      ]
+    ],
+    "sha": "9b6ebee633a0b2f340107c5564634dec3511685dc99f135d18c19ffcd5aff727",
+    "pages": 18,
+    "bytes": 1215542
+  },
+  "1902.08201": {
+    "source": "https://arxiv.org/pdf/1902.08201v1",
+    "tries": [
+      [
+        "2026-12-21T22:21:10+00:00",
+        200,
+        3344404
+      ]
+    ],
+    "sha": "639bc515507b46cf5a4d4ea9fc476fcfe9128afcafbfc300f2dc9f280896f56b",
+    "pages": 16,
+    "bytes": 3344404
+  },
+  "2406.11611": {
+    "source": "https://arxiv.org/pdf/2406.11611v1",
+    "tries": [
+      [
+        "2026-12-21T22:21:31+00:00",
+        200,
+        36800655
+      ]
+    ],
+    "sha": "f793f126133baf6a82a84a478332cfb2e7207a0a937bbfb8b214d56d3875d5da",
+    "pages": 17,
+    "bytes": 36800655
+  },
+  "0902.4764": {
+    "source": "https://arxiv.org/pdf/0902.4764v1",
+    "tries": [
+      [
+        "2026-12-21T22:41:21+00:00",
+        200,
+        1026060
+      ]
+    ],
+    "sha": "ddb1521c00870f1012a29cc6fafe3c805ba71d8c703e96b64e64e2c713fac262",
+    "pages": 6,
+    "bytes": 1026060
+  }
+}

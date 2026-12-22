@@ -6,6 +6,10 @@ The most useful contribution might be one sentence about a constraint everybody 
 
 [Open a public issue](https://github.com/renellis-dev/orchard/issues/new) in English or Chinese. Only share sources that can be made public. A DOI, table number and version are often enough. Keep private data, confidential manuscripts and redistribution-restricted materials out of issues and pull requests.
 
+## Bring an earlier record
+
+For [knowledge diffusion](diffusion/README.md), a dated application can stand on its own. Include the method and version, receiving task, source URL, page or function, public date and evidence of what actually ran. Label a mention, implementation, applied calculation and comparison separately. Record how you found it. Preserve a frozen search result alongside any later correction. Run `python orchard.py verify diffusion` if changing a ledger.
+
 ## A short problem card
 
 Copy what you know. Mark the rest as unknown.
@@ -36,6 +40,10 @@ For an [arithmetic tensor geometry](cases/atg/README.md) replication, include th
 最有价值的贡献，可能是你所在学科里人人都默认、外行却总会漏掉的一条限制。**只带问题来也可以。** 更早的解、能推翻结论的反例和独立复算，都欢迎[开一条公开议题](https://github.com/renellis-dev/orchard/issues/new)。
 
 公开区只放可以公开的内容。原文给 DOI、版本和表号就够了。请勿上传个人数据、保密稿件或无权再分发的材料。
+
+### 提供一份更早的记录
+
+[知识传播效率](diffusion/README.zh-CN.md)接受独立的历史证据。请给出方法与版本、目标任务、来源、页码或函数、公开日期、实际做过什么，以及你怎么找到的。提及、实现、实算和对照分别标注。保留原检索记录，更正另列。若改动事件表，请运行 `python orchard.py verify diffusion`。
 
 ### 一张问题卡
 

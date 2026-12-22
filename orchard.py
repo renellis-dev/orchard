@@ -10,6 +10,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 BUNDLES = {
+    "diffusion": (
+        "Knowledge diffusion across fields, search coverage and dated evidence",
+        [("diffusion/verify.py",), ("diffusion/plot.py", "--check")],
+    ),
+    "round2": (
+        "Second round of discovery, replication and robustness checks",
+        [("rounds/02/verify.py",)],
+    ),
     "cold-chain": ("A coverage counterexample", [("cases/cold-chain/verify.py",)]),
     "lih": (
         "A matching construction and lower bound",
@@ -56,7 +64,13 @@ BUNDLES = {
 
 def integrity(target):
     """Check tracked evidence bytes before interpreting any results."""
-    prefix = "pilot/" if target == "pilot" else f"cases/{target}/"
+    paths = {
+        "pilot": ("pilot/",),
+        "diffusion": ("diffusion/",),
+        # The new checks reuse the original inputs and the software event ledger.
+        "round2": ("rounds/02/", "cases/lih/", "cases/wetlands/", "diffusion/data/"),
+    }
+    prefix = paths.get(target, (f"cases/{target}/",))
     count = 0
     for line in (ROOT / "evidence.sha256").read_text(encoding="ascii").splitlines():
         digest, filename = line.split("  ", 1)
@@ -88,7 +102,12 @@ def verify(target, full):
     print(f"\n[{target}] {heading}", flush=True)
     integrity(target)
     for command in checks:
-        execute(*command)
+        if full and target == "round2":
+            execute(*command, "--full")
+        else:
+            execute(*command)
+    if target == "round2":
+        print("For catalogue inputs, Lean and the optional sweep, see rounds/02/verification.md.")
     if target == "atg":
         if full:
             execute("cases/atg/crosscheck.py")
@@ -121,7 +140,7 @@ def main():
     check.add_argument(
         "--full",
         action="store_true",
-        help="also cross-check LiH, ATG and ETG, and regenerate wetland flows",
+        help="include the full round 2 Python checks, LiH, ATG, ETG and wetland flow reconstruction",
     )
     args = parser.parse_args()
     if args.action == "list":

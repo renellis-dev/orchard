@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-21T22:24:49+00:00",
+  "attempts": [
+    [
+      "https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=J%2FAN%2F329%2F801%2Ftablea1&-out.max=1000&-out=Escorial%2CHIP",
+      "2026-12-21T22:24:47+00:00",
+      404,
+      4245
+    ],
+    [
+      "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAN%2F329%2F801%2Ftablea1&-out.max=1000&-out=Escorial%2CHIP",
+      "2026-12-21T22:24:49+00:00",
+      200,
+      5897
+    ]
+  ],
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FAN%2F329%2F801%2Ftablea1&-out.max=1000&-out=Escorial%2CHIP",
+  "sha": "f4c2adcbdf480f85f1cea711f71d7f38e2a01013b1c4dd526d20c649c1d7a40e"
+}

@@ -1,0 +1,23 @@
+{
+  "original_bundle_check": {
+    "utc": "2026-12-21T21:47:19+00:00",
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "command": "python -IB verify.py sweep",
+    "exit": 0,
+    "sha256": "9feb48cbf56bfc14d593ee2826da4ea1506a039477ce659954f23c29c4200d22",
+    "seconds": 235.328,
+    "lines": [
+      "SHA-256 OK 277 files",
+      "checking lih15_verify",
+      "ok 234.5 s",
+      "PASS sweep",
+      "PASS requested checks in 235.27 seconds"
+    ]
+  },
+  "source_digests": {
+    "lih15_second.cs": "2a4d6cb0ab2618ab7bc4a23cfddaa2299590c479ba58c54044b0137a3ee189c8",
+    "lih15_sweep.ps1": "c951bbd556cc80ad891dc06824612110c937ac028e9e56440d2256314accc481",
+    "lih15_verify.py": "6c1390c06c4aba3a55be15f07802036bd6b07b748692c24602d82e1d274b8f39"
+  },
+  "reference": "8e6601a851221e1bf9d1073b5c3ca3a31b90bd02645db084af80cb75d6cf37dd"
+}

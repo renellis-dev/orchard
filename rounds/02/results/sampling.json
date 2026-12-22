@@ -1,0 +1,21 @@
+{
+  "seed": "Orchard-OODA-20261221-v1",
+  "from": "2024-01-01",
+  "until": "2025-12-19",
+  "rows": 60,
+  "per_block": 5,
+  "take": 4,
+  "rejects": 3,
+  "queries": {
+    "milk": "rute distribusi pengiriman barang jarak biaya saving matrix",
+    "tour": "pencarian rute wisata traveling salesman jarak terpendek",
+    "seats": "penjadwalan ujian mata kuliah pewarnaan graf",
+    "edu": "penjadwalan pelajaran sekolah konflik waktu algoritma",
+    "prod": "penjadwalan produksi makespan job mesin minimasi penjadwalan",
+    "flow": "production scheduling flowshop makespan CDS industri",
+    "line": "line balancing stasiun kerja efisiensi lintasan produksi",
+    "cut": "optimasi pemotongan bahan baku cutting stock sisa",
+    "place": "penentuan lokasi fasilitas pelayanan set covering jarak",
+    "eco": "site selection reserve network minimum set conservation species gap protected areas"
+  }
+}

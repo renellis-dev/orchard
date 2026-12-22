@@ -1,0 +1,282 @@
+{
+  "tables": 412765,
+  "large": 2500,
+  "per_case": [
+    {
+      "k": 2,
+      "n": 1,
+      "count": 4,
+      "inactive_gaps": 0
+    },
+    {
+      "k": 2,
+      "n": 2,
+      "count": 10,
+      "inactive_gaps": 1
+    },
+    {
+      "k": 2,
+      "n": 3,
+      "count": 20,
+      "inactive_gaps": 5
+    },
+    {
+      "k": 2,
+      "n": 4,
+      "count": 35,
+      "inactive_gaps": 14
+    },
+    {
+      "k": 2,
+      "n": 5,
+      "count": 56,
+      "inactive_gaps": 28
+    },
+    {
+      "k": 2,
+      "n": 6,
+      "count": 84,
+      "inactive_gaps": 53
+    },
+    {
+      "k": 2,
+      "n": 7,
+      "count": 120,
+      "inactive_gaps": 83
+    },
+    {
+      "k": 2,
+      "n": 8,
+      "count": 165,
+      "inactive_gaps": 132
+    },
+    {
+      "k": 2,
+      "n": 9,
+      "count": 220,
+      "inactive_gaps": 186
+    },
+    {
+      "k": 2,
+      "n": 10,
+      "count": 286,
+      "inactive_gaps": 265
+    },
+    {
+      "k": 2,
+      "n": 11,
+      "count": 364,
+      "inactive_gaps": 349
+    },
+    {
+      "k": 2,
+      "n": 12,
+      "count": 455,
+      "inactive_gaps": 468
+    },
+    {
+      "k": 2,
+      "n": 13,
+      "count": 560,
+      "inactive_gaps": 586
+    },
+    {
+      "k": 2,
+      "n": 14,
+      "count": 680,
+      "inactive_gaps": 753
+    },
+    {
+      "k": 2,
+      "n": 15,
+      "count": 816,
+      "inactive_gaps": 915
+    },
+    {
+      "k": 2,
+      "n": 16,
+      "count": 969,
+      "inactive_gaps": 1136
+    },
+    {
+      "k": 2,
+      "n": 17,
+      "count": 1140,
+      "inactive_gaps": 1346
+    },
+    {
+      "k": 2,
+      "n": 18,
+      "count": 1330,
+      "inactive_gaps": 1633
+    },
+    {
+      "k": 2,
+      "n": 19,
+      "count": 1540,
+      "inactive_gaps": 1893
+    },
+    {
+      "k": 2,
+      "n": 20,
+      "count": 1771,
+      "inactive_gaps": 2258
+    },
+    {
+      "k": 2,
+      "n": 21,
+      "count": 2024,
+      "inactive_gaps": 2576
+    },
+    {
+      "k": 2,
+      "n": 22,
+      "count": 2300,
+      "inactive_gaps": 3021
+    },
+    {
+      "k": 2,
+      "n": 23,
+      "count": 2600,
+      "inactive_gaps": 3403
+    },
+    {
+      "k": 2,
+      "n": 24,
+      "count": 2925,
+      "inactive_gaps": 3944
+    },
+    {
+      "k": 3,
+      "n": 1,
+      "count": 9,
+      "inactive_gaps": 0
+    },
+    {
+      "k": 3,
+      "n": 2,
+      "count": 45,
+      "inactive_gaps": 0
+    },
+    {
+      "k": 3,
+      "n": 3,
+      "count": 165,
+      "inactive_gaps": 1
+    },
+    {
+      "k": 3,
+      "n": 4,
+      "count": 495,
+      "inactive_gaps": 3
+    },
+    {
+      "k": 3,
+      "n": 5,
+      "count": 1287,
+      "inactive_gaps": 7
+    },
+    {
+      "k": 3,
+      "n": 6,
+      "count": 3003,
+      "inactive_gaps": 18
+    },
+    {
+      "k": 3,
+      "n": 7,
+      "count": 6435,
+      "inactive_gaps": 23
+    },
+    {
+      "k": 3,
+      "n": 8,
+      "count": 12870,
+      "inactive_gaps": 35
+    },
+    {
+      "k": 3,
+      "n": 9,
+      "count": 24310,
+      "inactive_gaps": 58
+    },
+    {
+      "k": 3,
+      "n": 10,
+      "count": 43758,
+      "inactive_gaps": 70
+    },
+    {
+      "k": 3,
+      "n": 11,
+      "count": 75582,
+      "inactive_gaps": 91
+    },
+    {
+      "k": 3,
+      "n": 12,
+      "count": 125970,
+      "inactive_gaps": 130
+    },
+    {
+      "k": 4,
+      "n": 1,
+      "count": 16,
+      "inactive_gaps": 0
+    },
+    {
+      "k": 4,
+      "n": 2,
+      "count": 136,
+      "inactive_gaps": 0
+    },
+    {
+      "k": 4,
+      "n": 3,
+      "count": 816,
+      "inactive_gaps": 1
+    },
+    {
+      "k": 4,
+      "n": 4,
+      "count": 3876,
+      "inactive_gaps": 3
+    },
+    {
+      "k": 4,
+      "n": 5,
+      "count": 15504,
+      "inactive_gaps": 7
+    },
+    {
+      "k": 4,
+      "n": 6,
+      "count": 54264,
+      "inactive_gaps": 15
+    },
+    {
+      "k": 5,
+      "n": 1,
+      "count": 25,
+      "inactive_gaps": 0
+    },
+    {
+      "k": 5,
+      "n": 2,
+      "count": 325,
+      "inactive_gaps": 0
+    },
+    {
+      "k": 5,
+      "n": 3,
+      "count": 2925,
+      "inactive_gaps": 1
+    },
+    {
+      "k": 5,
+      "n": 4,
+      "count": 20475,
+      "inactive_gaps": 3
+    }
+  ]
+}

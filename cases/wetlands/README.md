@@ -2,6 +2,8 @@
 
 [简体中文](README.zh-CN.md) · [Orchard](../../README.md) · Yellow River Delta follow-up, 19 December 2026
 
+**22 December follow-up** · [The 50% target, near-optimal maps, uncertainty and penalties](../../rounds/02/README.md#yellow-river-delta) · [Reproduce](../../rounds/02/verification.md)
+
 Two equally good solutions can disagree on **237 planning units** at the 10% target. The smallest and largest optima have identical management cost and boundary length. Yet they differ by **2.27 percentage points** of total coverage for the second ecosystem service.
 
 This is a conditional result on archived tables. It depends on which units are locked, which units of measurement are used, and how the score is defined. Here is the entire mechanism in one row of data.

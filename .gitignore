@@ -12,3 +12,9 @@ scratch/
 !cases/atg/paper.zh-CN.pdf
 !cases/etg/paper.zh-CN.pdf
 *.zip
+
+# Local Lean builds of the round 2 studies
+rounds/02/checks/**/.lake/
+rounds/02/checks/**/lake-manifest.json
+rounds/02/checks/**/*.olean
+rounds/02/checks/**/*.ilean

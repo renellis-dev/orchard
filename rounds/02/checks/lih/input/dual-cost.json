@@ -1,0 +1,92 @@
+[
+  {
+    "n": 1,
+    "w": 1,
+    "v": 1,
+    "graphs": 1,
+    "scaled_lower": "4/3",
+    "minimum": 2,
+    "mean": "2"
+  },
+  {
+    "n": 1,
+    "w": 4,
+    "v": 14,
+    "graphs": 1,
+    "scaled_lower": "9/8",
+    "minimum": 18,
+    "mean": "18"
+  },
+  {
+    "n": 2,
+    "w": 1,
+    "v": 1,
+    "graphs": 2,
+    "scaled_lower": "4/3",
+    "minimum": 3,
+    "mean": "7/2"
+  },
+  {
+    "n": 2,
+    "w": 4,
+    "v": 14,
+    "graphs": 2,
+    "scaled_lower": "77/64",
+    "minimum": 308,
+    "mean": "316"
+  },
+  {
+    "n": 3,
+    "w": 1,
+    "v": 1,
+    "graphs": 8,
+    "scaled_lower": "40/27",
+    "minimum": 5,
+    "mean": "23/4"
+  },
+  {
+    "n": 3,
+    "w": 4,
+    "v": 14,
+    "graphs": 8,
+    "scaled_lower": "645/512",
+    "minimum": 5160,
+    "mean": "5448"
+  },
+  {
+    "n": 4,
+    "w": 1,
+    "v": 1,
+    "graphs": 64,
+    "scaled_lower": "40/27",
+    "minimum": 8,
+    "mean": "73/8"
+  },
+  {
+    "n": 4,
+    "w": 4,
+    "v": 14,
+    "graphs": 64,
+    "scaled_lower": "5345/4096",
+    "minimum": 85904,
+    "mean": "92656"
+  },
+  {
+    "n": 5,
+    "w": 1,
+    "v": 1,
+    "graphs": 1024,
+    "scaled_lower": "128/81",
+    "minimum": 12,
+    "mean": "227/16"
+  },
+  {
+    "n": 5,
+    "w": 4,
+    "v": 14,
+    "graphs": 1024,
+    "scaled_lower": "44009/32768",
+    "minimum": 1432608,
+    "mean": "1559328"
+  }
+]

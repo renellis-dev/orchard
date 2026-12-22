@@ -1,0 +1,178 @@
+[
+  {
+    "name": "DBSCAN",
+    "arm": "A",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"DBSCAN\" OR abs:\"DBSCAN\" OR ti:\"density based spatial clustering of applications with noise\" OR abs:\"density based spatial clustering of applications with noise\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22DBSCAN%22+OR+abs%3A%22DBSCAN%22+OR+ti%3A%22density+based+spatial+clustering+of+applications+with+noise%22+OR+abs%3A%22density+based+spatial+clustering+of+applications+with+noise%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:18:32+00:00",
+    "status": 200,
+    "count": 91,
+    "obtained": 91,
+    "sha": "fc60fddbdcb4bb6558157e1aa4b3a7dddb6fffd61a319fedaf31e4dc0ceb9715"
+  },
+  {
+    "name": "DBSCAN",
+    "arm": "T",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"DBSCAN\" OR ti:\"density based spatial clustering of applications with noise\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22DBSCAN%22+OR+ti%3A%22density+based+spatial+clustering+of+applications+with+noise%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:18:36+00:00",
+    "status": 200,
+    "count": 5,
+    "obtained": 5,
+    "sha": "bd09cfffe55728b324006255b0dee6b03e7853fda459c743b7ee6aec8fe4027c"
+  },
+  {
+    "name": "HDBSCAN",
+    "arm": "A",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"HDBSCAN\" OR abs:\"HDBSCAN\" OR ti:\"hierarchical density based spatial clustering\" OR abs:\"hierarchical density based spatial clustering\" OR ti:\"hierarchical DBSCAN\" OR abs:\"hierarchical DBSCAN\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22HDBSCAN%22+OR+abs%3A%22HDBSCAN%22+OR+ti%3A%22hierarchical+density+based+spatial+clustering%22+OR+abs%3A%22hierarchical+density+based+spatial+clustering%22+OR+ti%3A%22hierarchical+DBSCAN%22+OR+abs%3A%22hierarchical+DBSCAN%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:18:40+00:00",
+    "status": 200,
+    "count": 67,
+    "obtained": 67,
+    "sha": "336f69a61f67582c9595f36f485f520111516a49f3e2e962110579650c9904fb"
+  },
+  {
+    "name": "HDBSCAN",
+    "arm": "T",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"HDBSCAN\" OR ti:\"hierarchical density based spatial clustering\" OR ti:\"hierarchical DBSCAN\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22HDBSCAN%22+OR+ti%3A%22hierarchical+density+based+spatial+clustering%22+OR+ti%3A%22hierarchical+DBSCAN%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:18:44+00:00",
+    "status": 200,
+    "count": 6,
+    "obtained": 6,
+    "sha": "ed4ae0cbb5d260a533aa974f5a37b127a77bef847df3004e7cf16d3e058fb8bf"
+  },
+  {
+    "name": "tSNE",
+    "arm": "A",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"t-SNE\" OR abs:\"t-SNE\" OR ti:\"tSNE\" OR abs:\"tSNE\" OR ti:\"t distributed stochastic neighbor embedding\" OR abs:\"t distributed stochastic neighbor embedding\" OR ti:\"t distributed stochastic neighbour embedding\" OR abs:\"t distributed stochastic neighbour embedding\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22t-SNE%22+OR+abs%3A%22t-SNE%22+OR+ti%3A%22tSNE%22+OR+abs%3A%22tSNE%22+OR+ti%3A%22t+distributed+stochastic+neighbor+embedding%22+OR+abs%3A%22t+distributed+stochastic+neighbor+embedding%22+OR+ti%3A%22t+distributed+stochastic+neighbour+embedding%22+OR+abs%3A%22t+distributed+stochastic+neighbour+embedding%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:18:48+00:00",
+    "status": 200,
+    "count": 64,
+    "obtained": 64,
+    "sha": "bb67716706eba8d27c9907035f4b5e80987fec425071552f3c3f13827b4b273b"
+  },
+  {
+    "name": "tSNE",
+    "arm": "T",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"t-SNE\" OR ti:\"tSNE\" OR ti:\"t distributed stochastic neighbor embedding\" OR ti:\"t distributed stochastic neighbour embedding\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22t-SNE%22+OR+ti%3A%22tSNE%22+OR+ti%3A%22t+distributed+stochastic+neighbor+embedding%22+OR+ti%3A%22t+distributed+stochastic+neighbour+embedding%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:18:52+00:00",
+    "status": 200,
+    "count": 9,
+    "obtained": 9,
+    "sha": "260812bdceafc04a7791df560d3f8a2e30627783f56da5b177ce8c7a748d92bf"
+  },
+  {
+    "name": "UMAP",
+    "arm": "A",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"UMAP\" OR abs:\"UMAP\" OR ti:\"uniform manifold approximation and projection\" OR abs:\"uniform manifold approximation and projection\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22UMAP%22+OR+abs%3A%22UMAP%22+OR+ti%3A%22uniform+manifold+approximation+and+projection%22+OR+abs%3A%22uniform+manifold+approximation+and+projection%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:18:56+00:00",
+    "status": 200,
+    "count": 52,
+    "obtained": 52,
+    "sha": "90f1b637620234384c69cc537c29e85f3e0d921dca64900e68357f561166a4e8"
+  },
+  {
+    "name": "UMAP",
+    "arm": "T",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"UMAP\" OR ti:\"uniform manifold approximation and projection\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22UMAP%22+OR+ti%3A%22uniform+manifold+approximation+and+projection%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:18:59+00:00",
+    "status": 200,
+    "count": 6,
+    "obtained": 6,
+    "sha": "f977581b0fcca7c87d085bd87e9b2b820f20d36569dab8ecd08c521408150092"
+  },
+  {
+    "name": "LOF",
+    "arm": "A",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"LOF\" OR abs:\"LOF\" OR ti:\"local outlier factor\" OR abs:\"local outlier factor\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22LOF%22+OR+abs%3A%22LOF%22+OR+ti%3A%22local+outlier+factor%22+OR+abs%3A%22local+outlier+factor%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:19:03+00:00",
+    "status": 200,
+    "count": 6,
+    "obtained": 6,
+    "sha": "ae1db42041bb3e8310b81b61b95beaa904d15d26d79f3becdeedda1c8028aa79"
+  },
+  {
+    "name": "LOF",
+    "arm": "T",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"LOF\" OR ti:\"local outlier factor\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22LOF%22+OR+ti%3A%22local+outlier+factor%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:19:07+00:00",
+    "status": 200,
+    "count": 0,
+    "obtained": 0,
+    "sha": "d90782cf02d332ef721914a3ad368853f05eb0a50be3b45956d1c926480e9806"
+  },
+  {
+    "name": "IF",
+    "arm": "A",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"isolation forest\" OR abs:\"isolation forest\" OR ti:\"isolation forests\" OR abs:\"isolation forests\" OR ti:\"iForest\" OR abs:\"iForest\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22isolation+forest%22+OR+abs%3A%22isolation+forest%22+OR+ti%3A%22isolation+forests%22+OR+abs%3A%22isolation+forests%22+OR+ti%3A%22iForest%22+OR+abs%3A%22iForest%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:19:11+00:00",
+    "status": 200,
+    "count": 22,
+    "obtained": 22,
+    "sha": "0a121484fa1d8fde72e5c307ee2a8d0bf334c557736ae7fca87227ca6cc5b4ed"
+  },
+  {
+    "name": "IF",
+    "arm": "T",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"isolation forest\" OR ti:\"isolation forests\" OR ti:\"iForest\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22isolation+forest%22+OR+ti%3A%22isolation+forests%22+OR+ti%3A%22iForest%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:19:14+00:00",
+    "status": 200,
+    "count": 2,
+    "obtained": 2,
+    "sha": "ef3b17031947fe0f262eb1681b822c1b74de11575245885cfd15971e97ba825e"
+  },
+  {
+    "name": "XGBoost",
+    "arm": "A",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"XGBoost\" OR abs:\"XGBoost\" OR ti:\"extreme gradient boosting\" OR abs:\"extreme gradient boosting\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22XGBoost%22+OR+abs%3A%22XGBoost%22+OR+ti%3A%22extreme+gradient+boosting%22+OR+abs%3A%22extreme+gradient+boosting%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:19:18+00:00",
+    "status": 200,
+    "count": 118,
+    "obtained": 118,
+    "sha": "ebe5147e815b96d0b632164ad16b7ffe713ee76c9bc3e624451ff78bad3451ed"
+  },
+  {
+    "name": "XGBoost",
+    "arm": "T",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"XGBoost\" OR ti:\"extreme gradient boosting\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22XGBoost%22+OR+ti%3A%22extreme+gradient+boosting%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:19:22+00:00",
+    "status": 200,
+    "count": 8,
+    "obtained": 8,
+    "sha": "75f0d3ca2b08f9ec0b7fdeea22ff3d2281a578dd6b594e6bbd280395e83732f0"
+  },
+  {
+    "name": "CatBoost",
+    "arm": "A",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"CatBoost\" OR abs:\"CatBoost\" OR ti:\"categorical boosting\" OR abs:\"categorical boosting\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22CatBoost%22+OR+abs%3A%22CatBoost%22+OR+ti%3A%22categorical+boosting%22+OR+abs%3A%22categorical+boosting%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:19:26+00:00",
+    "status": 200,
+    "count": 22,
+    "obtained": 22,
+    "sha": "be9563c2cbe4daabe91250af3d4b9207f8ff16f96045329abeababa0fde09fff"
+  },
+  {
+    "name": "CatBoost",
+    "arm": "T",
+    "query": "cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND (ti:\"CatBoost\" OR ti:\"categorical boosting\")",
+    "url": "https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph%2A+AND+submittedDate%3A%5B199001010000+TO+202512312359%5D+AND+%28ti%3A%22CatBoost%22+OR+ti%3A%22categorical+boosting%22%29&start=0&max_results=200&sortBy=submittedDate&sortOrder=ascending",
+    "at": "2026-12-21T22:19:30+00:00",
+    "status": 200,
+    "count": 6,
+    "obtained": 6,
+    "sha": "5afec43568aede41728e37e481d1c0a81110c26ef7db86c925626713be9f9514"
+  }
+]

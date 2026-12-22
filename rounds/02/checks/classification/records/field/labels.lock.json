@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-22T01:01:28+00:00",
+  "n": 426,
+  "matrix": 80,
+  "numeric": 207,
+  "files": {
+    "start.json": "3a865d8652592e05b32ed03cc8fc60f377ebc88601c547e0d53eaf7354d74d7d",
+    "protocol.md": "25ed53f235391df5e9e61cde12e004775d42e321a3c8d03e95b0276765965ce6",
+    "population.lock.json": "c063981a0d5bd397e279daf429ab4537652da48f219f09580d8f0b56b46ca8cd",
+    "retrieval.json": "adf3c16a15c177d8cd7155acb3d167227a3fb1df0cacac84293c239cca321668",
+    "rank.lock.json": "6a5b788a694fab44cb749418c7452337558f0ed34b5f4198d3a5522567aaf1ca",
+    "readnotes.md": "907f8a52ae264366e47f517fb28b652a2e08be3f671e95707024bd542d2ea071",
+    "blind.json": "4ee9a5edd443bc114c7df801d7d2a45b3e81f759efdf4a3247f8fe99dc07ca82",
+    "matrix.txt": "a05cf09c37835c8744a921164be287c3a88614a4d36034adf2183248858e3525",
+    "exclusions.txt": "cd2d388470291b4cfe6fe8afb46080aca36f67225631dd806bacb87ea59fc4a0",
+    "kappa.txt": "11fb2780a63fccd14ee0a403d9e2f0d2e5ce659a1bccdfd902452398464c9a59",
+    "matrix.json": "1f081bef75d03b2ef7d98185e9d49be45d0efad9030f7fd3857aac33b93ec65a",
+    "labels.json": "0640db6bda7e7a5040b9c8634f9b67f809c559c1e37828f50018f3386d65b868"
+  },
+  "code": {
+    "field_scope.py": "3260facf464a90a5b2372db058a87f71415c09b80e4ca41a21838911a1bbab5e",
+    "field/screen.py": "8989e793f3a9a81975d714f2f0f6870de33dd964e6d34b6597f98fcae3ab9447",
+    "field/matrix.py": "2116d5718214dfa1a399452c37b6be9521cf1b46ecca9cf0a1cb4e2123313de5",
+    "field/labels.py": "fc92d7887e11b27999b446241d468265b14d5db7aaf2869e5e2ad3462e46ea1b"
+  }
+}

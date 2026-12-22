@@ -1,0 +1,5781 @@
+{
+  "DBSCAN_A": [
+    {
+      "id": "0807.0895",
+      "pub": "2008-07-06T09:47:38Z",
+      "version": "0807.0895v1",
+      "cats": [
+        "astro-ph"
+      ],
+      "title": "A revisit to agglomerates of early-type Hipparcos stars",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1210.0522",
+      "pub": "2012-10-01T19:56:19Z",
+      "version": "1210.0522v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "gamma-ray DBSCAN: a clustering algorithm applied to Fermi-LAT gamma-ray data. I. Detection performances with real and simulated data",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "1304.5524",
+      "pub": "2013-04-19T20:00:00Z",
+      "version": "1304.5524v1",
+      "cats": [
+        "astro-ph.HE",
+        "hep-ph"
+      ],
+      "title": "A Clustering Analysis of the Morphology of the 130 GeV Gamma-Ray Feature",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1312.5377",
+      "pub": "2013-12-19T00:38:46Z",
+      "version": "1312.5377v1",
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "title": "Clusters, Groups, and Filaments in the Chandra Deep Field-South up to Redshift 1",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1506.06947",
+      "pub": "2015-06-23T11:24:12Z",
+      "version": "1506.06947v2",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "The Detection of Fermi AGN above 100 GeV using Clustering Analysis",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1605.04309",
+      "pub": "2016-05-13T20:00:01Z",
+      "version": "1605.04309v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "title": "The PCA Lens-Finder: application to CFHTLS",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1609.06728",
+      "pub": "2016-09-21T20:00:09Z",
+      "version": "1609.06728v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1611.00117",
+      "pub": "2016-11-01T03:40:29Z",
+      "version": "1611.00117v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1702.02656",
+      "pub": "2017-02-09T00:06:05Z",
+      "version": "1702.02656v1",
+      "cats": [
+        "astro-ph.EP"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1703.09362",
+      "pub": "2017-03-28T01:07:55Z",
+      "version": "1703.09362v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "Gaia Eclipsing Binary and Multiple Systems. A study of detectability and classification of eclipsing binaries with Gaia",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1804.08332",
+      "pub": "2018-04-23T10:59:26Z",
+      "version": "1804.08332v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1804.10107",
+      "pub": "2018-04-26T15:19:42Z",
+      "version": "1804.10107v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1805.03045",
+      "pub": "2018-05-08T14:15:46Z",
+      "version": "1805.03045v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1805.09029",
+      "pub": "2018-05-23T09:35:20Z",
+      "version": "1805.09029v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Ultraviolet and optical view of galaxies in the Coma Supercluster",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1809.02380",
+      "pub": "2018-09-07T09:57:12Z",
+      "version": "1809.02380v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1809.09722",
+      "pub": "2018-09-11T07:26:47Z",
+      "version": "1809.09722v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.EP"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1902.07600",
+      "pub": "2019-02-20T15:37:05Z",
+      "version": "1902.07600v2",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "A census of $ρ$ Oph candidate members from Gaia DR2",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1902.08201",
+      "pub": "2019-02-21T19:00:00Z",
+      "version": "1902.08201v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Blind chemical tagging with DBSCAN: prospects for spectroscopic surveys",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "1905.06161",
+      "pub": "2019-05-15T13:12:12Z",
+      "version": "1905.06161v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1906.03267",
+      "pub": "2019-06-07T18:00:01Z",
+      "version": "1906.03267v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1906.04983",
+      "pub": "2019-06-12T07:47:06Z",
+      "version": "1906.04983v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1906.07002",
+      "pub": "2019-06-17T12:51:44Z",
+      "version": "1906.07002v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2001.07122",
+      "pub": "2020-01-20T14:38:03Z",
+      "version": "2001.07122v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2006.03080",
+      "pub": "2020-06-04T18:07:56Z",
+      "version": "2006.03080v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2006.13654",
+      "pub": "2020-06-24T12:03:05Z",
+      "version": "2006.13654v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2007.11211",
+      "pub": "2020-07-22T05:55:02Z",
+      "version": "2007.11211v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2009.01203",
+      "pub": "2020-09-02T17:20:54Z",
+      "version": "2009.01203v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2009.11533",
+      "pub": "2020-09-24T07:49:47Z",
+      "version": "2009.11533v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2010.15235",
+      "pub": "2020-10-28T21:10:56Z",
+      "version": "2010.15235v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2011.08868",
+      "pub": "2020-11-17T19:00:05Z",
+      "version": "2011.08868v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2011.10574",
+      "pub": "2020-11-20T13:17:30Z",
+      "version": "2011.10574v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "S2D2: Small-scale Significant substructure DBSCAN Detection I. NESTs detection in 2D star-forming regions",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2012.04267",
+      "pub": "2020-12-08T08:11:35Z",
+      "version": "2012.04267v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2012.09500",
+      "pub": "2020-12-17T10:59:43Z",
+      "version": "2012.09500v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2103.10154",
+      "pub": "2021-03-18T10:36:20Z",
+      "version": "2103.10154v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2103.13499",
+      "pub": "2021-03-24T21:47:03Z",
+      "version": "2103.13499v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2108.13462",
+      "pub": "2021-08-30T18:14:51Z",
+      "version": "2108.13462v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2111.01819",
+      "pub": "2021-11-02T18:04:32Z",
+      "version": "2111.01819v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2205.11949",
+      "pub": "2022-05-24T10:26:58Z",
+      "version": "2205.11949v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2206.00249",
+      "pub": "2022-06-01T06:11:12Z",
+      "version": "2206.00249v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "Low mass young stars in the Milky Way unveiled by DBSCAN and Gaia EDR3. Mapping the star forming regions within 1.5 Kpc",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2206.05436",
+      "pub": "2022-06-11T06:21:08Z",
+      "version": "2206.05436v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2207.01272",
+      "pub": "2022-07-04T09:05:51Z",
+      "version": "2207.01272v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2208.09923",
+      "pub": "2022-08-21T17:16:48Z",
+      "version": "2208.09923v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2209.08504",
+      "pub": "2022-09-18T08:24:38Z",
+      "version": "2209.08504v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2210.09172",
+      "pub": "2022-10-17T15:19:43Z",
+      "version": "2210.09172v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2301.03278",
+      "pub": "2023-01-09T11:32:42Z",
+      "version": "2301.03278v3",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.07752",
+      "pub": "2023-03-14T09:58:00Z",
+      "version": "2303.07752v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.13424",
+      "pub": "2023-03-23T16:45:25Z",
+      "version": "2303.13424v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2304.00164",
+      "pub": "2023-03-31T23:04:53Z",
+      "version": "2304.00164v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2304.05457",
+      "pub": "2023-04-11T19:09:24Z",
+      "version": "2304.05457v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2305.10269",
+      "pub": "2023-05-17T14:59:36Z",
+      "version": "2305.10269v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2305.17728",
+      "pub": "2023-05-28T13:59:29Z",
+      "version": "2305.17728v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2305.18043",
+      "pub": "2023-05-29T12:11:54Z",
+      "version": "2305.18043v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2310.06295",
+      "pub": "2023-10-10T04:12:33Z",
+      "version": "2310.06295v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2311.04868",
+      "pub": "2023-11-08T18:12:34Z",
+      "version": "2311.04868v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2311.09752",
+      "pub": "2023-11-16T10:28:58Z",
+      "version": "2311.09752v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2311.14102",
+      "pub": "2023-11-23T17:02:30Z",
+      "version": "2311.14102v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2401.08797",
+      "pub": "2024-01-16T19:30:04Z",
+      "version": "2401.08797v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2401.13834",
+      "pub": "2024-01-24T22:20:09Z",
+      "version": "2401.13834v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.01169",
+      "pub": "2024-04-01T15:17:29Z",
+      "version": "2404.01169v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.10477",
+      "pub": "2024-04-16T11:38:55Z",
+      "version": "2404.10477v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "Membership determination in open clusters using the DBSCAN Clustering Algorithm",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2405.09145",
+      "pub": "2024-05-15T07:18:32Z",
+      "version": "2405.09145v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2406.08450",
+      "pub": "2024-06-12T17:43:45Z",
+      "version": "2406.08450v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2409.10743",
+      "pub": "2024-09-16T21:21:40Z",
+      "version": "2409.10743v1",
+      "cats": [
+        "cs.DC",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2410.16730",
+      "pub": "2024-10-22T06:29:38Z",
+      "version": "2410.16730v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2410.18941",
+      "pub": "2024-10-24T17:27:55Z",
+      "version": "2410.18941v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2411.14040",
+      "pub": "2024-11-21T11:42:30Z",
+      "version": "2411.14040v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2412.01150",
+      "pub": "2024-12-02T05:48:31Z",
+      "version": "2412.01150v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2501.11657",
+      "pub": "2025-01-20T18:39:11Z",
+      "version": "2501.11657v1",
+      "cats": [
+        "astro-ph.GA",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2502.02158",
+      "pub": "2025-02-04T09:37:02Z",
+      "version": "2502.02158v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2502.17990",
+      "pub": "2025-02-25T08:57:25Z",
+      "version": "2502.17990v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM",
+        "physics.space-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2503.16157",
+      "pub": "2025-03-20T13:55:50Z",
+      "version": "2503.16157v1",
+      "cats": [
+        "astro-ph.EP"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2503.20351",
+      "pub": "2025-03-26T09:22:38Z",
+      "version": "2503.20351v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2504.03543",
+      "pub": "2025-04-04T15:46:23Z",
+      "version": "2504.03543v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2504.04135",
+      "pub": "2025-04-05T10:57:53Z",
+      "version": "2504.04135v3",
+      "cats": [
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "astro-ph.IM",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2504.08363",
+      "pub": "2025-04-11T08:58:43Z",
+      "version": "2504.08363v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.12833",
+      "pub": "2025-06-15T12:49:31Z",
+      "version": "2506.12833v2",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.18854",
+      "pub": "2025-06-23T17:16:29Z",
+      "version": "2506.18854v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.01501",
+      "pub": "2025-07-02T09:04:44Z",
+      "version": "2507.01501v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "Meteoroid stream identification with HDBSCAN unsupervised clustering algorithm",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.11641",
+      "pub": "2025-07-15T18:25:43Z",
+      "version": "2507.11641v1",
+      "cats": [
+        "astro-ph.IM",
+        "physics.ao-ph",
+        "physics.plasm-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.22482",
+      "pub": "2025-07-30T08:36:51Z",
+      "version": "2507.22482v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2508.19457",
+      "pub": "2025-08-26T22:15:58Z",
+      "version": "2508.19457v3",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.02645",
+      "pub": "2025-09-02T10:53:14Z",
+      "version": "2509.02645v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.16572",
+      "pub": "2025-09-20T08:10:20Z",
+      "version": "2509.16572v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.01011",
+      "pub": "2025-10-01T15:16:05Z",
+      "version": "2510.01011v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.10296",
+      "pub": "2025-10-11T17:34:37Z",
+      "version": "2510.10296v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2511.04759",
+      "pub": "2025-11-06T19:18:19Z",
+      "version": "2511.04759v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2511.07512",
+      "pub": "2025-11-10T19:00:00Z",
+      "version": "2511.07512v1",
+      "cats": [
+        "astro-ph.EP"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2511.23414",
+      "pub": "2025-11-28T18:10:19Z",
+      "version": "2511.23414v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.08260",
+      "pub": "2025-12-09T05:37:48Z",
+      "version": "2512.08260v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.15809",
+      "pub": "2025-12-17T09:32:45Z",
+      "version": "2512.15809v2",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.17364",
+      "pub": "2025-12-19T09:05:10Z",
+      "version": "2512.17364v3",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    }
+  ],
+  "DBSCAN_T": [
+    {
+      "id": "1210.0522",
+      "pub": "2012-10-01T19:56:19Z",
+      "version": "1210.0522v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "gamma-ray DBSCAN: a clustering algorithm applied to Fermi-LAT gamma-ray data. I. Detection performances with real and simulated data",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "1902.08201",
+      "pub": "2019-02-21T19:00:00Z",
+      "version": "1902.08201v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Blind chemical tagging with DBSCAN: prospects for spectroscopic surveys",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2011.10574",
+      "pub": "2020-11-20T13:17:30Z",
+      "version": "2011.10574v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "S2D2: Small-scale Significant substructure DBSCAN Detection I. NESTs detection in 2D star-forming regions",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2206.00249",
+      "pub": "2022-06-01T06:11:12Z",
+      "version": "2206.00249v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "Low mass young stars in the Milky Way unveiled by DBSCAN and Gaia EDR3. Mapping the star forming regions within 1.5 Kpc",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2404.10477",
+      "pub": "2024-04-16T11:38:55Z",
+      "version": "2404.10477v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "Membership determination in open clusters using the DBSCAN Clustering Algorithm",
+      "ti": true,
+      "ab": true
+    }
+  ],
+  "HDBSCAN_A": [
+    {
+      "id": "1805.09029",
+      "pub": "2018-05-23T09:35:20Z",
+      "version": "1805.09029v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Ultraviolet and optical view of galaxies in the Coma Supercluster",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1902.07600",
+      "pub": "2019-02-20T15:37:05Z",
+      "version": "1902.07600v2",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "A census of $ρ$ Oph candidate members from Gaia DR2",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1908.02972",
+      "pub": "2019-08-08T08:22:57Z",
+      "version": "1908.02972v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "Gaia DR2 white dwarfs in the Hercules stream",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1909.08924",
+      "pub": "2019-09-19T11:47:51Z",
+      "version": "1909.08924v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Multiple retrograde substructures in the Galactic halo: A shattered view of Galactic history",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1911.05107",
+      "pub": "2019-11-12T19:18:57Z",
+      "version": "1911.05107v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "Unsupervised star, galaxy, qso classification: Application of HDBSCAN",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2008.04666",
+      "pub": "2020-08-11T12:39:38Z",
+      "version": "2008.04666v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "Unsupervised machine learning for transient discovery in Deeper, Wider, Faster light curves",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2012.04267",
+      "pub": "2020-12-08T08:11:35Z",
+      "version": "2012.04267v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2012.13808",
+      "pub": "2020-12-26T20:57:16Z",
+      "version": "2012.13808v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2102.00843",
+      "pub": "2021-02-01T13:56:13Z",
+      "version": "2102.00843v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2105.09338",
+      "pub": "2021-05-19T18:01:02Z",
+      "version": "2105.09338v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2109.08600",
+      "pub": "2021-09-17T15:26:55Z",
+      "version": "2109.08600v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2111.05291",
+      "pub": "2021-11-09T17:48:28Z",
+      "version": "2111.05291v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2201.02404",
+      "pub": "2022-01-07T11:26:58Z",
+      "version": "2201.02404v3",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2201.08337",
+      "pub": "2022-01-20T18:07:34Z",
+      "version": "2201.08337v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2206.03777",
+      "pub": "2022-06-08T09:47:01Z",
+      "version": "2206.03777v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2206.04567",
+      "pub": "2022-06-09T15:33:08Z",
+      "version": "2206.04567v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2206.07057",
+      "pub": "2022-06-14T18:00:00Z",
+      "version": "2206.07057v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2206.12935",
+      "pub": "2022-06-26T17:56:50Z",
+      "version": "2206.12935v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2208.01056",
+      "pub": "2022-08-01T18:00:08Z",
+      "version": "2208.01056v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2208.09712",
+      "pub": "2022-08-20T15:54:16Z",
+      "version": "2208.09712v4",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2208.11393",
+      "pub": "2022-08-24T09:32:06Z",
+      "version": "2208.11393v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2212.11034",
+      "pub": "2022-12-21T14:20:12Z",
+      "version": "2212.11034v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2302.08926",
+      "pub": "2023-02-17T15:04:26Z",
+      "version": "2302.08926v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.07752",
+      "pub": "2023-03-14T09:58:00Z",
+      "version": "2303.07752v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.09926",
+      "pub": "2023-03-17T12:25:32Z",
+      "version": "2303.09926v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.13424",
+      "pub": "2023-03-23T16:45:25Z",
+      "version": "2303.13424v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2304.08370",
+      "pub": "2023-04-17T15:32:48Z",
+      "version": "2304.08370v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2306.08150",
+      "pub": "2023-06-13T21:48:41Z",
+      "version": "2306.08150v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2306.08578",
+      "pub": "2023-06-14T15:32:05Z",
+      "version": "2306.08578v1",
+      "cats": [
+        "astro-ph.GA",
+        "physics.space-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2307.01337",
+      "pub": "2023-07-03T20:16:18Z",
+      "version": "2307.01337v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2307.09572",
+      "pub": "2023-07-13T18:00:54Z",
+      "version": "2307.09572v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2309.00678",
+      "pub": "2023-09-01T18:00:06Z",
+      "version": "2309.00678v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2309.11415",
+      "pub": "2023-09-20T15:46:40Z",
+      "version": "2309.11415v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2311.04868",
+      "pub": "2023-11-08T18:12:34Z",
+      "version": "2311.04868v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2311.14102",
+      "pub": "2023-11-23T17:02:30Z",
+      "version": "2311.14102v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2401.10717",
+      "pub": "2024-01-19T14:28:35Z",
+      "version": "2401.10717v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2403.01030",
+      "pub": "2024-03-01T23:35:18Z",
+      "version": "2403.01030v3",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "Bayesian characterization of the young open cluster NGC 6383 using HDBSCAN and Gaia DR3",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2405.09145",
+      "pub": "2024-05-15T07:18:32Z",
+      "version": "2405.09145v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2406.11611",
+      "pub": "2024-06-17T14:58:23Z",
+      "version": "2406.11611v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Wide Area VISTA Extra-galactic Survey (WAVES): Unsupervised star-galaxy separation on the WAVES-Wide photometric input catalogue using UMAP and ${\\rm{\\scriptsize HDBSCAN}}$",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2406.17316",
+      "pub": "2024-06-25T06:57:47Z",
+      "version": "2406.17316v1",
+      "cats": [
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2407.09407",
+      "pub": "2024-07-12T16:35:01Z",
+      "version": "2407.09407v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2410.06646",
+      "pub": "2024-10-09T08:00:08Z",
+      "version": "2410.06646v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2410.16986",
+      "pub": "2024-10-22T13:07:02Z",
+      "version": "2410.16986v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2411.14040",
+      "pub": "2024-11-21T11:42:30Z",
+      "version": "2411.14040v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2411.16556",
+      "pub": "2024-11-25T16:40:19Z",
+      "version": "2411.16556v2",
+      "cats": [
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2501.16530",
+      "pub": "2025-01-27T22:10:15Z",
+      "version": "2501.16530v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2504.01748",
+      "pub": "2025-04-02T14:00:29Z",
+      "version": "2504.01748v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2504.20327",
+      "pub": "2025-04-29T00:35:29Z",
+      "version": "2504.20327v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2505.02890",
+      "pub": "2025-05-05T18:00:00Z",
+      "version": "2505.02890v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.13951",
+      "pub": "2025-06-16T19:44:46Z",
+      "version": "2506.13951v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.18708",
+      "pub": "2025-06-23T14:47:47Z",
+      "version": "2506.18708v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.18854",
+      "pub": "2025-06-23T17:16:29Z",
+      "version": "2506.18854v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.19936",
+      "pub": "2025-06-24T18:22:57Z",
+      "version": "2506.19936v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.21067",
+      "pub": "2025-06-26T07:36:36Z",
+      "version": "2506.21067v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.01501",
+      "pub": "2025-07-02T09:04:44Z",
+      "version": "2507.01501v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "Meteoroid stream identification with HDBSCAN unsupervised clustering algorithm",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2507.09721",
+      "pub": "2025-07-13T17:40:27Z",
+      "version": "2507.09721v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.21212",
+      "pub": "2025-07-28T18:00:01Z",
+      "version": "2507.21212v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.22482",
+      "pub": "2025-07-30T08:36:51Z",
+      "version": "2507.22482v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2508.14890",
+      "pub": "2025-08-20T17:59:01Z",
+      "version": "2508.14890v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.02645",
+      "pub": "2025-09-02T10:53:14Z",
+      "version": "2509.02645v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.09839",
+      "pub": "2025-09-11T20:39:52Z",
+      "version": "2509.09839v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Optimized HDBSCAN clustering for reconstructing the merger history of the Milky Way: applications and limitations",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2510.19810",
+      "pub": "2025-10-22T17:48:02Z",
+      "version": "2510.19810v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.21022",
+      "pub": "2025-10-23T22:11:29Z",
+      "version": "2510.21022v1",
+      "cats": [
+        "cs.LG",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.21042",
+      "pub": "2025-10-23T22:52:19Z",
+      "version": "2510.21042v2",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "Uncovering Solar Wind Phenomena with iSAX, HDBSCAN, Human-in-the-loop and PSP Observations",
+      "ti": true,
+      "ab": false
+    },
+    {
+      "id": "2511.04759",
+      "pub": "2025-11-06T19:18:19Z",
+      "version": "2511.04759v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.05854",
+      "pub": "2025-12-05T16:29:55Z",
+      "version": "2512.05854v3",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.07029",
+      "pub": "2025-12-07T22:42:00Z",
+      "version": "2512.07029v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    }
+  ],
+  "HDBSCAN_T": [
+    {
+      "id": "1911.05107",
+      "pub": "2019-11-12T19:18:57Z",
+      "version": "1911.05107v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "Unsupervised star, galaxy, qso classification: Application of HDBSCAN",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2403.01030",
+      "pub": "2024-03-01T23:35:18Z",
+      "version": "2403.01030v3",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "Bayesian characterization of the young open cluster NGC 6383 using HDBSCAN and Gaia DR3",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2406.11611",
+      "pub": "2024-06-17T14:58:23Z",
+      "version": "2406.11611v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Wide Area VISTA Extra-galactic Survey (WAVES): Unsupervised star-galaxy separation on the WAVES-Wide photometric input catalogue using UMAP and ${\\rm{\\scriptsize HDBSCAN}}$",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2507.01501",
+      "pub": "2025-07-02T09:04:44Z",
+      "version": "2507.01501v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "Meteoroid stream identification with HDBSCAN unsupervised clustering algorithm",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2509.09839",
+      "pub": "2025-09-11T20:39:52Z",
+      "version": "2509.09839v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Optimized HDBSCAN clustering for reconstructing the merger history of the Milky Way: applications and limitations",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2510.21042",
+      "pub": "2025-10-23T22:52:19Z",
+      "version": "2510.21042v2",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "Uncovering Solar Wind Phenomena with iSAX, HDBSCAN, Human-in-the-loop and PSP Observations",
+      "ti": true,
+      "ab": false
+    }
+  ],
+  "tSNE_A": [
+    {
+      "id": "1612.02242",
+      "pub": "2016-12-07T13:44:27Z",
+      "version": "1612.02242v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "The Galah Survey: Classification and diagnostics with t-SNE reduction of spectral information",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "1703.09362",
+      "pub": "2017-03-28T01:07:55Z",
+      "version": "1703.09362v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "Gaia Eclipsing Binary and Multiple Systems. A study of detectability and classification of eclipsing binaries with Gaia",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1704.05695",
+      "pub": "2017-04-19T11:23:39Z",
+      "version": "1704.05695v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "Very metal-poor stars observed by the RAVE survey",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1705.11049",
+      "pub": "2017-05-31T12:10:27Z",
+      "version": "1705.11049v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "Climbing the cosmic ladder with stellar twins in RAVE with Gaia",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1709.00794",
+      "pub": "2017-09-04T02:57:18Z",
+      "version": "1709.00794v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "The GALAH survey: Chemical Tagging of Star Clusters and New Members in the Pleiades",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1803.09341",
+      "pub": "2018-03-25T21:11:17Z",
+      "version": "1803.09341v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "Dissecting stellar chemical abundance space with t-SNE",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "1807.05657",
+      "pub": "2018-07-16T02:08:05Z",
+      "version": "1807.05657v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1812.03084",
+      "pub": "2018-12-07T16:19:22Z",
+      "version": "1812.03084v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.CO",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1901.09719",
+      "pub": "2019-01-28T14:57:30Z",
+      "version": "1901.09719v1",
+      "cats": [
+        "astro-ph.EP"
+      ],
+      "title": "A new metric to quantify the similarity between planetary systems - application to dimensionality reduction using T-SNE",
+      "ti": true,
+      "ab": false
+    },
+    {
+      "id": "1910.03085",
+      "pub": "2019-10-04T08:43:56Z",
+      "version": "1910.03085v1",
+      "cats": [
+        "physics.space-ph",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "Correlation of Auroral Dynamics and GNSS Scintillation with an Autoencoder",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2002.05729",
+      "pub": "2020-02-13T19:00:00Z",
+      "version": "2002.05729v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2005.00014",
+      "pub": "2020-04-30T18:00:01Z",
+      "version": "2005.00014v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2005.13554",
+      "pub": "2020-05-27T18:00:03Z",
+      "version": "2005.13554v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2006.13948",
+      "pub": "2020-06-24T18:00:03Z",
+      "version": "2006.13948v1",
+      "cats": [
+        "cs.LG",
+        "astro-ph.IM",
+        "stat.ML"
+      ],
+      "title": "Extracting the main trend in a dataset: the Sequencer algorithm",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2008.10410",
+      "pub": "2020-08-24T13:11:50Z",
+      "version": "2008.10410v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2010.13037",
+      "pub": "2020-10-25T05:09:40Z",
+      "version": "2010.13037v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Powerful t-SNE technique leading to clear separation of type-2 AGN and HII galaxies in BPT diagrams",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2011.06103",
+      "pub": "2020-11-11T22:32:21Z",
+      "version": "2011.06103v1",
+      "cats": [
+        "cs.DC",
+        "astro-ph.SR",
+        "cs.LG"
+      ],
+      "title": "Sketch and Scale: Geo-distributed tSNE and UMAP",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2011.11513",
+      "pub": "2020-11-23T16:22:09Z",
+      "version": "2011.11513v2",
+      "cats": [
+        "astro-ph.EP"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2011.13214",
+      "pub": "2020-11-26T10:17:12Z",
+      "version": "2011.13214v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM"
+      ],
+      "title": "Classification of High-resolution Solar Hα Spectra using t-distributed Stochastic Neighbor Embedding",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2012.07855",
+      "pub": "2020-12-14T19:00:00Z",
+      "version": "2012.07855v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2102.06224",
+      "pub": "2021-02-11T19:08:54Z",
+      "version": "2102.06224v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2104.09551",
+      "pub": "2021-04-19T18:25:56Z",
+      "version": "2104.09551v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2108.07105",
+      "pub": "2021-08-16T14:20:51Z",
+      "version": "2108.07105v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2111.14508",
+      "pub": "2021-11-29T13:00:42Z",
+      "version": "2111.14508v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2207.11263",
+      "pub": "2022-07-22T18:00:01Z",
+      "version": "2207.11263v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2207.12301",
+      "pub": "2022-07-25T16:09:46Z",
+      "version": "2207.12301v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2210.05161",
+      "pub": "2022-10-11T05:43:44Z",
+      "version": "2210.05161v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2301.00820",
+      "pub": "2023-01-02T19:00:00Z",
+      "version": "2301.00820v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2302.11092",
+      "pub": "2023-02-22T02:16:41Z",
+      "version": "2302.11092v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.00370",
+      "pub": "2023-03-01T09:51:18Z",
+      "version": "2303.00370v4",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.09926",
+      "pub": "2023-03-17T12:25:32Z",
+      "version": "2303.09926v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2304.08666",
+      "pub": "2023-04-18T00:06:14Z",
+      "version": "2304.08666v2",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2304.10081",
+      "pub": "2023-04-20T04:27:45Z",
+      "version": "2304.10081v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2304.13912",
+      "pub": "2023-04-27T01:49:00Z",
+      "version": "2304.13912v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2306.08677",
+      "pub": "2023-06-14T18:00:04Z",
+      "version": "2306.08677v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2307.02335",
+      "pub": "2023-07-05T14:43:27Z",
+      "version": "2307.02335v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.06439",
+      "pub": "2024-04-09T16:38:17Z",
+      "version": "2404.06439v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2404.09968",
+      "pub": "2024-04-15T17:46:27Z",
+      "version": "2404.09968v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.12270",
+      "pub": "2024-04-18T15:42:52Z",
+      "version": "2404.12270v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2406.05357",
+      "pub": "2024-06-08T05:16:30Z",
+      "version": "2406.05357v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2406.14298",
+      "pub": "2024-06-20T13:26:01Z",
+      "version": "2406.14298v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2409.09227",
+      "pub": "2024-09-13T22:51:52Z",
+      "version": "2409.09227v2",
+      "cats": [
+        "astro-ph.IM",
+        "stat.AP"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2409.11173",
+      "pub": "2024-09-17T13:30:52Z",
+      "version": "2409.11173v3",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM",
+        "gr-qc",
+        "hep-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2411.18609",
+      "pub": "2024-11-27T18:54:38Z",
+      "version": "2411.18609v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2412.05564",
+      "pub": "2024-12-07T06:56:10Z",
+      "version": "2412.05564v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2412.09358",
+      "pub": "2024-12-12T15:26:29Z",
+      "version": "2412.09358v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2412.16796",
+      "pub": "2024-12-21T22:45:37Z",
+      "version": "2412.16796v2",
+      "cats": [
+        "astro-ph.IM",
+        "gr-qc"
+      ],
+      "title": "",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2504.18491",
+      "pub": "2025-04-25T17:01:30Z",
+      "version": "2504.18491v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.06080",
+      "pub": "2025-06-06T13:35:35Z",
+      "version": "2506.06080v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.13951",
+      "pub": "2025-06-16T19:44:46Z",
+      "version": "2506.13951v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.18854",
+      "pub": "2025-06-23T17:16:29Z",
+      "version": "2506.18854v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.21067",
+      "pub": "2025-06-26T07:36:36Z",
+      "version": "2506.21067v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.08731",
+      "pub": "2025-07-11T16:31:55Z",
+      "version": "2507.08731v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2508.00142",
+      "pub": "2025-07-31T20:04:18Z",
+      "version": "2508.00142v2",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2508.14890",
+      "pub": "2025-08-20T17:59:01Z",
+      "version": "2508.14890v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.02645",
+      "pub": "2025-09-02T10:53:14Z",
+      "version": "2509.02645v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.08224",
+      "pub": "2025-09-10T01:54:57Z",
+      "version": "2509.08224v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.19443",
+      "pub": "2025-09-23T18:00:26Z",
+      "version": "2509.19443v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.24487",
+      "pub": "2025-09-29T08:59:03Z",
+      "version": "2509.24487v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.23776",
+      "pub": "2025-10-27T19:01:41Z",
+      "version": "2510.23776v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.26952",
+      "pub": "2025-10-30T19:24:21Z",
+      "version": "2510.26952v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.03440",
+      "pub": "2025-12-03T04:43:37Z",
+      "version": "2512.03440v3",
+      "cats": [
+        "astro-ph.IM",
+        "gr-qc"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.15142",
+      "pub": "2025-12-17T07:07:03Z",
+      "version": "2512.15142v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.20544",
+      "pub": "2025-12-23T17:38:05Z",
+      "version": "2512.20544v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    }
+  ],
+  "tSNE_T": [
+    {
+      "id": "1612.02242",
+      "pub": "2016-12-07T13:44:27Z",
+      "version": "1612.02242v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "The Galah Survey: Classification and diagnostics with t-SNE reduction of spectral information",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "1803.09341",
+      "pub": "2018-03-25T21:11:17Z",
+      "version": "1803.09341v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "Dissecting stellar chemical abundance space with t-SNE",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "1901.09719",
+      "pub": "2019-01-28T14:57:30Z",
+      "version": "1901.09719v1",
+      "cats": [
+        "astro-ph.EP"
+      ],
+      "title": "A new metric to quantify the similarity between planetary systems - application to dimensionality reduction using T-SNE",
+      "ti": true,
+      "ab": false
+    },
+    {
+      "id": "2010.13037",
+      "pub": "2020-10-25T05:09:40Z",
+      "version": "2010.13037v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Powerful t-SNE technique leading to clear separation of type-2 AGN and HII galaxies in BPT diagrams",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2011.06103",
+      "pub": "2020-11-11T22:32:21Z",
+      "version": "2011.06103v1",
+      "cats": [
+        "cs.DC",
+        "astro-ph.SR",
+        "cs.LG"
+      ],
+      "title": "Sketch and Scale: Geo-distributed tSNE and UMAP",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2011.13214",
+      "pub": "2020-11-26T10:17:12Z",
+      "version": "2011.13214v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM"
+      ],
+      "title": "Classification of High-resolution Solar Hα Spectra using t-distributed Stochastic Neighbor Embedding",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2306.08677",
+      "pub": "2023-06-14T18:00:04Z",
+      "version": "2306.08677v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2404.06439",
+      "pub": "2024-04-09T16:38:17Z",
+      "version": "2404.06439v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2412.16796",
+      "pub": "2024-12-21T22:45:37Z",
+      "version": "2412.16796v2",
+      "cats": [
+        "astro-ph.IM",
+        "gr-qc"
+      ],
+      "title": "",
+      "ti": true,
+      "ab": true
+    }
+  ],
+  "UMAP_A": [
+    {
+      "id": "1909.10963",
+      "pub": "2019-09-24T14:43:21Z",
+      "version": "1909.10963v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Identifying galaxies, quasars, and stars with machine learning: A new catalogue of classifications for 111 million SDSS sources without spectra",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1910.03085",
+      "pub": "2019-10-04T08:43:56Z",
+      "version": "1910.03085v1",
+      "cats": [
+        "physics.space-ph",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "Correlation of Auroral Dynamics and GNSS Scintillation with an Autoencoder",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2006.07325",
+      "pub": "2020-06-12T17:06:05Z",
+      "version": "2006.07325v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Turbulence, Coherence and Collapse: Three Phases for Core Evolution",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2006.13948",
+      "pub": "2020-06-24T18:00:03Z",
+      "version": "2006.13948v1",
+      "cats": [
+        "cs.LG",
+        "astro-ph.IM",
+        "stat.ML"
+      ],
+      "title": "Extracting the main trend in a dataset: the Sequencer algorithm",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2011.04346",
+      "pub": "2020-11-09T11:19:32Z",
+      "version": "2011.04346v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "Wavelength Dependence of Image Quality Metrics and Seeing Parameters and their Relation to Adaptive Optics Performance",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2011.06103",
+      "pub": "2020-11-11T22:32:21Z",
+      "version": "2011.06103v1",
+      "cats": [
+        "cs.DC",
+        "astro-ph.SR",
+        "cs.LG"
+      ],
+      "title": "Sketch and Scale: Geo-distributed tSNE and UMAP",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2105.02434",
+      "pub": "2021-05-06T04:23:56Z",
+      "version": "2105.02434v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2110.09440",
+      "pub": "2021-10-18T16:22:15Z",
+      "version": "2110.09440v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2111.13049",
+      "pub": "2021-11-25T12:16:44Z",
+      "version": "2111.13049v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2206.14335",
+      "pub": "2022-06-29T00:15:50Z",
+      "version": "2206.14335v2",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2207.11263",
+      "pub": "2022-07-22T18:00:01Z",
+      "version": "2207.11263v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2211.11783",
+      "pub": "2022-11-21T19:00:04Z",
+      "version": "2211.11783v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2301.00733",
+      "pub": "2023-01-02T15:51:46Z",
+      "version": "2301.00733v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2301.00820",
+      "pub": "2023-01-02T19:00:00Z",
+      "version": "2301.00820v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.17133",
+      "pub": "2023-03-30T03:44:34Z",
+      "version": "2303.17133v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2304.13912",
+      "pub": "2023-04-27T01:49:00Z",
+      "version": "2304.13912v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2402.08729",
+      "pub": "2024-02-13T19:00:20Z",
+      "version": "2402.08729v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2403.10321",
+      "pub": "2024-03-15T14:11:21Z",
+      "version": "2403.10321v1",
+      "cats": [
+        "astro-ph.EP"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.03055",
+      "pub": "2024-04-03T20:38:47Z",
+      "version": "2404.03055v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.11166",
+      "pub": "2024-04-17T08:29:54Z",
+      "version": "2404.11166v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2405.17667",
+      "pub": "2024-05-27T21:44:14Z",
+      "version": "2405.17667v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2406.05357",
+      "pub": "2024-06-08T05:16:30Z",
+      "version": "2406.05357v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2406.11611",
+      "pub": "2024-06-17T14:58:23Z",
+      "version": "2406.11611v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Wide Area VISTA Extra-galactic Survey (WAVES): Unsupervised star-galaxy separation on the WAVES-Wide photometric input catalogue using UMAP and ${\\rm{\\scriptsize HDBSCAN}}$",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2406.15555",
+      "pub": "2024-06-21T18:00:03Z",
+      "version": "2406.15555v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Reconsidering the dynamical states of galaxy clusters using PCA and UMAP",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2406.18148",
+      "pub": "2024-06-26T08:00:01Z",
+      "version": "2406.18148v4",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2408.01220",
+      "pub": "2024-08-02T12:17:37Z",
+      "version": "2408.01220v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "title": "A study of the dynamical structures in a Dark Matter Halo using UMAP",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2409.06383",
+      "pub": "2024-09-10T10:06:57Z",
+      "version": "2409.06383v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2409.09227",
+      "pub": "2024-09-13T22:51:52Z",
+      "version": "2409.09227v2",
+      "cats": [
+        "astro-ph.IM",
+        "stat.AP"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2410.00576",
+      "pub": "2024-10-01T10:44:39Z",
+      "version": "2410.00576v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2411.14040",
+      "pub": "2024-11-21T11:42:30Z",
+      "version": "2411.14040v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2411.18609",
+      "pub": "2024-11-27T18:54:38Z",
+      "version": "2411.18609v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2412.09358",
+      "pub": "2024-12-12T15:26:29Z",
+      "version": "2412.09358v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2501.09066",
+      "pub": "2025-01-15T19:00:01Z",
+      "version": "2501.09066v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2501.16530",
+      "pub": "2025-01-27T22:10:15Z",
+      "version": "2501.16530v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2503.15319",
+      "pub": "2025-03-19T15:27:14Z",
+      "version": "2503.15319v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2503.15604",
+      "pub": "2025-03-19T18:00:02Z",
+      "version": "2503.15604v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2505.08410",
+      "pub": "2025-05-13T10:08:37Z",
+      "version": "2505.08410v1",
+      "cats": [
+        "astro-ph.GA",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.10666",
+      "pub": "2025-07-14T18:00:05Z",
+      "version": "2507.10666v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.18258",
+      "pub": "2025-07-24T10:00:46Z",
+      "version": "2507.18258v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2508.20214",
+      "pub": "2025-08-27T18:41:52Z",
+      "version": "2508.20214v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.03640",
+      "pub": "2025-09-03T18:47:58Z",
+      "version": "2509.03640v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.08224",
+      "pub": "2025-09-10T01:54:57Z",
+      "version": "2509.08224v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.21304",
+      "pub": "2025-09-25T15:17:54Z",
+      "version": "2509.21304v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.24487",
+      "pub": "2025-09-29T08:59:03Z",
+      "version": "2509.24487v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.EP",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.24954",
+      "pub": "2025-09-29T15:47:26Z",
+      "version": "2509.24954v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.20833",
+      "pub": "2025-10-13T15:59:09Z",
+      "version": "2510.20833v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2511.15006",
+      "pub": "2025-11-19T01:15:45Z",
+      "version": "2511.15006v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": false
+    },
+    {
+      "id": "2511.20524",
+      "pub": "2025-11-25T17:27:23Z",
+      "version": "2511.20524v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.06316",
+      "pub": "2025-12-06T06:29:23Z",
+      "version": "2512.06316v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.07975",
+      "pub": "2025-12-08T19:05:33Z",
+      "version": "2512.07975v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.09032",
+      "pub": "2025-12-09T19:00:03Z",
+      "version": "2512.09032v3",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Optimizing Photometric Redshift Training Sets I: Efficient Compression of the Galaxy Color-Redshift Relation with UMAP",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2512.15137",
+      "pub": "2025-12-17T06:56:14Z",
+      "version": "2512.15137v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "An updated efficient galaxy morphology classification model based on ConvNeXt encoding with UMAP dimensionality reduction",
+      "ti": true,
+      "ab": true
+    }
+  ],
+  "UMAP_T": [
+    {
+      "id": "2011.06103",
+      "pub": "2020-11-11T22:32:21Z",
+      "version": "2011.06103v1",
+      "cats": [
+        "cs.DC",
+        "astro-ph.SR",
+        "cs.LG"
+      ],
+      "title": "Sketch and Scale: Geo-distributed tSNE and UMAP",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2406.11611",
+      "pub": "2024-06-17T14:58:23Z",
+      "version": "2406.11611v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Wide Area VISTA Extra-galactic Survey (WAVES): Unsupervised star-galaxy separation on the WAVES-Wide photometric input catalogue using UMAP and ${\\rm{\\scriptsize HDBSCAN}}$",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2406.15555",
+      "pub": "2024-06-21T18:00:03Z",
+      "version": "2406.15555v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Reconsidering the dynamical states of galaxy clusters using PCA and UMAP",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2408.01220",
+      "pub": "2024-08-02T12:17:37Z",
+      "version": "2408.01220v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "title": "A study of the dynamical structures in a Dark Matter Halo using UMAP",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2512.09032",
+      "pub": "2025-12-09T19:00:03Z",
+      "version": "2512.09032v3",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Optimizing Photometric Redshift Training Sets I: Efficient Compression of the Galaxy Color-Redshift Relation with UMAP",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2512.15137",
+      "pub": "2025-12-17T06:56:14Z",
+      "version": "2512.15137v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "An updated efficient galaxy morphology classification model based on ConvNeXt encoding with UMAP dimensionality reduction",
+      "ti": true,
+      "ab": true
+    }
+  ],
+  "LOF_A": [
+    {
+      "id": "2006.08238",
+      "pub": "2020-06-15T09:18:31Z",
+      "version": "2006.08238v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "Comparison of outlier detection methods on astronomical image data",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2107.02337",
+      "pub": "2021-07-06T01:23:44Z",
+      "version": "2107.02337v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "Study on Outliers in the Big Stellar Spectral Dataset of the Fifth Data Release (DR5) of the Large Sky Area Multi-Object Fiber Spectroscopic Telescope (LAMOST)",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2107.08822",
+      "pub": "2021-07-15T00:35:37Z",
+      "version": "2107.08822v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "title": "The maximum mass of neutron stars may be higher than expected: an inference from binary systems",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2107.11824",
+      "pub": "2021-07-25T15:07:30Z",
+      "version": "2107.11824v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Improved selection of extremely red quasars with boxy CIV lines in BOSS",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2308.07604",
+      "pub": "2023-08-15T07:19:54Z",
+      "version": "2308.07604v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "cs.LG",
+        "physics.data-an"
+      ],
+      "title": "Searching for Novel Chemistry in Exoplanetary Atmospheres using Machine Learning for Anomaly Detection",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2505.18643",
+      "pub": "2025-05-24T11:08:41Z",
+      "version": "2505.18643v1",
+      "cats": [
+        "astro-ph.IM",
+        "cs.AI"
+      ],
+      "title": "Anomaly detection in radio galaxy data with trainable COSFIRE filters",
+      "ti": false,
+      "ab": true
+    }
+  ],
+  "LOF_T": [],
+  "IF_A": [
+    {
+      "id": "1811.02141",
+      "pub": "2018-11-06T03:02:13Z",
+      "version": "1811.02141v3",
+      "cats": [
+        "cs.LG",
+        "astro-ph.IM",
+        "stat.ML"
+      ],
+      "title": "Extended Isolation Forest",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "1905.11516",
+      "pub": "2019-05-27T21:39:02Z",
+      "version": "1905.11516v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "Anomaly Detection in the Open Supernova Catalog",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1909.13260",
+      "pub": "2019-09-29T11:25:15Z",
+      "version": "1909.13260v2",
+      "cats": [
+        "astro-ph.IM",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "title": "Active Anomaly Detection for time-domain discoveries",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2002.11225",
+      "pub": "2020-02-25T23:42:48Z",
+      "version": "2002.11225v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM"
+      ],
+      "title": "A classification algorithm for time-domain novelties in preparation for LSST alerts: Application to variable stars and transients detected with DECam in the Galactic Bulge",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2006.08238",
+      "pub": "2020-06-15T09:18:31Z",
+      "version": "2006.08238v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "Comparison of outlier detection methods on astronomical image data",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2008.04666",
+      "pub": "2020-08-11T12:39:38Z",
+      "version": "2008.04666v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "Unsupervised machine learning for transient discovery in Deeper, Wider, Faster light curves",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2010.11194",
+      "pub": "2020-10-21T18:00:01Z",
+      "version": "2010.11194v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2103.12102",
+      "pub": "2021-03-22T18:02:19Z",
+      "version": "2103.12102v1",
+      "cats": [
+        "astro-ph.HE",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2106.07660",
+      "pub": "2021-06-14T18:00:01Z",
+      "version": "2106.07660v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2111.13828",
+      "pub": "2021-11-27T06:35:04Z",
+      "version": "2111.13828v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM",
+        "physics.comp-ph",
+        "physics.data-an"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2112.03306",
+      "pub": "2021-12-06T19:01:19Z",
+      "version": "2112.03306v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM",
+        "physics.comp-ph",
+        "physics.data-an"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2206.07197",
+      "pub": "2022-06-14T22:54:39Z",
+      "version": "2206.07197v1",
+      "cats": [
+        "cs.LG",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2309.08660",
+      "pub": "2023-09-15T18:00:01Z",
+      "version": "2309.08660v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2403.14742",
+      "pub": "2024-03-21T18:00:00Z",
+      "version": "2403.14742v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2408.02581",
+      "pub": "2024-08-05T15:59:36Z",
+      "version": "2408.02581v1",
+      "cats": [
+        "cs.LG",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2408.08888",
+      "pub": "2024-08-05T18:00:00Z",
+      "version": "2408.08888v1",
+      "cats": [
+        "cs.LG",
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2409.10256",
+      "pub": "2024-09-16T13:10:24Z",
+      "version": "2409.10256v2",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2410.17142",
+      "pub": "2024-10-22T16:19:13Z",
+      "version": "2410.17142v2",
+      "cats": [
+        "astro-ph.IM",
+        "cs.HC",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2502.04310",
+      "pub": "2025-02-06T18:53:30Z",
+      "version": "2502.04310v1",
+      "cats": [
+        "cs.LG",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2503.09699",
+      "pub": "2025-03-12T18:00:02Z",
+      "version": "2503.09699v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM",
+        "hep-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.18264",
+      "pub": "2025-09-22T18:00:08Z",
+      "version": "2509.18264v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Identification of Anomalous E+A Galaxies in GAMA Using an Isolation Forest",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2510.27146",
+      "pub": "2025-10-31T03:47:13Z",
+      "version": "2510.27146v1",
+      "cats": [
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    }
+  ],
+  "IF_T": [
+    {
+      "id": "1811.02141",
+      "pub": "2018-11-06T03:02:13Z",
+      "version": "1811.02141v3",
+      "cats": [
+        "cs.LG",
+        "astro-ph.IM",
+        "stat.ML"
+      ],
+      "title": "Extended Isolation Forest",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2509.18264",
+      "pub": "2025-09-22T18:00:08Z",
+      "version": "2509.18264v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Identification of Anomalous E+A Galaxies in GAMA Using an Isolation Forest",
+      "ti": true,
+      "ab": true
+    }
+  ],
+  "XGBoost_A": [
+    {
+      "id": "1605.00711",
+      "pub": "2016-05-03T00:01:01Z",
+      "version": "1605.00711v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "3FGL Demographics Outside the Galactic Plane using Supervised Machine Learning: Pulsar and Dark Matter Subhalo Interpretations",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1608.05423",
+      "pub": "2016-08-18T20:18:54Z",
+      "version": "1608.05423v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.CO"
+      ],
+      "title": "Photometric classification of type Ia supernovae in the SuperNova Legacy Survey with supervised learning",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1610.05359",
+      "pub": "2016-10-17T21:12:01Z",
+      "version": "1610.05359v2",
+      "cats": [
+        "astro-ph.EP"
+      ],
+      "title": "A Machine Learns to Predict the Stability of Tightly Packed Planetary Systems",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1704.04659",
+      "pub": "2017-04-15T16:45:09Z",
+      "version": "1704.04659v3",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "Separation of pulsar signals from noise with supervised machine learning algorithms",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1804.05245",
+      "pub": "2018-04-14T16:09:34Z",
+      "version": "1804.05245v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": false
+    },
+    {
+      "id": "1811.06374",
+      "pub": "2018-11-13T15:40:16Z",
+      "version": "1811.06374v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.CO"
+      ],
+      "title": "Morpho-Photometric Redshifts",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1901.07544",
+      "pub": "2019-01-22T04:44:18Z",
+      "version": "1901.07544v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "Photometric Redshift Analysis using Supervised Learning Algorithms and Deep Learning",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1902.02680",
+      "pub": "2019-02-07T15:23:01Z",
+      "version": "1902.02680v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1903.03335",
+      "pub": "2019-03-08T09:30:08Z",
+      "version": "1903.03335v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "1909.05303",
+      "pub": "2019-09-11T18:47:43Z",
+      "version": "1909.05303v2",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2004.13299",
+      "pub": "2020-04-28T04:49:09Z",
+      "version": "2004.13299v2",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "Solar Flares Forecasting Using Time Series and Extreme Gradient Boosting Ensembles",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2009.00895",
+      "pub": "2020-09-02T08:33:48Z",
+      "version": "2009.00895v1",
+      "cats": [
+        "physics.ins-det",
+        "astro-ph.IM",
+        "hep-ex"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2009.07156",
+      "pub": "2020-09-15T15:07:53Z",
+      "version": "2009.07156v2",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2009.08608",
+      "pub": "2020-09-18T03:19:21Z",
+      "version": "2009.08608v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2010.07978",
+      "pub": "2020-10-15T18:49:05Z",
+      "version": "2010.07978v1",
+      "cats": [
+        "astro-ph.GA",
+        "physics.comp-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2010.13857",
+      "pub": "2020-10-26T19:20:35Z",
+      "version": "2010.13857v2",
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2011.12987",
+      "pub": "2020-11-25T19:11:56Z",
+      "version": "2011.12987v2",
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2011.13745",
+      "pub": "2020-11-27T14:18:43Z",
+      "version": "2011.13745v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2102.09770",
+      "pub": "2021-02-19T07:15:46Z",
+      "version": "2102.09770v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2102.10903",
+      "pub": "2021-02-22T11:09:38Z",
+      "version": "2102.10903v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": false
+    },
+    {
+      "id": "2103.14199",
+      "pub": "2021-03-26T01:21:05Z",
+      "version": "2103.14199v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2106.05563",
+      "pub": "2021-06-10T07:42:53Z",
+      "version": "2106.05563v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "Identification of BASS DR3 Sources as Stars, Galaxies and Quasars by XGBoost",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2107.09678",
+      "pub": "2021-07-20T18:00:01Z",
+      "version": "2107.09678v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2110.14951",
+      "pub": "2021-10-28T08:40:10Z",
+      "version": "2110.14951v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "Photometric Redshift Estimation of BASS DR3 Quasars by Machine Learning",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2202.09185",
+      "pub": "2022-02-18T13:29:53Z",
+      "version": "2202.09185v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2203.04201",
+      "pub": "2022-03-08T17:03:19Z",
+      "version": "2203.04201v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2203.05757",
+      "pub": "2022-03-11T05:11:31Z",
+      "version": "2203.05757v2",
+      "cats": [
+        "astro-ph.SR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2204.02080",
+      "pub": "2022-04-05T09:45:23Z",
+      "version": "2204.02080v5",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "Photometric redshift-aided classification using ensemble learning",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2206.01440",
+      "pub": "2022-06-03T08:05:42Z",
+      "version": "2206.01440v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2206.08299",
+      "pub": "2022-06-16T16:58:27Z",
+      "version": "2206.08299v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2210.05505",
+      "pub": "2022-10-11T14:58:36Z",
+      "version": "2210.05505v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "Quasar and galaxy classification using Gaia EDR3 and CatWise2020",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2211.16451",
+      "pub": "2022-11-29T18:32:17Z",
+      "version": "2211.16451v2",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2211.17238",
+      "pub": "2022-11-30T18:42:03Z",
+      "version": "2211.17238v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2212.02537",
+      "pub": "2022-12-05T19:01:48Z",
+      "version": "2212.02537v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2212.05868",
+      "pub": "2022-12-12T13:10:52Z",
+      "version": "2212.05868v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2212.06614",
+      "pub": "2022-12-13T14:38:11Z",
+      "version": "2212.06614v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2212.14668",
+      "pub": "2022-12-30T13:01:41Z",
+      "version": "2212.14668v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2302.02611",
+      "pub": "2023-02-06T08:19:15Z",
+      "version": "2302.02611v3",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2302.06995",
+      "pub": "2023-02-14T12:04:41Z",
+      "version": "2302.06995v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "astro-ph.SR",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.05446",
+      "pub": "2023-03-09T17:45:34Z",
+      "version": "2303.05446v2",
+      "cats": [
+        "astro-ph.SR",
+        "physics.space-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.14137",
+      "pub": "2023-03-13T12:15:47Z",
+      "version": "2303.14137v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.17676",
+      "pub": "2023-03-30T19:38:52Z",
+      "version": "2303.17676v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2304.08276",
+      "pub": "2023-04-17T13:44:55Z",
+      "version": "2304.08276v3",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2304.12729",
+      "pub": "2023-04-25T11:19:47Z",
+      "version": "2304.12729v2",
+      "cats": [
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2305.02407",
+      "pub": "2023-05-03T20:01:15Z",
+      "version": "2305.02407v3",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM"
+      ],
+      "title": "Predicting Stellar Rotation Periods Using XGBoost",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2305.09294",
+      "pub": "2023-05-16T09:03:37Z",
+      "version": "2305.09294v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2306.07141",
+      "pub": "2023-06-12T14:25:57Z",
+      "version": "2306.07141v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2306.11318",
+      "pub": "2023-06-20T06:28:26Z",
+      "version": "2306.11318v1",
+      "cats": [
+        "astro-ph.SR",
+        "physics.space-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2306.15393",
+      "pub": "2023-06-27T11:33:43Z",
+      "version": "2306.15393v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "Classification of the \\emph{Fermi}-LAT Blazar Candidates of Uncertain type using eXtreme Gradient Boosting",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2307.04072",
+      "pub": "2023-07-09T00:40:20Z",
+      "version": "2307.04072v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2307.07993",
+      "pub": "2023-07-16T09:53:48Z",
+      "version": "2307.07993v2",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2307.11945",
+      "pub": "2023-07-22T00:00:41Z",
+      "version": "2307.11945v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2308.03045",
+      "pub": "2023-08-06T08:14:35Z",
+      "version": "2308.03045v3",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2308.10944",
+      "pub": "2023-08-21T18:00:05Z",
+      "version": "2308.10944v3",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2310.03845",
+      "pub": "2023-10-05T19:03:07Z",
+      "version": "2310.03845v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2310.09328",
+      "pub": "2023-10-13T18:00:02Z",
+      "version": "2310.09328v2",
+      "cats": [
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2310.12704",
+      "pub": "2023-10-19T12:58:22Z",
+      "version": "2310.12704v3",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2310.15671",
+      "pub": "2023-10-24T09:30:59Z",
+      "version": "2310.15671v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2310.18560",
+      "pub": "2023-10-28T02:15:09Z",
+      "version": "2310.18560v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.HE",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2311.02951",
+      "pub": "2023-11-06T08:37:02Z",
+      "version": "2311.02951v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2312.00143",
+      "pub": "2023-11-30T19:05:10Z",
+      "version": "2312.00143v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2312.05513",
+      "pub": "2023-12-09T09:30:52Z",
+      "version": "2312.05513v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2402.02604",
+      "pub": "2024-02-04T20:31:36Z",
+      "version": "2402.02604v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2402.08589",
+      "pub": "2024-02-13T16:46:11Z",
+      "version": "2402.08589v2",
+      "cats": [
+        "astro-ph.IM",
+        "physics.data-an"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.01236",
+      "pub": "2024-04-01T16:54:58Z",
+      "version": "2404.01236v2",
+      "cats": [
+        "astro-ph.CO",
+        "gr-qc",
+        "hep-th"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.09350",
+      "pub": "2024-04-14T20:17:14Z",
+      "version": "2404.09350v2",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "astro-ph.SR",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.10048",
+      "pub": "2024-04-15T18:00:05Z",
+      "version": "2404.10048v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.12270",
+      "pub": "2024-04-18T15:42:52Z",
+      "version": "2404.12270v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2404.13850",
+      "pub": "2024-04-22T03:19:17Z",
+      "version": "2404.13850v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2406.10372",
+      "pub": "2024-06-14T19:00:54Z",
+      "version": "2406.10372v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE",
+        "hep-ex",
+        "hep-ph",
+        "physics.data-an"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2407.05832",
+      "pub": "2024-07-08T11:25:30Z",
+      "version": "2407.05832v2",
+      "cats": [
+        "astro-ph.EP",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2407.06963",
+      "pub": "2024-07-09T15:44:49Z",
+      "version": "2407.06963v3",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2407.17386",
+      "pub": "2024-07-24T16:11:28Z",
+      "version": "2407.17386v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2409.02540",
+      "pub": "2024-09-04T08:57:42Z",
+      "version": "2409.02540v2",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2409.10256",
+      "pub": "2024-09-16T13:10:24Z",
+      "version": "2409.10256v2",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2409.14508",
+      "pub": "2024-09-22T16:11:25Z",
+      "version": "2409.14508v2",
+      "cats": [
+        "astro-ph.HE",
+        "gr-qc"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2410.14845",
+      "pub": "2024-10-18T19:46:58Z",
+      "version": "2410.14845v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2410.22869",
+      "pub": "2024-10-30T10:06:29Z",
+      "version": "2410.22869v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2411.05596",
+      "pub": "2024-11-08T14:31:50Z",
+      "version": "2411.05596v1",
+      "cats": [
+        "cs.LG",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2411.18231",
+      "pub": "2024-11-27T11:08:06Z",
+      "version": "2411.18231v1",
+      "cats": [
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2412.04568",
+      "pub": "2024-12-05T19:23:05Z",
+      "version": "2412.04568v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "cs.LG",
+        "physics.comp-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2412.06923",
+      "pub": "2024-12-09T19:09:55Z",
+      "version": "2412.06923v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2412.15167",
+      "pub": "2024-12-19T18:41:56Z",
+      "version": "2412.15167v2",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2501.06340",
+      "pub": "2025-01-10T20:50:19Z",
+      "version": "2501.06340v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2502.02176",
+      "pub": "2025-02-04T09:48:16Z",
+      "version": "2502.02176v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2502.13054",
+      "pub": "2025-02-18T17:01:32Z",
+      "version": "2502.13054v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2502.15297",
+      "pub": "2025-02-21T08:43:50Z",
+      "version": "2502.15297v2",
+      "cats": [
+        "astro-ph.IM",
+        "cs.LG",
+        "quant-ph"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2502.17563",
+      "pub": "2025-02-24T19:00:02Z",
+      "version": "2502.17563v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "astro-ph.SR",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2502.20983",
+      "pub": "2025-02-28T11:51:51Z",
+      "version": "2502.20983v1",
+      "cats": [
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2503.14141",
+      "pub": "2025-03-18T11:07:25Z",
+      "version": "2503.14141v3",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2504.03303",
+      "pub": "2025-04-04T09:28:46Z",
+      "version": "2504.03303v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Gaia GraL: Gaia gravitational lens systems IX. Using XGBoost to explore the Gaia Focused Product Release GravLens catalogue",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2505.01335",
+      "pub": "2025-05-02T15:07:44Z",
+      "version": "2505.01335v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2505.03385",
+      "pub": "2025-05-06T10:08:41Z",
+      "version": "2505.03385v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2505.17174",
+      "pub": "2025-05-22T18:00:00Z",
+      "version": "2505.17174v2",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2506.19231",
+      "pub": "2025-06-24T01:32:39Z",
+      "version": "2506.19231v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.03088",
+      "pub": "2025-07-03T18:01:43Z",
+      "version": "2507.03088v2",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2507.11611",
+      "pub": "2025-07-15T18:00:02Z",
+      "version": "2507.11611v1",
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "title": "Efficient neutral-IGM inference from noisy 21-cm forest spectra with latent-space U-Net encoding and XGBoost",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2507.17499",
+      "pub": "2025-07-23T13:34:32Z",
+      "version": "2507.17499v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2508.03019",
+      "pub": "2025-08-05T02:58:37Z",
+      "version": "2508.03019v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2508.04982",
+      "pub": "2025-08-07T02:28:21Z",
+      "version": "2508.04982v1",
+      "cats": [
+        "astro-ph.EP",
+        "astro-ph.IM",
+        "cs.LG",
+        "physics.data-an"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2508.10827",
+      "pub": "2025-08-14T16:50:38Z",
+      "version": "2508.10827v1",
+      "cats": [
+        "astro-ph.EP",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.13037",
+      "pub": "2025-09-16T12:53:49Z",
+      "version": "2509.13037v1",
+      "cats": [
+        "nucl-th",
+        "astro-ph.HE",
+        "astro-ph.SR",
+        "gr-qc"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.15112",
+      "pub": "2025-09-18T16:16:17Z",
+      "version": "2509.15112v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.22915",
+      "pub": "2025-09-26T20:41:44Z",
+      "version": "2509.22915v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.25902",
+      "pub": "2025-09-30T07:47:34Z",
+      "version": "2509.25902v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.07747",
+      "pub": "2025-10-09T03:34:47Z",
+      "version": "2510.07747v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.08654",
+      "pub": "2025-10-09T08:58:54Z",
+      "version": "2510.08654v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.11132",
+      "pub": "2025-10-13T08:22:23Z",
+      "version": "2510.11132v3",
+      "cats": [
+        "astro-ph.CO",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.11855",
+      "pub": "2025-10-13T19:09:44Z",
+      "version": "2510.11855v1",
+      "cats": [
+        "astro-ph.EP"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.13765",
+      "pub": "2025-10-15T17:12:47Z",
+      "version": "2510.13765v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.21411",
+      "pub": "2025-10-24T12:53:28Z",
+      "version": "2510.21411v1",
+      "cats": [
+        "gr-qc",
+        "astro-ph.IM",
+        "physics.data-an"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2511.01584",
+      "pub": "2025-11-03T13:54:41Z",
+      "version": "2511.01584v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2511.14369",
+      "pub": "2025-11-18T11:22:02Z",
+      "version": "2511.14369v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2511.20524",
+      "pub": "2025-11-25T17:27:23Z",
+      "version": "2511.20524v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2511.22634",
+      "pub": "2025-11-27T17:11:35Z",
+      "version": "2511.22634v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.01607",
+      "pub": "2025-12-01T12:28:27Z",
+      "version": "2512.01607v2",
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.10345",
+      "pub": "2025-12-11T06:57:06Z",
+      "version": "2512.10345v1",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2512.14840",
+      "pub": "2025-12-16T19:00:20Z",
+      "version": "2512.14840v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": true,
+      "ab": true
+    }
+  ],
+  "XGBoost_T": [
+    {
+      "id": "1804.05245",
+      "pub": "2018-04-14T16:09:34Z",
+      "version": "1804.05245v2",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": false
+    },
+    {
+      "id": "2004.13299",
+      "pub": "2020-04-28T04:49:09Z",
+      "version": "2004.13299v2",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "Solar Flares Forecasting Using Time Series and Extreme Gradient Boosting Ensembles",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2106.05563",
+      "pub": "2021-06-10T07:42:53Z",
+      "version": "2106.05563v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "Identification of BASS DR3 Sources as Stars, Galaxies and Quasars by XGBoost",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2305.02407",
+      "pub": "2023-05-03T20:01:15Z",
+      "version": "2305.02407v3",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM"
+      ],
+      "title": "Predicting Stellar Rotation Periods Using XGBoost",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2306.15393",
+      "pub": "2023-06-27T11:33:43Z",
+      "version": "2306.15393v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "Classification of the \\emph{Fermi}-LAT Blazar Candidates of Uncertain type using eXtreme Gradient Boosting",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2504.03303",
+      "pub": "2025-04-04T09:28:46Z",
+      "version": "2504.03303v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "Gaia GraL: Gaia gravitational lens systems IX. Using XGBoost to explore the Gaia Focused Product Release GravLens catalogue",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2507.11611",
+      "pub": "2025-07-15T18:00:02Z",
+      "version": "2507.11611v1",
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "title": "Efficient neutral-IGM inference from noisy 21-cm forest spectra with latent-space U-Net encoding and XGBoost",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2512.14840",
+      "pub": "2025-12-16T19:00:20Z",
+      "version": "2512.14840v1",
+      "cats": [
+        "astro-ph.SR"
+      ],
+      "title": "",
+      "ti": true,
+      "ab": true
+    }
+  ],
+  "CatBoost_A": [
+    {
+      "id": "1906.01638",
+      "pub": "2019-06-04T16:26:26Z",
+      "version": "1906.01638v2",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "KiDS-SQuaD II: Machine learning selection of bright extragalactic objects to search for new gravitationally lensed quasars",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2110.14951",
+      "pub": "2021-10-28T08:40:10Z",
+      "version": "2110.14951v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "Photometric Redshift Estimation of BASS DR3 Quasars by Machine Learning",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2204.02080",
+      "pub": "2022-04-05T09:45:23Z",
+      "version": "2204.02080v5",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "Photometric redshift-aided classification using ensemble learning",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2207.04725",
+      "pub": "2022-07-11T09:13:13Z",
+      "version": "2207.04725v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "Classification of Fermi-LAT unidentified gamma-ray sources using CatBoost gradient boosting decision trees",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2210.05505",
+      "pub": "2022-10-11T14:58:36Z",
+      "version": "2210.05505v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "Quasar and galaxy classification using Gaia EDR3 and CatWise2020",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2211.09492",
+      "pub": "2022-11-17T12:34:17Z",
+      "version": "2211.09492v1",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "Photometric redshift estimation of galaxies in the DESI Legacy Imaging Surveys",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2212.02537",
+      "pub": "2022-12-05T19:01:48Z",
+      "version": "2212.02537v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.14137",
+      "pub": "2023-03-13T12:15:47Z",
+      "version": "2303.14137v1",
+      "cats": [
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2303.07922",
+      "pub": "2023-03-14T14:07:11Z",
+      "version": "2303.07922v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "Redshift prediction of Fermi-LAT gamma-ray sources using CatBoost gradient boosting decision trees",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2304.12729",
+      "pub": "2023-04-25T11:19:47Z",
+      "version": "2304.12729v2",
+      "cats": [
+        "astro-ph.IM",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2310.15671",
+      "pub": "2023-10-24T09:30:59Z",
+      "version": "2310.15671v2",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2312.14212",
+      "pub": "2023-12-21T11:27:20Z",
+      "version": "2312.14212v2",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.GA",
+        "cs.LG"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2403.20291",
+      "pub": "2024-03-29T17:04:03Z",
+      "version": "2403.20291v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "A catalogue of asteroseismically calibrated ages for APOGEE DR17. The predictions of a CatBoost machine learning model based on the [Mg/Ce] chemical clock and other stellar parameters",
+      "ti": true,
+      "ab": false
+    },
+    {
+      "id": "2405.15566",
+      "pub": "2024-05-24T13:54:55Z",
+      "version": "2405.15566v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2409.10256",
+      "pub": "2024-09-16T13:10:24Z",
+      "version": "2409.10256v2",
+      "cats": [
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2410.11436",
+      "pub": "2024-10-15T09:39:21Z",
+      "version": "2410.11436v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "Search for young stellar objects within 4XMM-DR13 using CatBoost and SPE",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2502.02176",
+      "pub": "2025-02-04T09:48:16Z",
+      "version": "2502.02176v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.EP",
+        "astro-ph.IM"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2504.13020",
+      "pub": "2025-04-17T15:28:36Z",
+      "version": "2504.13020v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "Euclid preparation. Estimating galaxy physical properties using CatBoost chained regressors with attention",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2507.04211",
+      "pub": "2025-07-06T01:56:46Z",
+      "version": "2507.04211v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM"
+      ],
+      "title": "Siberian radioheliograph image classification using ensemble of CLIP, EfficientNet and CatBoost models",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2508.01596",
+      "pub": "2025-08-03T05:28:05Z",
+      "version": "2508.01596v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2509.22915",
+      "pub": "2025-09-26T20:41:44Z",
+      "version": "2509.22915v1",
+      "cats": [
+        "astro-ph.GA"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    },
+    {
+      "id": "2510.09990",
+      "pub": "2025-10-11T03:30:51Z",
+      "version": "2510.09990v3",
+      "cats": [
+        "astro-ph.IM",
+        "astro-ph.HE"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": true
+    }
+  ],
+  "CatBoost_T": [
+    {
+      "id": "2207.04725",
+      "pub": "2022-07-11T09:13:13Z",
+      "version": "2207.04725v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "Classification of Fermi-LAT unidentified gamma-ray sources using CatBoost gradient boosting decision trees",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2303.07922",
+      "pub": "2023-03-14T14:07:11Z",
+      "version": "2303.07922v1",
+      "cats": [
+        "astro-ph.HE",
+        "astro-ph.CO",
+        "astro-ph.IM"
+      ],
+      "title": "Redshift prediction of Fermi-LAT gamma-ray sources using CatBoost gradient boosting decision trees",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2403.20291",
+      "pub": "2024-03-29T17:04:03Z",
+      "version": "2403.20291v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "A catalogue of asteroseismically calibrated ages for APOGEE DR17. The predictions of a CatBoost machine learning model based on the [Mg/Ce] chemical clock and other stellar parameters",
+      "ti": true,
+      "ab": false
+    },
+    {
+      "id": "2410.11436",
+      "pub": "2024-10-15T09:39:21Z",
+      "version": "2410.11436v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.SR"
+      ],
+      "title": "Search for young stellar objects within 4XMM-DR13 using CatBoost and SPE",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2504.13020",
+      "pub": "2025-04-17T15:28:36Z",
+      "version": "2504.13020v1",
+      "cats": [
+        "astro-ph.GA",
+        "astro-ph.IM"
+      ],
+      "title": "Euclid preparation. Estimating galaxy physical properties using CatBoost chained regressors with attention",
+      "ti": true,
+      "ab": true
+    },
+    {
+      "id": "2507.04211",
+      "pub": "2025-07-06T01:56:46Z",
+      "version": "2507.04211v1",
+      "cats": [
+        "astro-ph.SR",
+        "astro-ph.IM"
+      ],
+      "title": "Siberian radioheliograph image classification using ensemble of CLIP, EfficientNet and CatBoost models",
+      "ti": true,
+      "ab": true
+    }
+  ],
+  "tu": [
+    {
+      "id": "0902.4764",
+      "pub": "2009-02-27T06:55:22Z",
+      "version": "0902.4764v2",
+      "cats": [
+        "astro-ph.CO"
+      ],
+      "title": "",
+      "ti": false,
+      "ab": false
+    }
+  ]
+}

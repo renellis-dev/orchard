@@ -1,0 +1,69 @@
+{
+  "scale": 2,
+  "lower_all_six": 1620,
+  "upper_candidate": 1599,
+  "ranking": [
+    [
+      1599,
+      "BGFACED"
+    ],
+    [
+      1601,
+      "BGFAECD"
+    ],
+    [
+      1605,
+      "BGFEACD"
+    ],
+    [
+      1605,
+      "CGFABED"
+    ],
+    [
+      1605,
+      "CGFAEBD"
+    ],
+    [
+      1605,
+      "CGFBAED"
+    ],
+    [
+      1605,
+      "CGFEABD"
+    ],
+    [
+      1606,
+      "BGFACDE"
+    ],
+    [
+      1610,
+      "EGFACBD"
+    ],
+    [
+      1615,
+      "EGFCABD"
+    ],
+    [
+      1616,
+      "ACGFBED"
+    ],
+    [
+      1616,
+      "ACGFEBD"
+    ],
+    [
+      1616,
+      "CAGFBED"
+    ],
+    [
+      1616,
+      "CAGFEBD"
+    ],
+    [
+      1617,
+      "ABGFECD"
+    ]
+  ],
+  "compatible_candidate_hundredths": 79698,
+  "strict": true
+}

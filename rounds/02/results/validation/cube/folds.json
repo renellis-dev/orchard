@@ -1,0 +1,46 @@
+{
+  "queries": [
+    {
+      "query": "multicoloring fold chromatic number exact sequences lexicographic product graph Stahl Geller Stahl fractional chromatic number b-fold coloring",
+      "total_title_url_pairs": 20
+    },
+    {
+      "query": "\"Pauli\" fractional coloring anticommutation graphs Hamiltonians multicoloring qubit measurement \"fractional chromatic\" LiH",
+      "total_title_url_pairs": 20
+    },
+    {
+      "query": "\"LiH\" \"fractional chromatic number\" quantum measurement Hamiltonian grouping 630 Pauli 16 clique cover",
+      "total_title_url_pairs": 18
+    },
+    {
+      "query": "\"Pauli\" \"multicoloring\" molecular Hamiltonians overlapping measurement settings quantum graph coloring fractional cliques",
+      "total_title_url_pairs": 2
+    },
+    {
+      "query": "\"17-chromatic\" \"vertex-critical\" Pauli 76 graph coloring \"47/3\" chromatic numbers fold",
+      "total_title_url_pairs": 9
+    },
+    {
+      "query": "disjunctive product graph chromatic number OR power Witsenhausen rate fractional coloring McEliece theorem asymptotic chi bounds",
+      "total_title_url_pairs": 23
+    },
+    {
+      "query": "site:arxiv.org disjunctive graph chromatic number of OR power fractional chromatic number coloring product asymptotic",
+      "total_title_url_pairs": 9
+    },
+    {
+      "query": "site:arxiv.org \"Pauli\" \"fractional chromatic\" anticommutation tensor product operators graph XOR power 2026 measurement incompatibility",
+      "total_title_url_pairs": 8
+    },
+    {
+      "query": "\"Pauli\" \"asymptotic\" tensor powers commuting cover  anticommuting graph coloring quantum Hamiltonian measurement setting",
+      "total_title_url_pairs": 16
+    }
+  ],
+  "priority_sources": [
+    "https://arxiv.org/abs/2404.19211",
+    "https://arxiv.org/abs/2608.20113",
+    "https://arxiv.org/pdf/2205.04953#page=6",
+    "https://www.cs.tau.ac.il/~nogaa/PDFS/witsen.pdf#page=5"
+  ]
+}

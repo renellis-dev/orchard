@@ -1,0 +1,9 @@
+method,anchor,anchor_url,broad_n,broad_date,broad_source,broad_application,title_n,title_date,title_source,title_application,gap_days,observed_without_title_days
+DBSCAN,1996,https://cdn.aaai.org/KDD/1996/KDD96-037.pdf,91,2008-07-06,https://arxiv.org/pdf/0807.0895v1#page=3,Hipparcos early-type star groups,5,2012-10-01,https://arxiv.org/pdf/1210.0522v1#page=10,Gamma-ray variant on Fermi-LAT photons,1548,
+HDBSCAN,2013,https://doi.org/10.1007/978-3-642-37456-2_14,67,2018-05-23,https://arxiv.org/pdf/1805.09029v1#page=5,Coma groups and clusters,6,2019-11-12,https://arxiv.org/pdf/1911.05107v1#page=10,"Stars, galaxies and quasars",538,
+tSNE,2008,https://www.jmlr.org/beta/papers/v9/vandermaaten08a.html,64,2016-12-07,https://arxiv.org/pdf/1612.02242v1#page=5,GALAH spectra,9,2016-12-07,https://arxiv.org/pdf/1612.02242v1#page=5,Same GALAH study,0,
+UMAP,2018-02-09,https://arxiv.org/abs/1802.03426v1,51,2019-09-24,https://arxiv.org/pdf/1909.10963v1#page=15,SDSS representation,6,2020-11-11,https://arxiv.org/pdf/2011.06103v1#page=7,Distributed embedding on SDSS. Cross-listed from cs.DC,414,
+LOF,2000,https://doi.org/10.1145/342009.335388,6,2020-06-15,https://arxiv.org/pdf/2006.08238v1#page=9,SDSS Stripe 82 images,0,,,,,2025
+IF,2008,https://doi.org/10.1109/ICDM.2008.17,22,2019-05-27,https://arxiv.org/pdf/1905.11516v1#page=8,Open Supernova Catalog anomalies,2,2025-09-22,https://arxiv.org/pdf/2509.18264v1#page=5,E+A galaxies in GAMA,2310,
+XGBoost,2016-03-09,https://arxiv.org/abs/1603.02754v1,116,2016-05-03,https://arxiv.org/pdf/1605.00711v1#page=9,3FGL source classification,7,2020-04-28,https://arxiv.org/pdf/2004.13299v1#page=8,Solar flare prediction,1456,
+CatBoost,2017-06-28,https://arxiv.org/abs/1706.09516v1,22,2019-06-04,https://arxiv.org/pdf/1906.01638v1#page=5,KiDS extragalactic targets,6,2022-07-11,https://arxiv.org/pdf/2207.04725v1#page=4,Unidentified Fermi-LAT sources,1133,

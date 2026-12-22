@@ -1,0 +1,3410 @@
+[
+  {
+    "id": "L001",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L002",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L003",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 4 1985",
+    "evidence": "原表或对应正文 0.7",
+    "uncertain": false
+  },
+  {
+    "id": "L004",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "单位",
+    "uncertain": false
+  },
+  {
+    "id": "L005",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.82",
+    "uncertain": false
+  },
+  {
+    "id": "L006",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L007",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L008",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L009",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "右下角71.7未明确标为总体准确率，另见中位κ",
+    "evidence": "0.60中位",
+    "uncertain": false
+  },
+  {
+    "id": "L010",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L011",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "生境模型",
+    "uncertain": false
+  },
+  {
+    "id": "L012",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.73",
+    "uncertain": false
+  },
+  {
+    "id": "L013",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "88.27–85.49%表2",
+    "uncertain": false
+  },
+  {
+    "id": "L014",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.8709",
+    "uncertain": false
+  },
+  {
+    "id": "L015",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.7833",
+    "uncertain": false
+  },
+  {
+    "id": "L016",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L017",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 4 2016–17阈值0.25",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L018",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 西部",
+    "evidence": "原表或对应正文 0.95",
+    "uncertain": false
+  },
+  {
+    "id": "L019",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L020",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L021",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.91",
+    "uncertain": false
+  },
+  {
+    "id": "L022",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "77%",
+    "uncertain": false
+  },
+  {
+    "id": "L023",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 6 加纳",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L024",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 1 Bantakokouta正文",
+    "evidence": "原表或对应正文 0.85",
+    "uncertain": false
+  },
+  {
+    "id": "L025",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 1 正文全图",
+    "evidence": "原表或对应正文 0.88",
+    "uncertain": false
+  },
+  {
+    "id": "L026",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 3. ETM水体",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L027",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L028",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L029",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "综述引用",
+    "uncertain": false
+  },
+  {
+    "id": "L030",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L031",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L032",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.95",
+    "uncertain": false
+  },
+  {
+    "id": "L033",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.88表2",
+    "uncertain": false
+  },
+  {
+    "id": "L034",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 5 第二层表5，表6另给面积比例",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L035",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L036",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "82.41%",
+    "uncertain": false
+  },
+  {
+    "id": "L037",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.91表4",
+    "uncertain": false
+  },
+  {
+    "id": "L038",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.84",
+    "uncertain": false
+  },
+  {
+    "id": "L039",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "矩阵为图片，未见可读行",
+    "evidence": "只有图表或程度描述",
+    "uncertain": true
+  },
+  {
+    "id": "L040",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 4 池塘A",
+    "evidence": "原表或对应正文 78.9%",
+    "uncertain": false
+  },
+  {
+    "id": "L041",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L042",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 6 序号对应表头",
+    "evidence": "原表或对应正文 87.5%",
+    "uncertain": false
+  },
+  {
+    "id": "L043",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L044",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 采矿",
+    "evidence": "原表或对应正文 0.77",
+    "uncertain": false
+  },
+  {
+    "id": "L045",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.52",
+    "uncertain": false
+  },
+  {
+    "id": "L046",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L047",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "各分类表含非整数",
+    "evidence": "0.983502",
+    "uncertain": false
+  },
+  {
+    "id": "L048",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L049",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L050",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L051",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.86",
+    "uncertain": false
+  },
+  {
+    "id": "L052",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L053",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.9892",
+    "uncertain": false
+  },
+  {
+    "id": "L054",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 第一个方法",
+    "evidence": "原表或对应正文 0.684",
+    "uncertain": false
+  },
+  {
+    "id": "L055",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L056",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "仅模拟",
+    "uncertain": false
+  },
+  {
+    "id": "L057",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L058",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 5 真彩",
+    "evidence": "0.53",
+    "uncertain": false
+  },
+  {
+    "id": "L059",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L060",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 15 正文表15",
+    "evidence": "原表或对应正文 0.87",
+    "uncertain": false
+  },
+  {
+    "id": "L061",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "90.5",
+    "uncertain": false
+  },
+  {
+    "id": "L062",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L063",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "K因子",
+    "uncertain": false
+  },
+  {
+    "id": "L064",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 2005，87%在正文称作用户精度",
+    "evidence": "原表或对应正文 0.857",
+    "uncertain": false
+  },
+  {
+    "id": "L065",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.75",
+    "uncertain": false
+  },
+  {
+    "id": "L066",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 1 2009表注",
+    "evidence": "原表或对应正文 0.8479",
+    "uncertain": false
+  },
+  {
+    "id": "L067",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.96",
+    "uncertain": false
+  },
+  {
+    "id": "L068",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.73",
+    "uncertain": false
+  },
+  {
+    "id": "L069",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L070",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.75",
+    "uncertain": false
+  },
+  {
+    "id": "L071",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 4 验证段，括号另核",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L072",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.78",
+    "uncertain": false
+  },
+  {
+    "id": "L073",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L074",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.76",
+    "uncertain": false
+  },
+  {
+    "id": "L075",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.59",
+    "uncertain": false
+  },
+  {
+    "id": "L076",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L077",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L078",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L079",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.9409表5平均",
+    "uncertain": false
+  },
+  {
+    "id": "L080",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 5 六类Esri，另报±3.5%",
+    "evidence": "书目、人名或其他词",
+    "uncertain": false
+  },
+  {
+    "id": "L081",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 参考点",
+    "evidence": "原表或对应正文 0.85",
+    "uncertain": false
+  },
+  {
+    "id": "L082",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.84",
+    "uncertain": false
+  },
+  {
+    "id": "L083",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L084",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L085",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L086",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L087",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L088",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L089",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.990表2",
+    "uncertain": false
+  },
+  {
+    "id": "L090",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 8 变化图验证，表5另有面积权重",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L091",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.88表4",
+    "uncertain": false
+  },
+  {
+    "id": "L092",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L093",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L094",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 4 Ganghwa表注",
+    "evidence": "原表或对应正文 0.89",
+    "uncertain": false
+  },
+  {
+    "id": "L095",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L096",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "元素",
+    "uncertain": false
+  },
+  {
+    "id": "L097",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.85表2",
+    "uncertain": false
+  },
+  {
+    "id": "L098",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 1 留出集",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L099",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L100",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L101",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L102",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.92",
+    "uncertain": false
+  },
+  {
+    "id": "L103",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.85",
+    "uncertain": false
+  },
+  {
+    "id": "L104",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L105",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L106",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 5 正文按RF名称对应，正文引表4及35720不一致",
+    "evidence": "0.72表3",
+    "uncertain": false
+  },
+  {
+    "id": "L107",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L108",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "83.80表4",
+    "uncertain": false
+  },
+  {
+    "id": "L109",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L110",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.97表3",
+    "uncertain": false
+  },
+  {
+    "id": "L111",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.79表2",
+    "uncertain": false
+  },
+  {
+    "id": "L112",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 3 SVM的PCC",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L113",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L114",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 8 冬季作物",
+    "evidence": "原表或对应正文 0.91",
+    "uncertain": false
+  },
+  {
+    "id": "L115",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L116",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.7",
+    "uncertain": false
+  },
+  {
+    "id": "L117",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "学名",
+    "uncertain": false
+  },
+  {
+    "id": "L118",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "仅描述指标",
+    "uncertain": true
+  },
+  {
+    "id": "L119",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.86",
+    "uncertain": false
+  },
+  {
+    "id": "L120",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "仅按类和年份报告百分数或汇总κ",
+    "evidence": "0.94表5",
+    "uncertain": false
+  },
+  {
+    "id": "L121",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "82.2",
+    "uncertain": false
+  },
+  {
+    "id": "L122",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "84.74%",
+    "uncertain": false
+  },
+  {
+    "id": "L123",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.81",
+    "uncertain": false
+  },
+  {
+    "id": "L124",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "占比表",
+    "evidence": "0.4482表6相对目视",
+    "uncertain": false
+  },
+  {
+    "id": "L125",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "仅提他文与阈值优化",
+    "uncertain": false
+  },
+  {
+    "id": "L126",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L127",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.68–0.82",
+    "uncertain": false
+  },
+  {
+    "id": "L128",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.85",
+    "uncertain": false
+  },
+  {
+    "id": "L129",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.81–0.83",
+    "uncertain": false
+  },
+  {
+    "id": "L130",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 2005",
+    "evidence": "原表或对应正文 90.7%",
+    "uncertain": false
+  },
+  {
+    "id": "L131",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "80.25%",
+    "uncertain": false
+  },
+  {
+    "id": "L132",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "仅列指标，表6无κ值",
+    "uncertain": true
+  },
+  {
+    "id": "L133",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L134",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "分群数",
+    "uncertain": false
+  },
+  {
+    "id": "L135",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "仅该表核模拟",
+    "evidence": "真实分类只见>0.9，0.85为时相模拟",
+    "uncertain": true
+  },
+  {
+    "id": "L136",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "88.47%均值",
+    "uncertain": false
+  },
+  {
+    "id": "L137",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "模拟",
+    "uncertain": false
+  },
+  {
+    "id": "L138",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "题称混淆矩阵，实为模型指标汇总",
+    "evidence": "洪灾易发预测交叉验证",
+    "uncertain": false
+  },
+  {
+    "id": "L139",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L140",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L141",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 9 Landsat",
+    "evidence": "书目、人名或其他词",
+    "uncertain": false
+  },
+  {
+    "id": "L142",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L143",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "95%",
+    "uncertain": false
+  },
+  {
+    "id": "L144",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 6 非监督1985，对应表5",
+    "evidence": "原表或对应正文 0.66",
+    "uncertain": false
+  },
+  {
+    "id": "L145",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L146",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.732表5",
+    "uncertain": false
+  },
+  {
+    "id": "L147",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "类别下标",
+    "uncertain": false
+  },
+  {
+    "id": "L148",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 2022，全表整数显示两位小数",
+    "evidence": "原表或对应正文 0.91",
+    "uncertain": false
+  },
+  {
+    "id": "L149",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L150",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 4 七期SVM-CRF表，整数后附百分数",
+    "evidence": "0.94",
+    "uncertain": false
+  },
+  {
+    "id": "L151",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "仅>0.85",
+    "uncertain": true
+  },
+  {
+    "id": "L152",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.75",
+    "uncertain": false
+  },
+  {
+    "id": "L153",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.76表5",
+    "uncertain": false
+  },
+  {
+    "id": "L154",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "模拟阈值，未见实图数值",
+    "uncertain": true
+  },
+  {
+    "id": "L155",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.91表3",
+    "uncertain": false
+  },
+  {
+    "id": "L156",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.82表2",
+    "uncertain": false
+  },
+  {
+    "id": "L157",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "无正文表",
+    "evidence": "0.91",
+    "uncertain": false
+  },
+  {
+    "id": "L158",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.77",
+    "uncertain": false
+  },
+  {
+    "id": "L159",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L160",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.829",
+    "uncertain": false
+  },
+  {
+    "id": "L161",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.87表3",
+    "uncertain": false
+  },
+  {
+    "id": "L162",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "书目、人名或其他词",
+    "uncertain": false
+  },
+  {
+    "id": "L163",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L164",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L165",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.82",
+    "uncertain": false
+  },
+  {
+    "id": "L166",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.79均值",
+    "uncertain": false
+  },
+  {
+    "id": "L167",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.97表4",
+    "uncertain": false
+  },
+  {
+    "id": "L168",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "分割参数",
+    "uncertain": false
+  },
+  {
+    "id": "L169",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L170",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "仅方法与图",
+    "uncertain": true
+  },
+  {
+    "id": "L171",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.89",
+    "uncertain": false
+  },
+  {
+    "id": "L172",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.81表5",
+    "uncertain": false
+  },
+  {
+    "id": "L173",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.9503表4",
+    "uncertain": false
+  },
+  {
+    "id": "L174",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.89",
+    "uncertain": false
+  },
+  {
+    "id": "L175",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L176",
+    "matrix": null,
+    "adopt": null,
+    "note": "仅有题录，无正文",
+    "evidence": "无正文",
+    "uncertain": false
+  },
+  {
+    "id": "L177",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L178",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L179",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "书目、人名或其他词",
+    "uncertain": false
+  },
+  {
+    "id": "L180",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L181",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 表注",
+    "evidence": "原表或对应正文 86.86%",
+    "uncertain": false
+  },
+  {
+    "id": "L182",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L183",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.91",
+    "uncertain": false
+  },
+  {
+    "id": "L184",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.9337表3地类像元",
+    "uncertain": false
+  },
+  {
+    "id": "L185",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L186",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 1. 芝加哥，以2006年NLCD验证，避开训练年2001",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L187",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2. 1976，小数逗号",
+    "evidence": "原表或对应正文 82.3%",
+    "uncertain": false
+  },
+  {
+    "id": "L188",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.862表6",
+    "uncertain": false
+  },
+  {
+    "id": "L189",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 单期",
+    "evidence": "原表或对应正文 0.7080",
+    "uncertain": false
+  },
+  {
+    "id": "L190",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "只有边际及对角数",
+    "evidence": "0.9875表6",
+    "uncertain": false
+  },
+  {
+    "id": "L191",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L192",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "85.06%",
+    "uncertain": false
+  },
+  {
+    "id": "L193",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.83",
+    "uncertain": false
+  },
+  {
+    "id": "L194",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 5 2015，横线由行列和唯一确定为零",
+    "evidence": "原表或对应正文 0.9932",
+    "uncertain": false
+  },
+  {
+    "id": "L195",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.86表5",
+    "uncertain": false
+  },
+  {
+    "id": "L196",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "90.5%表5",
+    "uncertain": false
+  },
+  {
+    "id": "L197",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "指数",
+    "uncertain": false
+  },
+  {
+    "id": "L198",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "该表为记号示例",
+    "evidence": "类别数",
+    "uncertain": false
+  },
+  {
+    "id": "L199",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "情景模拟",
+    "uncertain": false
+  },
+  {
+    "id": "L200",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.83表6",
+    "uncertain": false
+  },
+  {
+    "id": "L201",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L202",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.535",
+    "uncertain": false
+  },
+  {
+    "id": "L203",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L204",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L205",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L206",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "81%表4",
+    "uncertain": false
+  },
+  {
+    "id": "L207",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L208",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 正文十五类",
+    "evidence": "原表或对应正文 0.68",
+    "uncertain": false
+  },
+  {
+    "id": "L209",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L210",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 2016",
+    "evidence": "原表或对应正文 0.93",
+    "uncertain": false
+  },
+  {
+    "id": "L211",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 5 SWIR",
+    "evidence": "原表或对应正文 0.9870",
+    "uncertain": false
+  },
+  {
+    "id": "L212",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 监督分类",
+    "evidence": "原表或对应正文 0.86",
+    "uncertain": false
+  },
+  {
+    "id": "L213",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L214",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.52",
+    "uncertain": false
+  },
+  {
+    "id": "L215",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L216",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.894–0.904",
+    "uncertain": false
+  },
+  {
+    "id": "L217",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.92",
+    "uncertain": false
+  },
+  {
+    "id": "L218",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "83.72",
+    "uncertain": false
+  },
+  {
+    "id": "L219",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.87表4",
+    "uncertain": false
+  },
+  {
+    "id": "L220",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.62–0.93",
+    "uncertain": false
+  },
+  {
+    "id": "L221",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L222",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 1 2000，正文",
+    "evidence": "原表或对应正文 87%",
+    "uncertain": false
+  },
+  {
+    "id": "L223",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.8935",
+    "uncertain": false
+  },
+  {
+    "id": "L224",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L225",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.86表3验证",
+    "uncertain": false
+  },
+  {
+    "id": "L226",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "仅定义",
+    "uncertain": true
+  },
+  {
+    "id": "L227",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L228",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 1987",
+    "evidence": "原表或对应正文 0.776",
+    "uncertain": false
+  },
+  {
+    "id": "L229",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L230",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L231",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L232",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L233",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.81",
+    "uncertain": false
+  },
+  {
+    "id": "L234",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.916",
+    "uncertain": false
+  },
+  {
+    "id": "L235",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.86表2",
+    "uncertain": false
+  },
+  {
+    "id": "L236",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 1976",
+    "evidence": "原表或对应正文 0.86",
+    "uncertain": false
+  },
+  {
+    "id": "L237",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 表注",
+    "evidence": "原表或对应正文 0.816",
+    "uncertain": false
+  },
+  {
+    "id": "L238",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "聚类数",
+    "uncertain": false
+  },
+  {
+    "id": "L239",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L240",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "KS",
+    "uncertain": false
+  },
+  {
+    "id": "L241",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L242",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.872",
+    "uncertain": false
+  },
+  {
+    "id": "L243",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.8",
+    "uncertain": false
+  },
+  {
+    "id": "L244",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "概率表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L245",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L246",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 1 HPC的10m图，隔列读取",
+    "evidence": "0.585为概率阈值",
+    "uncertain": false
+  },
+  {
+    "id": "L247",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.871",
+    "uncertain": false
+  },
+  {
+    "id": "L248",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "92.03%",
+    "uncertain": false
+  },
+  {
+    "id": "L249",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.83",
+    "uncertain": false
+  },
+  {
+    "id": "L250",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "明示不用",
+    "uncertain": false
+  },
+  {
+    "id": "L251",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 2007",
+    "evidence": "原表或对应正文 0.869",
+    "uncertain": false
+  },
+  {
+    "id": "L252",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L253",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L254",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.8792表6",
+    "uncertain": false
+  },
+  {
+    "id": "L255",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "书目、人名或其他词",
+    "uncertain": false
+  },
+  {
+    "id": "L256",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 随机森林",
+    "evidence": "0.91",
+    "uncertain": false
+  },
+  {
+    "id": "L257",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L258",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "姓名",
+    "uncertain": false
+  },
+  {
+    "id": "L259",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 12类",
+    "evidence": "原表或对应正文 0.68",
+    "uncertain": false
+  },
+  {
+    "id": "L260",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.85表2",
+    "uncertain": false
+  },
+  {
+    "id": "L261",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 4 1990",
+    "evidence": "原表或对应正文 0.84",
+    "uncertain": false
+  },
+  {
+    "id": "L262",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L263",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L264",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L265",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "书目、人名或其他词",
+    "uncertain": false
+  },
+  {
+    "id": "L266",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L267",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "类别数",
+    "uncertain": false
+  },
+  {
+    "id": "L268",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.99",
+    "uncertain": false
+  },
+  {
+    "id": "L269",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.84",
+    "uncertain": false
+  },
+  {
+    "id": "L270",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.86",
+    "uncertain": false
+  },
+  {
+    "id": "L271",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L272",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L273",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.801",
+    "uncertain": false
+  },
+  {
+    "id": "L274",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "参数量",
+    "uncertain": false
+  },
+  {
+    "id": "L275",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "符号示例",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L276",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L277",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L278",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.87",
+    "uncertain": false
+  },
+  {
+    "id": "L279",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 6 Koka旱季，κ按百分数",
+    "evidence": "原表或对应正文 94.15%",
+    "uncertain": false
+  },
+  {
+    "id": "L280",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L281",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.8937",
+    "uncertain": false
+  },
+  {
+    "id": "L282",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.82",
+    "uncertain": false
+  },
+  {
+    "id": "L283",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.77为前人，本文未见",
+    "uncertain": false
+  },
+  {
+    "id": "L284",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 6 对应表5的EXP7-2",
+    "evidence": "原表或对应正文 0.8461",
+    "uncertain": false
+  },
+  {
+    "id": "L285",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 3 2016",
+    "evidence": "仅提方法",
+    "uncertain": true
+  },
+  {
+    "id": "L286",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L287",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 11 CONN-DSU",
+    "evidence": "原表或对应正文 95.19%",
+    "uncertain": false
+  },
+  {
+    "id": "L288",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "88%",
+    "uncertain": false
+  },
+  {
+    "id": "L289",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "86%",
+    "uncertain": false
+  },
+  {
+    "id": "L290",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L291",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "86.86%",
+    "uncertain": false
+  },
+  {
+    "id": "L292",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L293",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L294",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 正文表2",
+    "evidence": "原表或对应正文 0.81",
+    "uncertain": false
+  },
+  {
+    "id": "L295",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L296",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L297",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L298",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 2 区域1按原面积加权，指标见表3",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L299",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.94表5",
+    "uncertain": false
+  },
+  {
+    "id": "L300",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L301",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L302",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 1 六列含云及阴影，正文另称四植被类",
+    "evidence": "原表或对应正文 0.93",
+    "uncertain": false
+  },
+  {
+    "id": "L303",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "模拟变体",
+    "uncertain": false
+  },
+  {
+    "id": "L304",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.91",
+    "uncertain": false
+  },
+  {
+    "id": "L305",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L306",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L307",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L308",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L309",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.81表5",
+    "uncertain": false
+  },
+  {
+    "id": "L310",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L311",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 1988",
+    "evidence": "原表或对应正文 0.91",
+    "uncertain": false
+  },
+  {
+    "id": "L312",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.51",
+    "uncertain": false
+  },
+  {
+    "id": "L313",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "92表4",
+    "uncertain": false
+  },
+  {
+    "id": "L314",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "公式，跨图",
+    "uncertain": false
+  },
+  {
+    "id": "L315",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.8808表3",
+    "uncertain": false
+  },
+  {
+    "id": "L316",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "时相模拟",
+    "uncertain": false
+  },
+  {
+    "id": "L317",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L318",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 4 2017，正文有GPS，像元对应不明",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L319",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 2 制图验证",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L320",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 4 1990",
+    "evidence": "原表或对应正文 0.81",
+    "uncertain": false
+  },
+  {
+    "id": "L321",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.968表1",
+    "uncertain": false
+  },
+  {
+    "id": "L322",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.91",
+    "uncertain": false
+  },
+  {
+    "id": "L323",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L324",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 8 Lahore测试图，指标见表7",
+    "evidence": "原表或对应正文 0.93",
+    "uncertain": false
+  },
+  {
+    "id": "L325",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.99%原文",
+    "uncertain": false
+  },
+  {
+    "id": "L326",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.87",
+    "uncertain": false
+  },
+  {
+    "id": "L327",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.863",
+    "uncertain": false
+  },
+  {
+    "id": "L328",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.89",
+    "uncertain": false
+  },
+  {
+    "id": "L329",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.89",
+    "uncertain": false
+  },
+  {
+    "id": "L330",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "仅预测",
+    "uncertain": false
+  },
+  {
+    "id": "L331",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 2018",
+    "evidence": "原表或对应正文 0.851",
+    "uncertain": false
+  },
+  {
+    "id": "L332",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.45",
+    "uncertain": false
+  },
+  {
+    "id": "L333",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L334",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.85",
+    "uncertain": false
+  },
+  {
+    "id": "L335",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 4 正文多时相",
+    "evidence": "原表或对应正文 0.832",
+    "uncertain": false
+  },
+  {
+    "id": "L336",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 1 水稻",
+    "evidence": "原表或对应正文 0.79",
+    "uncertain": false
+  },
+  {
+    "id": "L337",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "仅>0.7",
+    "uncertain": true
+  },
+  {
+    "id": "L338",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "参数",
+    "uncertain": false
+  },
+  {
+    "id": "L339",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.77表1",
+    "uncertain": false
+  },
+  {
+    "id": "L340",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L341",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L342",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L343",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 1990，指标见表6",
+    "evidence": "原表或对应正文 0.80",
+    "uncertain": false
+  },
+  {
+    "id": "L344",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "KS检验",
+    "uncertain": false
+  },
+  {
+    "id": "L345",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "仅提评估术语",
+    "uncertain": false
+  },
+  {
+    "id": "L346",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 4 Tauá正文",
+    "evidence": "原表或对应正文 89%",
+    "uncertain": false
+  },
+  {
+    "id": "L347",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L348",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "59.93表4",
+    "uncertain": false
+  },
+  {
+    "id": "L349",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 7 一级类别",
+    "evidence": "原表或对应正文 0.71",
+    "uncertain": false
+  },
+  {
+    "id": "L350",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.9363表10",
+    "uncertain": false
+  },
+  {
+    "id": "L351",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L352",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3.1 1991，另列87/107",
+    "evidence": "0.71",
+    "uncertain": false
+  },
+  {
+    "id": "L353",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L354",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 2 正文，另见右下角",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L355",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.917表4",
+    "uncertain": false
+  },
+  {
+    "id": "L356",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.89",
+    "uncertain": false
+  },
+  {
+    "id": "L357",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.79",
+    "uncertain": false
+  },
+  {
+    "id": "L358",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 3 无SPI",
+    "evidence": "原表或对应正文 0.75",
+    "uncertain": false
+  },
+  {
+    "id": "L359",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L360",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.70",
+    "uncertain": false
+  },
+  {
+    "id": "L361",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L362",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 6 2000",
+    "evidence": "0.65",
+    "uncertain": false
+  },
+  {
+    "id": "L363",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 1 规则分类",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L364",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "仅见图或名称",
+    "uncertain": true
+  },
+  {
+    "id": "L365",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L366",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L367",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "K邻近",
+    "uncertain": false
+  },
+  {
+    "id": "L368",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L369",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L370",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.91",
+    "uncertain": false
+  },
+  {
+    "id": "L371",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "仅>0.75",
+    "uncertain": true
+  },
+  {
+    "id": "L372",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "书目、人名或其他词",
+    "uncertain": false
+  },
+  {
+    "id": "L373",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.993表3",
+    "uncertain": false
+  },
+  {
+    "id": "L374",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L375",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "只见定义",
+    "uncertain": true
+  },
+  {
+    "id": "L376",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L377",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L378",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.83",
+    "uncertain": false
+  },
+  {
+    "id": "L379",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "仅>0.9",
+    "uncertain": true
+  },
+  {
+    "id": "L380",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 1 行合计前置",
+    "evidence": "原表或对应正文 0.86",
+    "uncertain": false
+  },
+  {
+    "id": "L381",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L382",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.82",
+    "uncertain": false
+  },
+  {
+    "id": "L383",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.849",
+    "uncertain": false
+  },
+  {
+    "id": "L384",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.8062表3",
+    "uncertain": false
+  },
+  {
+    "id": "L385",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 5 Tsimur",
+    "evidence": "原表或对应正文 0.81",
+    "uncertain": false
+  },
+  {
+    "id": "L386",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.87",
+    "uncertain": false
+  },
+  {
+    "id": "L387",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.91表4",
+    "uncertain": false
+  },
+  {
+    "id": "L388",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.83",
+    "uncertain": false
+  },
+  {
+    "id": "L389",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L390",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L391",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "交叉验证",
+    "uncertain": false
+  },
+  {
+    "id": "L392",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.92表3",
+    "uncertain": false
+  },
+  {
+    "id": "L393",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.78",
+    "uncertain": false
+  },
+  {
+    "id": "L394",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.80",
+    "uncertain": false
+  },
+  {
+    "id": "L395",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L396",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 6 Sentinel-2A的ANN，另有全零未分类行，表3配表6",
+    "evidence": "原表或对应正文 0.736954",
+    "uncertain": false
+  },
+  {
+    "id": "L397",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L398",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.967系前人",
+    "uncertain": false
+  },
+  {
+    "id": "L399",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 4 CNN测试图块",
+    "evidence": "原表或对应正文 86%",
+    "uncertain": false
+  },
+  {
+    "id": "L400",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "87.20表4",
+    "uncertain": false
+  },
+  {
+    "id": "L401",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "88.9%",
+    "uncertain": false
+  },
+  {
+    "id": "L402",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "近邻参数",
+    "uncertain": false
+  },
+  {
+    "id": "L403",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 5 1985",
+    "evidence": "原表或对应正文 96%",
+    "uncertain": false
+  },
+  {
+    "id": "L404",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未明确全局值",
+    "uncertain": true
+  },
+  {
+    "id": "L405",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L406",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "86%",
+    "uncertain": false
+  },
+  {
+    "id": "L407",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L408",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.85表3",
+    "uncertain": false
+  },
+  {
+    "id": "L409",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "80%",
+    "uncertain": false
+  },
+  {
+    "id": "L410",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 2 2013–15",
+    "evidence": "原表或对应正文 0.7999",
+    "uncertain": false
+  },
+  {
+    "id": "L411",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "归一化小数表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L412",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "EuroSAT场景数据集，未确定实图验证及表6对应哪一组OA",
+    "evidence": "场景基准未确认同图及普通口径",
+    "uncertain": true
+  },
+  {
+    "id": "L413",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 1 2001",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L414",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.84",
+    "uncertain": false
+  },
+  {
+    "id": "L415",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "地名",
+    "uncertain": false
+  },
+  {
+    "id": "L416",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L417",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L418",
+    "matrix": 1,
+    "adopt": 1,
+    "note": "Table 1 以另一研究地图为参考，2011",
+    "evidence": "原表或对应正文 0.61",
+    "uncertain": false
+  },
+  {
+    "id": "L419",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "0.84表1",
+    "uncertain": false
+  },
+  {
+    "id": "L420",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L421",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L422",
+    "matrix": 1,
+    "adopt": 0,
+    "note": "Table 6 七类",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  },
+  {
+    "id": "L423",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "96.9",
+    "uncertain": false
+  },
+  {
+    "id": "L424",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未定位到完整的整数计数表",
+    "evidence": "80%",
+    "uncertain": false
+  },
+  {
+    "id": "L425",
+    "matrix": 0,
+    "adopt": 1,
+    "note": "未确认同类目实图验证整数表与对应总体数值",
+    "evidence": "0.86–0.92",
+    "uncertain": false
+  },
+  {
+    "id": "L426",
+    "matrix": 0,
+    "adopt": 0,
+    "note": "无正文表",
+    "evidence": "未检出符合条件的数字",
+    "uncertain": false
+  }
+]

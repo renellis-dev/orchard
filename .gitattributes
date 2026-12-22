@@ -9,3 +9,6 @@ cases/lih/SOURCE-LICENSE -text
 cases/wetlands/data/*.dat -text
 pilot/cohort.json -text
 pilot/primary.json -text
+
+*.gz binary
+rounds/02/evidence/lih15/second-44.txt -text whitespace=cr-at-eol

@@ -1,0 +1,3836 @@
+[
+  {
+    "id": "L001",
+    "at": "2026-12-22T00:21:45+00:00",
+    "done": "2026-12-22T00:21:54+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6330204/fullTextXML",
+    "status": "ok",
+    "bytes": 172626,
+    "digest": "5ba2e23605d668dd8be01a29e03cb358202ef1dcb13975f8acafad47deaa6694"
+  },
+  {
+    "id": "L002",
+    "at": "2026-12-22T00:21:45+00:00",
+    "done": "2026-12-22T00:21:49+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4752730/fullTextXML",
+    "status": "ok",
+    "bytes": 25412,
+    "digest": "e57807406636706ebc6a4e0aafc8d1d0d52703b899922b03db7fbf1fffbbbd45"
+  },
+  {
+    "id": "L003",
+    "at": "2026-12-22T00:21:49+00:00",
+    "done": "2026-12-22T00:21:52+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11491907/fullTextXML",
+    "status": "ok",
+    "bytes": 163989,
+    "digest": "d24a3033146bccf993fcdf153f7a2c4cdbb1fb9152449a8fe4cae9e8144ffbb2"
+  },
+  {
+    "id": "L004",
+    "at": "2026-12-22T00:21:52+00:00",
+    "done": "2026-12-22T00:22:24+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7618111/fullTextXML",
+    "status": "ok",
+    "bytes": 213703,
+    "digest": "d6be5a0dc6f980ea1f872e851b7cc0ca14d6c44011adbe5f5e8529d934f87bb9"
+  },
+  {
+    "id": "L005",
+    "at": "2026-12-22T00:21:54+00:00",
+    "done": "2026-12-22T00:22:32+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12767580/fullTextXML",
+    "status": "ok",
+    "bytes": 95500,
+    "digest": "1b6e707a6d24004c14bf72956bf3b79b7c413bf643195edb9e28ae592db5a9d0"
+  },
+  {
+    "id": "L006",
+    "at": "2026-12-22T00:22:24+00:00",
+    "done": "2026-12-22T00:22:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12446190/fullTextXML",
+    "status": "ok",
+    "bytes": 43528,
+    "digest": "c8e4f70c677eaa57c74c81d6e41295f8f1ecc71d78ee9e694b34368cb410ea47"
+  },
+  {
+    "id": "L007",
+    "at": "2026-12-22T00:22:27+00:00",
+    "done": "2026-12-22T00:24:09+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12569013/fullTextXML",
+    "status": "ok",
+    "bytes": 192593,
+    "digest": "e0b9198279b9670eb0e11a5cfbd6a8ec232b6c6a700d787c8fb08786df1f332b"
+  },
+  {
+    "id": "L008",
+    "at": "2026-12-22T00:22:33+00:00",
+    "done": "2026-12-22T00:22:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1482310/fullTextXML",
+    "status": "ok",
+    "bytes": 89667,
+    "digest": "c84949c0080bbf57820af68e26135070534ecf4f4b9c8e37ca119f0f21be58a2"
+  },
+  {
+    "id": "L009",
+    "at": "2026-12-22T00:22:42+00:00",
+    "done": "2026-12-22T00:22:46+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6960866/fullTextXML",
+    "status": "ok",
+    "bytes": 145960,
+    "digest": "e43dbf899494fea447e38d114ad67e28d91361c28b11e944b4202b944d851d25"
+  },
+  {
+    "id": "L010",
+    "at": "2026-12-22T00:22:46+00:00",
+    "done": "2026-12-22T00:22:56+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5913389/fullTextXML",
+    "status": "ok",
+    "bytes": 101251,
+    "digest": "7f61ee9141d49a38a4c2e9e4db0fc2471026c9edef1d0e47e632bc5a13f3374c"
+  },
+  {
+    "id": "L011",
+    "at": "2026-12-22T00:22:56+00:00",
+    "done": "2026-12-22T00:23:08+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12698863/fullTextXML",
+    "status": "ok",
+    "bytes": 263014,
+    "digest": "b5e66cfffcff211dafc11367c14306c18b4ee9444dd9ac5eb4189db7104b0e78"
+  },
+  {
+    "id": "L012",
+    "at": "2026-12-22T00:23:08+00:00",
+    "done": "2026-12-22T00:23:22+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8297798/fullTextXML",
+    "status": "ok",
+    "bytes": 167624,
+    "digest": "0e4b87d256d7c6debb583bfdd51a9ca7a702d3a64fe3a4440c723e220606390f"
+  },
+  {
+    "id": "L013",
+    "at": "2026-12-22T00:23:22+00:00",
+    "done": "2026-12-22T00:23:26+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9548474/fullTextXML",
+    "status": "ok",
+    "bytes": 133124,
+    "digest": "dbbd0b58224278b2c1491a7705dab699588325902854fc321b417661eb6a89c8"
+  },
+  {
+    "id": "L014",
+    "at": "2026-12-22T00:23:26+00:00",
+    "done": "2026-12-22T00:23:30+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6427458/fullTextXML",
+    "status": "ok",
+    "bytes": 211460,
+    "digest": "61923cc71ab17fdf597cc97356c70ec0c8c336b8058627cdfeab47925de126f1"
+  },
+  {
+    "id": "L015",
+    "at": "2026-12-22T00:23:30+00:00",
+    "done": "2026-12-22T00:23:33+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12682998/fullTextXML",
+    "status": "ok",
+    "bytes": 88677,
+    "digest": "55f17d12013df0a1f7e1c7992988b139a2898e4531295c957957a75525d8d1ee"
+  },
+  {
+    "id": "L016",
+    "at": "2026-12-22T00:23:33+00:00",
+    "done": "2026-12-22T00:24:00+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12672576/fullTextXML",
+    "status": "ok",
+    "bytes": 101288,
+    "digest": "f7f74adc9849204386d1b9974aa3632057d19f34ad2c54be179a8c2987bf27ea"
+  },
+  {
+    "id": "L017",
+    "at": "2026-12-22T00:24:00+00:00",
+    "done": "2026-12-22T00:24:07+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7249656/fullTextXML",
+    "status": "ok",
+    "bytes": 188113,
+    "digest": "343bb4a91d475abeeb6d8e1ed16a9c40f982b8d3bed21f453dc2718a06acc92f"
+  },
+  {
+    "id": "L018",
+    "at": "2026-12-22T00:24:07+00:00",
+    "done": "2026-12-22T00:24:10+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11486956/fullTextXML",
+    "status": "ok",
+    "bytes": 123072,
+    "digest": "11b587327467e8815c4ed689ee2889a2796ad21f3ee11e41ffeb9f00772decd3"
+  },
+  {
+    "id": "L019",
+    "at": "2026-12-22T00:24:09+00:00",
+    "done": "2026-12-22T00:24:12+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4414273/fullTextXML",
+    "status": "ok",
+    "bytes": 128233,
+    "digest": "c8afb37277f80c0deffd7d32672204f671f91c0b33bc2e5150d99c9a3b79f96d"
+  },
+  {
+    "id": "L020",
+    "at": "2026-12-22T00:24:10+00:00",
+    "done": "2026-12-22T00:24:14+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7094850/fullTextXML",
+    "status": "ok",
+    "bytes": 161160,
+    "digest": "a591b37de9b7d23535b2a630d3749a5a6656ad3c03e1d4194d61bb5fc24854a2"
+  },
+  {
+    "id": "L021",
+    "at": "2026-12-22T00:24:13+00:00",
+    "done": "2026-12-22T00:24:17+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11723451/fullTextXML",
+    "status": "ok",
+    "bytes": 352625,
+    "digest": "da4eb5cfb2b91c60678149301875448b73736a44a2d3325d0b368b309b737c14"
+  },
+  {
+    "id": "L022",
+    "at": "2026-12-22T00:24:14+00:00",
+    "done": "2026-12-22T00:24:18+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6981506/fullTextXML",
+    "status": "ok",
+    "bytes": 153324,
+    "digest": "f27ea9edcab9919ac6ca4f57e1a61b8648e95785abffcda7c8c8d7036387baab"
+  },
+  {
+    "id": "L023",
+    "at": "2026-12-22T00:24:17+00:00",
+    "done": "2026-12-22T00:24:20+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11258303/fullTextXML",
+    "status": "ok",
+    "bytes": 151161,
+    "digest": "76c5aedf70e6f46ad4eebb02fd0a1f4f93f856cda9f90b199c9d730d47735e49"
+  },
+  {
+    "id": "L024",
+    "at": "2026-12-22T00:24:18+00:00",
+    "done": "2026-12-22T00:24:21+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7705338/fullTextXML",
+    "status": "ok",
+    "bytes": 137939,
+    "digest": "c61b9209448678eb7b8b2233ce096593eb458791059db00cb52af3cd6f7249d2"
+  },
+  {
+    "id": "L025",
+    "at": "2026-12-22T00:24:20+00:00",
+    "done": "2026-12-22T00:24:24+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3414527/fullTextXML",
+    "status": "ok",
+    "bytes": 185447,
+    "digest": "85e24ff58926ac5374fa8f3b41372c574ca3b9bd23310537365cae288cdf085f"
+  },
+  {
+    "id": "L026",
+    "at": "2026-12-22T00:24:21+00:00",
+    "done": "2026-12-22T00:24:25+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8318154/fullTextXML",
+    "status": "ok",
+    "bytes": 222384,
+    "digest": "c02904f84afd0e4ef2b7ecfa55aaf4bd9a6f838d09858d41c25942df4fd374f9"
+  },
+  {
+    "id": "L027",
+    "at": "2026-12-22T00:24:24+00:00",
+    "done": "2026-12-22T00:24:28+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12567950/fullTextXML",
+    "status": "ok",
+    "bytes": 128718,
+    "digest": "bff4a954f7368145e20b58e6cb44845a4f2bb0a4f982ab197e775c38d050ea51"
+  },
+  {
+    "id": "L028",
+    "at": "2026-12-22T00:24:25+00:00",
+    "done": "2026-12-22T00:24:28+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5996349/fullTextXML",
+    "status": "ok",
+    "bytes": 34159,
+    "digest": "ac40d71deb8cb5227af6aff855122adbf0703948adb99a7968e9e7c6af9555df"
+  },
+  {
+    "id": "L029",
+    "at": "2026-12-22T00:24:28+00:00",
+    "done": "2026-12-22T00:24:31+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8002081/fullTextXML",
+    "status": "ok",
+    "bytes": 268122,
+    "digest": "d9be2e9623cf95dfdaf5f7acc3994b4f3dd8e326effa729e8a5c1dad9ced6205"
+  },
+  {
+    "id": "L030",
+    "at": "2026-12-22T00:24:28+00:00",
+    "done": "2026-12-22T00:24:32+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11538794/fullTextXML",
+    "status": "ok",
+    "bytes": 95711,
+    "digest": "9e2e71e4ecfeb5b9586644bdc58ee2a6df3201862a66d28a9d84b5b71ffe3fa1"
+  },
+  {
+    "id": "L031",
+    "at": "2026-12-22T00:24:31+00:00",
+    "done": "2026-12-22T00:24:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3249557/fullTextXML",
+    "status": "ok",
+    "bytes": 86280,
+    "digest": "16cac8a72e7460d5fbcdc1e70457438ca983b1af6175472d7c29d31a2b5b6ae7"
+  },
+  {
+    "id": "L032",
+    "at": "2026-12-22T00:24:32+00:00",
+    "done": "2026-12-22T00:24:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11868624/fullTextXML",
+    "status": "ok",
+    "bytes": 167099,
+    "digest": "9e6d9e0c4808d16317a563dc70318511ed2f6cae6fd78bd8671a6643565c7177"
+  },
+  {
+    "id": "L033",
+    "at": "2026-12-22T00:24:35+00:00",
+    "done": "2026-12-22T00:24:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7495054/fullTextXML",
+    "status": "ok",
+    "bytes": 168018,
+    "digest": "3b0955e4180e358225c7175bab1c4ae833072160c5a5e77b4d3fd764f066d75a"
+  },
+  {
+    "id": "L034",
+    "at": "2026-12-22T00:24:35+00:00",
+    "done": "2026-12-22T00:24:39+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6679328/fullTextXML",
+    "status": "ok",
+    "bytes": 287842,
+    "digest": "fba7e177809365d1cb190137098e0e59b19c491650702f1770aec2cc7c3b64f5"
+  },
+  {
+    "id": "L035",
+    "at": "2026-12-22T00:24:38+00:00",
+    "done": "2026-12-22T00:24:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6953846/fullTextXML",
+    "status": "ok",
+    "bytes": 162866,
+    "digest": "c174b3c4d3dd52433ad58e63cf02f537ebebe57c3e606a3ee0768332c05377f9"
+  },
+  {
+    "id": "L036",
+    "at": "2026-12-22T00:24:39+00:00",
+    "done": "2026-12-22T00:25:46+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11978854/fullTextXML",
+    "status": "ok",
+    "bytes": 170777,
+    "digest": "155b0b1a6e0650ad1939839f726f9c70713dd9fc24fa8090d48fc854a8596216"
+  },
+  {
+    "id": "L037",
+    "at": "2026-12-22T00:24:42+00:00",
+    "done": "2026-12-22T00:24:46+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7224232/fullTextXML",
+    "status": "ok",
+    "bytes": 153388,
+    "digest": "d68850c79e2f82b2c7d74418e5918fd61796271d96f550471b9859116aa696ce"
+  },
+  {
+    "id": "L038",
+    "at": "2026-12-22T00:24:46+00:00",
+    "done": "2026-12-22T00:25:18+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6314608/fullTextXML",
+    "status": "ok",
+    "bytes": 155788,
+    "digest": "ef58ea47e0f0e9ce4df0350083097f54489dcc8d774a5cc90c1e5980dcebc5c3"
+  },
+  {
+    "id": "L039",
+    "at": "2026-12-22T00:25:18+00:00",
+    "done": "2026-12-22T00:25:21+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11436747/fullTextXML",
+    "status": "ok",
+    "bytes": 149444,
+    "digest": "67c891ff5653d20bd1001bfba8042db20b75ed05b43b26a1ec608e90e7e8f372"
+  },
+  {
+    "id": "L040",
+    "at": "2026-12-22T00:25:21+00:00",
+    "done": "2026-12-22T00:25:25+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6025299/fullTextXML",
+    "status": "ok",
+    "bytes": 124297,
+    "digest": "995f96404845b7a1cced991a3b8899e7eb6f92b8690f784d914a4812c36ba3b1"
+  },
+  {
+    "id": "L041",
+    "at": "2026-12-22T00:25:25+00:00",
+    "done": "2026-12-22T00:25:29+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7870010/fullTextXML",
+    "status": "ok",
+    "bytes": 149473,
+    "digest": "d0c751b8aead702d2831bee27cfe3f8c10fb016ebcc93b5ccda08e40f8ab752e"
+  },
+  {
+    "id": "L042",
+    "at": "2026-12-22T00:25:29+00:00",
+    "done": "2026-12-22T00:25:37+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12387187/fullTextXML",
+    "status": "ok",
+    "bytes": 342746,
+    "digest": "9d9b0893ebd5003a57e0aa5ec69dc89f91663a85b93a08839688559fad88457b"
+  },
+  {
+    "id": "L043",
+    "at": "2026-12-22T00:25:37+00:00",
+    "done": "2026-12-22T00:25:43+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10020106/fullTextXML",
+    "status": "ok",
+    "bytes": 124528,
+    "digest": "92bd36f869202aad4dbbdbbfc6754654367758899180b05f28ec9c9daaad7f24"
+  },
+  {
+    "id": "L044",
+    "at": "2026-12-22T00:25:43+00:00",
+    "done": "2026-12-22T00:25:56+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9307859/fullTextXML",
+    "status": "ok",
+    "bytes": 106373,
+    "digest": "2a6252e841dc5b5bf6be8b391a9771f8dafd2cdb430ced883cc4995b789d3206"
+  },
+  {
+    "id": "L045",
+    "at": "2026-12-22T00:25:46+00:00",
+    "done": "2026-12-22T00:25:52+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11687893/fullTextXML",
+    "status": "ok",
+    "bytes": 158851,
+    "digest": "4d08b641b70a5492531d4905951d737714797b10154fa59ac3b67c3736f9ac5e"
+  },
+  {
+    "id": "L046",
+    "at": "2026-12-22T00:25:52+00:00",
+    "done": "2026-12-22T00:25:56+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3842636/fullTextXML",
+    "status": "ok",
+    "bytes": 85712,
+    "digest": "6e1ac06281d1685c9f71595af2edeb978444a2995c1b21f31d992b7f70016077"
+  },
+  {
+    "id": "L047",
+    "at": "2026-12-22T00:25:56+00:00",
+    "done": "2026-12-22T00:26:13+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12647242/fullTextXML",
+    "status": "ok",
+    "bytes": 185802,
+    "digest": "8accf8ab56dd6051070150f5c9a1c29e60e9580d2a54a47fae74df8e3b723ca9"
+  },
+  {
+    "id": "L048",
+    "at": "2026-12-22T00:25:56+00:00",
+    "done": "2026-12-22T00:26:05+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10252825/fullTextXML",
+    "status": "ok",
+    "bytes": 170703,
+    "digest": "f2cd6d8c556d1eac0fb346708e01ac51daa3a54f723c902c982befaf44aa21d9"
+  },
+  {
+    "id": "L049",
+    "at": "2026-12-22T00:26:05+00:00",
+    "done": "2026-12-22T00:26:12+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1420309/fullTextXML",
+    "status": "ok",
+    "bytes": 106231,
+    "digest": "26844f01c2485e658fe651444d7b4aab950bd3a51632d565b0ec7f527415ebc9"
+  },
+  {
+    "id": "L050",
+    "at": "2026-12-22T00:26:12+00:00",
+    "done": "2026-12-22T00:26:21+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7386944/fullTextXML",
+    "status": "ok",
+    "bytes": 130776,
+    "digest": "d516f424ddfb3bc56b6788781036304322ef5b1e0f569c1c39900b0ab1617bec"
+  },
+  {
+    "id": "L051",
+    "at": "2026-12-22T00:26:14+00:00",
+    "done": "2026-12-22T00:26:22+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9460333/fullTextXML",
+    "status": "ok",
+    "bytes": 154496,
+    "digest": "4c6f1a59d24c7d5699e6afa08fe0990463f353348efa311e3a990fb2e5fd267e"
+  },
+  {
+    "id": "L052",
+    "at": "2026-12-22T00:26:21+00:00",
+    "done": "2026-12-22T00:26:26+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5923837/fullTextXML",
+    "status": "ok",
+    "bytes": 128694,
+    "digest": "2705dbbe07b1596d76df3d1d80fabef10df708370e75aa075c11ace89174684f"
+  },
+  {
+    "id": "L053",
+    "at": "2026-12-22T00:26:22+00:00",
+    "done": "2026-12-22T00:26:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12030848/fullTextXML",
+    "status": "ok",
+    "bytes": 241456,
+    "digest": "f8862eb02a62201caf1f839f8e3a1b2ae8370211f316eba8b4a1979db664b6ed"
+  },
+  {
+    "id": "L054",
+    "at": "2026-12-22T00:26:26+00:00",
+    "done": "2026-12-22T00:26:32+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8004381/fullTextXML",
+    "status": "ok",
+    "bytes": 175291,
+    "digest": "0af4600e709cf1b759ae34b6e28ff4d78e0afd214e5b1642d89cf38e8b903b83"
+  },
+  {
+    "id": "L055",
+    "at": "2026-12-22T00:26:32+00:00",
+    "done": "2026-12-22T00:26:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9453924/fullTextXML",
+    "status": "ok",
+    "bytes": 209172,
+    "digest": "79ea6a1574b7a276588d65543f7792faffb4fabcd7bae6069ac60306c7de22ae"
+  },
+  {
+    "id": "L056",
+    "at": "2026-12-22T00:26:38+00:00",
+    "done": "2026-12-22T00:26:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10365312/fullTextXML",
+    "status": "ok",
+    "bytes": 206473,
+    "digest": "b66cbd5deb7341010647ddbb71c42457d3e45d53652cd88f560915eda6e740dc"
+  },
+  {
+    "id": "L057",
+    "at": "2026-12-22T00:26:38+00:00",
+    "done": "2026-12-22T00:26:46+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12274504/fullTextXML",
+    "status": "ok",
+    "bytes": 119864,
+    "digest": "bec808f8ac47387bb2770566b89500eb4773da88013da53bd9547702d87c8c48"
+  },
+  {
+    "id": "L058",
+    "at": "2026-12-22T00:26:42+00:00",
+    "done": "2026-12-22T00:26:45+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6164590/fullTextXML",
+    "status": "ok",
+    "bytes": 148938,
+    "digest": "221a412dcd036f731a943f251eef53929e60e999d39dae723dcb83cff8d2217d"
+  },
+  {
+    "id": "L059",
+    "at": "2026-12-22T00:26:45+00:00",
+    "done": "2026-12-22T00:26:50+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4201658/fullTextXML",
+    "status": "ok",
+    "bytes": 85760,
+    "digest": "ab5c8f14c3674c2e69e1c6757cb522c6647339573a23ea4cf13ad08c8ae5f679"
+  },
+  {
+    "id": "L060",
+    "at": "2026-12-22T00:26:46+00:00",
+    "done": "2026-12-22T00:26:55+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12373178/fullTextXML",
+    "status": "ok",
+    "bytes": 288364,
+    "digest": "4ef297d9b2a3f9163bac00abddfbe1afa8cb827a3121154dbd1129b9a3df0633"
+  },
+  {
+    "id": "L061",
+    "at": "2026-12-22T00:26:50+00:00",
+    "done": "2026-12-22T00:27:13+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9361964/fullTextXML",
+    "status": "ok",
+    "bytes": 158272,
+    "digest": "303c8709b3b8e5cff302584ad826d43d96a5ad79cb800a30a34b5edd541a5978"
+  },
+  {
+    "id": "L062",
+    "at": "2026-12-22T00:26:55+00:00",
+    "done": "2026-12-22T00:26:59+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6036443/fullTextXML",
+    "status": "ok",
+    "bytes": 400804,
+    "digest": "aa8c62bd473002e5910cb133b8d7788fd2bc66422b6111d5c52139d2c56bb36a"
+  },
+  {
+    "id": "L063",
+    "at": "2026-12-22T00:26:59+00:00",
+    "done": "2026-12-22T00:27:03+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7001983/fullTextXML",
+    "status": "ok",
+    "bytes": 218399,
+    "digest": "5be08eaf9a9dfa755387f78e505a244e76df55c96ce769474ca75d604532b1ad"
+  },
+  {
+    "id": "L064",
+    "at": "2026-12-22T00:27:03+00:00",
+    "done": "2026-12-22T00:27:06+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9360345/fullTextXML",
+    "status": "ok",
+    "bytes": 161123,
+    "digest": "fdc14f19f23eddc356449927c9b8358c518875d11a1ce8afffc50ce176b96e11"
+  },
+  {
+    "id": "L065",
+    "at": "2026-12-22T00:27:06+00:00",
+    "done": "2026-12-22T00:27:10+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11139307/fullTextXML",
+    "status": "ok",
+    "bytes": 206422,
+    "digest": "90713f200f801bf1f354c20948924db137339ec0451c1ea8b8d0696675a3b683"
+  },
+  {
+    "id": "L066",
+    "at": "2026-12-22T00:27:10+00:00",
+    "done": "2026-12-22T00:27:14+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5619789/fullTextXML",
+    "status": "ok",
+    "bytes": 208149,
+    "digest": "9ac7f722474ddce3f511e1fb00e2c6ffdfec7e4e1346f4d5e43a27adaeaec776"
+  },
+  {
+    "id": "L067",
+    "at": "2026-12-22T00:27:13+00:00",
+    "done": "2026-12-22T00:27:17+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9800546/fullTextXML",
+    "status": "ok",
+    "bytes": 109916,
+    "digest": "e023b720336444c230875c65c8a1b36e1df5a3ae9a66888f358e1d5ae3e93caa"
+  },
+  {
+    "id": "L068",
+    "at": "2026-12-22T00:27:14+00:00",
+    "done": "2026-12-22T00:27:45+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9740085/fullTextXML",
+    "status": "ok",
+    "bytes": 100500,
+    "digest": "58c6b8e70ea98e2d8567e63bdc0782f5e9853a38ee8e8265cd65d2f46d923e84"
+  },
+  {
+    "id": "L069",
+    "at": "2026-12-22T00:27:17+00:00",
+    "done": "2026-12-22T00:27:21+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3572178/fullTextXML",
+    "status": "ok",
+    "bytes": 93439,
+    "digest": "25ed2b52153c73e21eda5a96ed1f4868101bc4b49d3f1f971a28c7ad6b8cd570"
+  },
+  {
+    "id": "L070",
+    "at": "2026-12-22T00:27:21+00:00",
+    "done": "2026-12-22T00:27:29+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11303058/fullTextXML",
+    "status": "ok",
+    "bytes": 176573,
+    "digest": "51624e74b2467ca0b81fb3054afd1cd41f8bbb162a128f9de6ca13c72d5b3664"
+  },
+  {
+    "id": "L071",
+    "at": "2026-12-22T00:27:29+00:00",
+    "done": "2026-12-22T00:27:33+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6838926/fullTextXML",
+    "status": "ok",
+    "bytes": 161365,
+    "digest": "e601f213fd16ae2fb6b090368b5c88fe7ea5747a81ea6e1eaeccf53c20b0e25c"
+  },
+  {
+    "id": "L072",
+    "at": "2026-12-22T00:27:33+00:00",
+    "done": "2026-12-22T00:27:41+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11950319/fullTextXML",
+    "status": "ok",
+    "bytes": 169331,
+    "digest": "41b6165aa59a71cd4f0390d518330604f9f647662043394f004a94820b4d9724"
+  },
+  {
+    "id": "L073",
+    "at": "2026-12-22T00:27:41+00:00",
+    "done": "2026-12-22T00:27:44+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7540710/fullTextXML",
+    "status": "ok",
+    "bytes": 126358,
+    "digest": "fd72ce9fbeab82bee9c8b4d49d501acc8e488fe3485ec34741654e7cacfbcf3c"
+  },
+  {
+    "id": "L074",
+    "at": "2026-12-22T00:27:44+00:00",
+    "done": "2026-12-22T00:27:55+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3673428/fullTextXML",
+    "status": "ok",
+    "bytes": 92111,
+    "digest": "8532b174bf45f2f5bc5b43370a4d1e309c350f7e020340a1a53d79066e0f587b"
+  },
+  {
+    "id": "L075",
+    "at": "2026-12-22T00:27:45+00:00",
+    "done": "2026-12-22T00:27:49+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3791007/fullTextXML",
+    "status": "ok",
+    "bytes": 105600,
+    "digest": "620882e87b5a5cbebefeae797b16fc15a0a7a7ca91d3643a2105a5a32b93edf8"
+  },
+  {
+    "id": "L076",
+    "at": "2026-12-22T00:27:49+00:00",
+    "done": "2026-12-22T00:27:52+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10060929/fullTextXML",
+    "status": "ok",
+    "bytes": 152728,
+    "digest": "f6796b5ec49222b8c867bbb7b700fd0baf067d71977bcc3bdb33cfc222a05513"
+  },
+  {
+    "id": "L077",
+    "at": "2026-12-22T00:27:52+00:00",
+    "done": "2026-12-22T00:27:56+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7029708/fullTextXML",
+    "status": "ok",
+    "bytes": 93902,
+    "digest": "817733d2d945c92c621bc28fd05dcfe9da8e108c7ca695d273922dac4fd96e74"
+  },
+  {
+    "id": "L078",
+    "at": "2026-12-22T00:27:55+00:00",
+    "done": "2026-12-22T00:27:59+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8254905/fullTextXML",
+    "status": "ok",
+    "bytes": 114901,
+    "digest": "202011888e4a4f9b659fcb2654e15ed65e918857c54675246cd80a3db1bb30e2"
+  },
+  {
+    "id": "L079",
+    "at": "2026-12-22T00:27:56+00:00",
+    "done": "2026-12-22T00:28:32+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6926296/fullTextXML",
+    "status": "ok",
+    "bytes": 64496,
+    "digest": "6c1bd2aa4e96f52ae72485e39f69d69ae022f8b02b80b2f89e20d31015fe62f9"
+  },
+  {
+    "id": "L080",
+    "at": "2026-12-22T00:27:59+00:00",
+    "done": "2026-12-22T00:28:30+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10933803/fullTextXML",
+    "status": "ok",
+    "bytes": 301992,
+    "digest": "05060e0c8d67a95b26ee297d4a1d629364c1f30abd4de6551ebfe4981566ff12"
+  },
+  {
+    "id": "L081",
+    "at": "2026-12-22T00:28:30+00:00",
+    "done": "2026-12-22T00:28:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9763003/fullTextXML",
+    "status": "ok",
+    "bytes": 112920,
+    "digest": "bce920221ec45aa48bf94718a0f79987e0ba2e49d14a7634d0df9d3926cf1d54"
+  },
+  {
+    "id": "L082",
+    "at": "2026-12-22T00:28:32+00:00",
+    "done": "2026-12-22T00:28:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7241709/fullTextXML",
+    "status": "ok",
+    "bytes": 203532,
+    "digest": "f8e2623e244ac168279c8bb26accc79e8ba0030cc47b80e80613e02833aa2560"
+  },
+  {
+    "id": "L083",
+    "at": "2026-12-22T00:28:35+00:00",
+    "done": "2026-12-22T00:28:39+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10303792/fullTextXML",
+    "status": "ok",
+    "bytes": 304984,
+    "digest": "ebf2c69cd713a569507e14a15fd1e14538a34a8f950c0397927a93f1d6570dd5"
+  },
+  {
+    "id": "L084",
+    "at": "2026-12-22T00:28:35+00:00",
+    "done": "2026-12-22T00:28:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11058092/fullTextXML",
+    "status": "ok",
+    "bytes": 49093,
+    "digest": "7c956614f76ca1e5771c4d7bf457253039f4c9520e88334313552940b61a3fd6"
+  },
+  {
+    "id": "L085",
+    "at": "2026-12-22T00:28:38+00:00",
+    "done": "2026-12-22T00:28:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2565701/fullTextXML",
+    "status": "ok",
+    "bytes": 131359,
+    "digest": "accfe2a0568e7afbfb29d558b334b045022f8df746ddec810a2b62c973654828"
+  },
+  {
+    "id": "L086",
+    "at": "2026-12-22T00:28:39+00:00",
+    "done": "2026-12-22T00:29:10+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8153014/fullTextXML",
+    "status": "ok",
+    "bytes": 267739,
+    "digest": "5164bdf85d9f8517b406aaf00bbcadbb67a50c80dd263b33e32be7c6689a0a0f"
+  },
+  {
+    "id": "L087",
+    "at": "2026-12-22T00:28:42+00:00",
+    "done": "2026-12-22T00:28:46+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8799689/fullTextXML",
+    "status": "ok",
+    "bytes": 178411,
+    "digest": "e76cd22e429d1ea044ad2fff7803440902920dd345ebe4ebcf15d8314194778b"
+  },
+  {
+    "id": "L088",
+    "at": "2026-12-22T00:28:46+00:00",
+    "done": "2026-12-22T00:28:49+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9675793/fullTextXML",
+    "status": "ok",
+    "bytes": 87817,
+    "digest": "9e770887e6c0df9d2f704295779aff1bc6cff43f0d60523677f562daeb2fd661"
+  },
+  {
+    "id": "L089",
+    "at": "2026-12-22T00:28:49+00:00",
+    "done": "2026-12-22T00:29:21+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11344052/fullTextXML",
+    "status": "ok",
+    "bytes": 151100,
+    "digest": "9f76f78f7da5de94a4c8c7c032e4310205fa9f32e71d43269518b8c40fd3f527"
+  },
+  {
+    "id": "L090",
+    "at": "2026-12-22T00:29:10+00:00",
+    "done": "2026-12-22T00:29:14+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11655834/fullTextXML",
+    "status": "ok",
+    "bytes": 110762,
+    "digest": "e075921933ba055afb9c301a22e1beac4e495074e0b00889cceded8f8bf29474"
+  },
+  {
+    "id": "L091",
+    "at": "2026-12-22T00:29:14+00:00",
+    "done": "2026-12-22T00:29:17+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7341363/fullTextXML",
+    "status": "ok",
+    "bytes": 63428,
+    "digest": "5ee4a74af6dc5948213f3c8e1e267c45938ebf7ff01290e7247ab2304de79ca4"
+  },
+  {
+    "id": "L092",
+    "at": "2026-12-22T00:29:17+00:00",
+    "done": "2026-12-22T00:29:21+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7895357/fullTextXML",
+    "status": "ok",
+    "bytes": 136883,
+    "digest": "e414bcf27accfad2e177596b94b10c043d8698dc66a0a2481c87aca056059c6c"
+  },
+  {
+    "id": "L093",
+    "at": "2026-12-22T00:29:21+00:00",
+    "done": "2026-12-22T00:29:25+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12356185/fullTextXML",
+    "status": "ok",
+    "bytes": 209764,
+    "digest": "1e19c0e7745bb6dda7387c0e9221c6101a2747ddb37c2088dd10eb36d5aa7ace"
+  },
+  {
+    "id": "L094",
+    "at": "2026-12-22T00:29:21+00:00",
+    "done": "2026-12-22T00:29:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1187914/fullTextXML",
+    "status": "ok",
+    "bytes": 91267,
+    "digest": "c7f442fe59f23d6aa0d579d722d7e4c935010d624a8a248cde5bb9eb5db8a2cb"
+  },
+  {
+    "id": "L095",
+    "at": "2026-12-22T00:29:25+00:00",
+    "done": "2026-12-22T00:29:28+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10511367/fullTextXML",
+    "status": "ok",
+    "bytes": 144034,
+    "digest": "16fc2826b719125999b342f0c7af160d072e58936b6807fd72b52129d90a2077"
+  },
+  {
+    "id": "L096",
+    "at": "2026-12-22T00:29:27+00:00",
+    "done": "2026-12-22T00:29:31+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10395293/fullTextXML",
+    "status": "ok",
+    "bytes": 124930,
+    "digest": "2f80a1b2df2d8d0f86f4dbf5a8c3b87c455e703afc6d29c42dc2c128aac51222"
+  },
+  {
+    "id": "L097",
+    "at": "2026-12-22T00:29:28+00:00",
+    "done": "2026-12-22T00:29:32+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10347002/fullTextXML",
+    "status": "ok",
+    "bytes": 140340,
+    "digest": "b3ce85ef1c54f31cf3aaebe3d44070c83d8591525c8ee82aa5c898c92da51fde"
+  },
+  {
+    "id": "L098",
+    "at": "2026-12-22T00:29:31+00:00",
+    "done": "2026-12-22T00:29:34+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5617164/fullTextXML",
+    "status": "ok",
+    "bytes": 86396,
+    "digest": "1b127222e12f4e236c77ae4aae255b14abc023691a519d2f4ff3ec7856d062db"
+  },
+  {
+    "id": "L099",
+    "at": "2026-12-22T00:29:32+00:00",
+    "done": "2026-12-22T00:29:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5034649/fullTextXML",
+    "status": "ok",
+    "bytes": 122676,
+    "digest": "9867b604cf2ae13c9184503f566b2ec2f6dcd30af28249484bfb32c031483416"
+  },
+  {
+    "id": "L100",
+    "at": "2026-12-22T00:29:34+00:00",
+    "done": "2026-12-22T00:29:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11811004/fullTextXML",
+    "status": "ok",
+    "bytes": 111664,
+    "digest": "1f91063076d11c2cfe6226e09d7ccda4e3051fee3cab787abfff3e45244fda34"
+  },
+  {
+    "id": "L101",
+    "at": "2026-12-22T00:29:35+00:00",
+    "done": "2026-12-22T00:30:03+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10869699/fullTextXML",
+    "status": "ok",
+    "bytes": 100518,
+    "digest": "4f4834cd303d0323fb48b127899cddc00e4e1241b30b2453e4c3edecd1285e1c"
+  },
+  {
+    "id": "L102",
+    "at": "2026-12-22T00:29:38+00:00",
+    "done": "2026-12-22T00:29:41+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9813254/fullTextXML",
+    "status": "ok",
+    "bytes": 102344,
+    "digest": "a62ed53663d8bb57af46ddd67739e8241e2040f088b5033786db1f6be1b38976"
+  },
+  {
+    "id": "L103",
+    "at": "2026-12-22T00:29:41+00:00",
+    "done": "2026-12-22T00:30:02+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9732054/fullTextXML",
+    "status": "ok",
+    "bytes": 103537,
+    "digest": "6237dedf31b3da77bdf573236485c23c14cd69c4f629363e6e0c1babdd145194"
+  },
+  {
+    "id": "L104",
+    "at": "2026-12-22T00:30:02+00:00",
+    "done": "2026-12-22T00:30:08+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5560701/fullTextXML",
+    "status": "ok",
+    "bytes": 175748,
+    "digest": "82d2a9f198d2ff62c78375c236d2c0437a8a21ba4bb09470bdc983be19af31c6"
+  },
+  {
+    "id": "L105",
+    "at": "2026-12-22T00:30:03+00:00",
+    "done": "2026-12-22T00:30:19+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5288318/fullTextXML",
+    "status": "ok",
+    "bytes": 25552,
+    "digest": "1dadbda7664ea93742297753bfb2410bb724e7749a261fd167ea1df29f1b84e2"
+  },
+  {
+    "id": "L106",
+    "at": "2026-12-22T00:30:08+00:00",
+    "done": "2026-12-22T00:30:12+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12111970/fullTextXML",
+    "status": "ok",
+    "bytes": 289198,
+    "digest": "3ffa80b3434008a12d57c5826fc37982acdb534a0c4691179111cdc2264529e0"
+  },
+  {
+    "id": "L107",
+    "at": "2026-12-22T00:30:12+00:00",
+    "done": "2026-12-22T00:30:19+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6308485/fullTextXML",
+    "status": "ok",
+    "bytes": 189855,
+    "digest": "807f4a629a135dce58b71204cdfcf39e8895a32075c82e850c3dae0f7aabcc15"
+  },
+  {
+    "id": "L108",
+    "at": "2026-12-22T00:30:19+00:00",
+    "done": "2026-12-22T00:30:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11269843/fullTextXML",
+    "status": "ok",
+    "bytes": 266157,
+    "digest": "6ce0b8d89a155fdb46bad92bf60ceb4b2d8179d5c91ff1b168d8968727d6c919"
+  },
+  {
+    "id": "L109",
+    "at": "2026-12-22T00:30:19+00:00",
+    "done": "2026-12-22T00:30:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12325972/fullTextXML",
+    "status": "ok",
+    "bytes": 139219,
+    "digest": "90056d89ce3e72ebcf339085f0089e3c659da4940374dd98e9b5b7c3d12555a1"
+  },
+  {
+    "id": "L110",
+    "at": "2026-12-22T00:30:23+00:00",
+    "done": "2026-12-22T00:30:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9831782/fullTextXML",
+    "status": "ok",
+    "bytes": 194339,
+    "digest": "84e10dc860948f1d8d5a5845ef8d311e1df1bfcaae1fa70da5ea472433b85352"
+  },
+  {
+    "id": "L111",
+    "at": "2026-12-22T00:30:23+00:00",
+    "done": "2026-12-22T00:30:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6686635/fullTextXML",
+    "status": "ok",
+    "bytes": 116679,
+    "digest": "20cad6ad9a1cc355db475f0200a7c050de5cf37f18178589aa563779b914e331"
+  },
+  {
+    "id": "L112",
+    "at": "2026-12-22T00:30:27+00:00",
+    "done": "2026-12-22T00:30:31+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5393606/fullTextXML",
+    "status": "ok",
+    "bytes": 161895,
+    "digest": "a7e906e90059012bddd73cd39d4cbcb4c6f87f1753d65dcf53e7255bee1edb8f"
+  },
+  {
+    "id": "L113",
+    "at": "2026-12-22T00:30:27+00:00",
+    "done": "2026-12-22T00:30:31+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12218297/fullTextXML",
+    "status": "ok",
+    "bytes": 163295,
+    "digest": "2767a20675d43dd6a28e0cc642c52ac30c849a96d2003ff4e33bbbe5eae984fb"
+  },
+  {
+    "id": "L114",
+    "at": "2026-12-22T00:30:31+00:00",
+    "done": "2026-12-22T00:30:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6566574/fullTextXML",
+    "status": "ok",
+    "bytes": 215090,
+    "digest": "8d89c8d26fe0d0f59fd6e7b88fdcea3e97f076fdbb6172e54fc0162c2038ee94"
+  },
+  {
+    "id": "L115",
+    "at": "2026-12-22T00:30:31+00:00",
+    "done": "2026-12-22T00:30:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10238735/fullTextXML",
+    "status": "ok",
+    "bytes": 190303,
+    "digest": "bc6dff10946ed7ca2e2a8fb8c6313846bf3960dba95aac93d1aba8695ce6315b"
+  },
+  {
+    "id": "L116",
+    "at": "2026-12-22T00:30:35+00:00",
+    "done": "2026-12-22T00:30:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7350127/fullTextXML",
+    "status": "ok",
+    "bytes": 194806,
+    "digest": "997e31d53ac50f22f378cd10bc9ca2c11c21a80a56e1525f0ae728566a215b60"
+  },
+  {
+    "id": "L117",
+    "at": "2026-12-22T00:30:35+00:00",
+    "done": "2026-12-22T00:30:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8570509/fullTextXML",
+    "status": "ok",
+    "bytes": 166316,
+    "digest": "bbb39dc1773969118a634b43c0820f036e15b099918aacc741c3d7a4810dbf69"
+  },
+  {
+    "id": "L118",
+    "at": "2026-12-22T00:30:38+00:00",
+    "done": "2026-12-22T00:30:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10844129/fullTextXML",
+    "status": "ok",
+    "bytes": 111238,
+    "digest": "ffe406ccf9487c7eba0f08311e931b95e96290d4b4b8ee558851f11893bd22a9"
+  },
+  {
+    "id": "L119",
+    "at": "2026-12-22T00:30:38+00:00",
+    "done": "2026-12-22T00:31:05+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11479216/fullTextXML",
+    "status": "ok",
+    "bytes": 246663,
+    "digest": "ec213492f38101be109f275d26983a59c002d31d9d7d57fe030a710658b3a577"
+  },
+  {
+    "id": "L120",
+    "at": "2026-12-22T00:30:42+00:00",
+    "done": "2026-12-22T00:30:45+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7529268/fullTextXML",
+    "status": "ok",
+    "bytes": 179670,
+    "digest": "ba03c0ee5977c51772fa03d3ba5c3ffc2473a70389628c1f5695b943d5d3a88e"
+  },
+  {
+    "id": "L121",
+    "at": "2026-12-22T00:30:45+00:00",
+    "done": "2026-12-22T00:31:07+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12484934/fullTextXML",
+    "status": "ok",
+    "bytes": 179676,
+    "digest": "f1405a354cd9028aac1d192024cc509774274a713b1759de8f0683e2c9f56a78"
+  },
+  {
+    "id": "L122",
+    "at": "2026-12-22T00:31:05+00:00",
+    "done": "2026-12-22T00:31:09+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8248806/fullTextXML",
+    "status": "ok",
+    "bytes": 176811,
+    "digest": "0d99cad90e07d6a210e5a1f091a52fa94cc23cfe61d5bbe82918fd63ad2a677c"
+  },
+  {
+    "id": "L123",
+    "at": "2026-12-22T00:31:07+00:00",
+    "done": "2026-12-22T00:31:22+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7436155/fullTextXML",
+    "status": "ok",
+    "bytes": 173132,
+    "digest": "cd34b834e34e59f7a2be44275b34c9909b189652a4e7122235c4e75bf4b41a9f"
+  },
+  {
+    "id": "L124",
+    "at": "2026-12-22T00:31:09+00:00",
+    "done": "2026-12-22T00:31:14+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3810380/fullTextXML",
+    "status": "ok",
+    "bytes": 174690,
+    "digest": "51eddecd5dff39bed4941cbfc98117cfff663c289c165395ef00cec0f11f3289"
+  },
+  {
+    "id": "L125",
+    "at": "2026-12-22T00:31:14+00:00",
+    "done": "2026-12-22T00:31:18+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10611051/fullTextXML",
+    "status": "ok",
+    "bytes": 180609,
+    "digest": "6b88a74d5fb4aeb667468a6620edf8ad8cd0b98b259cdaaecac9f6f00d66a7cb"
+  },
+  {
+    "id": "L126",
+    "at": "2026-12-22T00:31:18+00:00",
+    "done": "2026-12-22T00:31:21+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9646844/fullTextXML",
+    "status": "ok",
+    "bytes": 193305,
+    "digest": "754deb9a0bad5cd39bc5ae5d79eb6508ac4ce40f0863d3847fe16be8d95dd049"
+  },
+  {
+    "id": "L127",
+    "at": "2026-12-22T00:31:21+00:00",
+    "done": "2026-12-22T00:31:25+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11937042/fullTextXML",
+    "status": "ok",
+    "bytes": 138708,
+    "digest": "d8e1ec321fb88d06fca179962e8358e26196019455a8269d8dfc42543ca61722"
+  },
+  {
+    "id": "L128",
+    "at": "2026-12-22T00:31:22+00:00",
+    "done": "2026-12-22T00:31:26+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8081626/fullTextXML",
+    "status": "ok",
+    "bytes": 138190,
+    "digest": "3fac8aee5e6ef2affe29ee4eeb67109955eda906a2ca878320a793ef5aa8cc74"
+  },
+  {
+    "id": "L129",
+    "at": "2026-12-22T00:31:25+00:00",
+    "done": "2026-12-22T00:31:29+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7925022/fullTextXML",
+    "status": "ok",
+    "bytes": 196328,
+    "digest": "e413becf0946af8f4a8b2f55ee70c08fdf7ac85dd7343e78b650eebf5f54a6b7"
+  },
+  {
+    "id": "L130",
+    "at": "2026-12-22T00:31:26+00:00",
+    "done": "2026-12-22T00:31:30+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12307762/fullTextXML",
+    "status": "ok",
+    "bytes": 418819,
+    "digest": "e0475afba0a22c76ed429d892a5f497e54c2d234ae3222352fa0ca373f268e8d"
+  },
+  {
+    "id": "L131",
+    "at": "2026-12-22T00:31:29+00:00",
+    "done": "2026-12-22T00:31:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11550618/fullTextXML",
+    "status": "ok",
+    "bytes": 216827,
+    "digest": "160e6e9c4433a8f3937e63dd9dc9c5220226f0dc617c5284e1fd4d7c7daf2c89"
+  },
+  {
+    "id": "L132",
+    "at": "2026-12-22T00:31:30+00:00",
+    "done": "2026-12-22T00:31:34+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11615485/fullTextXML",
+    "status": "ok",
+    "bytes": 136382,
+    "digest": "995951f5812cbf1754e77a1b421891c4a3e8a330de1ba99e60dbdbc6a6b9bf8a"
+  },
+  {
+    "id": "L133",
+    "at": "2026-12-22T00:31:34+00:00",
+    "done": "2026-12-22T00:31:37+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11846897/fullTextXML",
+    "status": "ok",
+    "bytes": 114030,
+    "digest": "45e4ca91f2260e7f43bed857bdc029165b8daeb89c2f40463f96e4fc766dcc79"
+  },
+  {
+    "id": "L134",
+    "at": "2026-12-22T00:31:35+00:00",
+    "done": "2026-12-22T00:31:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12311964/fullTextXML",
+    "status": "ok",
+    "bytes": 243112,
+    "digest": "fcad9234f9a0546e23a9a0ddbe53250b60a0bc8cb38838101edb212e18159128"
+  },
+  {
+    "id": "L135",
+    "at": "2026-12-22T00:31:37+00:00",
+    "done": "2026-12-22T00:31:41+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12823661/fullTextXML",
+    "status": "ok",
+    "bytes": 93296,
+    "digest": "16c8250ee64c0566f78bcabbb1b6b3ab786b12479a471d97e786bc54f51aa94f"
+  },
+  {
+    "id": "L136",
+    "at": "2026-12-22T00:31:41+00:00",
+    "done": "2026-12-22T00:31:45+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12370055/fullTextXML",
+    "status": "ok",
+    "bytes": 314985,
+    "digest": "a92ff0dfe9c3540387416b9f68d881043543c60ea203edc36367edf0b2fd4ea0"
+  },
+  {
+    "id": "L137",
+    "at": "2026-12-22T00:31:42+00:00",
+    "done": "2026-12-22T00:31:46+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9203757/fullTextXML",
+    "status": "ok",
+    "bytes": 105549,
+    "digest": "0b1cfd63851bfc2f6e4f5245a60eaada792c8d9ba2e54e2320a6acfda1013b68"
+  },
+  {
+    "id": "L138",
+    "at": "2026-12-22T00:31:45+00:00",
+    "done": "2026-12-22T00:31:49+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11297827/fullTextXML",
+    "status": "ok",
+    "bytes": 246384,
+    "digest": "bc5620cd65d6ef619134dd003ab796251bbf6c67cb7127f8d9beca00553ed0ec"
+  },
+  {
+    "id": "L139",
+    "at": "2026-12-22T00:31:46+00:00",
+    "done": "2026-12-22T00:32:07+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12179009/fullTextXML",
+    "status": "ok",
+    "bytes": 93622,
+    "digest": "7438d17d13f5c87142cacb9585584312a646a5b954851ebebb23b908baa6123b"
+  },
+  {
+    "id": "L140",
+    "at": "2026-12-22T00:31:49+00:00",
+    "done": "2026-12-22T00:31:53+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11977928/fullTextXML",
+    "status": "ok",
+    "bytes": 142219,
+    "digest": "e6b00ef3854cc68176b1a8e5d85110fbeccd258f371ef4ca7b4f24be5c33516d"
+  },
+  {
+    "id": "L141",
+    "at": "2026-12-22T00:31:53+00:00",
+    "done": "2026-12-22T00:31:58+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12473680/fullTextXML",
+    "status": "ok",
+    "bytes": 251142,
+    "digest": "de493d1bce853421089ebc706a2dd3f9c1cca485c9fb1dd2a365317fc50af00c"
+  },
+  {
+    "id": "L142",
+    "at": "2026-12-22T00:31:58+00:00",
+    "done": "2026-12-22T00:32:01+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9259569/fullTextXML",
+    "status": "ok",
+    "bytes": 77161,
+    "digest": "41a903382d957eeddc2170cb9840b7e794ebd9c84d7b543cf07f405478a7f6a8"
+  },
+  {
+    "id": "L143",
+    "at": "2026-12-22T00:32:01+00:00",
+    "done": "2026-12-22T00:32:05+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10007021/fullTextXML",
+    "status": "ok",
+    "bytes": 179355,
+    "digest": "4e1d84811e0c7803c736e08f252c97723c8d116944d10b0ca7de2faea11bd435"
+  },
+  {
+    "id": "L144",
+    "at": "2026-12-22T00:32:05+00:00",
+    "done": "2026-12-22T00:32:12+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11782364/fullTextXML",
+    "status": "ok",
+    "bytes": 198191,
+    "digest": "90333e8c110116e60ba173748d0141130c51ed47b9f909945af9d11fb2e9c80b"
+  },
+  {
+    "id": "L145",
+    "at": "2026-12-22T00:32:07+00:00",
+    "done": "2026-12-22T00:32:11+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6784347/fullTextXML",
+    "status": "ok",
+    "bytes": 144769,
+    "digest": "c4f459d14a1034813ef3650c7362bdfa26de3232fc81c55bb6de5347bcf0ed38"
+  },
+  {
+    "id": "L146",
+    "at": "2026-12-22T00:32:11+00:00",
+    "done": "2026-12-22T00:32:14+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9287143/fullTextXML",
+    "status": "ok",
+    "bytes": 114393,
+    "digest": "3520b0e90b00573ef7a2a8edbd1eaa06ca4ddcf439961c1f0a7f2a01b76cee55"
+  },
+  {
+    "id": "L147",
+    "at": "2026-12-22T00:32:12+00:00",
+    "done": "2026-12-22T00:32:16+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4419156/fullTextXML",
+    "status": "ok",
+    "bytes": 166211,
+    "digest": "0da8f28aa8128eac5c69c1d3920c9284a1ac1cab0bdd969d86c38baa83060d3b"
+  },
+  {
+    "id": "L148",
+    "at": "2026-12-22T00:32:14+00:00",
+    "done": "2026-12-22T00:32:18+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10566803/fullTextXML",
+    "status": "ok",
+    "bytes": 128296,
+    "digest": "c934b6ea4279b10e43ce2c28ee635e220be478db211d39b26b693eee21541296"
+  },
+  {
+    "id": "L149",
+    "at": "2026-12-22T00:32:16+00:00",
+    "done": "2026-12-22T00:32:20+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8230056/fullTextXML",
+    "status": "ok",
+    "bytes": 196767,
+    "digest": "ca3af552d6ca0d08a1597b7911537e9a9e54e93257c7550ec5ade72e17b71249"
+  },
+  {
+    "id": "L150",
+    "at": "2026-12-22T00:32:18+00:00",
+    "done": "2026-12-22T00:32:21+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12764473/fullTextXML",
+    "status": "ok",
+    "bytes": 119059,
+    "digest": "4c2dd200fcf04543cb365311d84965785309fba79c731178ca60ed143e3ca8d2"
+  },
+  {
+    "id": "L151",
+    "at": "2026-12-22T00:32:20+00:00",
+    "done": "2026-12-22T00:32:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5580544/fullTextXML",
+    "status": "ok",
+    "bytes": 226396,
+    "digest": "6d743c2da0e96a4c6bbb2323e81a88b9bc2371a73cd7aae3b34d8c8950826fad"
+  },
+  {
+    "id": "L152",
+    "at": "2026-12-22T00:32:21+00:00",
+    "done": "2026-12-22T00:32:25+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3728220/fullTextXML",
+    "status": "ok",
+    "bytes": 54561,
+    "digest": "e1f18f910c680729ff28719d6f9f7dbe154a3407f4d9d5d4ad29972b896ff62b"
+  },
+  {
+    "id": "L153",
+    "at": "2026-12-22T00:32:23+00:00",
+    "done": "2026-12-22T00:32:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9126145/fullTextXML",
+    "status": "ok",
+    "bytes": 149648,
+    "digest": "042e6e794d1cd0c541758e234d4c3f6663ea16e8af419b3469e1d92e03033d7b"
+  },
+  {
+    "id": "L154",
+    "at": "2026-12-22T00:32:25+00:00",
+    "done": "2026-12-22T00:32:28+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10719351/fullTextXML",
+    "status": "ok",
+    "bytes": 140785,
+    "digest": "f60fabf5e1ac3286743d9c12b5e0c8eab33cd5e5cc06f7d963829c5dc3021c55"
+  },
+  {
+    "id": "L155",
+    "at": "2026-12-22T00:32:27+00:00",
+    "done": "2026-12-22T00:32:31+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10834479/fullTextXML",
+    "status": "ok",
+    "bytes": 251933,
+    "digest": "8833889d583ced97c83020418b1b2a29599987eedc62e305e6fe7c9c1889f0ec"
+  },
+  {
+    "id": "L156",
+    "at": "2026-12-22T00:32:28+00:00",
+    "done": "2026-12-22T00:32:32+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11234008/fullTextXML",
+    "status": "ok",
+    "bytes": 218015,
+    "digest": "ed8c303fbaa411ed981454c3c80f7a244c13d09dabcd57e7415bbd03fb45568e"
+  },
+  {
+    "id": "L157",
+    "at": "2026-12-22T00:32:31+00:00",
+    "done": "2026-12-22T00:32:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11064868/fullTextXML",
+    "status": "ok",
+    "bytes": 103027,
+    "digest": "9d90cf57ec82b002849205f89a683cacca9466f4239af7667ff25d5f7f9fb910"
+  },
+  {
+    "id": "L158",
+    "at": "2026-12-22T00:32:32+00:00",
+    "done": "2026-12-22T00:32:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11192345/fullTextXML",
+    "status": "ok",
+    "bytes": 220343,
+    "digest": "24add407aec015a8e99acf2600855cbd2fd67f2bd1114facd5a4cba364e68e55"
+  },
+  {
+    "id": "L159",
+    "at": "2026-12-22T00:32:35+00:00",
+    "done": "2026-12-22T00:32:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5953907/fullTextXML",
+    "status": "ok",
+    "bytes": 140034,
+    "digest": "545727625ca19a5a21bcda8e7860c4413ddbe7c049ece2db3ec343daf1097bf8"
+  },
+  {
+    "id": "L160",
+    "at": "2026-12-22T00:32:36+00:00",
+    "done": "2026-12-22T00:32:39+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5134442/fullTextXML",
+    "status": "ok",
+    "bytes": 101842,
+    "digest": "e829312208a2208d260859287de737fa700453ae8791af1848546aa3b616858c"
+  },
+  {
+    "id": "L161",
+    "at": "2026-12-22T00:32:38+00:00",
+    "done": "2026-12-22T00:32:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11252955/fullTextXML",
+    "status": "ok",
+    "bytes": 123048,
+    "digest": "cdf23a4fbf8c9d8590ae7460333629643b3641619679527e82aca8f00f75a9d3"
+  },
+  {
+    "id": "L162",
+    "at": "2026-12-22T00:32:39+00:00",
+    "done": "2026-12-22T00:32:43+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6036445/fullTextXML",
+    "status": "ok",
+    "bytes": 419765,
+    "digest": "7ce633c840c962a8c79c737a759622f81cb3906f40e151709241319e941f9984"
+  },
+  {
+    "id": "L163",
+    "at": "2026-12-22T00:32:42+00:00",
+    "done": "2026-12-22T00:32:45+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9950293/fullTextXML",
+    "status": "ok",
+    "bytes": 169201,
+    "digest": "1cc894ef6553674b0b3fa9b058f59e6b3a93b28208ae33f67ecb93509e30c598"
+  },
+  {
+    "id": "L164",
+    "at": "2026-12-22T00:32:43+00:00",
+    "done": "2026-12-22T00:32:47+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9258877/fullTextXML",
+    "status": "ok",
+    "bytes": 153949,
+    "digest": "f44755f56e8640d3401dcfe0c13fcce5b440c5db5553bf63bd53000522e72b26"
+  },
+  {
+    "id": "L165",
+    "at": "2026-12-22T00:32:45+00:00",
+    "done": "2026-12-22T00:32:49+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9399169/fullTextXML",
+    "status": "ok",
+    "bytes": 104744,
+    "digest": "4d69aa99cddc40542d82855bfb4a00930e5d701c5f832ec551e2faed400875b0"
+  },
+  {
+    "id": "L166",
+    "at": "2026-12-22T00:32:47+00:00",
+    "done": "2026-12-22T00:32:50+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7718173/fullTextXML",
+    "status": "ok",
+    "bytes": 58512,
+    "digest": "cbe95602045af6083beb17d267bd27172ba40c71f8588e1985a8eb7b87962c16"
+  },
+  {
+    "id": "L167",
+    "at": "2026-12-22T00:32:49+00:00",
+    "done": "2026-12-22T00:32:52+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12460804/fullTextXML",
+    "status": "ok",
+    "bytes": 134214,
+    "digest": "a7d07624d3469a25b380711856467af2109d76d369ab614b930c032e5f0b7204"
+  },
+  {
+    "id": "L168",
+    "at": "2026-12-22T00:32:50+00:00",
+    "done": "2026-12-22T00:32:54+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10384354/fullTextXML",
+    "status": "ok",
+    "bytes": 315918,
+    "digest": "31fb518a56c08553fe853fbab95a3a59fc2654bfa5abedbaf4c7634aadd58657"
+  },
+  {
+    "id": "L169",
+    "at": "2026-12-22T00:32:52+00:00",
+    "done": "2026-12-22T00:32:56+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12559400/fullTextXML",
+    "status": "ok",
+    "bytes": 104948,
+    "digest": "df48fe03355a2dacb8ebd65a7b636aa2b3dec5a1a543aaefe9e3b5e71bc5b92c"
+  },
+  {
+    "id": "L170",
+    "at": "2026-12-22T00:32:54+00:00",
+    "done": "2026-12-22T00:32:58+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12144260/fullTextXML",
+    "status": "ok",
+    "bytes": 118308,
+    "digest": "295b64bae9679037f899af727fe9715302c16dee8763046e41ad74cf78f147b7"
+  },
+  {
+    "id": "L171",
+    "at": "2026-12-22T00:32:56+00:00",
+    "done": "2026-12-22T00:32:59+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11968865/fullTextXML",
+    "status": "ok",
+    "bytes": 102922,
+    "digest": "1eaa1d6bcb7ca838bb5ef482b55e371fb2e2ad0d364a07310114b70c316c2a8f"
+  },
+  {
+    "id": "L172",
+    "at": "2026-12-22T00:32:58+00:00",
+    "done": "2026-12-22T00:33:01+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11497382/fullTextXML",
+    "status": "ok",
+    "bytes": 165755,
+    "digest": "cb2d15de031ac7459fcbd1d851566cff00e60cb3fe9ea44ffb086475a545159e"
+  },
+  {
+    "id": "L173",
+    "at": "2026-12-22T00:32:59+00:00",
+    "done": "2026-12-22T00:33:03+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9909150/fullTextXML",
+    "status": "ok",
+    "bytes": 321807,
+    "digest": "f0eb238f7658e7183fb142aefccdf550e955701fef4a6196109fc6924f4a9abf"
+  },
+  {
+    "id": "L174",
+    "at": "2026-12-22T00:33:01+00:00",
+    "done": "2026-12-22T00:33:05+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7729962/fullTextXML",
+    "status": "ok",
+    "bytes": 124695,
+    "digest": "7bff9d864d3ce26c1141067b2da03efe4066a8fa998c2c70967a74f4b4f6ae5b"
+  },
+  {
+    "id": "L175",
+    "at": "2026-12-22T00:33:03+00:00",
+    "done": "2026-12-22T00:33:07+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2275725/fullTextXML",
+    "status": "ok",
+    "bytes": 97445,
+    "digest": "646a65dd6eada4105eaa514cd18260257fd9dedf082bef2c5557512bbbdc985e"
+  },
+  {
+    "id": "L176",
+    "at": "2026-12-22T00:33:05+00:00",
+    "done": "2026-12-22T00:33:08+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5823213/fullTextXML",
+    "status": "ok",
+    "bytes": 5580,
+    "digest": "006ee8ab33d88d0447c14794a801cbd7fdbe24f6b0688f0ef686d37e1d6460be"
+  },
+  {
+    "id": "L177",
+    "at": "2026-12-22T00:33:07+00:00",
+    "done": "2026-12-22T00:33:11+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12396292/fullTextXML",
+    "status": "ok",
+    "bytes": 48734,
+    "digest": "0f493c45a77220fd48e8e7d3c3a88c05339e49c3a9831d171eb52e5688ceab1e"
+  },
+  {
+    "id": "L178",
+    "at": "2026-12-22T00:33:08+00:00",
+    "done": "2026-12-22T00:33:12+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7560821/fullTextXML",
+    "status": "ok",
+    "bytes": 112477,
+    "digest": "a6927f7b454132aabac9e7141351981ab71df38a9c58eaf0cae877ce2934aa70"
+  },
+  {
+    "id": "L179",
+    "at": "2026-12-22T00:33:11+00:00",
+    "done": "2026-12-22T00:33:15+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5591785/fullTextXML",
+    "status": "ok",
+    "bytes": 140230,
+    "digest": "165232bfb5635e3eb5acfae419f40513ab65ec3d7868c5f16f7911e490be9385"
+  },
+  {
+    "id": "L180",
+    "at": "2026-12-22T00:33:12+00:00",
+    "done": "2026-12-22T00:33:15+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4380444/fullTextXML",
+    "status": "ok",
+    "bytes": 83015,
+    "digest": "efb67c0afd76b72563b368a844987ccac5c68be9af0a310adedd3cab66c84806"
+  },
+  {
+    "id": "L181",
+    "at": "2026-12-22T00:33:15+00:00",
+    "done": "2026-12-22T00:33:18+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10009465/fullTextXML",
+    "status": "ok",
+    "bytes": 161228,
+    "digest": "8b35b923f0bff83b1d0597b52b7360d21a32703bf3ce76e3bc1017cd4cb36692"
+  },
+  {
+    "id": "L182",
+    "at": "2026-12-22T00:33:15+00:00",
+    "done": "2026-12-22T00:33:19+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3253337/fullTextXML",
+    "status": "ok",
+    "bytes": 132691,
+    "digest": "baaa65d5207de85ef2f65c73ff945b6fb6d28de0879208861ba3ac93901c6874"
+  },
+  {
+    "id": "L183",
+    "at": "2026-12-22T00:33:18+00:00",
+    "done": "2026-12-22T00:33:22+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5948890/fullTextXML",
+    "status": "ok",
+    "bytes": 159001,
+    "digest": "949d7cc599426d111750d37c9a8e5ba2512a4dfe37caa02498f9b53fe5844c1d"
+  },
+  {
+    "id": "L184",
+    "at": "2026-12-22T00:33:19+00:00",
+    "done": "2026-12-22T00:33:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9967485/fullTextXML",
+    "status": "ok",
+    "bytes": 250682,
+    "digest": "92aad50cb236969c2cdeb8794d2a554001bb6193bdbdeb3eeccceaec13699d7e"
+  },
+  {
+    "id": "L185",
+    "at": "2026-12-22T00:33:22+00:00",
+    "done": "2026-12-22T00:33:25+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5413857/fullTextXML",
+    "status": "ok",
+    "bytes": 39294,
+    "digest": "6ecfa3d7b85708a90f50d6eed57312b4fe4bad8fcddd870e83bf1d29db1f3f1c"
+  },
+  {
+    "id": "L186",
+    "at": "2026-12-22T00:33:23+00:00",
+    "done": "2026-12-22T00:33:26+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7784704/fullTextXML",
+    "status": "ok",
+    "bytes": 199788,
+    "digest": "2f0c5fe1b9c3425f98aa9147f6f89c06b2978b77c091a3ccbf04f15f35113cd0"
+  },
+  {
+    "id": "L187",
+    "at": "2026-12-22T00:33:25+00:00",
+    "done": "2026-12-22T00:33:28+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3707445/fullTextXML",
+    "status": "ok",
+    "bytes": 86597,
+    "digest": "ed863344a338ead642728c47daed2e06037bbf5bc1143c915ed3cf56caa3b74d"
+  },
+  {
+    "id": "L188",
+    "at": "2026-12-22T00:33:26+00:00",
+    "done": "2026-12-22T00:33:30+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10633608/fullTextXML",
+    "status": "ok",
+    "bytes": 197398,
+    "digest": "6f09de851a307a7745dc2a0352eb1fa561e8b3de84af589e9383b7b9f4bf463c"
+  },
+  {
+    "id": "L189",
+    "at": "2026-12-22T00:33:28+00:00",
+    "done": "2026-12-22T00:33:32+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9690903/fullTextXML",
+    "status": "ok",
+    "bytes": 160674,
+    "digest": "b8c9e9ab019689c87f688710b3e7014da3bde7fb928b3f7665825ab8b558aa76"
+  },
+  {
+    "id": "L190",
+    "at": "2026-12-22T00:33:30+00:00",
+    "done": "2026-12-22T00:34:02+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10651520/fullTextXML",
+    "status": "ok",
+    "bytes": 191283,
+    "digest": "b699cebdd2b9f1a6b84306ab72b8e99bbe5885538688cfff76e2ee66455fc421"
+  },
+  {
+    "id": "L191",
+    "at": "2026-12-22T00:33:32+00:00",
+    "done": "2026-12-22T00:33:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11892837/fullTextXML",
+    "status": "ok",
+    "bytes": 295697,
+    "digest": "84eae485ef3490460ef0975652da15e55e9208aeb908dbb0ef6711d50807828b"
+  },
+  {
+    "id": "L192",
+    "at": "2026-12-22T00:33:36+00:00",
+    "done": "2026-12-22T00:33:40+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9862390/fullTextXML",
+    "status": "ok",
+    "bytes": 192798,
+    "digest": "4e5cdbf6b0c949015357121c1a59b6a05571f2766c2627817e8a284017088b49"
+  },
+  {
+    "id": "L193",
+    "at": "2026-12-22T00:33:40+00:00",
+    "done": "2026-12-22T00:33:43+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8885258/fullTextXML",
+    "status": "ok",
+    "bytes": 83753,
+    "digest": "c2c8db39d36d8929c456d3e547bc6548c30a8f993d79f4ea7e6afc5dadf575f9"
+  },
+  {
+    "id": "L194",
+    "at": "2026-12-22T00:33:43+00:00",
+    "done": "2026-12-22T00:33:47+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7698694/fullTextXML",
+    "status": "ok",
+    "bytes": 195345,
+    "digest": "2cb2607a85bbed86324331620956cb23b3133e977d19ad4b6b72d2b7c422bcd2"
+  },
+  {
+    "id": "L195",
+    "at": "2026-12-22T00:33:47+00:00",
+    "done": "2026-12-22T00:33:51+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10490966/fullTextXML",
+    "status": "ok",
+    "bytes": 219220,
+    "digest": "f54e13f62b0d959ac3344451820c07dc2c2df0bff6c454056d843b5a1c1fd623"
+  },
+  {
+    "id": "L196",
+    "at": "2026-12-22T00:33:51+00:00",
+    "done": "2026-12-22T00:33:54+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11698823/fullTextXML",
+    "status": "ok",
+    "bytes": 169319,
+    "digest": "3bb17b928b7636259f262f412290ae9a0d128837bacfebd630cc8293fff69bbb"
+  },
+  {
+    "id": "L197",
+    "at": "2026-12-22T00:33:54+00:00",
+    "done": "2026-12-22T00:33:58+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11082150/fullTextXML",
+    "status": "ok",
+    "bytes": 121143,
+    "digest": "696b9707c75263a8aeab66d28f4e11e67548fce9afb12a5b8d1c577c3d2615bb"
+  },
+  {
+    "id": "L198",
+    "at": "2026-12-22T00:33:58+00:00",
+    "done": "2026-12-22T00:34:02+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10873389/fullTextXML",
+    "status": "ok",
+    "bytes": 507055,
+    "digest": "d1082821137446fad19e1efca5ff154bfd1585b1610600be2f64e49ccc68236f"
+  },
+  {
+    "id": "L199",
+    "at": "2026-12-22T00:34:02+00:00",
+    "done": "2026-12-22T00:34:05+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12696338/fullTextXML",
+    "status": "ok",
+    "bytes": 244987,
+    "digest": "92c665d09e30a1c59d3f009375ac3168114abe840b83b04692a903938d8bdd5a"
+  },
+  {
+    "id": "L200",
+    "at": "2026-12-22T00:34:02+00:00",
+    "done": "2026-12-22T00:34:05+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3345865/fullTextXML",
+    "status": "ok",
+    "bytes": 86559,
+    "digest": "3815bb4972b06ff544117710d4a0e9e5e9d477ac53c1b1ba8fd4fb7ae4526729"
+  },
+  {
+    "id": "L201",
+    "at": "2026-12-22T00:34:05+00:00",
+    "done": "2026-12-22T00:34:09+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10368671/fullTextXML",
+    "status": "ok",
+    "bytes": 133313,
+    "digest": "9ae42232527055b472f8c98ba8f1f2d2ca5134cd690dda65540e6da8f048ad20"
+  },
+  {
+    "id": "L202",
+    "at": "2026-12-22T00:34:05+00:00",
+    "done": "2026-12-22T00:34:09+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9308969/fullTextXML",
+    "status": "ok",
+    "bytes": 312483,
+    "digest": "a86b5cd250a4c7d58895f973eab8e414b741555e0fd195e6e24280a0d6e1b9c9"
+  },
+  {
+    "id": "L203",
+    "at": "2026-12-22T00:34:09+00:00",
+    "done": "2026-12-22T00:34:13+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8553891/fullTextXML",
+    "status": "ok",
+    "bytes": 149154,
+    "digest": "fedf3d589da93d7e3017242bef8f2caf002eb23161f8ee870ace99e70b403a45"
+  },
+  {
+    "id": "L204",
+    "at": "2026-12-22T00:34:09+00:00",
+    "done": "2026-12-22T00:34:13+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11004128/fullTextXML",
+    "status": "ok",
+    "bytes": 136973,
+    "digest": "48efafab4f2f6ce7cf19d4702d9b3431685c178c809543a1d2056f436d00aca7"
+  },
+  {
+    "id": "L205",
+    "at": "2026-12-22T00:34:13+00:00",
+    "done": "2026-12-22T00:34:16+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9375646/fullTextXML",
+    "status": "ok",
+    "bytes": 173135,
+    "digest": "088ee119953c4c8a9ddb06b48d2d0da0d38ce0040cd6e541ffbac4ba6fd6ee94"
+  },
+  {
+    "id": "L206",
+    "at": "2026-12-22T00:34:13+00:00",
+    "done": "2026-12-22T00:34:17+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9463595/fullTextXML",
+    "status": "ok",
+    "bytes": 85167,
+    "digest": "7275469f72bc00ab1bf768c76617d806033b99fb0670e173e1c15bf93c30adf4"
+  },
+  {
+    "id": "L207",
+    "at": "2026-12-22T00:34:16+00:00",
+    "done": "2026-12-22T00:34:49+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5336028/fullTextXML",
+    "status": "ok",
+    "bytes": 85064,
+    "digest": "53106711b0726ed5c73ae1617686b67fe66d33465fef3de4401ed22b126cf3be"
+  },
+  {
+    "id": "L208",
+    "at": "2026-12-22T00:34:17+00:00",
+    "done": "2026-12-22T00:34:20+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7434799/fullTextXML",
+    "status": "ok",
+    "bytes": 144565,
+    "digest": "9ca6c98dd144483fd958e2847789110829afceb7a77fbee8d13e5e0f431f5ae1"
+  },
+  {
+    "id": "L209",
+    "at": "2026-12-22T00:34:20+00:00",
+    "done": "2026-12-22T00:34:24+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7902138/fullTextXML",
+    "status": "ok",
+    "bytes": 174856,
+    "digest": "0b9ea48a95b067ae0c070179fc3882d268116d46db9c71d5ca53a255160c2260"
+  },
+  {
+    "id": "L210",
+    "at": "2026-12-22T00:34:24+00:00",
+    "done": "2026-12-22T00:35:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5795811/fullTextXML",
+    "status": "ok",
+    "bytes": 121275,
+    "digest": "0b586360f1ce80af88213adb73efdd40d3736054cd1ceb16b2b1e7dd7a8f9cff"
+  },
+  {
+    "id": "L211",
+    "at": "2026-12-22T00:34:49+00:00",
+    "done": "2026-12-22T00:34:53+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4970121/fullTextXML",
+    "status": "ok",
+    "bytes": 124968,
+    "digest": "97d0c1abf45b9546282ba55398529f3b1896220b104a71cd4bebded16f6ea08f"
+  },
+  {
+    "id": "L212",
+    "at": "2026-12-22T00:34:53+00:00",
+    "done": "2026-12-22T00:34:57+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11261110/fullTextXML",
+    "status": "ok",
+    "bytes": 130377,
+    "digest": "1ed7e9463436d861d2841cc9411b2bc681a22410c0f07b3acb48d38980be9f74"
+  },
+  {
+    "id": "L213",
+    "at": "2026-12-22T00:34:57+00:00",
+    "done": "2026-12-22T00:35:01+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12241483/fullTextXML",
+    "status": "ok",
+    "bytes": 187065,
+    "digest": "758d2e066ebaf76306c6ed9f64484bb9609ca55b81fc0060db921080be75df56"
+  },
+  {
+    "id": "L214",
+    "at": "2026-12-22T00:35:01+00:00",
+    "done": "2026-12-22T00:35:05+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11588789/fullTextXML",
+    "status": "ok",
+    "bytes": 152543,
+    "digest": "f72e703ee8fa78568f047b1befb42a7b5f4c2e2215115d931741a7e887eb9e97"
+  },
+  {
+    "id": "L215",
+    "at": "2026-12-22T00:35:05+00:00",
+    "done": "2026-12-22T00:35:08+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8368177/fullTextXML",
+    "status": "ok",
+    "bytes": 124880,
+    "digest": "24b338aff84d551bbf5d16f288e6c1fb2f898df2b51c5ceae7d2f28d0fd0933f"
+  },
+  {
+    "id": "L216",
+    "at": "2026-12-22T00:35:08+00:00",
+    "done": "2026-12-22T00:35:12+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12774899/fullTextXML",
+    "status": "ok",
+    "bytes": 138764,
+    "digest": "623afa2fa76d4a166ee56b2af25513a242797b39346a2d9a27c7f942b6f52095"
+  },
+  {
+    "id": "L217",
+    "at": "2026-12-22T00:35:12+00:00",
+    "done": "2026-12-22T00:35:15+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7594639/fullTextXML",
+    "status": "ok",
+    "bytes": 152878,
+    "digest": "711c735693e223653f67f13873ff1abacca6cb7ff9e78445447a5508450a2c24"
+  },
+  {
+    "id": "L218",
+    "at": "2026-12-22T00:35:15+00:00",
+    "done": "2026-12-22T00:35:19+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9520226/fullTextXML",
+    "status": "ok",
+    "bytes": 179377,
+    "digest": "b8572f5846ed64fbd3e967aba37e485b55e4780f591ef72caf4c473eb61fc80c"
+  },
+  {
+    "id": "L219",
+    "at": "2026-12-22T00:35:19+00:00",
+    "done": "2026-12-22T00:35:26+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7613400/fullTextXML",
+    "status": "ok",
+    "bytes": 166611,
+    "digest": "f4fc968f3aae012fd1300414bee20acd3029134b882ed75eea0459340e180bd8"
+  },
+  {
+    "id": "L220",
+    "at": "2026-12-22T00:35:26+00:00",
+    "done": "2026-12-22T00:35:41+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6059389/fullTextXML",
+    "status": "ok",
+    "bytes": 102331,
+    "digest": "65e02804ed64c06d6f9a03d9634d3c62433f29d7e886b570d9ae1f09222fd191"
+  },
+  {
+    "id": "L221",
+    "at": "2026-12-22T00:35:36+00:00",
+    "done": "2026-12-22T00:35:44+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3736226/fullTextXML",
+    "status": "ok",
+    "bytes": 104958,
+    "digest": "31e69d4ba186712982aebe134dbc22a302c6147e4c94ea0a9d59dbc08da85258"
+  },
+  {
+    "id": "L222",
+    "at": "2026-12-22T00:35:41+00:00",
+    "done": "2026-12-22T00:35:47+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11039723/fullTextXML",
+    "status": "ok",
+    "bytes": 80921,
+    "digest": "73769530cbcd5f14c72be212ce0c3f56b712a00e60411afc5b12298ca4f35504"
+  },
+  {
+    "id": "L223",
+    "at": "2026-12-22T00:35:44+00:00",
+    "done": "2026-12-22T00:35:54+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5856114/fullTextXML",
+    "status": "ok",
+    "bytes": 182142,
+    "digest": "982ed94d6e5c9acbf0c1b478d00254edd89535fc92c21feda11ae1753d22af3d"
+  },
+  {
+    "id": "L224",
+    "at": "2026-12-22T00:35:47+00:00",
+    "done": "2026-12-22T00:35:51+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11569183/fullTextXML",
+    "status": "ok",
+    "bytes": 106122,
+    "digest": "d4a0c40aa6acdb1bfd039f8b80e4c2802b0a8270ba03fe4debc84613f153715a"
+  },
+  {
+    "id": "L225",
+    "at": "2026-12-22T00:35:51+00:00",
+    "done": "2026-12-22T00:36:02+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11975139/fullTextXML",
+    "status": "ok",
+    "bytes": 140447,
+    "digest": "c14202c7eaf01922703567dad9b2757aab4b4cf822bd6af299e7be61e3de6d37"
+  },
+  {
+    "id": "L226",
+    "at": "2026-12-22T00:35:54+00:00",
+    "done": "2026-12-22T00:35:59+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11260410/fullTextXML",
+    "status": "ok",
+    "bytes": 137034,
+    "digest": "7f198e62d5d407b1b0e4ac7fb0deec8a79e82af71159acd87d68172f85e1c9dd"
+  },
+  {
+    "id": "L227",
+    "at": "2026-12-22T00:35:59+00:00",
+    "done": "2026-12-22T00:36:17+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7764400/fullTextXML",
+    "status": "ok",
+    "bytes": 159699,
+    "digest": "37a46bab4037f2012f6e790cad770a035ad94b112558b8fa1670e90bc4cc1155"
+  },
+  {
+    "id": "L228",
+    "at": "2026-12-22T00:36:02+00:00",
+    "done": "2026-12-22T00:36:06+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6232582/fullTextXML",
+    "status": "ok",
+    "bytes": 137435,
+    "digest": "645885696eb94155fca7003052219343ca02c307c30c41c861b1378bb228fdb4"
+  },
+  {
+    "id": "L229",
+    "at": "2026-12-22T00:36:06+00:00",
+    "done": "2026-12-22T00:36:10+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12504456/fullTextXML",
+    "status": "ok",
+    "bytes": 199658,
+    "digest": "893677b2b85d0b3d3c92f479dab15861b5e5cccae3ee7da84ea49541f12f567a"
+  },
+  {
+    "id": "L230",
+    "at": "2026-12-22T00:36:10+00:00",
+    "done": "2026-12-22T00:36:26+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9758424/fullTextXML",
+    "status": "ok",
+    "bytes": 82909,
+    "digest": "3ca51f92bb5026d4256d1c393263f2129ef9e5ebd7d6b97fbabd335a564a23ec"
+  },
+  {
+    "id": "L231",
+    "at": "2026-12-22T00:36:17+00:00",
+    "done": "2026-12-22T00:36:31+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4906059/fullTextXML",
+    "status": "ok",
+    "bytes": 125657,
+    "digest": "c3d76ec9c60f3819f9a31a38454f515238edf3b0fb6f643e11645f51803f1ae1"
+  },
+  {
+    "id": "L232",
+    "at": "2026-12-22T00:36:26+00:00",
+    "done": "2026-12-22T00:36:37+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11004726/fullTextXML",
+    "status": "ok",
+    "bytes": 159668,
+    "digest": "5d90c26b2a2c5202ab64820765b46625367b8d2752e334168499a30b611c57ca"
+  },
+  {
+    "id": "L233",
+    "at": "2026-12-22T00:36:31+00:00",
+    "done": "2026-12-22T00:36:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9791354/fullTextXML",
+    "status": "ok",
+    "bytes": 174569,
+    "digest": "73be6f00ec77f3c4137f06beb03d2195fbeb2dc312530f439802256b787d8367"
+  },
+  {
+    "id": "L234",
+    "at": "2026-12-22T00:36:36+00:00",
+    "done": "2026-12-22T00:36:48+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10156856/fullTextXML",
+    "status": "ok",
+    "bytes": 124671,
+    "digest": "e6707307ee67d25df4ef3c132d3cdf3d2e8e3aa6d55693a454c2f933b8cf6aad"
+  },
+  {
+    "id": "L235",
+    "at": "2026-12-22T00:36:37+00:00",
+    "done": "2026-12-22T00:36:41+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7180629/fullTextXML",
+    "status": "ok",
+    "bytes": 131461,
+    "digest": "798c3fc12474cbf890b06d2e74cc8be66759e5aa7f61d89e4f676b53ca67661b"
+  },
+  {
+    "id": "L236",
+    "at": "2026-12-22T00:36:41+00:00",
+    "done": "2026-12-22T00:36:58+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10750153/fullTextXML",
+    "status": "ok",
+    "bytes": 220576,
+    "digest": "f3de249a13ff669a59b564d014d58617d399e1939b352fdeb31b629f4cb950a4"
+  },
+  {
+    "id": "L237",
+    "at": "2026-12-22T00:36:48+00:00",
+    "done": "2026-12-22T00:37:07+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5590965/fullTextXML",
+    "status": "ok",
+    "bytes": 158770,
+    "digest": "83cd276a22f2b009b6912fba2162c050faaa3f1ffd8eec266f697d1f48c798c8"
+  },
+  {
+    "id": "L238",
+    "at": "2026-12-22T00:36:58+00:00",
+    "done": "2026-12-22T00:37:04+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10703991/fullTextXML",
+    "status": "ok",
+    "bytes": 115404,
+    "digest": "151f7968311dfa07fbe53a23a22cf70fd8a802e5cbdd96455f5d4e3644317de1"
+  },
+  {
+    "id": "L239",
+    "at": "2026-12-22T00:37:04+00:00",
+    "done": "2026-12-22T00:37:07+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9860476/fullTextXML",
+    "status": "ok",
+    "bytes": 45996,
+    "digest": "d3079f36cffb3036b629750273ed098e3d9992e29d10e895953487a917318e52"
+  },
+  {
+    "id": "L240",
+    "at": "2026-12-22T00:37:07+00:00",
+    "done": "2026-12-22T00:37:24+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12252468/fullTextXML",
+    "status": "ok",
+    "bytes": 197177,
+    "digest": "f4abd9320ae641b3487b0013b25af29208f6ecb6edf2ba7351c1bd195132d6ed"
+  },
+  {
+    "id": "L241",
+    "at": "2026-12-22T00:37:07+00:00",
+    "done": "2026-12-22T00:37:13+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7069624/fullTextXML",
+    "status": "ok",
+    "bytes": 125858,
+    "digest": "ab0164d65ab4ec1c61f3fc1c298967a0dbf683827ea758f1b31d9946f63f9a8b"
+  },
+  {
+    "id": "L242",
+    "at": "2026-12-22T00:37:13+00:00",
+    "done": "2026-12-22T00:37:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12334696/fullTextXML",
+    "status": "ok",
+    "bytes": 261838,
+    "digest": "74d891070e2bc42f2682d76839110e54a937298d1008f4a9a814687f35aa4191"
+  },
+  {
+    "id": "L243",
+    "at": "2026-12-22T00:37:24+00:00",
+    "done": "2026-12-22T00:37:40+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4958010/fullTextXML",
+    "status": "ok",
+    "bytes": 148798,
+    "digest": "355557d5445d6d54c8c3797ce214ca209b7b9300aba16fd0de0c359770f11899"
+  },
+  {
+    "id": "L244",
+    "at": "2026-12-22T00:37:27+00:00",
+    "done": "2026-12-22T00:37:30+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9418336/fullTextXML",
+    "status": "ok",
+    "bytes": 107876,
+    "digest": "83b37dac6a9ceb92c3a1ecdfb29bae0e189ad9481ef71c617cda8ca7feda4bfc"
+  },
+  {
+    "id": "L245",
+    "at": "2026-12-22T00:37:30+00:00",
+    "done": "2026-12-22T00:37:44+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10439905/fullTextXML",
+    "status": "ok",
+    "bytes": 136680,
+    "digest": "85f934ae597a1c3da09cf79f844a26ced895e7588af0fe6b726cad2e01b6ec71"
+  },
+  {
+    "id": "L246",
+    "at": "2026-12-22T00:37:40+00:00",
+    "done": "2026-12-22T00:37:43+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11437167/fullTextXML",
+    "status": "ok",
+    "bytes": 97369,
+    "digest": "f3c1639106773ed9eeb58bcd223a9bdf1c017c0e43d7337cd7eb41c76c6a2369"
+  },
+  {
+    "id": "L247",
+    "at": "2026-12-22T00:37:43+00:00",
+    "done": "2026-12-22T00:37:47+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7862303/fullTextXML",
+    "status": "ok",
+    "bytes": 167656,
+    "digest": "e115073488997d10cbf275dda3fd01b84cb636bb3aae5732d540073e70b24026"
+  },
+  {
+    "id": "L248",
+    "at": "2026-12-22T00:37:44+00:00",
+    "done": "2026-12-22T00:38:03+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12298132/fullTextXML",
+    "status": "ok",
+    "bytes": 193383,
+    "digest": "f3be13f49b8c453d7431090455d4634595d280e712db0f9d188d8472a57f783c"
+  },
+  {
+    "id": "L249",
+    "at": "2026-12-22T00:37:47+00:00",
+    "done": "2026-12-22T00:37:51+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7908386/fullTextXML",
+    "status": "ok",
+    "bytes": 162962,
+    "digest": "52c8a9813cf82fabd82070498da874377d847bb38bbfbef5e8aa447a6f5c91e4"
+  },
+  {
+    "id": "L250",
+    "at": "2026-12-22T00:37:51+00:00",
+    "done": "2026-12-22T00:38:06+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7613646/fullTextXML",
+    "status": "ok",
+    "bytes": 198364,
+    "digest": "af1eface523681815455ffdc6eb3d12937aebe0a3598759524dc565aad9c8fa5"
+  },
+  {
+    "id": "L251",
+    "at": "2026-12-22T00:38:03+00:00",
+    "done": "2026-12-22T00:38:07+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3925489/fullTextXML",
+    "status": "ok",
+    "bytes": 101685,
+    "digest": "26987e812b2acbae489ead4e5c852aeb77abc56e14c839e951a562f0695acb5f"
+  },
+  {
+    "id": "L252",
+    "at": "2026-12-22T00:38:06+00:00",
+    "done": "2026-12-22T00:38:11+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2914041/fullTextXML",
+    "status": "ok",
+    "bytes": 124792,
+    "digest": "def786da52a488c2b8b0b98bbfe6e358d3d4dd2b22e4f8af15ebe0000519377e"
+  },
+  {
+    "id": "L253",
+    "at": "2026-12-22T00:38:07+00:00",
+    "done": "2026-12-22T00:38:10+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3517403/fullTextXML",
+    "status": "ok",
+    "bytes": 100862,
+    "digest": "decc0f2d192236edc42eef1225af7b9cac19465753c62225dee990489376a874"
+  },
+  {
+    "id": "L254",
+    "at": "2026-12-22T00:38:10+00:00",
+    "done": "2026-12-22T00:38:24+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9362923/fullTextXML",
+    "status": "ok",
+    "bytes": 169761,
+    "digest": "14eb867190a3c9d57fc94f2d67392063b796fb2ee04c02bc76ea0093de748dc2"
+  },
+  {
+    "id": "L255",
+    "at": "2026-12-22T00:38:11+00:00",
+    "done": "2026-12-22T00:38:15+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8769866/fullTextXML",
+    "status": "ok",
+    "bytes": 133407,
+    "digest": "0128b57e387070d5cc6d1d5274eb0f4ae3dabfd2fc973feb4ce70bf65462ecb7"
+  },
+  {
+    "id": "L256",
+    "at": "2026-12-22T00:38:15+00:00",
+    "done": "2026-12-22T00:38:19+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5713137/fullTextXML",
+    "status": "ok",
+    "bytes": 161110,
+    "digest": "4d3e5a416df7273a15fbc9bb752c67ed334249141cdc0bfef536d8024a705155"
+  },
+  {
+    "id": "L257",
+    "at": "2026-12-22T00:38:19+00:00",
+    "done": "2026-12-22T00:38:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11585716/fullTextXML",
+    "status": "ok",
+    "bytes": 25116,
+    "digest": "5de444ba984034de41d2f45c211fc9157566bad04b652b09d1efc314e0971981"
+  },
+  {
+    "id": "L258",
+    "at": "2026-12-22T00:38:23+00:00",
+    "done": "2026-12-22T00:38:32+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11413002/fullTextXML",
+    "status": "ok",
+    "bytes": 124866,
+    "digest": "10163ee70b45219aa96833b69e2aa3b5ed109cd0ef5311121bf32b4152e0476b"
+  },
+  {
+    "id": "L259",
+    "at": "2026-12-22T00:38:24+00:00",
+    "done": "2026-12-22T00:38:39+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6891446/fullTextXML",
+    "status": "ok",
+    "bytes": 151319,
+    "digest": "88e3c2bf399b5d1c76cabf59f45e345734bb365969e75038513125d095dbca8d"
+  },
+  {
+    "id": "L260",
+    "at": "2026-12-22T00:38:32+00:00",
+    "done": "2026-12-22T00:38:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10803590/fullTextXML",
+    "status": "ok",
+    "bytes": 126764,
+    "digest": "4838ad68e26fcf4bfe265d60d46fa4c5fc766054daf757ca8f0cee8494b2d977"
+  },
+  {
+    "id": "L261",
+    "at": "2026-12-22T00:38:36+00:00",
+    "done": "2026-12-22T00:38:51+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10422488/fullTextXML",
+    "status": "ok",
+    "bytes": 175900,
+    "digest": "bf3017d27a6b7bf28ec4f66c73bd983c9ee535a8cbb8baed2dfa155e8c852762"
+  },
+  {
+    "id": "L262",
+    "at": "2026-12-22T00:38:39+00:00",
+    "done": "2026-12-22T00:38:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10997610/fullTextXML",
+    "status": "ok",
+    "bytes": 73822,
+    "digest": "16ed946744143795d98101af2e65661b580b04e24460ed23a7fcad799f9c5ca1"
+  },
+  {
+    "id": "L263",
+    "at": "2026-12-22T00:38:42+00:00",
+    "done": "2026-12-22T00:38:46+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11763250/fullTextXML",
+    "status": "ok",
+    "bytes": 109507,
+    "digest": "0e3bdc9f3dad6e318d6112db0c3d8b7f0ffb3b57582237e8267c44658b484eec"
+  },
+  {
+    "id": "L264",
+    "at": "2026-12-22T00:38:46+00:00",
+    "done": "2026-12-22T00:38:56+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6192568/fullTextXML",
+    "status": "ok",
+    "bytes": 102798,
+    "digest": "e919b6da7a2636b5e3310eaeb8da151d2fbc22c46589819b7693f71933017ecb"
+  },
+  {
+    "id": "L265",
+    "at": "2026-12-22T00:38:51+00:00",
+    "done": "2026-12-22T00:38:57+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4108356/fullTextXML",
+    "status": "ok",
+    "bytes": 110212,
+    "digest": "7289b1710c2789e37de97604e12609aabe36cf574c36eb9b61d0bcb90a396546"
+  },
+  {
+    "id": "L266",
+    "at": "2026-12-22T00:38:56+00:00",
+    "done": "2026-12-22T00:39:05+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8261016/fullTextXML",
+    "status": "ok",
+    "bytes": 148499,
+    "digest": "539569ad14c35b23400cc7ecc334cbbee5103bc533d91707719577fd6209dae0"
+  },
+  {
+    "id": "L267",
+    "at": "2026-12-22T00:38:57+00:00",
+    "done": "2026-12-22T00:39:01+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12078637/fullTextXML",
+    "status": "ok",
+    "bytes": 137074,
+    "digest": "a9655ec02ababdcadfae36b032fef799d8f47a1bcf253ebba05e4d96797e8ebe"
+  },
+  {
+    "id": "L268",
+    "at": "2026-12-22T00:39:01+00:00",
+    "done": "2026-12-22T00:39:07+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10454881/fullTextXML",
+    "status": "ok",
+    "bytes": 107614,
+    "digest": "d79eae3e78b0b12e901891bba9f1114b73c3536cd9920d3a9ec4b0ec79ffb9a4"
+  },
+  {
+    "id": "L269",
+    "at": "2026-12-22T00:39:05+00:00",
+    "done": "2026-12-22T00:39:13+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11493286/fullTextXML",
+    "status": "ok",
+    "bytes": 206844,
+    "digest": "d7c7ace5d781ea47edd895ec74bdf0cc5c7ffd0e3da8cc938bee89901b55c12b"
+  },
+  {
+    "id": "L270",
+    "at": "2026-12-22T00:39:07+00:00",
+    "done": "2026-12-22T00:39:18+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12602701/fullTextXML",
+    "status": "ok",
+    "bytes": 254896,
+    "digest": "87381540904aaa86954ef6c76a6253d921bec63c6fce928326af3aefcf36288e"
+  },
+  {
+    "id": "L271",
+    "at": "2026-12-22T00:39:13+00:00",
+    "done": "2026-12-22T00:39:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7701344/fullTextXML",
+    "status": "ok",
+    "bytes": 27155,
+    "digest": "2328c262dfae5d4c0da4814c76059a8e09293450ae20b9237fdb430bdef9aadd"
+  },
+  {
+    "id": "L272",
+    "at": "2026-12-22T00:39:18+00:00",
+    "done": "2026-12-22T00:39:22+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11511420/fullTextXML",
+    "status": "ok",
+    "bytes": 133472,
+    "digest": "5f47d53bd3839fd342cc67f4ba410c3088747eaea90386a052a0a2c90d5c0258"
+  },
+  {
+    "id": "L273",
+    "at": "2026-12-22T00:39:22+00:00",
+    "done": "2026-12-22T00:39:40+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12796282/fullTextXML",
+    "status": "ok",
+    "bytes": 140738,
+    "digest": "b3ed90ebb988b6e8152d13d0b2ff4245849d9f13a79b33de5e245078938faa42"
+  },
+  {
+    "id": "L274",
+    "at": "2026-12-22T00:39:23+00:00",
+    "done": "2026-12-22T00:39:46+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7288459/fullTextXML",
+    "status": "ok",
+    "bytes": 132078,
+    "digest": "f44e4485c9f85240c0b25218ef7b8188b73538df51b7852fdc351c2996dc54ea"
+  },
+  {
+    "id": "L275",
+    "at": "2026-12-22T00:39:40+00:00",
+    "done": "2026-12-22T00:39:50+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12354827/fullTextXML",
+    "status": "ok",
+    "bytes": 147670,
+    "digest": "07ddf95b1111667d9f0aa24f77f5588c3c4cc001af6dc40a7aa6bf4b092907ff"
+  },
+  {
+    "id": "L276",
+    "at": "2026-12-22T00:39:46+00:00",
+    "done": "2026-12-22T00:39:57+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12711986/fullTextXML",
+    "status": "ok",
+    "bytes": 277362,
+    "digest": "f4800eca7d2454e5747ee98201f238dd1aa37319c8925a7ecd6ecf027c0bf736"
+  },
+  {
+    "id": "L277",
+    "at": "2026-12-22T00:39:50+00:00",
+    "done": "2026-12-22T00:39:53+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10641585/fullTextXML",
+    "status": "ok",
+    "bytes": 56138,
+    "digest": "d6629cf5817841bccd8ff95b9e15372e9b19fc33796ad4065bb040582e64655f"
+  },
+  {
+    "id": "L278",
+    "at": "2026-12-22T00:39:53+00:00",
+    "done": "2026-12-22T00:39:59+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11829438/fullTextXML",
+    "status": "ok",
+    "bytes": 123222,
+    "digest": "a00424268d4d469b64e4a0d54d7664a100f2144ebaa815c40f9504350e7233ba"
+  },
+  {
+    "id": "L279",
+    "at": "2026-12-22T00:39:57+00:00",
+    "done": "2026-12-22T00:40:08+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12081886/fullTextXML",
+    "status": "ok",
+    "bytes": 125429,
+    "digest": "448dcc14c010205ea0737a46c2668093499113fd011f919687e6bc708e4d87f9"
+  },
+  {
+    "id": "L280",
+    "at": "2026-12-22T00:39:59+00:00",
+    "done": "2026-12-22T00:40:02+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10589363/fullTextXML",
+    "status": "ok",
+    "bytes": 93976,
+    "digest": "5843a36b2d4673b614f4239ea401960a40a534532a12f924981096bc346bf3d8"
+  },
+  {
+    "id": "L281",
+    "at": "2026-12-22T00:40:02+00:00",
+    "done": "2026-12-22T00:40:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12639179/fullTextXML",
+    "status": "ok",
+    "bytes": 86463,
+    "digest": "a584cd1badb3d4edab9adef1f16aa251979dd96548bfad983e48d6b28a80089a"
+  },
+  {
+    "id": "L282",
+    "at": "2026-12-22T00:40:08+00:00",
+    "done": "2026-12-22T00:40:19+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4764337/fullTextXML",
+    "status": "ok",
+    "bytes": 92394,
+    "digest": "68f37e50aa784535ef8df00db04ff4f3be7cbe6e7b05905e84aa5b4ec1fb669a"
+  },
+  {
+    "id": "L283",
+    "at": "2026-12-22T00:40:19+00:00",
+    "done": "2026-12-22T00:40:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10206575/fullTextXML",
+    "status": "ok",
+    "bytes": 101492,
+    "digest": "d936aed1b185b4b066114a9217e0f92983ba5064cb37add5291478e7fe4be245"
+  },
+  {
+    "id": "L284",
+    "at": "2026-12-22T00:40:23+00:00",
+    "done": "2026-12-22T00:40:26+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11020762/fullTextXML",
+    "status": "ok",
+    "bytes": 158536,
+    "digest": "4b9026b28220e013bd3cc8c6707c74fde0266ffaaa186b2ff169fc7ee7e4b0c9"
+  },
+  {
+    "id": "L285",
+    "at": "2026-12-22T00:40:26+00:00",
+    "done": "2026-12-22T00:40:58+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11993567/fullTextXML",
+    "status": "ok",
+    "bytes": 118142,
+    "digest": "407f2a38a1d3634efe38f85e8b2db419254b723845dec74ae6f50ea674a7829a"
+  },
+  {
+    "id": "L286",
+    "at": "2026-12-22T00:40:27+00:00",
+    "done": "2026-12-22T00:40:31+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12552304/fullTextXML",
+    "status": "ok",
+    "bytes": 221893,
+    "digest": "724824cf91bf4244c5961e390d0ded6b2fe47bf514d2e5f367f46a4e6e0ae8a2"
+  },
+  {
+    "id": "L287",
+    "at": "2026-12-22T00:40:31+00:00",
+    "done": "2026-12-22T00:40:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12753931/fullTextXML",
+    "status": "ok",
+    "bytes": 238734,
+    "digest": "15a43782c5fe286d90f06fe25dee7489e0544b8bf2eef5bbf9d4f0025be6b236"
+  },
+  {
+    "id": "L288",
+    "at": "2026-12-22T00:40:35+00:00",
+    "done": "2026-12-22T00:40:39+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11349865/fullTextXML",
+    "status": "ok",
+    "bytes": 184791,
+    "digest": "ac2dc0a978825320169a7d564b54c793c50a3c25d54c0f818131374b96f01882"
+  },
+  {
+    "id": "L289",
+    "at": "2026-12-22T00:40:39+00:00",
+    "done": "2026-12-22T00:40:43+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11541371/fullTextXML",
+    "status": "ok",
+    "bytes": 217122,
+    "digest": "75d6c63ba8774136400edd5b680741fa1c006d7cf5a4a6173db263029b8b1b54"
+  },
+  {
+    "id": "L290",
+    "at": "2026-12-22T00:40:43+00:00",
+    "done": "2026-12-22T00:40:47+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6894779/fullTextXML",
+    "status": "ok",
+    "bytes": 145783,
+    "digest": "08bdf82a951492179fc64ad75d04eb9f17c64bee36949c7b612e296dcaeb4a4e"
+  },
+  {
+    "id": "L291",
+    "at": "2026-12-22T00:40:47+00:00",
+    "done": "2026-12-22T00:40:50+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10762379/fullTextXML",
+    "status": "ok",
+    "bytes": 119057,
+    "digest": "f8f6ecd1e33fcd3d0958b6dbca641aca5e9b68b531d3d89f091c7217e1fe1feb"
+  },
+  {
+    "id": "L292",
+    "at": "2026-12-22T00:40:50+00:00",
+    "done": "2026-12-22T00:40:56+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12299355/fullTextXML",
+    "status": "ok",
+    "bytes": 130524,
+    "digest": "85d92473972715bbd90497a915201367f13b1b25c83a1c97e97a69518a4d0649"
+  },
+  {
+    "id": "L293",
+    "at": "2026-12-22T00:40:56+00:00",
+    "done": "2026-12-22T00:41:00+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7064035/fullTextXML",
+    "status": "ok",
+    "bytes": 117940,
+    "digest": "86673ff40f81015c41339f201732715d6327104cb61e6236c13c1879ffadc7b1"
+  },
+  {
+    "id": "L294",
+    "at": "2026-12-22T00:40:58+00:00",
+    "done": "2026-12-22T00:41:01+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10973569/fullTextXML",
+    "status": "ok",
+    "bytes": 69498,
+    "digest": "7024f4182a0492007e134dd63c6359c766a13cd3b77e035e9cc96266e5f8606c"
+  },
+  {
+    "id": "L295",
+    "at": "2026-12-22T00:41:00+00:00",
+    "done": "2026-12-22T00:41:03+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5287482/fullTextXML",
+    "status": "ok",
+    "bytes": 114917,
+    "digest": "c5a8681d6d86040b6b7e3b732621463ea2516cb6864683284f80d7508e573498"
+  },
+  {
+    "id": "L296",
+    "at": "2026-12-22T00:41:01+00:00",
+    "done": "2026-12-22T00:41:05+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9939933/fullTextXML",
+    "status": "ok",
+    "bytes": 261769,
+    "digest": "526c7fc0791a472e70a4dba8b1c1162552df4cd4033b43162a8ae2f3b58f478b"
+  },
+  {
+    "id": "L297",
+    "at": "2026-12-22T00:41:03+00:00",
+    "done": "2026-12-22T00:42:08+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9370941/fullTextXML",
+    "status": "ok",
+    "bytes": 156433,
+    "digest": "1f085994d395c6ac9cb3653b37c0887527e0755651f2876de22f9dae880ae71c"
+  },
+  {
+    "id": "L298",
+    "at": "2026-12-22T00:41:05+00:00",
+    "done": "2026-12-22T00:41:10+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5268347/fullTextXML",
+    "status": "ok",
+    "bytes": 97674,
+    "digest": "56f68f1e39c5668caee9e2995b9d83749a9c247db4c85c13a933b765bd6bec21"
+  },
+  {
+    "id": "L299",
+    "at": "2026-12-22T00:41:10+00:00",
+    "done": "2026-12-22T00:41:15+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10558908/fullTextXML",
+    "status": "ok",
+    "bytes": 134895,
+    "digest": "a166253ca45c1517db532f4f9a0cbc62382ea234023cb850f507f059beb52199"
+  },
+  {
+    "id": "L300",
+    "at": "2026-12-22T00:41:15+00:00",
+    "done": "2026-12-22T00:41:18+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3675545/fullTextXML",
+    "status": "ok",
+    "bytes": 120780,
+    "digest": "6ede74d9c9fe9867afeedc7e1e2769c1196ab7f7b62ed949248c4c42f6826c92"
+  },
+  {
+    "id": "L301",
+    "at": "2026-12-22T00:41:18+00:00",
+    "done": "2026-12-22T00:41:21+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5717671/fullTextXML",
+    "status": "ok",
+    "bytes": 95645,
+    "digest": "dc84b7353f4c5268b59695674ad9e847b17b71b4c5f63c92e3badcadde38d0c5"
+  },
+  {
+    "id": "L302",
+    "at": "2026-12-22T00:41:21+00:00",
+    "done": "2026-12-22T00:41:25+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2722901/fullTextXML",
+    "status": "ok",
+    "bytes": 62614,
+    "digest": "25f0d3ca777eace3a939b436078acff20811521fd5fced4fd974367f4dbd05f2"
+  },
+  {
+    "id": "L303",
+    "at": "2026-12-22T00:41:25+00:00",
+    "done": "2026-12-22T00:41:32+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12441091/fullTextXML",
+    "status": "ok",
+    "bytes": 198141,
+    "digest": "cf7566a4aeaeab67f6053aa13067dca3d49ff5985a188f2fb00f593e97f31574"
+  },
+  {
+    "id": "L304",
+    "at": "2026-12-22T00:41:32+00:00",
+    "done": "2026-12-22T00:41:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12594876/fullTextXML",
+    "status": "ok",
+    "bytes": 161680,
+    "digest": "9ac19bac32515702f258b930222e1e96b52320bf7fc8dc0474a34b10d85873f2"
+  },
+  {
+    "id": "L305",
+    "at": "2026-12-22T00:41:36+00:00",
+    "done": "2026-12-22T00:41:39+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8975943/fullTextXML",
+    "status": "ok",
+    "bytes": 87446,
+    "digest": "3afac7c16744db36b932f2dea1932079a8f8355dfc07ffd04307fc2780b8e03a"
+  },
+  {
+    "id": "L306",
+    "at": "2026-12-22T00:41:39+00:00",
+    "done": "2026-12-22T00:41:43+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4447732/fullTextXML",
+    "status": "ok",
+    "bytes": 142446,
+    "digest": "5a8be42ea44dad71fa2f338efafa040acb924ee44734bb4e8038725a7ca1c60c"
+  },
+  {
+    "id": "L307",
+    "at": "2026-12-22T00:41:43+00:00",
+    "done": "2026-12-22T00:41:47+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12594746/fullTextXML",
+    "status": "ok",
+    "bytes": 251711,
+    "digest": "1ecb14d25592b506e787e4983830a1d2ba46c416d5fefabced10f180f760eea4"
+  },
+  {
+    "id": "L308",
+    "at": "2026-12-22T00:41:47+00:00",
+    "done": "2026-12-22T00:41:51+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9509366/fullTextXML",
+    "status": "ok",
+    "bytes": 87395,
+    "digest": "22212d74be386619d5ae29a3c16449b3896af326a06df9cfab5387806d58862a"
+  },
+  {
+    "id": "L309",
+    "at": "2026-12-22T00:41:51+00:00",
+    "done": "2026-12-22T00:42:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11089369/fullTextXML",
+    "status": "ok",
+    "bytes": 176243,
+    "digest": "52336f637e230f51bdd0a3dc3e5baa95f6040ef6c5d61c3b574c7a2a8c7e6a76"
+  },
+  {
+    "id": "L310",
+    "at": "2026-12-22T00:42:08+00:00",
+    "done": "2026-12-22T00:42:11+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7262415/fullTextXML",
+    "status": "ok",
+    "bytes": 42618,
+    "digest": "2695ddbecd0a81b963b3d6ccf3dbf98d5062f94d356a586d2979561f5a825dce"
+  },
+  {
+    "id": "L311",
+    "at": "2026-12-22T00:42:11+00:00",
+    "done": "2026-12-22T00:42:15+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7001943/fullTextXML",
+    "status": "ok",
+    "bytes": 186517,
+    "digest": "436ad794d489fe1778e053c974130174b36baf6306ee77ba367967d2f907dade"
+  },
+  {
+    "id": "L312",
+    "at": "2026-12-22T00:42:15+00:00",
+    "done": "2026-12-22T00:42:19+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12816714/fullTextXML",
+    "status": "ok",
+    "bytes": 98104,
+    "digest": "e0db73a89cf40c7d24dad756e0236ed8ebb6d6f1a4db67ab823d7ba55d7345d6"
+  },
+  {
+    "id": "L313",
+    "at": "2026-12-22T00:42:19+00:00",
+    "done": "2026-12-22T00:42:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12043153/fullTextXML",
+    "status": "ok",
+    "bytes": 213200,
+    "digest": "49173e42da412befada8425238bd97b1ef70f16d401f6184a5b7ef02b51984d5"
+  },
+  {
+    "id": "L314",
+    "at": "2026-12-22T00:42:23+00:00",
+    "done": "2026-12-22T00:42:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7560017/fullTextXML",
+    "status": "ok",
+    "bytes": 181866,
+    "digest": "d8a0519f8f273b1b2d6cfb986befc655e6ad643547118598d0c4236e67e8f5ad"
+  },
+  {
+    "id": "L315",
+    "at": "2026-12-22T00:42:23+00:00",
+    "done": "2026-12-22T00:42:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6044539/fullTextXML",
+    "status": "ok",
+    "bytes": 178151,
+    "digest": "97952a37f061ef8a18407259a274a64ff0cef5e30f0bfa706d0b34418420fcd8"
+  },
+  {
+    "id": "L316",
+    "at": "2026-12-22T00:42:27+00:00",
+    "done": "2026-12-22T00:42:31+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10472002/fullTextXML",
+    "status": "ok",
+    "bytes": 196047,
+    "digest": "dcee29281373790273e350fcaf91323b8774e16fb5f9f9f09c4ab21f86a8e7a6"
+  },
+  {
+    "id": "L317",
+    "at": "2026-12-22T00:42:27+00:00",
+    "done": "2026-12-22T00:42:30+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10170121/fullTextXML",
+    "status": "ok",
+    "bytes": 132382,
+    "digest": "dbab8cbf46f0fbd19f0d550dba10b461f9463015bee77195afbe3837efedc00d"
+  },
+  {
+    "id": "L318",
+    "at": "2026-12-22T00:42:30+00:00",
+    "done": "2026-12-22T00:42:34+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6454099/fullTextXML",
+    "status": "ok",
+    "bytes": 47138,
+    "digest": "2ff4bf1055bd7cf30dac3ae19dc741fe700b46d10bf6a6152814eba8c9553fa0"
+  },
+  {
+    "id": "L319",
+    "at": "2026-12-22T00:42:31+00:00",
+    "done": "2026-12-22T00:43:09+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7035871/fullTextXML",
+    "status": "ok",
+    "bytes": 112289,
+    "digest": "c72dd9af06db8bcdf5930f77fd54bed4652a3147a619ac72c27e1dcc9d42106e"
+  },
+  {
+    "id": "L320",
+    "at": "2026-12-22T00:42:34+00:00",
+    "done": "2026-12-22T00:43:11+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6466230/fullTextXML",
+    "status": "ok",
+    "bytes": 124417,
+    "digest": "036043c0b127c9a40ebc78098d09c76c3e8c0a69696d61b29cfcdb8d66e792e3"
+  },
+  {
+    "id": "L321",
+    "at": "2026-12-22T00:43:09+00:00",
+    "done": "2026-12-22T00:43:19+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12284198/fullTextXML",
+    "status": "ok",
+    "bytes": 164456,
+    "digest": "396f4f9b95303e0e03c25b43f2bf90fb431ad668ff54a694a72701e32229fe6a"
+  },
+  {
+    "id": "L322",
+    "at": "2026-12-22T00:43:11+00:00",
+    "done": "2026-12-22T00:43:20+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6479096/fullTextXML",
+    "status": "ok",
+    "bytes": 75326,
+    "digest": "98ba290dca5e8a4d940a14e0ac64642091de0845aa4b645cd10af1d6553be921"
+  },
+  {
+    "id": "L323",
+    "at": "2026-12-22T00:43:19+00:00",
+    "done": "2026-12-22T00:43:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9897520/fullTextXML",
+    "status": "ok",
+    "bytes": 125034,
+    "digest": "362790fe24b2c487a6e73cd3173ff2af04463dada61a4aa0598da309fbd3b8c2"
+  },
+  {
+    "id": "L324",
+    "at": "2026-12-22T00:43:20+00:00",
+    "done": "2026-12-22T00:43:30+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9695710/fullTextXML",
+    "status": "ok",
+    "bytes": 152399,
+    "digest": "2fb47f148b502e9ef6441a0a1efc0515f5692a988bc4ac6b999d388bd4f554c7"
+  },
+  {
+    "id": "L325",
+    "at": "2026-12-22T00:43:27+00:00",
+    "done": "2026-12-22T00:43:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9268769/fullTextXML",
+    "status": "ok",
+    "bytes": 210313,
+    "digest": "fa8db372943fe0cd4a16be9f3c0a06e3fb6cfe843b34d6a240313c0cbf891df1"
+  },
+  {
+    "id": "L326",
+    "at": "2026-12-22T00:43:30+00:00",
+    "done": "2026-12-22T00:43:34+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12820123/fullTextXML",
+    "status": "ok",
+    "bytes": 108117,
+    "digest": "9fd7a7d0bea92eddc6249ab294be31d7eea5c9a961f95cd5ce1fe17edab65534"
+  },
+  {
+    "id": "L327",
+    "at": "2026-12-22T00:43:34+00:00",
+    "done": "2026-12-22T00:43:45+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6922392/fullTextXML",
+    "status": "ok",
+    "bytes": 189513,
+    "digest": "9f1a23091183582bb4995da53b2a61afbeba5339463adf310a86aff5829c798a"
+  },
+  {
+    "id": "L328",
+    "at": "2026-12-22T00:43:38+00:00",
+    "done": "2026-12-22T00:43:48+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11334619/fullTextXML",
+    "status": "ok",
+    "bytes": 207543,
+    "digest": "3f850e14aefe3d4164af8e0585a259c789658076be7585ce540a5cad9acac1a8"
+  },
+  {
+    "id": "L329",
+    "at": "2026-12-22T00:43:45+00:00",
+    "done": "2026-12-22T00:43:52+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11535353/fullTextXML",
+    "status": "ok",
+    "bytes": 122502,
+    "digest": "84c3bf1653c280edf16fa82be734fe63fbce2ac5a9b49b4afc4080803db0ce6f"
+  },
+  {
+    "id": "L330",
+    "at": "2026-12-22T00:43:48+00:00",
+    "done": "2026-12-22T00:43:52+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11762839/fullTextXML",
+    "status": "ok",
+    "bytes": 159376,
+    "digest": "eabddc21fe587674324bd97948f8ccf61550d693e89622ceb2dd6fb59f7b2e1a"
+  },
+  {
+    "id": "L331",
+    "at": "2026-12-22T00:43:52+00:00",
+    "done": "2026-12-22T00:44:01+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10117385/fullTextXML",
+    "status": "ok",
+    "bytes": 112091,
+    "digest": "3612a42744bf2ec7a4b66ad4113c135cafa073646300e853b87ab11277f70d01"
+  },
+  {
+    "id": "L332",
+    "at": "2026-12-22T00:43:52+00:00",
+    "done": "2026-12-22T00:44:08+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6814064/fullTextXML",
+    "status": "ok",
+    "bytes": 165436,
+    "digest": "a4b4ca492abb4733e7bcc99d9a545f3b28be917aacb25ba9f99e7160d5a9e8a7"
+  },
+  {
+    "id": "L333",
+    "at": "2026-12-22T00:44:01+00:00",
+    "done": "2026-12-22T00:44:04+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11869009/fullTextXML",
+    "status": "ok",
+    "bytes": 128225,
+    "digest": "51aa968e36ca193cf2856dc395434ad2ee282ed5f57403c9e6b62a0e9ac78601"
+  },
+  {
+    "id": "L334",
+    "at": "2026-12-22T00:44:04+00:00",
+    "done": "2026-12-22T00:44:12+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12319109/fullTextXML",
+    "status": "ok",
+    "bytes": 176846,
+    "digest": "64217ea2c2ebfd12820dbfda3123a89026e133cfe6b2bf205057c72d30360e63"
+  },
+  {
+    "id": "L335",
+    "at": "2026-12-22T00:44:08+00:00",
+    "done": "2026-12-22T00:44:15+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10716785/fullTextXML",
+    "status": "ok",
+    "bytes": 114284,
+    "digest": "ef6914423f59451a2fcfa17de5fd3bc6de8209852c5b2026e59ce73e40ac2f2f"
+  },
+  {
+    "id": "L336",
+    "at": "2026-12-22T00:44:12+00:00",
+    "done": "2026-12-22T00:44:24+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4428029/fullTextXML",
+    "status": "ok",
+    "bytes": 92165,
+    "digest": "67191e9e1fdae96a60ca64230991814954922e082e432e8f9134a9a9fdb86d86"
+  },
+  {
+    "id": "L337",
+    "at": "2026-12-22T00:44:15+00:00",
+    "done": "2026-12-22T00:44:29+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5824458/fullTextXML",
+    "status": "ok",
+    "bytes": 194037,
+    "digest": "b4e6fea5ad58f5451d328668cc6431e3e99d7ebc2bc53394568445a9ee2f558e"
+  },
+  {
+    "id": "L338",
+    "at": "2026-12-22T00:44:24+00:00",
+    "done": "2026-12-22T00:44:34+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7712113/fullTextXML",
+    "status": "ok",
+    "bytes": 214323,
+    "digest": "6dc45bef2175514ca0fe4ac7f3570d02a0d3e1ae99b97e378c218b6ecc115992"
+  },
+  {
+    "id": "L339",
+    "at": "2026-12-22T00:44:29+00:00",
+    "done": "2026-12-22T00:44:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4986346/fullTextXML",
+    "status": "ok",
+    "bytes": 169357,
+    "digest": "49c0082565888941f6fefb2185e0e3e78c313bf885be87afa276a960286fbb70"
+  },
+  {
+    "id": "L340",
+    "at": "2026-12-22T00:44:34+00:00",
+    "done": "2026-12-22T00:44:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11546790/fullTextXML",
+    "status": "ok",
+    "bytes": 54847,
+    "digest": "532c7c43afa68c83fa1df1c4f5a8ae83a2718b3b0df59649107074125389fe45"
+  },
+  {
+    "id": "L341",
+    "at": "2026-12-22T00:44:35+00:00",
+    "done": "2026-12-22T00:44:41+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11372823/fullTextXML",
+    "status": "ok",
+    "bytes": 118942,
+    "digest": "0ff5f0db9b89a28750f35f58cc3acd05969a7081c6d4573bf4882286466ed345"
+  },
+  {
+    "id": "L342",
+    "at": "2026-12-22T00:44:38+00:00",
+    "done": "2026-12-22T00:44:49+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8545689/fullTextXML",
+    "status": "ok",
+    "bytes": 75731,
+    "digest": "6c06b5ced87c6785d4ae7ded1555a9fe1f0d60fcbffb16f8c56a80baf930f3f2"
+  },
+  {
+    "id": "L343",
+    "at": "2026-12-22T00:44:41+00:00",
+    "done": "2026-12-22T00:44:50+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10415667/fullTextXML",
+    "status": "ok",
+    "bytes": 154677,
+    "digest": "4aacb76b2e3eae8e3a610e31dd4069d544f84b6e78f51cd83e4894c0882fd5e0"
+  },
+  {
+    "id": "L344",
+    "at": "2026-12-22T00:44:49+00:00",
+    "done": "2026-12-22T00:44:54+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5020581/fullTextXML",
+    "status": "ok",
+    "bytes": 231168,
+    "digest": "95b2f90602b11aef9d87db6eae7412ec0a684bb8ad7f984ccda71ad7c9c55796"
+  },
+  {
+    "id": "L345",
+    "at": "2026-12-22T00:44:50+00:00",
+    "done": "2026-12-22T00:44:54+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11804876/fullTextXML",
+    "status": "ok",
+    "bytes": 123443,
+    "digest": "c044c51bbd1a2e4644372e44ed1259e914337d72b7ced046a644f0700c686f98"
+  },
+  {
+    "id": "L346",
+    "at": "2026-12-22T00:44:54+00:00",
+    "done": "2026-12-22T00:44:57+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8440582/fullTextXML",
+    "status": "ok",
+    "bytes": 88841,
+    "digest": "067bc130a24e99df985022a5abdc49d13ef94f063c047acb86526cb1cd64a933"
+  },
+  {
+    "id": "L347",
+    "at": "2026-12-22T00:44:54+00:00",
+    "done": "2026-12-22T00:45:02+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6171885/fullTextXML",
+    "status": "ok",
+    "bytes": 143371,
+    "digest": "9bda3f31c8e5b377af477181e7e4ff869b529cab69a978a3a776ee3b9543591e"
+  },
+  {
+    "id": "L348",
+    "at": "2026-12-22T00:44:57+00:00",
+    "done": "2026-12-22T00:45:06+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11928614/fullTextXML",
+    "status": "ok",
+    "bytes": 121409,
+    "digest": "9bff27c245c4eb5c21e40b035d3e1b79be9609065af5f88dfe7480f53a2c9ecc"
+  },
+  {
+    "id": "L349",
+    "at": "2026-12-22T00:45:02+00:00",
+    "done": "2026-12-22T00:45:11+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11436679/fullTextXML",
+    "status": "ok",
+    "bytes": 241914,
+    "digest": "37496f04ad744353d215e6b7526d34dc63be992c8626a0eaf8f83f8eb8096381"
+  },
+  {
+    "id": "L350",
+    "at": "2026-12-22T00:45:06+00:00",
+    "done": "2026-12-22T00:45:20+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7762557/fullTextXML",
+    "status": "ok",
+    "bytes": 203024,
+    "digest": "332cf67eba09ea4cd412547969bd669c1737435ad29eceaae802403da0cebea5"
+  },
+  {
+    "id": "L351",
+    "at": "2026-12-22T00:45:11+00:00",
+    "done": "2026-12-22T00:45:27+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8189459/fullTextXML",
+    "status": "ok",
+    "bytes": 228518,
+    "digest": "0c64f2b5beb7b3db22551d99b9ba26356a31465e8308c4df65c567c9bf8a0513"
+  },
+  {
+    "id": "L352",
+    "at": "2026-12-22T00:45:20+00:00",
+    "done": "2026-12-22T00:45:24+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11782958/fullTextXML",
+    "status": "ok",
+    "bytes": 179670,
+    "digest": "783f0e529a91846d9c5171248a3972ede8cde715f3ee7ce8e6599e9e0e043823"
+  },
+  {
+    "id": "L353",
+    "at": "2026-12-22T00:45:24+00:00",
+    "done": "2026-12-22T00:45:41+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6988483/fullTextXML",
+    "status": "ok",
+    "bytes": 145351,
+    "digest": "f5a396265868c361a4cba563622fe3ec062ffb791423ea8a7375aea70ce8ad9e"
+  },
+  {
+    "id": "L354",
+    "at": "2026-12-22T00:45:27+00:00",
+    "done": "2026-12-22T00:45:35+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12056200/fullTextXML",
+    "status": "ok",
+    "bytes": 67733,
+    "digest": "910d6849a5fd8c73fdd4d739d93be08c8b2d8fcf81b80c2edbf79ae63f03788c"
+  },
+  {
+    "id": "L355",
+    "at": "2026-12-22T00:45:35+00:00",
+    "done": "2026-12-22T00:45:40+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10638604/fullTextXML",
+    "status": "ok",
+    "bytes": 201617,
+    "digest": "e5c45e889675b3cd0a3c1fbaff5003f7e7833137205a9cdebb485bb3ec7cbd9b"
+  },
+  {
+    "id": "L356",
+    "at": "2026-12-22T00:45:40+00:00",
+    "done": "2026-12-22T00:45:44+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3900690/fullTextXML",
+    "status": "ok",
+    "bytes": 135922,
+    "digest": "24ac6fc35c933238a62e7308db19b533aed7a70810e19dc29e80769fae6da7e4"
+  },
+  {
+    "id": "L357",
+    "at": "2026-12-22T00:45:41+00:00",
+    "done": "2026-12-22T00:45:57+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10404682/fullTextXML",
+    "status": "ok",
+    "bytes": 150815,
+    "digest": "aaaee5bc2f8b806e208b47119b89d6de328bf171ce93b248725e86dd68432a66"
+  },
+  {
+    "id": "L358",
+    "at": "2026-12-22T00:45:44+00:00",
+    "done": "2026-12-22T00:45:48+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10755273/fullTextXML",
+    "status": "ok",
+    "bytes": 170309,
+    "digest": "76bbfa690c2cf654ca6bcbc1a3b33cf434bc0e3358b2d079440bd494d3c2cde1"
+  },
+  {
+    "id": "L359",
+    "at": "2026-12-22T00:45:48+00:00",
+    "done": "2026-12-22T00:45:52+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3927500/fullTextXML",
+    "status": "ok",
+    "bytes": 139738,
+    "digest": "518db6bd588febdfdcd3edc666eb5350ad3c08d3490426147924bb3c64105e4a"
+  },
+  {
+    "id": "L360",
+    "at": "2026-12-22T00:45:52+00:00",
+    "done": "2026-12-22T00:45:56+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12530554/fullTextXML",
+    "status": "ok",
+    "bytes": 178266,
+    "digest": "b3b961cfd8e53b5f9dd4a79b41e4d5af1a71791ac048769525e6401005548d8b"
+  },
+  {
+    "id": "L361",
+    "at": "2026-12-22T00:45:56+00:00",
+    "done": "2026-12-22T00:46:15+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8618191/fullTextXML",
+    "status": "ok",
+    "bytes": 108593,
+    "digest": "1f33645594de79ae4d48c8aea639754967e96a92172b652084a739f5a0185ded"
+  },
+  {
+    "id": "L362",
+    "at": "2026-12-22T00:45:57+00:00",
+    "done": "2026-12-22T00:46:01+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11861280/fullTextXML",
+    "status": "ok",
+    "bytes": 195058,
+    "digest": "420d88ad24739ac90e7991cc3b9b4a9fa2bf1705ec71a31e2f78762ee1f973a3"
+  },
+  {
+    "id": "L363",
+    "at": "2026-12-22T00:46:01+00:00",
+    "done": "2026-12-22T00:46:04+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6720620/fullTextXML",
+    "status": "ok",
+    "bytes": 109545,
+    "digest": "83d9d93420d69877c479afb1bc67f81bf4eea99e0be85956bb1a7d4392cf8a47"
+  },
+  {
+    "id": "L364",
+    "at": "2026-12-22T00:46:04+00:00",
+    "done": "2026-12-22T00:46:08+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10049981/fullTextXML",
+    "status": "ok",
+    "bytes": 115214,
+    "digest": "73363503c5a296f42452837a67cc16981b5bf36f6539af650c6be2a0bbf71c5f"
+  },
+  {
+    "id": "L365",
+    "at": "2026-12-22T00:46:08+00:00",
+    "done": "2026-12-22T00:46:11+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3280833/fullTextXML",
+    "status": "ok",
+    "bytes": 67559,
+    "digest": "68236905ea8f4286544d5927cbb50c32d92d7d7492ec7437615fd5b414300a1f"
+  },
+  {
+    "id": "L366",
+    "at": "2026-12-22T00:46:11+00:00",
+    "done": "2026-12-22T00:46:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8603027/fullTextXML",
+    "status": "ok",
+    "bytes": 199906,
+    "digest": "f73494974ffd72b11299af9b5d31b7778a8b2c432ccab364816188708a2bbbfd"
+  },
+  {
+    "id": "L367",
+    "at": "2026-12-22T00:46:15+00:00",
+    "done": "2026-12-22T00:46:19+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8321049/fullTextXML",
+    "status": "ok",
+    "bytes": 238120,
+    "digest": "fff5d8be6a0499f94ded9fc018149ef302a84e4c4f55fc72813e12e33a06b136"
+  },
+  {
+    "id": "L368",
+    "at": "2026-12-22T00:46:19+00:00",
+    "done": "2026-12-22T00:46:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8329934/fullTextXML",
+    "status": "ok",
+    "bytes": 139196,
+    "digest": "faf6dde040bf7e9dfa82f5582e16f522a1d9a618bcac643a2f52ef26f8a67a7e"
+  },
+  {
+    "id": "L369",
+    "at": "2026-12-22T00:46:23+00:00",
+    "done": "2026-12-22T00:46:26+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11648187/fullTextXML",
+    "status": "ok",
+    "bytes": 46623,
+    "digest": "f67cdd8bd4dd6a3d95ebfe2a81192de1f6851b155a4ab3d00cd1ddeb57cb7b9e"
+  },
+  {
+    "id": "L370",
+    "at": "2026-12-22T00:46:23+00:00",
+    "done": "2026-12-22T00:46:33+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4303930/fullTextXML",
+    "status": "ok",
+    "bytes": 159909,
+    "digest": "10f3835a48ca5614d6bfb08a247f61bee6f26b2de523fee3073ad04fbc3b7196"
+  },
+  {
+    "id": "L371",
+    "at": "2026-12-22T00:46:26+00:00",
+    "done": "2026-12-22T00:46:30+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5834460/fullTextXML",
+    "status": "ok",
+    "bytes": 78135,
+    "digest": "12606c2e2e4df73d4e04ddf273c201633cc1e62cb4b9d0ce6140782c0cb699fd"
+  },
+  {
+    "id": "L372",
+    "at": "2026-12-22T00:46:30+00:00",
+    "done": "2026-12-22T00:46:45+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10174567/fullTextXML",
+    "status": "ok",
+    "bytes": 157253,
+    "digest": "48d17bff954e6f59b2466ff63ef1fd26f817821331a7cf09b276fdfaf47da417"
+  },
+  {
+    "id": "L373",
+    "at": "2026-12-22T00:46:33+00:00",
+    "done": "2026-12-22T00:46:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12394559/fullTextXML",
+    "status": "ok",
+    "bytes": 147413,
+    "digest": "30b538fa58026a18e3f733c8442595e3f6c9add735f5a68ed5c370d7e6e1d431"
+  },
+  {
+    "id": "L374",
+    "at": "2026-12-22T00:46:36+00:00",
+    "done": "2026-12-22T00:46:54+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12378196/fullTextXML",
+    "status": "ok",
+    "bytes": 130868,
+    "digest": "abf3c359ad8818e551291e14313156960735e36040d30d270e6f4cc8db01e2b2"
+  },
+  {
+    "id": "L375",
+    "at": "2026-12-22T00:46:45+00:00",
+    "done": "2026-12-22T00:46:49+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12457501/fullTextXML",
+    "status": "ok",
+    "bytes": 113914,
+    "digest": "b0bcaa21f8549d828605d827297bfb153f3abb0d3990a0c6100858b0a10e3a04"
+  },
+  {
+    "id": "L376",
+    "at": "2026-12-22T00:46:49+00:00",
+    "done": "2026-12-22T00:46:54+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8720888/fullTextXML",
+    "status": "ok",
+    "bytes": 41588,
+    "digest": "a6fe2b960cdc73ef2fe11e66319463a4b92de6b770b91269b5d629085dae6633"
+  },
+  {
+    "id": "L377",
+    "at": "2026-12-22T00:46:54+00:00",
+    "done": "2026-12-22T00:46:57+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7613398/fullTextXML",
+    "status": "ok",
+    "bytes": 252901,
+    "digest": "2247aa39fd29b4352645ebaf0b9196ba508ab68062e39373dc1c0d604d000875"
+  },
+  {
+    "id": "L378",
+    "at": "2026-12-22T00:46:54+00:00",
+    "done": "2026-12-22T00:47:02+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6535582/fullTextXML",
+    "status": "ok",
+    "bytes": 166965,
+    "digest": "8bc12f48caa9582ddcd66073a49e4246459980dbba6de5e029f8d3d8f3b95efe"
+  },
+  {
+    "id": "L379",
+    "at": "2026-12-22T00:46:57+00:00",
+    "done": "2026-12-22T00:47:01+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12394652/fullTextXML",
+    "status": "ok",
+    "bytes": 102480,
+    "digest": "b8097b9fe32b79e60494cb2f650eef1d462b77cc6a8e8f988eb3ae970c01c4f5"
+  },
+  {
+    "id": "L380",
+    "at": "2026-12-22T00:47:01+00:00",
+    "done": "2026-12-22T00:47:09+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12430435/fullTextXML",
+    "status": "ok",
+    "bytes": 185541,
+    "digest": "5c9281ff2abaaa8cb820dc7ff3cc09212c8105bea67af6681a1b3357533496ab"
+  },
+  {
+    "id": "L381",
+    "at": "2026-12-22T00:47:02+00:00",
+    "done": "2026-12-22T00:47:34+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4928341/fullTextXML",
+    "status": "ok",
+    "bytes": 107428,
+    "digest": "cf52016e7ad2b18e4b92f516db38eacfaabb371cf1cf5507442432940825939b"
+  },
+  {
+    "id": "L382",
+    "at": "2026-12-22T00:47:09+00:00",
+    "done": "2026-12-22T00:47:12+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6105204/fullTextXML",
+    "status": "ok",
+    "bytes": 156535,
+    "digest": "73e00f033636cd2ab97dd23ee4b6f0082cabd91edede3b92df398c831724a6df"
+  },
+  {
+    "id": "L383",
+    "at": "2026-12-22T00:47:12+00:00",
+    "done": "2026-12-22T00:47:16+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11650950/fullTextXML",
+    "status": "ok",
+    "bytes": 224132,
+    "digest": "5ac645f770e53262a8c1972dbe2ae765dafde7544c7eb1aff695ff3b30ced59e"
+  },
+  {
+    "id": "L384",
+    "at": "2026-12-22T00:47:16+00:00",
+    "done": "2026-12-22T00:47:21+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7032735/fullTextXML",
+    "status": "ok",
+    "bytes": 206871,
+    "digest": "d2d540f51c73168845b953c48d5593765fcb24b62690864bd34c6d59c319d014"
+  },
+  {
+    "id": "L385",
+    "at": "2026-12-22T00:47:21+00:00",
+    "done": "2026-12-22T00:47:25+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11292265/fullTextXML",
+    "status": "ok",
+    "bytes": 144091,
+    "digest": "988c297b0d51ca7642babf19e1131ddfd5b73e864bfbdd718485f501588ec2b0"
+  },
+  {
+    "id": "L386",
+    "at": "2026-12-22T00:47:25+00:00",
+    "done": "2026-12-22T00:47:29+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12259746/fullTextXML",
+    "status": "ok",
+    "bytes": 275416,
+    "digest": "0be53704e3ecf9278dc43e761f007bcf103932078d9dd189e9c509290c37c97d"
+  },
+  {
+    "id": "L387",
+    "at": "2026-12-22T00:47:29+00:00",
+    "done": "2026-12-22T00:47:33+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10522741/fullTextXML",
+    "status": "ok",
+    "bytes": 100453,
+    "digest": "6dfa48c151b2f1c2a8d4207195bc81743692cedfdd5746db1e6b581728241c00"
+  },
+  {
+    "id": "L388",
+    "at": "2026-12-22T00:47:33+00:00",
+    "done": "2026-12-22T00:47:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12722746/fullTextXML",
+    "status": "ok",
+    "bytes": 141765,
+    "digest": "72b734b184e546fe2257d306c3518acbe4e433d720c22bedaccf03fa9b524d81"
+  },
+  {
+    "id": "L389",
+    "at": "2026-12-22T00:47:34+00:00",
+    "done": "2026-12-22T00:47:38+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12370968/fullTextXML",
+    "status": "ok",
+    "bytes": 129844,
+    "digest": "11d5fe02e5c199fa20ff50dff40830999bc9f260ea8f5e75dddd9d3bbe8514c9"
+  },
+  {
+    "id": "L390",
+    "at": "2026-12-22T00:47:36+00:00",
+    "done": "2026-12-22T00:47:39+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11041907/fullTextXML",
+    "status": "ok",
+    "bytes": 61529,
+    "digest": "87834490543188b450af2dcce08a85f50cd006771265092f7bf016e68ae9db2c"
+  },
+  {
+    "id": "L391",
+    "at": "2026-12-22T00:47:38+00:00",
+    "done": "2026-12-22T00:47:42+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6084292/fullTextXML",
+    "status": "ok",
+    "bytes": 171428,
+    "digest": "ed7228cec0f6ee0ee7a14f5f49291bc3560e3935f9a0dc9e89c1d9eec9bad60a"
+  },
+  {
+    "id": "L392",
+    "at": "2026-12-22T00:47:39+00:00",
+    "done": "2026-12-22T00:47:43+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9269704/fullTextXML",
+    "status": "ok",
+    "bytes": 132286,
+    "digest": "cac3fc2ec96d0ba9de57e09e5b83d4b3ab458a82bec1154461631fce8e2d3306"
+  },
+  {
+    "id": "L393",
+    "at": "2026-12-22T00:47:42+00:00",
+    "done": "2026-12-22T00:47:46+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9609143/fullTextXML",
+    "status": "ok",
+    "bytes": 153624,
+    "digest": "1c9cf16977ea7242e539a5a6a6b4b147abf85078048f7e776cb65ece5dec969d"
+  },
+  {
+    "id": "L394",
+    "at": "2026-12-22T00:47:43+00:00",
+    "done": "2026-12-22T00:47:46+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6264080/fullTextXML",
+    "status": "ok",
+    "bytes": 153420,
+    "digest": "13ebf397bfdfd3697cc0c0e67a64756d519793cc27de406d49bbf97d27b8e460"
+  },
+  {
+    "id": "L395",
+    "at": "2026-12-22T00:47:46+00:00",
+    "done": "2026-12-22T00:47:49+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7294740/fullTextXML",
+    "status": "ok",
+    "bytes": 165511,
+    "digest": "2f5cf92f62932319664803af9d7d2a8aa0b5d391a8ad8a461569845e30bedb9f"
+  },
+  {
+    "id": "L396",
+    "at": "2026-12-22T00:47:46+00:00",
+    "done": "2026-12-22T00:48:18+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9853425/fullTextXML",
+    "status": "ok",
+    "bytes": 175646,
+    "digest": "07d3d51e575a8d0de85eebacd3a17075bbf535374c1f008ea86fde88db38e849"
+  },
+  {
+    "id": "L397",
+    "at": "2026-12-22T00:47:49+00:00",
+    "done": "2026-12-22T00:47:53+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9942242/fullTextXML",
+    "status": "ok",
+    "bytes": 131470,
+    "digest": "5ce1de585a4fb4c7d60b9c307f49dcb7d7f2889082380a07ee047a1147b8b604"
+  },
+  {
+    "id": "L398",
+    "at": "2026-12-22T00:47:53+00:00",
+    "done": "2026-12-22T00:47:57+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2949750/fullTextXML",
+    "status": "ok",
+    "bytes": 96035,
+    "digest": "e2d5c1a00c2577a17b1c3d668a468137ebf9ab7972354bba3d3ac120f2009041"
+  },
+  {
+    "id": "L399",
+    "at": "2026-12-22T00:47:57+00:00",
+    "done": "2026-12-22T00:48:01+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11205200/fullTextXML",
+    "status": "ok",
+    "bytes": 251842,
+    "digest": "3cd349b23061acc76db2177529682950914fcc5e3702c90fd55b84135ba02f1e"
+  },
+  {
+    "id": "L400",
+    "at": "2026-12-22T00:48:01+00:00",
+    "done": "2026-12-22T00:48:05+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12789423/fullTextXML",
+    "status": "ok",
+    "bytes": 174236,
+    "digest": "b8148e8670c56f2d5ddfeffbd7e03221465cf917d9e73251a5d23cdf5d69c006"
+  },
+  {
+    "id": "L401",
+    "at": "2026-12-22T00:48:05+00:00",
+    "done": "2026-12-22T00:48:08+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8441168/fullTextXML",
+    "status": "ok",
+    "bytes": 111115,
+    "digest": "b7390bd161895ae482c3331fde04e9bbfb5d7011e49e8f1f5c262582e148a01d"
+  },
+  {
+    "id": "L402",
+    "at": "2026-12-22T00:48:08+00:00",
+    "done": "2026-12-22T00:48:40+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5796274/fullTextXML",
+    "status": "ok",
+    "bytes": 132532,
+    "digest": "a8a27629173b670a7749389f9634ee5def75afcb8db9fa163c4241e6cd72af85"
+  },
+  {
+    "id": "L403",
+    "at": "2026-12-22T00:48:18+00:00",
+    "done": "2026-12-22T00:48:22+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8877395/fullTextXML",
+    "status": "ok",
+    "bytes": 188701,
+    "digest": "2dfe3cce46121f4080ef49674af8ba00c5f7b5922bb09bb9359a1f94f885a98f"
+  },
+  {
+    "id": "L404",
+    "at": "2026-12-22T00:48:22+00:00",
+    "done": "2026-12-22T00:48:26+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9098095/fullTextXML",
+    "status": "ok",
+    "bytes": 246905,
+    "digest": "56ece2162f2fb5aa00a81610da32ee367cea92d1d64d098696844c8d90725190"
+  },
+  {
+    "id": "L405",
+    "at": "2026-12-22T00:48:26+00:00",
+    "done": "2026-12-22T00:48:29+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3981667/fullTextXML",
+    "status": "ok",
+    "bytes": 110321,
+    "digest": "ae3520b741fc6f2f6be509fd8258472cbc2776b18132aef7bcf71504a8b71b86"
+  },
+  {
+    "id": "L406",
+    "at": "2026-12-22T00:48:29+00:00",
+    "done": "2026-12-22T00:48:33+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9816458/fullTextXML",
+    "status": "ok",
+    "bytes": 101209,
+    "digest": "4aa85719dcabf549de61c6617fe3c221c3286495d4450e22f4172c3bf04d2e8a"
+  },
+  {
+    "id": "L407",
+    "at": "2026-12-22T00:48:33+00:00",
+    "done": "2026-12-22T00:48:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5375723/fullTextXML",
+    "status": "ok",
+    "bytes": 156625,
+    "digest": "df56a2f2e3bd7f6246541f30d7714f27d9d2e344e7bbc3935b00b247ead003d6"
+  },
+  {
+    "id": "L408",
+    "at": "2026-12-22T00:48:36+00:00",
+    "done": "2026-12-22T00:48:40+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9124063/fullTextXML",
+    "status": "ok",
+    "bytes": 206461,
+    "digest": "9f24c6a322be07d06de2d3b70641055f421f359216d005bf25cc9572983fe1f5"
+  },
+  {
+    "id": "L409",
+    "at": "2026-12-22T00:48:40+00:00",
+    "done": "2026-12-22T00:48:44+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6431549/fullTextXML",
+    "status": "ok",
+    "bytes": 176854,
+    "digest": "447f8f8dbc76bef5596cff3b73d3882e6280c3d4ff941c60c93780e57224b854"
+  },
+  {
+    "id": "L410",
+    "at": "2026-12-22T00:48:40+00:00",
+    "done": "2026-12-22T00:48:43+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5374709/fullTextXML",
+    "status": "ok",
+    "bytes": 74965,
+    "digest": "683e29999c9cbb05e254362cec4a28322ac87b1371e8cbb7fb373e3625e0cece"
+  },
+  {
+    "id": "L411",
+    "at": "2026-12-22T00:48:43+00:00",
+    "done": "2026-12-22T00:48:47+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11634896/fullTextXML",
+    "status": "ok",
+    "bytes": 183089,
+    "digest": "963840bcea15cc4dbad5c893c5684777a90ca5b42ae663fb80d0f338900f3cb4"
+  },
+  {
+    "id": "L412",
+    "at": "2026-12-22T00:48:44+00:00",
+    "done": "2026-12-22T00:48:48+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12457642/fullTextXML",
+    "status": "ok",
+    "bytes": 370071,
+    "digest": "551d80669037b47b8c0574a0d367951fdc0bc49dd74d734d1cf7d329f59f3f05"
+  },
+  {
+    "id": "L413",
+    "at": "2026-12-22T00:48:47+00:00",
+    "done": "2026-12-22T00:49:19+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6363750/fullTextXML",
+    "status": "ok",
+    "bytes": 149979,
+    "digest": "fc7f14e9d663bceb910e590d34cdcf4cc981a9886ba0796947dc0ccee8bb2608"
+  },
+  {
+    "id": "L414",
+    "at": "2026-12-22T00:48:48+00:00",
+    "done": "2026-12-22T00:49:20+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8917296/fullTextXML",
+    "status": "ok",
+    "bytes": 140698,
+    "digest": "92042a20fc84b598e03a376dc49298eb7f80262659e22f9c5d1ee6833de931d5"
+  },
+  {
+    "id": "L415",
+    "at": "2026-12-22T00:49:19+00:00",
+    "done": "2026-12-22T00:49:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11457740/fullTextXML",
+    "status": "ok",
+    "bytes": 227684,
+    "digest": "82328375a74aae6b726c4766c5b4e3992e033f9b2339929297230692c4f830e5"
+  },
+  {
+    "id": "L416",
+    "at": "2026-12-22T00:49:20+00:00",
+    "done": "2026-12-22T00:49:23+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10876951/fullTextXML",
+    "status": "ok",
+    "bytes": 102521,
+    "digest": "2ab98f0f4b91e9b58f65c86d30225171aa19474efd6f8611a52b558282afb895"
+  },
+  {
+    "id": "L417",
+    "at": "2026-12-22T00:49:23+00:00",
+    "done": "2026-12-22T00:49:26+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11283135/fullTextXML",
+    "status": "ok",
+    "bytes": 129586,
+    "digest": "524d8d40c42bd90c1cb465171f7edaf1b7ea8a2df1548b09ca74881f06cbe668"
+  },
+  {
+    "id": "L418",
+    "at": "2026-12-22T00:49:23+00:00",
+    "done": "2026-12-22T00:49:28+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9067400/fullTextXML",
+    "status": "ok",
+    "bytes": 143583,
+    "digest": "d2a1176dc4b08a517169263c8f84f968633067a4b316a75fea1e518ddeb001d2"
+  },
+  {
+    "id": "L419",
+    "at": "2026-12-22T00:49:26+00:00",
+    "done": "2026-12-22T00:49:58+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8213712/fullTextXML",
+    "status": "ok",
+    "bytes": 112270,
+    "digest": "b1ea6c2c0d421ccd3bad78ed56a7f9541c9b62316dc4a645ac460ac5a45a248f"
+  },
+  {
+    "id": "L420",
+    "at": "2026-12-22T00:49:28+00:00",
+    "done": "2026-12-22T00:49:32+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9667728/fullTextXML",
+    "status": "ok",
+    "bytes": 152054,
+    "digest": "7e0258ea6277b08ada28c34384841076975738fe7c45c551d1651939d822d6ef"
+  },
+  {
+    "id": "L421",
+    "at": "2026-12-22T00:49:32+00:00",
+    "done": "2026-12-22T00:49:36+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11325051/fullTextXML",
+    "status": "ok",
+    "bytes": 241255,
+    "digest": "2dc4d541402a195fcbaef6aedb8d469e690828598e75673177222f867785e434"
+  },
+  {
+    "id": "L422",
+    "at": "2026-12-22T00:49:36+00:00",
+    "done": "2026-12-22T00:49:40+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10786884/fullTextXML",
+    "status": "ok",
+    "bytes": 118266,
+    "digest": "e729c1a45fb63bcde033daaccc77f140dbd106dc9a31eeecd92bb0607eff9bb5"
+  },
+  {
+    "id": "L423",
+    "at": "2026-12-22T00:49:40+00:00",
+    "done": "2026-12-22T00:50:16+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6336337/fullTextXML",
+    "status": "ok",
+    "bytes": 129293,
+    "digest": "ae27d83143d85d5de78dcdf40f307e0d6f7dde1bde9e90bd17452c8041358eb2"
+  },
+  {
+    "id": "L424",
+    "at": "2026-12-22T00:49:58+00:00",
+    "done": "2026-12-22T00:50:01+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7616265/fullTextXML",
+    "status": "ok",
+    "bytes": 110371,
+    "digest": "777c0f39c66f3d9b663cd8e58d95fe28821530abe7ee26fc3e93600c0d242fc2"
+  },
+  {
+    "id": "L425",
+    "at": "2026-12-22T00:50:01+00:00",
+    "done": "2026-12-22T00:50:13+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12714270/fullTextXML",
+    "status": "ok",
+    "bytes": 234329,
+    "digest": "cf5456a46c567bcd353cceca3fe23113ca15317a2cafe46e64d9b90c465da317"
+  },
+  {
+    "id": "L426",
+    "at": "2026-12-22T00:50:13+00:00",
+    "done": "2026-12-22T00:50:18+00:00",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11336083/fullTextXML",
+    "status": "ok",
+    "bytes": 167231,
+    "digest": "d708128ac99f81ff915aebabf72f7ab5622aa86ede23dab9cef84a057c9f3270"
+  }
+]

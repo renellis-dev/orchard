@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-21T22:24:28+00:00",
+  "expected_sha": "6df6d020db8549644f195bfbef58a7ea99d2c27714d3b7ca38636fd2801bbb6f",
+  "hypothesis": "IEEE binary64, flat RA and declination in degrees, radius 0.8, min 6 including self, increasing HIP core order, assign borders once",
+  "known": "Read v1 pp. 2–5, 20–23 and opening text of pp. 25–27, including Table 1 counts and Table 3, Pleiades and named objects. Used group counts in choosing model. Located catalog J/AN/329/801 by name only. Have not downloaded the full electronic membership table.",
+  "assumptions": "All positions original epoch in Hipparcos main fields H8 and H9. Group IDs by smallest core HIP. No v1 claim that this order or metric is explicit code.",
+  "source_hip": "e0e1e94344ada0010a1843c03cd4fc0e5276d28c5e2770bd86b7361ecc0fe10d"
+}

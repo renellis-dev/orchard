@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-21T17:19:27+00:00",
+  "files": {
+    "work/orchard/ooda-20261221/wave2.py": "38e59855af3cc8b9576963599dfcbfeca4cce05f25a5da7bba30dbcd90edb7c1",
+    "work/orchard/ooda-20261221/ratings.py": "28a166d31d60d281f7c06601a91d20ddeaf5f3cba06d1ec4e97d1c34165bb90f",
+    "work/orchard/ooda-20261221/sources.py": "7da2165ccdd4f1a9b9dc41a200776ef7c98d72446d18e42166917ad8427fd507",
+    "records/orchard/ooda-20261221/rules-2026a.json": "4d11944ef729e8213b4088d31511ed968d12b1f1bb6fc02129a268c531c45c28",
+    "records/orchard/ooda-20261221/excluded.json": "0dafdaea693e7520b98c37ab5eddd429888b6f1789237a2aff08654276642f50",
+    "records/orchard/ooda-20261221/feedback/sampling.json": "642155d594f8d80a3e03c626497d7e13263df6b64dbe8be5dc186b7a7a12c72f",
+    "records/orchard/ooda-20261221/feedback/protocol.md": "df308034dfdf2f02360352681576f67ad09927dff21cc5a72e9ae661e4f9743a",
+    "records/orchard/ooda-20261221/discovery/retrieval.csv": "d16476bb5d3fc659b8195a42cc85bc4b053a280a7dde783a581129a71bc0d018",
+    "records/orchard/ooda-20261221/discovery/prior-cof1.json": "78790f7e189ad0c0ddcdd5f5e392b12d7b76c7e0d0bb807492b33a785557ab94",
+    "records/orchard/ooda-20261221/discovery/prior-cof3.json": "b39fa79299b40c46114e62629edf8ede9642e72c123a0945428b762f88b9cd51",
+    "records/orchard/ooda-20261221/discovery/prior-cof5.json": "21186c8a3bb41f35f833a65d81114f9c78c2196557d133a58ef01da619ae292c",
+    "records/orchard/ooda-20261221/discovery/prior-f1.json": "5817299eb0cb6e4022c5a5a668fb94151d8a286e8759e0e09760d92c3fbbd4ed",
+    "records/orchard/ooda-20261221/discovery/prior-f2.json": "5be16570172449862434a10fcbbde9d5410619a9810d1f1b7fa6caf662688f56",
+    "records/orchard/ooda-20261221/discovery/prior-f3.json": "3942b1c055fd92221b2b6c0a4b89b786165f8f8578e9a405a400f363b89697eb",
+    "records/orchard/ooda-20261221/discovery/prior-f4.json": "441b4613525934274a4faaa18a6fe90d5a30adaed4957b064d55c7c0c7b9223b",
+    "records/orchard/ooda-20261221/discovery/prior-f5.json": "59d272718f6583b028a71b1b8b5efca6b8a8476c9f5bbdab561e920f5efa4a4d",
+    "records/orchard/ooda-20261221/discovery/prior-f6.json": "8d42de6acfd1a7c79cdc27c06a6cce01ae54aedc202522641136efde68becaae",
+    "records/orchard/ooda-20261221/discovery/prior-pf1.json": "aa2e01fc28e605da4a26ccbc3732e239d388ca68091609bcdd3bb48814ca929e",
+    "records/orchard/ooda-20261221/discovery/prior-pf2.json": "a6baea46ed97d2f83b22be5eed68e674e1217e16b7d778651178259ed5234e4f",
+    "records/orchard/ooda-20261221/discovery/prior-pf3.json": "e43506fd322d1f202da3c535a20666be675abed8024cf955d36d491bf8c66ad0",
+    "records/orchard/ooda-20261221/discovery/prior-pf4.json": "965faa9eff89dce53fb50344f929957ccd2e5dd35bccd9bcf7c7cf013e3a9195",
+    "records/orchard/ooda-20261221/discovery/prior-pf5.json": "cf54fa56e9e7236c0b3fdff934411e0f54f2d6e6047a227ab835788bfdb594c5",
+    "records/orchard/ooda-20261221/discovery/prior-tank1.json": "e73599f36380e153dd80df6c2ede51b199cac51605cec0753270a4c4120ff363",
+    "records/orchard/ooda-20261221/discovery/prior-tank3.json": "7d293f47bdd043dda114aa90eadf087e1d91c1379074efea77956c5f27f2ae54",
+    "records/orchard/ooda-20261221/discovery/prior-tank5.json": "85584d2b29d79599b7948dca832f194a0ea3091a0fb277be11d6d16c987dbeed"
+  }
+}

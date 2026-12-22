@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "J001",
+    "period": 2,
+    "doi": "10.1038/s41598-025-90625-9",
+    "pmc": "PMC11914408",
+    "name": "A science-based approach to classifying light vehicles in Europe: methodology and case studies.",
+    "day": "2025-03-17"
+  },
+  {
+    "id": "J002",
+    "period": 1,
+    "doi": "10.1038/s41598-026-60792-4",
+    "pmc": "PMC13379398",
+    "name": "Comprehensive modelling of coastal landuse and land cover (LULC) dynamics and future changes using random forest, GEE, and MLP-Markov chain integration: a geo-computational approach.",
+    "day": "2026-07-17"
+  },
+  {
+    "id": "J003",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0010355",
+    "pmc": "PMC2864309",
+    "name": "Mapping the evolution of scientific fields.",
+    "day": "2010-05-04"
+  },
+  {
+    "id": "J004",
+    "period": 2,
+    "doi": "10.3390/s23104589",
+    "pmc": "PMC10221932",
+    "name": "Improved YOLOv5 Network for Real-Time Object Detection in Vehicle-Mounted Camera Capture Scenarios.",
+    "day": "2023-05-09"
+  },
+  {
+    "id": "J005",
+    "period": 3,
+    "doi": "10.1016/j.dib.2023.108974",
+    "pmc": "PMC9958414",
+    "name": "FIRST radio galaxy data set containing curated labels of classes FRI, FRII, compact and bent.",
+    "day": "2023-02-11"
+  },
+  {
+    "id": "J006",
+    "period": 1,
+    "doi": "10.1038/s41598-026-41424-3",
+    "pmc": "PMC13087230",
+    "name": "Integrating optical and radar satellite data for conflict-related change detection in Ukraine.",
+    "day": "2026-03-08"
+  },
+  {
+    "id": "J007",
+    "period": 1,
+    "doi": "10.1038/s41598-026-41758-y",
+    "pmc": "PMC13035996",
+    "name": "Geospatial assessment of habitat degradation and climate impacts on migratory crane habitat in Pakistan's Wetland ecosystems.",
+    "day": "2026-03-30"
+  },
+  {
+    "id": "J008",
+    "period": 2,
+    "doi": "10.3390/s22134768",
+    "pmc": "PMC9269593",
+    "name": "A Hierarchical Approach for Traffic Sign Recognition Based on Shape Detection and Image Classification.",
+    "day": "2022-06-24"
+  },
+  {
+    "id": "J009",
+    "period": 2,
+    "doi": "10.3390/s22124389",
+    "pmc": "PMC9227318",
+    "name": "Hierarchical Novelty Detection for Traffic Sign Recognition.",
+    "day": "2022-06-10"
+  },
+  {
+    "id": "J010",
+    "period": 3,
+    "doi": "10.1099/mgen.0.000651",
+    "pmc": "PMC8715432",
+    "name": "Rapid and accurate SNP genotyping of clonal bacterial pathogens with BioHansel.",
+    "day": "2021-09-01"
+  },
+  {
+    "id": "J011",
+    "period": 2,
+    "doi": "10.3390/s22186930",
+    "pmc": "PMC9502319",
+    "name": "Real-Time and Efficient Multi-Scale Traffic Sign Detection Method for Driverless Cars.",
+    "day": "2022-09-13"
+  },
+  {
+    "id": "J012",
+    "period": 2,
+    "doi": "10.3389/fnins.2023.1135986",
+    "pmc": "PMC9947461",
+    "name": "A lightweight attention deep learning method for human-vehicle recognition based on wireless sensing technology.",
+    "day": "2023-02-09"
+  },
+  {
+    "id": "J013",
+    "period": 3,
+    "doi": "10.1038/srep31416",
+    "pmc": "PMC4981859",
+    "name": "Basin entropy: a new tool to analyze uncertainty in dynamical systems.",
+    "day": "2016-08-12"
+  },
+  {
+    "id": "J014",
+    "period": 2,
+    "doi": "10.1038/s41598-024-52426-4",
+    "pmc": "PMC10817940",
+    "name": "Potholes and traffic signs detection by classifier with vision transformers.",
+    "day": "2024-01-26"
+  },
+  {
+    "id": "J015",
+    "period": 2,
+    "doi": "10.3390/ijerph182010976",
+    "pmc": "PMC8535613",
+    "name": "The Relationship of the Information Quantity of Urban Roadside Traffic Signs and Drivers' Visibility Based on Information Transmission.",
+    "day": "2021-10-19"
+  },
+  {
+    "id": "J016",
+    "period": 2,
+    "doi": "10.1038/s41598-025-02877-0",
+    "pmc": "PMC12238455",
+    "name": "DSF-YOLO for robust multiscale traffic sign detection under adverse weather conditions.",
+    "day": "2025-07-08"
+  },
+  {
+    "id": "J017",
+    "period": 1,
+    "doi": "10.1038/s41598-026-43262-9",
+    "pmc": "PMC13201585",
+    "name": "Data-driven flood susceptibility assessment using hybrid machine learning and optimization techniques: case of the Sedrata Watershed, NE Algeria.",
+    "day": "2026-04-04"
+  },
+  {
+    "id": "J018",
+    "period": 1,
+    "doi": "10.1007/s10661-026-15882-1",
+    "pmc": "PMC13574915",
+    "name": "Scale-dependent biases in systematic land cover maps undermine freshwater ecological assessment.",
+    "day": "2026-09-14"
+  },
+  {
+    "id": "J019",
+    "period": 3,
+    "doi": "10.1038/s41598-025-99858-0",
+    "pmc": "PMC12086232",
+    "name": "An ensemble deep learning framework for emotion recognition through wearable devices multi-modal physiological signals.",
+    "day": "2025-05-18"
+  },
+  {
+    "id": "J020",
+    "period": 3,
+    "doi": "10.1016/j.dib.2025.111549",
+    "pmc": "PMC12020891",
+    "name": "Irish potato imagery dataset for detection of early and late blight diseases.",
+    "day": "2025-04-08"
+  },
+  {
+    "id": "J021",
+    "period": 1,
+    "doi": "10.1038/s41598-026-39134-x",
+    "pmc": "PMC13048989",
+    "name": "Enhancing groundwater recharge mapping in arid regions with geospatial multi-criteria analysis in the Eastern desert of Egypt.",
+    "day": "2026-02-28"
+  },
+  {
+    "id": "J022",
+    "period": 2,
+    "doi": "10.3390/s22083044",
+    "pmc": "PMC9029655",
+    "name": "Road Condition Monitoring Using Smart Sensing and Artificial Intelligence: A Review.",
+    "day": "2022-04-15"
+  },
+  {
+    "id": "J023",
+    "period": 1,
+    "doi": "10.1017/s0950268826101678",
+    "pmc": "PMC13247909",
+    "name": "Mapping malaria risk using geospatial and AHP approaches in Nsanje District, Malawi.",
+    "day": "2026-05-21"
+  },
+  {
+    "id": "J024",
+    "period": 1,
+    "doi": "10.1038/s41598-026-38961-2",
+    "pmc": "PMC12929628",
+    "name": "Forecasting land-use and land-cover change for groundwater sustainability in the Muvattupuzha basin using CA-Markov (2033-2050).",
+    "day": "2026-02-13"
+  },
+  {
+    "id": "J025",
+    "period": 2,
+    "doi": "10.1038/s41598-025-05699-2",
+    "pmc": "PMC12215285",
+    "name": "Influence of simulated traffic on foundation pit deformation via machine vision technology.",
+    "day": "2025-07-01"
+  },
+  {
+    "id": "J026",
+    "period": 3,
+    "doi": "10.1093/database/baz086",
+    "pmc": "PMC6661403",
+    "name": "Mammalian Annotation Database for improved annotation and functional classification of Omics datasets from less well-annotated organisms.",
+    "day": "2019-01-01"
+  },
+  {
+    "id": "J027",
+    "period": 1,
+    "doi": "10.1038/s41598-026-50587-y",
+    "pmc": "PMC13522581",
+    "name": "Random Forest Detection of charcoal driven vegetation loss in Ghana's Afram Plains.",
+    "day": "2026-07-22"
+  },
+  {
+    "id": "J028",
+    "period": 3,
+    "doi": "10.3389/fgene.2019.01366",
+    "pmc": "PMC6989550",
+    "name": "NG-Tax 2.0: A Semantic Framework for High-Throughput Amplicon Analysis.",
+    "day": "2020-01-23"
+  },
+  {
+    "id": "J029",
+    "period": 1,
+    "doi": "10.1038/s41598-026-50721-w",
+    "pmc": "PMC13315582",
+    "name": "Basin-scale land use and land cover dynamics driven by population change and policy interventions.",
+    "day": "2026-04-28"
+  },
+  {
+    "id": "J030",
+    "period": 2,
+    "doi": "10.1038/s41597-025-04689-3",
+    "pmc": "PMC11871357",
+    "name": "MELAUDIS: A Large-Scale Benchmark Acoustic Dataset For Intelligent Transportation Systems Research.",
+    "day": "2025-02-28"
+  },
+  {
+    "id": "J031",
+    "period": 2,
+    "doi": "10.1155/2022/5297605",
+    "pmc": "PMC9617714",
+    "name": "Multiscale Traffic Sign Detection Method in Complex Environment Based on YOLOv4.",
+    "day": "2022-10-22"
+  },
+  {
+    "id": "J032",
+    "period": 3,
+    "doi": "10.1093/bioinformatics/btu270",
+    "pmc": "PMC4058930",
+    "name": "BlockClust: efficient clustering and classification of non-coding RNAs from short read RNA-seq profiles.",
+    "day": "2014-06-01"
+  },
+  {
+    "id": "J033",
+    "period": 2,
+    "doi": "10.1038/s41598-025-88251-6",
+    "pmc": "PMC11782567",
+    "name": "Optimized deep learning model with integrated spectrum focus transformer for pavement distress recognition and classification.",
+    "day": "2025-01-30"
+  },
+  {
+    "id": "J034",
+    "period": 3,
+    "doi": "10.1038/s41598-025-85982-4",
+    "pmc": "PMC11782531",
+    "name": "An applied noise model for scintillation-based CCD detectors in transmission electron microscopy.",
+    "day": "2025-01-30"
+  },
+  {
+    "id": "J035",
+    "period": 1,
+    "doi": "10.1038/s41598-026-55282-6",
+    "pmc": "PMC13454137",
+    "name": "Land use change and rainfall dynamics for climate-resilient farm planning: insights from Dewgain, Jharkhand, India.",
+    "day": "2026-05-29"
+  },
+  {
+    "id": "J036",
+    "period": 2,
+    "doi": "10.3390/s23063127",
+    "pmc": "PMC10059793",
+    "name": "Long-Range Traffic Monitoring Based on Pulse-Compression Distributed Acoustic Sensing and Advanced Vehicle Tracking and Classification Algorithm.",
+    "day": "2023-03-15"
+  },
+  {
+    "id": "J037",
+    "period": 1,
+    "doi": "10.1038/s41598-026-52370-5",
+    "pmc": "PMC13341892",
+    "name": "The impact of urbanization on groundwater quality and recharge using remote sensing and GIS techniques.",
+    "day": "2026-05-08"
+  },
+  {
+    "id": "J038",
+    "period": 3,
+    "doi": "10.12688/f1000research.6139.3",
+    "pmc": "PMC5405795",
+    "name": "MetaGenSense: A web-application for analysis and exploration of high throughput sequencing metagenomic data.",
+    "day": "2015-04-02"
+  },
+  {
+    "id": "J039",
+    "period": 2,
+    "doi": "10.1016/j.heliyon.2025.e42562",
+    "pmc": "PMC11883353",
+    "name": "Identification of electric vehicle susceptible to thermal runaway based on risk accumulation.",
+    "day": "2025-02-08"
+  },
+  {
+    "id": "J040",
+    "period": 1,
+    "doi": "10.1002/eap.70331",
+    "pmc": "PMC13735486",
+    "name": "Two decades of Landsat images reveal spatial and temporal dynamics of invasion and improve species distribution models.",
+    "day": "2026-10-01"
+  },
+  {
+    "id": "J041",
+    "period": 2,
+    "doi": "10.1038/s41598-021-87399-1",
+    "pmc": "PMC8027866",
+    "name": "Hybrid neural network based on novel audio feature for vehicle type identification.",
+    "day": "2021-04-07"
+  },
+  {
+    "id": "J042",
+    "period": 2,
+    "doi": "10.3390/s23239569",
+    "pmc": "PMC10708788",
+    "name": "A Multi-Angle Appearance-Based Approach for Vehicle Type and Brand Recognition Utilizing Faster Regional Convolution Neural Networks.",
+    "day": "2023-12-02"
+  },
+  {
+    "id": "J043",
+    "period": 2,
+    "doi": "10.1155/2022/2682921",
+    "pmc": "PMC9365537",
+    "name": "Yolo-Based Traffic Sign Recognition Algorithm.",
+    "day": "2022-08-03"
+  },
+  {
+    "id": "J044",
+    "period": 2,
+    "doi": "10.3390/s25113338",
+    "pmc": "PMC12158086",
+    "name": "An Approach to Modeling and Developing Virtual Sensors Used in the Simulation of Autonomous Vehicles.",
+    "day": "2025-05-26"
+  },
+  {
+    "id": "J045",
+    "period": 3,
+    "doi": "10.1038/s41467-025-63688-5",
+    "pmc": "PMC12432156",
+    "name": "Flexynesis: A deep learning toolkit for bulk multi-omics data integration for precision oncology and beyond.",
+    "day": "2025-09-12"
+  },
+  {
+    "id": "J046",
+    "period": 3,
+    "doi": "10.3389/fmicb.2022.1041847",
+    "pmc": "PMC9933921",
+    "name": "Galaxy ASIST: A web-based platform for mapping and assessment of global standards of antimicrobial susceptibility: A case study in <i>Acinetobacter baumannii</i> genomes.",
+    "day": "2023-01-27"
+  },
+  {
+    "id": "J047",
+    "period": 3,
+    "doi": "10.3390/s20010133",
+    "pmc": "PMC6983119",
+    "name": "DeepLocate: Smartphone Based Indoor Localization with a Deep Neural Network Ensemble Classifier.",
+    "day": "2019-12-24"
+  },
+  {
+    "id": "J048",
+    "period": 2,
+    "doi": "10.3390/s22239345",
+    "pmc": "PMC9739019",
+    "name": "Traffic Sign Recognition Based on the YOLOv3 Algorithm.",
+    "day": "2022-12-01"
+  },
+  {
+    "id": "J049",
+    "period": 2,
+    "doi": "10.3389/fnins.2024.1431033",
+    "pmc": "PMC11221824",
+    "name": "A lightweight network architecture for traffic sign recognition based on enhanced LeNet-5 network.",
+    "day": "2024-06-18"
+  },
+  {
+    "id": "J050",
+    "period": 1,
+    "doi": "10.7717/peerj.21869",
+    "pmc": "PMC13721891",
+    "name": "Key features of applying unsupervised classification for monitoring spatiotemporal dynamics of landscape cover under conditions of an ecological disaster.",
+    "day": "2026-10-27"
+  },
+  {
+    "id": "J051",
+    "period": 1,
+    "doi": "10.1038/s41598-026-56021-7",
+    "pmc": "PMC13558602",
+    "name": "Geospatial assessment of land use transformation and potential ecological vulnerability in Saharsa District, India.",
+    "day": "2026-06-20"
+  },
+  {
+    "id": "J052",
+    "period": 2,
+    "doi": "10.1016/j.mex.2025.103728",
+    "pmc": "PMC12686657",
+    "name": "A methodological framework for road accident severity prediction for indian highways using machine learning models.",
+    "day": "2025-11-19"
+  },
+  {
+    "id": "J053",
+    "period": 1,
+    "doi": "10.1038/s41597-026-07295-z",
+    "pmc": "PMC13328755",
+    "name": "National 10-m soybean maps for South Africa from 2018 to 2025.",
+    "day": "2026-04-28"
+  },
+  {
+    "id": "J054",
+    "period": 2,
+    "doi": "10.1016/j.dib.2025.111715",
+    "pmc": "PMC12167439",
+    "name": "Attain: Inclusive annotated pavement distress types and severity dataset.",
+    "day": "2025-05-27"
+  },
+  {
+    "id": "J055",
+    "period": 2,
+    "doi": "10.1016/j.dib.2025.111523",
+    "pmc": "PMC12000726",
+    "name": "The Bangladesh road traffic sign dataset in real-world images for traffic sign recognition.",
+    "day": "2025-03-27"
+  },
+  {
+    "id": "J056",
+    "period": 2,
+    "doi": "10.3390/s22072683",
+    "pmc": "PMC9002881",
+    "name": "Towards Enhancing Traffic Sign Recognition through Sliding Windows.",
+    "day": "2022-03-31"
+  },
+  {
+    "id": "J057",
+    "period": 2,
+    "doi": "10.3390/s25092766",
+    "pmc": "PMC12074291",
+    "name": "Elevation Data Statistical Analysis and Maximum Likelihood Estimation-Based Vehicle Type Classification for 4D Millimeter-Wave Radar.",
+    "day": "2025-04-27"
+  },
+  {
+    "id": "J058",
+    "period": 2,
+    "doi": "10.1016/j.dib.2025.112280",
+    "pmc": "PMC12686923",
+    "name": "Traffic sign dataset for connected and automated vehicle operations in rural areas.",
+    "day": "2025-11-14"
+  },
+  {
+    "id": "J059",
+    "period": 1,
+    "doi": "10.1155/tswj/9988886",
+    "pmc": "PMC13853287",
+    "name": "Integrating Random Forest Classification and Land Change Modeling for Spatiotemporal Land Use/Land Cover Change Analysis in Delanta Woreda, South Wollo, Ethiopia (1988-2033).",
+    "day": "2026-01-01"
+  },
+  {
+    "id": "J060",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0335967",
+    "pmc": "PMC12637967",
+    "name": "Lightweight deep neural networks: Optimization of vehicle classification using ICBAM based on depthwise separable convolutions.",
+    "day": "2025-11-21"
+  },
+  {
+    "id": "J061",
+    "period": 1,
+    "doi": "10.1038/s41598-026-50560-9",
+    "pmc": "PMC13284274",
+    "name": "Impact of land use and land cover change on streamflow dynamics within the Meki River watershed of the Ethiopian Rift Valley Basin.",
+    "day": "2026-04-26"
+  },
+  {
+    "id": "J062",
+    "period": 1,
+    "doi": "10.1038/s41598-025-34295-7",
+    "pmc": "PMC12774906",
+    "name": "A high resolution urban and rural settlement map of Africa using deep learning and satellite imagery.",
+    "day": "2026-01-06"
+  },
+  {
+    "id": "J063",
+    "period": 2,
+    "doi": "10.3390/jimaging8110293",
+    "pmc": "PMC9697843",
+    "name": "CNN-Based Classification for Highly Similar Vehicle Model Using Multi-Task Learning.",
+    "day": "2022-10-22"
+  },
+  {
+    "id": "J064",
+    "period": 3,
+    "doi": "10.2196/50983",
+    "pmc": "PMC10654909",
+    "name": "Accuracy of 11 Wearable, Nearable, and Airable Consumer Sleep Trackers: Prospective Multicenter Validation Study.",
+    "day": "2023-11-02"
+  },
+  {
+    "id": "J065",
+    "period": 1,
+    "doi": "10.1038/s41598-026-53203-1",
+    "pmc": "PMC13385921",
+    "name": "A hierarchical framework for cropland and crop classification in the Qingtongxia irrigation district using support vector machine and random forest models.",
+    "day": "2026-05-19"
+  },
+  {
+    "id": "J066",
+    "period": 2,
+    "doi": "10.3390/s25041027",
+    "pmc": "PMC11858850",
+    "name": "Traffic Sign Detection and Quality Assessment Using YOLOv8 in Daytime and Nighttime Conditions.",
+    "day": "2025-02-09"
+  },
+  {
+    "id": "J067",
+    "period": 2,
+    "doi": "10.3390/s21041254",
+    "pmc": "PMC7916518",
+    "name": "Sensors on the Move: Onboard Camera-Based Real-Time Traffic Alerts Paving the Way for Cooperative Roads.",
+    "day": "2021-02-10"
+  },
+  {
+    "id": "J068",
+    "period": 1,
+    "doi": "10.1038/s41597-026-07374-1",
+    "pmc": "PMC13369923",
+    "name": "Europe wide agricultural land use systems by harmonizing the Copernicus High Resolution Layers on grassland and croplands.",
+    "day": "2026-05-08"
+  },
+  {
+    "id": "J069",
+    "period": 3,
+    "doi": "10.3390/s25020427",
+    "pmc": "PMC11769222",
+    "name": "Real-Time On-Device Continual Learning Based on a Combined Nearest Class Mean and Replay Method for Smartphone Gesture Recognition.",
+    "day": "2025-01-13"
+  },
+  {
+    "id": "J070",
+    "period": 2,
+    "doi": "10.3390/s21155137",
+    "pmc": "PMC8347086",
+    "name": "Attention-Based Multi-Scale Convolutional Neural Network (A+MCNN) for Multi-Class Classification in Road Images.",
+    "day": "2021-07-29"
+  },
+  {
+    "id": "J071",
+    "period": 2,
+    "doi": "10.3390/s23042262",
+    "pmc": "PMC9964076",
+    "name": "Extracting Traffic Signage by Combining Point Clouds and Images.",
+    "day": "2023-02-17"
+  },
+  {
+    "id": "J072",
+    "period": 2,
+    "doi": "10.3390/s21134607",
+    "pmc": "PMC8271893",
+    "name": "Traffic Sign Recognition Evaluation for Senior Adults Using EEG Signals.",
+    "day": "2021-07-05"
+  },
+  {
+    "id": "J073",
+    "period": 2,
+    "doi": "10.3390/jimaging7030052",
+    "pmc": "PMC8321291",
+    "name": "A Review of Detection and Removal of Raindrops in Automotive Vision Systems.",
+    "day": "2021-03-10"
+  },
+  {
+    "id": "J074",
+    "period": 1,
+    "doi": "10.1038/s41597-026-07370-5",
+    "pmc": "PMC13385857",
+    "name": "A 30-m annual distribution dataset of major crops in China from 2001-2024.",
+    "day": "2026-05-11"
+  },
+  {
+    "id": "J075",
+    "period": 1,
+    "doi": "10.3390/s26185915",
+    "pmc": "PMC13611327",
+    "name": "Land Use/Land Cover Classification and Its Variability Along the Jiangsu Coast Based on Pearson-SHAP-RFE Feature Selection from Landsat Imagery.",
+    "day": "2026-09-18"
+  },
+  {
+    "id": "J076",
+    "period": 2,
+    "doi": "10.1038/s41598-024-77173-4",
+    "pmc": "PMC11512018",
+    "name": "Research on high-precision recognition model for multi-scene asphalt pavement distresses based on deep learning.",
+    "day": "2024-10-25"
+  },
+  {
+    "id": "J077",
+    "period": 1,
+    "doi": "10.1038/s41597-026-06681-x",
+    "pmc": "PMC12966270",
+    "name": "Classifying land use within 80,000 mining sites on a global scale.",
+    "day": "2026-02-03"
+  },
+  {
+    "id": "J078",
+    "period": 2,
+    "doi": "10.4103/jfmpc.jfmpc_959_25",
+    "pmc": "PMC12517581",
+    "name": "From classroom to crash site: Medical students' road safety awareness and traffic accident experiences in Puducherry.",
+    "day": "2025-09-29"
+  },
+  {
+    "id": "J079",
+    "period": 2,
+    "doi": "10.1038/s41598-025-98111-y",
+    "pmc": "PMC12009977",
+    "name": "Efficient traffic sign recognition using YOLO for intelligent transport systems.",
+    "day": "2025-04-21"
+  },
+  {
+    "id": "J080",
+    "period": 1,
+    "doi": "10.1016/j.rse.2026.115511",
+    "pmc": "PMC13426488",
+    "name": "Improved mapping of Arctic fractional land cover and land cover change from multi-resolution optical remote sensing.",
+    "day": "2026-10-01"
+  },
+  {
+    "id": "J081",
+    "period": 2,
+    "doi": "10.3390/e24010112",
+    "pmc": "PMC8774394",
+    "name": "Visual Recognition of Traffic Signs in Natural Scenes Based on Improved RetinaNet.",
+    "day": "2022-01-12"
+  },
+  {
+    "id": "J082",
+    "period": 2,
+    "doi": "10.1038/s41598-025-25538-8",
+    "pmc": "PMC12644850",
+    "name": "A deep embedded clustering method for location-specific driving safety profiling using trajectory data.",
+    "day": "2025-11-24"
+  },
+  {
+    "id": "J083",
+    "period": 1,
+    "doi": "10.1038/s41598-026-45281-y",
+    "pmc": "PMC13149870",
+    "name": "Assessing inundation dynamics of conservation reserve program lands to quantify ecosystem services.",
+    "day": "2026-03-22"
+  },
+  {
+    "id": "J084",
+    "period": 2,
+    "doi": "10.3390/s23042207",
+    "pmc": "PMC9963728",
+    "name": "Assessment of Various Multimodal Fusion Approaches Using Synthetic Aperture Radar (SAR) and Electro-Optical (EO) Imagery for Vehicle Classification via Neural Networks.",
+    "day": "2023-02-16"
+  },
+  {
+    "id": "J085",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0358998",
+    "pmc": "PMC13606987",
+    "name": "Leveraging GIS-based multi-criteria analysis for flood-prone area detection in Nsanje District, Malawi.",
+    "day": "2026-09-24"
+  },
+  {
+    "id": "J086",
+    "period": 2,
+    "doi": "10.3390/jimaging9010001",
+    "pmc": "PMC9866755",
+    "name": "A Survey on Deep Learning in COVID-19 Diagnosis.",
+    "day": "2022-12-20"
+  },
+  {
+    "id": "J087",
+    "period": 2,
+    "doi": "10.1038/s41598-025-23290-7",
+    "pmc": "PMC12612083",
+    "name": "Utilizing spatial artificial intelligence to develop pavement performance indices: a case study.",
+    "day": "2025-11-12"
+  },
+  {
+    "id": "J088",
+    "period": 2,
+    "doi": "10.3390/s22218121",
+    "pmc": "PMC9654483",
+    "name": "Monocular Camera Viewpoint-Invariant Vehicular Traffic Segmentation and Classification Utilizing Small Datasets.",
+    "day": "2022-10-24"
+  },
+  {
+    "id": "J089",
+    "period": 2,
+    "doi": "10.1016/j.dib.2021.107321",
+    "pmc": "PMC8424208",
+    "name": "TRODO: A public vehicle odometers dataset for computer vision.",
+    "day": "2021-08-31"
+  },
+  {
+    "id": "J090",
+    "period": 3,
+    "doi": "10.1002/advs.202517383",
+    "pmc": "PMC13325476",
+    "name": "Solid Harmonic Wavelet Bispectrum for Image Analysis.",
+    "day": "2025-12-03"
+  },
+  {
+    "id": "J091",
+    "period": 3,
+    "doi": "10.3390/s16040484",
+    "pmc": "PMC4850998",
+    "name": "Vision without the Image.",
+    "day": "2016-04-06"
+  },
+  {
+    "id": "J092",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0297940",
+    "pmc": "PMC10852298",
+    "name": "What should I use to calculate vehicle EES?",
+    "day": "2024-02-08"
+  },
+  {
+    "id": "J093",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0359349",
+    "pmc": "PMC13606993",
+    "name": "Multi source Earth observation and machine learning framework for mapping land degradation vulnerability in salinity- and hydrothermal-stressed regions of the southern main Ethiopian Rift.",
+    "day": "2026-09-24"
+  },
+  {
+    "id": "J094",
+    "period": 3,
+    "doi": "10.1038/s41586-024-08109-1",
+    "pmc": "PMC11541218",
+    "name": "A broadband hyperspectral image sensor with high spatio-temporal resolution.",
+    "day": "2024-11-06"
+  },
+  {
+    "id": "J095",
+    "period": 3,
+    "doi": "10.3389/fpsyt.2025.1591448",
+    "pmc": "PMC12308496",
+    "name": "Predicting sleep quality with digital biomarkers and artificial neural networks.",
+    "day": "2025-07-16"
+  },
+  {
+    "id": "J096",
+    "period": 2,
+    "doi": "10.1038/s41598-022-25361-5",
+    "pmc": "PMC9732348",
+    "name": "Crash severity analysis and risk factors identification based on an alternate data source: a case study of developing country.",
+    "day": "2022-12-08"
+  },
+  {
+    "id": "J097",
+    "period": 2,
+    "doi": "10.3390/s23073381",
+    "pmc": "PMC10098521",
+    "name": "Equirectangular Image Data Detection, Segmentation and Classification of Varying Sized Traffic Signs: A Comparison of Deep Learning Methods.",
+    "day": "2023-03-23"
+  },
+  {
+    "id": "J098",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0294035",
+    "pmc": "PMC10624317",
+    "name": "Co-expression analysis suggests lncRNA-mRNA interactions enhance antiviral immune response during acute Chikungunya fever in whole blood of pediatric patients.",
+    "day": "2023-11-03"
+  },
+  {
+    "id": "J099",
+    "period": 2,
+    "doi": "10.3390/s23020749",
+    "pmc": "PMC9861711",
+    "name": "TSR-YOLO: A Chinese Traffic Sign Recognition Algorithm for Intelligent Vehicles in Complex Scenes.",
+    "day": "2023-01-09"
+  },
+  {
+    "id": "J100",
+    "period": 2,
+    "doi": "10.1038/s41598-025-89002-3",
+    "pmc": "PMC11806093",
+    "name": "Fine-grained vehicle recognition under low light conditions using EfficientNet and image enhancement on LiDAR point cloud data.",
+    "day": "2025-02-08"
+  },
+  {
+    "id": "J101",
+    "period": 2,
+    "doi": "10.3390/s25196146",
+    "pmc": "PMC12526806",
+    "name": "Cost-Effectiveness of Structural Health Monitoring in Aviation: A Literature Review.",
+    "day": "2025-10-04"
+  },
+  {
+    "id": "J102",
+    "period": 3,
+    "doi": "10.1186/1745-6150-6-30",
+    "pmc": "PMC3142252",
+    "name": "A computational approach to candidate gene prioritization for X-linked mental retardation using annotation-based binary filtering and motif-based linear discriminatory analysis.",
+    "day": "2011-06-13"
+  },
+  {
+    "id": "J103",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0325962",
+    "pmc": "PMC12208429",
+    "name": "MHS-VIT: Mamba hybrid self-attention vision transformers for traffic image detection.",
+    "day": "2025-06-30"
+  },
+  {
+    "id": "J104",
+    "period": 3,
+    "doi": "10.3390/healthcare13040379",
+    "pmc": "PMC11855161",
+    "name": "Agency Nursing Staff Utilization and Turnover in Nursing Homes: A Longitudinal Analysis.",
+    "day": "2025-02-11"
+  },
+  {
+    "id": "J105",
+    "period": 2,
+    "doi": "10.3390/s25123613",
+    "pmc": "PMC12197202",
+    "name": "TFF-Net: A Feature Fusion Graph Neural Network-Based Vehicle Type Recognition Approach for Low-Light Conditions.",
+    "day": "2025-06-09"
+  },
+  {
+    "id": "J106",
+    "period": 2,
+    "doi": "10.1016/j.dib.2023.109692",
+    "pmc": "PMC10630617",
+    "name": "UAV-PDD2023: A benchmark dataset for pavement distress detection based on UAV images.",
+    "day": "2023-10-15"
+  },
+  {
+    "id": "J107",
+    "period": 3,
+    "doi": "10.3390/biomimetics10110781",
+    "pmc": "PMC12649885",
+    "name": "Ensemble Deep Learning for Real-Bogus Classification with Sky Survey Images.",
+    "day": "2025-11-17"
+  },
+  {
+    "id": "J108",
+    "period": 3,
+    "doi": "10.3390/s21051926",
+    "pmc": "PMC7967142",
+    "name": "Supernovae Detection with Fully Convolutional One-Stage Framework.",
+    "day": "2021-03-09"
+  },
+  {
+    "id": "J109",
+    "period": 2,
+    "doi": "10.3390/s22103813",
+    "pmc": "PMC9144024",
+    "name": "Real-Time Vehicle Classification and Tracking Using a Transfer Learning-Improved Deep Learning Network.",
+    "day": "2022-05-18"
+  },
+  {
+    "id": "J110",
+    "period": 1,
+    "doi": "10.1038/s41598-026-44890-x",
+    "pmc": "PMC13168645",
+    "name": "Four decades of hydroclimate-driven change and ecological condition in a Baltic raised bog assessed with Landsat and RSEI.",
+    "day": "2026-03-25"
+  },
+  {
+    "id": "J111",
+    "period": 3,
+    "doi": "10.1186/bcr438",
+    "pmc": "PMC138733",
+    "name": "Defining the galaxy of gene expression in breast cancer.",
+    "day": "2002-05-23"
+  },
+  {
+    "id": "J112",
+    "period": 2,
+    "doi": "10.3390/s23052753",
+    "pmc": "PMC10007163",
+    "name": "Accurate Image Multi-Class Classification Neural Network Model with Quantum Entanglement Approach.",
+    "day": "2023-03-02"
+  },
+  {
+    "id": "J113",
+    "period": 2,
+    "doi": "10.3390/s23073642",
+    "pmc": "PMC10098633",
+    "name": "Vehicle Instance Segmentation Polygonal Dataset for a Private Surveillance System.",
+    "day": "2023-03-31"
+  },
+  {
+    "id": "J114",
+    "period": 3,
+    "doi": "10.1093/nargab/lqae113",
+    "pmc": "PMC11358816",
+    "name": "DANTE and DANTE_LTR: lineage-centric annotation pipelines for long terminal repeat retrotransposons in plant genomes.",
+    "day": "2024-08-29"
+  },
+  {
+    "id": "J115",
+    "period": 3,
+    "doi": "10.1140/epjst/e2020-000098-9",
+    "pmc": "PMC7651829",
+    "name": "Evolution of novel activation functions in neural network training for astronomy data: habitability classification of exoplanets.",
+    "day": "2020-11-09"
+  },
+  {
+    "id": "J116",
+    "period": 2,
+    "doi": "10.1016/j.jhsg.2024.10.005",
+    "pmc": "PMC11962890",
+    "name": "Unveiling the Upper-Extremity Morbidities of Utility-Terrain Vehicles in Pediatric Riders.",
+    "day": "2024-12-06"
+  },
+  {
+    "id": "J117",
+    "period": 2,
+    "doi": "10.3390/s23083871",
+    "pmc": "PMC10145582",
+    "name": "TRD-YOLO: A Real-Time, High-Performance Small Traffic Sign Detection Algorithm.",
+    "day": "2023-04-10"
+  },
+  {
+    "id": "J118",
+    "period": 3,
+    "doi": "10.3390/bios13020154",
+    "pmc": "PMC9953541",
+    "name": "Wearable Electrocardiography for Physical Activity Monitoring: Definition of Validation Protocol and Automatic Classification.",
+    "day": "2023-01-18"
+  },
+  {
+    "id": "J119",
+    "period": 2,
+    "doi": "10.3390/ma16031126",
+    "pmc": "PMC9919371",
+    "name": "Predicting Flexible Pavement Distress and IRI Considering Subgrade Resilient Modulus of Fine-Grained Soils Using MEPDG.",
+    "day": "2023-01-28"
+  },
+  {
+    "id": "J120",
+    "period": 3,
+    "doi": "10.3390/s21113845",
+    "pmc": "PMC8199714",
+    "name": "An Efficient and Lightweight Deep Learning Model for Human Activity Recognition Using Smartphones.",
+    "day": "2021-06-02"
+  },
+  {
+    "id": "J121",
+    "period": 3,
+    "doi": "10.1007/s11571-024-10078-0",
+    "pmc": "PMC11564719",
+    "name": "Black-white hole pattern: an investigation on the automated chronic neuropathic pain detection using EEG signals.",
+    "day": "2024-02-28"
+  },
+  {
+    "id": "J122",
+    "period": 3,
+    "doi": "10.3390/biomedicines10112808",
+    "pmc": "PMC9688012",
+    "name": "Rapid Convolutional Neural Networks for Gram-Stained Image Classification at Inference Time on Mobile Devices: Empirical Study from Transfer Learning to Optimization.",
+    "day": "2022-11-04"
+  },
+  {
+    "id": "J123",
+    "period": 2,
+    "doi": "10.1038/s41598-025-88679-w",
+    "pmc": "PMC11829036",
+    "name": "Small traffic sign recognition method based on improved YOLOv7.",
+    "day": "2025-02-14"
+  },
+  {
+    "id": "J124",
+    "period": 3,
+    "doi": "10.1038/s41598-025-00168-2",
+    "pmc": "PMC12075569",
+    "name": "Uncovering the integral spectral characteristics of the planetary nebula IC 4642.",
+    "day": "2025-05-13"
+  },
+  {
+    "id": "J125",
+    "period": 2,
+    "doi": "10.1016/j.heliyon.2024.e26182",
+    "pmc": "PMC10900943",
+    "name": "A lightweight network for traffic sign recognition based on multi-scale feature and attention mechanism.",
+    "day": "2024-02-15"
+  },
+  {
+    "id": "J126",
+    "period": 3,
+    "doi": "10.3389/fpubh.2023.1302794",
+    "pmc": "PMC10661277",
+    "name": "Machine learning-based classification analysis of knowledge worker mental stress.",
+    "day": "2023-11-07"
+  },
+  {
+    "id": "J127",
+    "period": 2,
+    "doi": "10.3390/s22229019",
+    "pmc": "PMC9697233",
+    "name": "An Exploration of Recent Intelligent Image Analysis Techniques for Visual Pavement Surface Condition Assessment.",
+    "day": "2022-11-21"
+  },
+  {
+    "id": "J128",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0318530",
+    "pmc": "PMC11835343",
+    "name": "An integrated approach for advanced vehicle classification.",
+    "day": "2025-02-18"
+  },
+  {
+    "id": "J129",
+    "period": 3,
+    "doi": "10.1186/s40246-025-00778-x",
+    "pmc": "PMC12181866",
+    "name": "Toward streamline variant classification: discrepancies in variant nomenclature and syntax for ClinVar pathogenic variants across annotation tools.",
+    "day": "2025-06-21"
+  },
+  {
+    "id": "J130",
+    "period": 3,
+    "doi": "10.1186/s12859-018-2492-8",
+    "pmc": "PMC7394323",
+    "name": "GCAC: galaxy workflow system for predictive model building for virtual screening.",
+    "day": "2019-02-04"
+  },
+  {
+    "id": "J131",
+    "period": 1,
+    "doi": "10.1038/s41597-026-07082-w",
+    "pmc": "PMC13172342",
+    "name": "A 30 m Multi-Year Dataset of Major Crop Distributions in Xinjiang, China (2013-2024) Based on Harmonized Landsat-Sentinel-2 Data.",
+    "day": "2026-03-23"
+  },
+  {
+    "id": "J132",
+    "period": 2,
+    "doi": "10.3390/s21227545",
+    "pmc": "PMC8618425",
+    "name": "Bangladeshi Native Vehicle Classification Based on Transfer Learning with Deep Convolutional Neural Network.",
+    "day": "2021-11-13"
+  },
+  {
+    "id": "J133",
+    "period": 1,
+    "doi": "10.1016/j.dib.2026.112999",
+    "pmc": "PMC13333279",
+    "name": "Labeled dataset of Sentinel-1 SAR imagery Despeckled with multitemporal fusions.",
+    "day": "2026-06-22"
+  },
+  {
+    "id": "J134",
+    "period": 1,
+    "doi": "10.1038/s41598-025-28627-w",
+    "pmc": "PMC12960848",
+    "name": "Spatial distribution of selected coastal Sabkhas along the Southern Red Sea Coast of Egypt.",
+    "day": "2026-03-03"
+  },
+  {
+    "id": "J135",
+    "period": 3,
+    "doi": "10.1093/gigascience/giae022",
+    "pmc": "PMC11152173",
+    "name": "CheRRI-Accurate classification of the biological relevance of putative RNA-RNA interaction sites.",
+    "day": "2024-01-01"
+  },
+  {
+    "id": "J136",
+    "period": 1,
+    "doi": "10.1038/s41598-026-45611-0",
+    "pmc": "PMC13039304",
+    "name": "Fluctuating soil salinity across natural and managed landscapes of the coastal mid-Atlantic facing rapid sea-level rise.",
+    "day": "2026-03-27"
+  },
+  {
+    "id": "J137",
+    "period": 2,
+    "doi": "10.3390/s22134740",
+    "pmc": "PMC9268885",
+    "name": "Deep Learning-Based Vehicle Classification for Low Quality Images.",
+    "day": "2022-06-23"
+  },
+  {
+    "id": "J138",
+    "period": 1,
+    "doi": "10.1038/s41598-026-38544-1",
+    "pmc": "PMC12960691",
+    "name": "Remote sensing and GIS-based modelling of land use dynamics and urban flood risk in Lagos megacity for future flood mitigation.",
+    "day": "2026-02-10"
+  },
+  {
+    "id": "J139",
+    "period": 3,
+    "doi": "10.1093/mnras/stac2175",
+    "pmc": "PMC11465021",
+    "name": "The environments of the radio galaxy population in simba.",
+    "day": "2022-08-06"
+  },
+  {
+    "id": "J140",
+    "period": 1,
+    "doi": "10.1007/s11069-026-08511-0",
+    "pmc": "PMC13785170",
+    "name": "Global Flood Mapper v2: open-access flood mapping and exposure assessment with Sentinel-1 SAR.",
+    "day": "2026-11-19"
+  },
+  {
+    "id": "J141",
+    "period": 2,
+    "doi": "10.1155/2022/4285436",
+    "pmc": "PMC9170460",
+    "name": "Traffic Sign Detection Based on SSD Combined with Receptive Field Module and Path Aggregation Network.",
+    "day": "2022-05-30"
+  },
+  {
+    "id": "J142",
+    "period": 3,
+    "doi": "10.1177/0306312718778806",
+    "pmc": "PMC6108042",
+    "name": "The epistemic culture in an online citizen science project: Programs, antiprograms and epistemic subjects.",
+    "day": "2018-05-23"
+  },
+  {
+    "id": "J143",
+    "period": 3,
+    "doi": "10.5306/wjco.v12.i1.13",
+    "pmc": "PMC7829626",
+    "name": "Evolutionary model of brain tumor circulating cells: Cellular galaxy.",
+    "day": "2021-01-01"
+  },
+  {
+    "id": "J144",
+    "period": 1,
+    "doi": "10.1038/s41598-026-58271-x",
+    "pmc": "PMC13547215",
+    "name": "Agricultural sustainability monitoring in arid regions using hybrid deep learning and Landsat 8 imagery in Najran City, Saudi Arabia.",
+    "day": "2026-06-18"
+  },
+  {
+    "id": "J145",
+    "period": 2,
+    "doi": "10.1016/j.heliyon.2022.e11792",
+    "pmc": "PMC9718991",
+    "name": "Traffic sign classification using CNN and detection using faster-RCNN and YOLOV4.",
+    "day": "2022-11-26"
+  },
+  {
+    "id": "J146",
+    "period": 2,
+    "doi": "10.1155/2022/3995209",
+    "pmc": "PMC8956430",
+    "name": "A Small Network MicronNet-BF of Traffic Sign Classification.",
+    "day": "2022-03-18"
+  },
+  {
+    "id": "J147",
+    "period": 2,
+    "doi": "10.3390/s24082650",
+    "pmc": "PMC11053705",
+    "name": "Vehicle-Type Recognition Method for Images Based on Improved Faster R-CNN Model.",
+    "day": "2024-04-21"
+  },
+  {
+    "id": "J148",
+    "period": 1,
+    "doi": "10.1002/gch2.70103",
+    "pmc": "PMC13067069",
+    "name": "Spatio-Temporal Modeling of Land-Use/Land-Cover Change and Land Surface Temperature Using SVM and CA-Markov in Dilla Town, Ethiopia.",
+    "day": "2026-04-10"
+  },
+  {
+    "id": "J149",
+    "period": 2,
+    "doi": "10.1007/s11277-022-09718-7",
+    "pmc": "PMC9244287",
+    "name": "A New Traffic Sign Recognition Technique Taking Shuffled Frog-Leaping Algorithm into Account.",
+    "day": "2022-06-28"
+  },
+  {
+    "id": "J150",
+    "period": 1,
+    "doi": "10.3390/s26134117",
+    "pmc": "PMC13363884",
+    "name": "Spatiotemporal Modeling of Mangrove Carbon Stock Along Pakistan's Coast Using Multi-Sensor Sentinel and Landsat Data.",
+    "day": "2026-06-29"
+  },
+  {
+    "id": "J151",
+    "period": 1,
+    "doi": "10.1038/s41597-026-08375-w",
+    "pmc": "PMC13615969",
+    "name": "Nationwide annual agricultural land-use maps of Germany from 1990 to 2023 derived from satellite imagery.",
+    "day": "2026-09-26"
+  },
+  {
+    "id": "J152",
+    "period": 1,
+    "doi": "10.1007/s00267-026-02491-4",
+    "pmc": "PMC13379440",
+    "name": "Low-Cost Monitoring of Spatiotemporal Changes in Forest Cover: Implications for Conservation in a Case in Quindío (Colombia).",
+    "day": "2026-07-17"
+  },
+  {
+    "id": "J153",
+    "period": 3,
+    "doi": "10.1371/journal.pone.0218793",
+    "pmc": "PMC6594681",
+    "name": "Exploring the role of interdisciplinarity in physics: Success, talent and luck.",
+    "day": "2019-06-26"
+  },
+  {
+    "id": "J154",
+    "period": 2,
+    "doi": "10.1016/j.heliyon.2023.e19256",
+    "pmc": "PMC10558317",
+    "name": "Generation of traffic input for flexible pavement design.",
+    "day": "2023-08-24"
+  },
+  {
+    "id": "J155",
+    "period": 2,
+    "doi": "10.3390/s25196185",
+    "pmc": "PMC12526540",
+    "name": "Network-Wide GIS Mapping of Cycling Vibration Comfort: From Methodology to Real-World Implementation.",
+    "day": "2025-10-06"
+  },
+  {
+    "id": "J156",
+    "period": 2,
+    "doi": "10.1038/s41598-023-44475-y",
+    "pmc": "PMC10582041",
+    "name": "Quad-port multiservice integrated optically transparent automotive antenna for vehicular classification applications.",
+    "day": "2023-10-17"
+  },
+  {
+    "id": "J157",
+    "period": 3,
+    "doi": "10.3390/s22093580",
+    "pmc": "PMC9099552",
+    "name": "Virtual Breathalyzer: Towards the Detection of Intoxication Using Motion Sensors of Commercial Wearable Devices.",
+    "day": "2022-05-08"
+  },
+  {
+    "id": "J158",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0335341",
+    "pmc": "PMC12585093",
+    "name": "Attention to detail: A conditional multi-head transformer for traffic sign recognition.",
+    "day": "2025-11-04"
+  },
+  {
+    "id": "J159",
+    "period": 3,
+    "doi": "10.1186/s13027-023-00536-5",
+    "pmc": "PMC10580629",
+    "name": "Validation in Zambia of a cervical screening strategy including HPV genotyping and artificial intelligence (AI)-based automated visual evaluation.",
+    "day": "2023-10-16"
+  },
+  {
+    "id": "J160",
+    "period": 1,
+    "doi": "10.1186/s13021-026-00488-4",
+    "pmc": "PMC13452119",
+    "name": "Modelling forest carbon stocks on the Canary Islands.",
+    "day": "2026-07-27"
+  },
+  {
+    "id": "J161",
+    "period": 3,
+    "doi": "10.2147/ijwh.s136351",
+    "pmc": "PMC5489054",
+    "name": "Cervical cancer screening in low-resource settings: a smartphone image application as an alternative to colposcopy.",
+    "day": "2017-06-22"
+  },
+  {
+    "id": "J162",
+    "period": 2,
+    "doi": "10.5249/jivr.v14i1.1679",
+    "pmc": "PMC9115810",
+    "name": "Factors affecting driver injury severity in fatigue and drowsiness accidents: a data mining framework.",
+    "day": "2022-01-01"
+  },
+  {
+    "id": "J163",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0319299",
+    "pmc": "PMC11981650",
+    "name": "Optimizing CNN for pavement distress detection via edge-enhanced multi-scale feature fusion.",
+    "day": "2025-04-09"
+  },
+  {
+    "id": "J164",
+    "period": 1,
+    "doi": "10.1038/s41598-026-42488-x",
+    "pmc": "PMC13076872",
+    "name": "A remote sensing framework for predicting and managing waste generation in tropical highland agroecosystems: case study of land use transitions in cameron highlands, Malaysia.",
+    "day": "2026-03-05"
+  },
+  {
+    "id": "J165",
+    "period": 3,
+    "doi": "10.1038/s41598-025-12007-5",
+    "pmc": "PMC12559731",
+    "name": "Consensus clustering-based undersampling for improved classification of transient events in time-domain astronomy surveys.",
+    "day": "2025-10-27"
+  },
+  {
+    "id": "J166",
+    "period": 3,
+    "doi": "10.7717/peerj.800",
+    "pmc": "PMC4349052",
+    "name": "Language workbench user interfaces for data analysis.",
+    "day": "2015-02-24"
+  },
+  {
+    "id": "J167",
+    "period": 1,
+    "doi": "10.3390/plants15111606",
+    "pmc": "PMC13258845",
+    "name": "Forest Vegetation of the Colombian Orinoquia: Characterization and Spatial Distribution Across Environmental Gradients.",
+    "day": "2026-05-24"
+  },
+  {
+    "id": "J168",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0338803",
+    "pmc": "PMC12768349",
+    "name": "Mapping Robusta coffee (Coffea canephora) cropping systems in Uganda: A two-step pixel and sub-pixel based approach with Sentinel-2 data.",
+    "day": "2026-01-05"
+  },
+  {
+    "id": "J169",
+    "period": 3,
+    "doi": "10.1021/acs.jchemed.5c00029",
+    "pmc": "PMC12080125",
+    "name": "Snakeleev: A Gamified Serious Game for Learning the Periodic Table.",
+    "day": "2025-04-29"
+  },
+  {
+    "id": "J170",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0357346",
+    "pmc": "PMC13577587",
+    "name": "Mapping coastal forest retreat using convolutional neural networks and different satellite imagery.",
+    "day": "2026-09-15"
+  },
+  {
+    "id": "J171",
+    "period": 2,
+    "doi": "10.1038/s41598-025-02491-0",
+    "pmc": "PMC12102209",
+    "name": "Optimal deep learning based vehicle detection and classification using chaotic equilibrium optimization algorithm in remote sensing imagery.",
+    "day": "2025-05-23"
+  },
+  {
+    "id": "J172",
+    "period": 2,
+    "doi": "10.3390/s24154845",
+    "pmc": "PMC11314986",
+    "name": "Strain Gauge Calibration for High Speed Weight-in-Motion Station.",
+    "day": "2024-07-25"
+  },
+  {
+    "id": "J173",
+    "period": 2,
+    "doi": "10.3390/ijerph18083975",
+    "pmc": "PMC8069019",
+    "name": "A Predictive Model to Analyze the Factors Affecting the Presence of Traumatic Brain Injury in the Elderly Occupants of Motor Vehicle Crashes Based on Korean In-Depth Accident Study (KIDAS) Database.",
+    "day": "2021-04-09"
+  },
+  {
+    "id": "J174",
+    "period": 2,
+    "doi": "10.3390/s22239299",
+    "pmc": "PMC9739454",
+    "name": "Real-Time Vehicle Classification System Using a Single Magnetometer.",
+    "day": "2022-11-29"
+  },
+  {
+    "id": "J175",
+    "period": 3,
+    "doi": "10.1111/irv.12722",
+    "pmc": "PMC7182599",
+    "name": "Influenza Classification Suite: An automated Galaxy workflow for rapid influenza sequence analysis.",
+    "day": "2020-02-16"
+  },
+  {
+    "id": "J176",
+    "period": 2,
+    "doi": "10.3390/s25134087",
+    "pmc": "PMC12252130",
+    "name": "Deep Metric Learning-Based Classification for Pavement Distress Images.",
+    "day": "2025-06-30"
+  },
+  {
+    "id": "J177",
+    "period": 2,
+    "doi": "10.3390/s22207861",
+    "pmc": "PMC9609993",
+    "name": "Intelligent Traffic Monitoring through Heterogeneous and Autonomous Networks Dedicated to Traffic Automation.",
+    "day": "2022-10-16"
+  },
+  {
+    "id": "J178",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0262941",
+    "pmc": "PMC8809572",
+    "name": "Hybrid feature selection-based machine learning Classification system for the prediction of injury severity in single and multiple-vehicle accidents.",
+    "day": "2022-02-02"
+  },
+  {
+    "id": "J179",
+    "period": 3,
+    "doi": "10.3389/fmolb.2016.00026",
+    "pmc": "PMC4914951",
+    "name": "biosigner: A New Method for the Discovery of Significant Molecular Signatures from Omics Data.",
+    "day": "2016-06-21"
+  },
+  {
+    "id": "J180",
+    "period": 3,
+    "doi": "10.3390/s21196528",
+    "pmc": "PMC8513006",
+    "name": "Using Smartwatches to Detect Face Touching.",
+    "day": "2021-09-30"
+  },
+  {
+    "id": "J181",
+    "period": 2,
+    "doi": "10.1038/s41598-024-80199-3",
+    "pmc": "PMC11582821",
+    "name": "Leveraging a deep learning generative model to enhance recognition of minor asphalt defects.",
+    "day": "2024-11-21"
+  },
+  {
+    "id": "J182",
+    "period": 1,
+    "doi": "10.1038/s41598-026-52656-8",
+    "pmc": "PMC13454340",
+    "name": "Transition of blue space in the urban area of khulna city corporation using geospatial and machine learning techniques.",
+    "day": "2026-05-29"
+  },
+  {
+    "id": "J183",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0326073",
+    "pmc": "PMC12151334",
+    "name": "Correction: An integrated approach for advanced vehicle classification.",
+    "day": "2025-06-10"
+  },
+  {
+    "id": "J184",
+    "period": 2,
+    "doi": "10.1016/j.dib.2025.111377",
+    "pmc": "PMC11872502",
+    "name": "HighRPD: A high-altitude drone dataset of road pavement distress.",
+    "day": "2025-02-07"
+  },
+  {
+    "id": "J185",
+    "period": 2,
+    "doi": "10.3390/s22239477",
+    "pmc": "PMC9737602",
+    "name": "An End-to-End Automated License Plate Recognition System Using YOLO Based Vehicle and License Plate Detection with Vehicle Classification.",
+    "day": "2022-12-04"
+  },
+  {
+    "id": "J186",
+    "period": 1,
+    "doi": "10.1038/s41598-026-49433-y",
+    "pmc": "PMC13342487",
+    "name": "Mapping spatiotemporal variability of vegetation and climate sensitivity in northern Iran using google earth engine.",
+    "day": "2026-05-07"
+  },
+  {
+    "id": "J187",
+    "period": 2,
+    "doi": "10.1038/s41598-025-01684-x",
+    "pmc": "PMC12217156",
+    "name": "Effective deep learning aided vehicle classification approach using Seismic Data.",
+    "day": "2025-07-02"
+  },
+  {
+    "id": "J188",
+    "period": 2,
+    "doi": "10.3390/s25185879",
+    "pmc": "PMC12473299",
+    "name": "TFP-YOLO: Obstacle and Traffic Sign Detection for Assisting Visually Impaired Pedestrians.",
+    "day": "2025-09-19"
+  },
+  {
+    "id": "J189",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0304619",
+    "pmc": "PMC11168699",
+    "name": "Application of an ensemble CatBoost model over complex dataset for vehicle classification.",
+    "day": "2024-06-12"
+  },
+  {
+    "id": "J190",
+    "period": 2,
+    "doi": "10.1186/s13018-022-02988-8",
+    "pmc": "PMC8858541",
+    "name": "Epidemiological characterization of tibial plateau fractures.",
+    "day": "2022-02-19"
+  },
+  {
+    "id": "J191",
+    "period": 2,
+    "doi": "10.1016/j.dib.2024.110133",
+    "pmc": "PMC10859268",
+    "name": "Vehicle image datasets for image classification.",
+    "day": "2024-02-01"
+  },
+  {
+    "id": "J192",
+    "period": 2,
+    "doi": "10.3390/jimaging10090220",
+    "pmc": "PMC11433296",
+    "name": "Reducing Training Data Using Pre-Trained Foundation Models: A Case Study on Traffic Sign Segmentation Using the Segment Anything Model.",
+    "day": "2024-09-07"
+  },
+  {
+    "id": "J193",
+    "period": 2,
+    "doi": "10.3390/s24113282",
+    "pmc": "PMC11174420",
+    "name": "Traffic Sign Recognition Using Multi-Task Deep Learning for Self-Driving Vehicles.",
+    "day": "2024-05-21"
+  },
+  {
+    "id": "J194",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0309172",
+    "pmc": "PMC11466381",
+    "name": "LTPLN: Automatic pavement distress detection.",
+    "day": "2024-10-10"
+  },
+  {
+    "id": "J195",
+    "period": 3,
+    "doi": "10.3390/mi9100534",
+    "pmc": "PMC6215188",
+    "name": "MagIO: Magnetic Field Strength Based Indoor- Outdoor Detection with a Commercial Smartphone.",
+    "day": "2018-10-20"
+  },
+  {
+    "id": "J196",
+    "period": 1,
+    "doi": "10.7717/peerj.20606",
+    "pmc": "PMC12857559",
+    "name": "Mapping and modelling land degradation vulnerability in a semi-arid region: a case study from Battalgazi District, Turkiye.",
+    "day": "2026-01-27"
+  },
+  {
+    "id": "J197",
+    "period": 1,
+    "doi": "10.3390/s26227256",
+    "pmc": "PMC13807675",
+    "name": "Wetland Classification Based on Sentinel-1/2 Time Series Feature Optimization.",
+    "day": "2026-11-17"
+  },
+  {
+    "id": "J198",
+    "period": 1,
+    "doi": "10.1016/j.isci.2026.116796",
+    "pmc": "PMC13392870",
+    "name": "Integrating multi-index remote sensing and machine learning for mangrove dynamics assessment using sentinel-2 imagery.",
+    "day": "2026-07-21"
+  },
+  {
+    "id": "J199",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0354154",
+    "pmc": "PMC13533391",
+    "name": "Spatiotemporal analysis of urban expansion and environmental impacts in five Saudi Arabian cities by utilizing geospatial and remote sensing approach.",
+    "day": "2026-09-01"
+  },
+  {
+    "id": "J200",
+    "period": 2,
+    "doi": "10.3390/s21206768",
+    "pmc": "PMC8540892",
+    "name": "Human-like Decision-Making System for Overtaking Stationary Vehicles Based on Traffic Scene Interpretation.",
+    "day": "2021-10-12"
+  },
+  {
+    "id": "J201",
+    "period": 3,
+    "doi": "10.3390/s23031224",
+    "pmc": "PMC9921142",
+    "name": "Localization and Classification of Venusian Volcanoes Using Image Detection Algorithms.",
+    "day": "2023-01-20"
+  },
+  {
+    "id": "J202",
+    "period": 3,
+    "doi": "10.3390/s21134398",
+    "pmc": "PMC8271520",
+    "name": "Appraisal of Low-Cost Pushbroom Hyper-Spectral Sensor Systems for Material Classification in Reflectance.",
+    "day": "2021-06-27"
+  },
+  {
+    "id": "J203",
+    "period": 2,
+    "doi": "10.3390/s24237662",
+    "pmc": "PMC11645086",
+    "name": "Dense-TNT: Efficient Vehicle Type Classification Neural Network Using Satellite Imagery.",
+    "day": "2024-11-29"
+  },
+  {
+    "id": "J204",
+    "period": 2,
+    "doi": "10.3390/s22030921",
+    "pmc": "PMC8840573",
+    "name": "An All-in-One Vehicle Type and License Plate Recognition System Using YOLOv4.",
+    "day": "2022-01-25"
+  },
+  {
+    "id": "J205",
+    "period": 2,
+    "doi": "10.1038/s41598-025-26757-9",
+    "pmc": "PMC12663354",
+    "name": "Improved road traffic sign recognition from feature reconstruction.",
+    "day": "2025-11-28"
+  },
+  {
+    "id": "J206",
+    "period": 3,
+    "doi": "10.1038/srep00551",
+    "pmc": "PMC3412321",
+    "name": "The evolution of interdisciplinarity in physics research.",
+    "day": "2012-08-01"
+  },
+  {
+    "id": "J207",
+    "period": 2,
+    "doi": "10.3390/s25237214",
+    "pmc": "PMC12694274",
+    "name": "Image Sensing for Motorcycle Active Safety Warning System: Using YOLO and Heuristic Weighting Mechanism.",
+    "day": "2025-11-26"
+  },
+  {
+    "id": "J208",
+    "period": 1,
+    "doi": "10.1016/j.mex.2026.103794",
+    "pmc": "PMC12857264",
+    "name": "Field boundary delineation with seasonal sentinel 2 imagery using Segment Anything Model (SAM).",
+    "day": "2026-01-09"
+  },
+  {
+    "id": "J209",
+    "period": 1,
+    "doi": "10.1038/s41598-026-40585-5",
+    "pmc": "PMC13022218",
+    "name": "Hybrid spatiotemporal modeling of nutrient cycling in wetland ecosystems using advanced mapping techniques and machine learning approaches.",
+    "day": "2026-02-19"
+  },
+  {
+    "id": "J210",
+    "period": 1,
+    "doi": "10.3390/s26092665",
+    "pmc": "PMC13165778",
+    "name": "A Web-Based Platform for Quantitative Assessment of Change Detection Using Rao's Q Index in Remote Multispectral Sensing Data.",
+    "day": "2026-04-25"
+  },
+  {
+    "id": "J211",
+    "period": 1,
+    "doi": "10.1016/j.crpvbd.2026.100351",
+    "pmc": "PMC12995815",
+    "name": "Mapping landscape changes to address dengue fever risk in Laos and Thailand.",
+    "day": "2026-01-13"
+  },
+  {
+    "id": "J212",
+    "period": 2,
+    "doi": "10.3390/s23135919",
+    "pmc": "PMC10346319",
+    "name": "Traffic Sign Recognition with Deep Learning: Vegetation Occlusion Detection in Brazilian Environments.",
+    "day": "2023-06-26"
+  },
+  {
+    "id": "J213",
+    "period": 1,
+    "doi": "10.1038/s41598-026-55535-4",
+    "pmc": "PMC13500721",
+    "name": "Land deformation analysis using SBAS-InSAR time series with land cover class-specific coherence filtering for the Mississippi River Delta.",
+    "day": "2026-06-10"
+  },
+  {
+    "id": "J214",
+    "period": 3,
+    "doi": "10.1186/s12859-018-2134-1",
+    "pmc": "PMC5910624",
+    "name": "SECIMTools: a suite of metabolomics data analysis tools.",
+    "day": "2018-04-20"
+  },
+  {
+    "id": "J215",
+    "period": 2,
+    "doi": "10.3390/s23239607",
+    "pmc": "PMC10708787",
+    "name": "Zero-Shot Traffic Sign Recognition Based on Midlevel Feature Matching.",
+    "day": "2023-12-04"
+  },
+  {
+    "id": "J216",
+    "period": 3,
+    "doi": "10.1186/s12014-022-09347-z",
+    "pmc": "PMC9016955",
+    "name": "Moving translational mass spectrometry imaging towards transparent and reproducible data analyses: a case study of an urothelial cancer cohort analyzed in the Galaxy framework.",
+    "day": "2022-04-19"
+  },
+  {
+    "id": "J217",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0360419",
+    "pmc": "PMC13682665",
+    "name": "Integrating machine learning and geospatial technologies for spatio-temporal analysis of urban expansion and land use transformation in Gambella Town, Ethiopia.",
+    "day": "2026-10-20"
+  },
+  {
+    "id": "J218",
+    "period": 2,
+    "doi": "10.1038/s41598-023-42753-3",
+    "pmc": "PMC10533860",
+    "name": "Improved YOLOv5-based for small traffic sign detection under complex weather.",
+    "day": "2023-09-27"
+  },
+  {
+    "id": "J219",
+    "period": 2,
+    "doi": "10.1038/s41597-025-05748-5",
+    "pmc": "PMC12354873",
+    "name": "A Large-Scale Image Repository for Automated Pavement Distress Analysis and Degradation Trend Prediction.",
+    "day": "2025-08-14"
+  },
+  {
+    "id": "J220",
+    "period": 2,
+    "doi": "10.3390/s23156964",
+    "pmc": "PMC10422506",
+    "name": "Traffic Noise Assessment Using Intelligent Acoustic Sensors (Traffic Ear) and Vehicle Telematics Data.",
+    "day": "2023-08-05"
+  },
+  {
+    "id": "J221",
+    "period": 3,
+    "doi": "10.1038/s41598-024-66687-6",
+    "pmc": "PMC11263374",
+    "name": "Classification of LAMOST spectra of B-type and hot subdwarf stars using kernel support vector machine.",
+    "day": "2024-07-22"
+  },
+  {
+    "id": "J222",
+    "period": 1,
+    "doi": "10.1371/journal.pone.0357446",
+    "pmc": "PMC13541180",
+    "name": "Agricultural expansion and mining drive forest loss in Ghana despite declining deforestation rates: Evidence from a national-scale assessment.",
+    "day": "2026-09-03"
+  },
+  {
+    "id": "J223",
+    "period": 2,
+    "doi": "10.1038/s41598-025-07946-y",
+    "pmc": "PMC12218027",
+    "name": "Blind source separation and unmanned aerial vehicle classification using CNN with hybrid cross-channel and spatial attention module.",
+    "day": "2025-07-01"
+  },
+  {
+    "id": "J224",
+    "period": 1,
+    "doi": "10.1038/s41597-026-07846-4",
+    "pmc": "PMC13754782",
+    "name": "Long-term crop mapping in the three provinces of Northeast China based on multi-source sample fusion.",
+    "day": "2026-07-21"
+  },
+  {
+    "id": "J225",
+    "period": 2,
+    "doi": "10.3390/s22197315",
+    "pmc": "PMC9572060",
+    "name": "Physical and Digital Infrastructure Readiness Index for Connected and Automated Vehicles.",
+    "day": "2022-09-27"
+  },
+  {
+    "id": "J226",
+    "period": 2,
+    "doi": "10.3390/s23167145",
+    "pmc": "PMC10459082",
+    "name": "A Small Object Detection Algorithm for Traffic Signs Based on Improved YOLOv7.",
+    "day": "2023-08-13"
+  },
+  {
+    "id": "J227",
+    "period": 2,
+    "doi": "10.3390/s24134370",
+    "pmc": "PMC11244085",
+    "name": "Research on a Recognition Algorithm for Traffic Signs in Foggy Environments Based on Image Defogging and Transformer.",
+    "day": "2024-07-05"
+  },
+  {
+    "id": "J228",
+    "period": 1,
+    "doi": "10.1038/s41598-025-31640-8",
+    "pmc": "PMC12820065",
+    "name": "Integration of geospatial techniques and artificial neural networks for groundwater potential zonation in India.",
+    "day": "2026-01-19"
+  },
+  {
+    "id": "J229",
+    "period": 2,
+    "doi": "10.3390/jimaging8020030",
+    "pmc": "PMC8874740",
+    "name": "Improving Performance of the PRYSTINE Traffic Sign Classification by Using a Perturbation-Based Explainability Approach.",
+    "day": "2022-01-30"
+  },
+  {
+    "id": "J230",
+    "period": 1,
+    "doi": "10.1038/s41598-026-37781-8",
+    "pmc": "PMC12909847",
+    "name": "Remote sensing assessment of vegetation and moisture dynamics in semi-arid regions.",
+    "day": "2026-01-28"
+  },
+  {
+    "id": "J231",
+    "period": 2,
+    "doi": "10.3390/s21030686",
+    "pmc": "PMC7864033",
+    "name": "Learning Region-Based Attention Network for Traffic Sign Recognition.",
+    "day": "2021-01-20"
+  },
+  {
+    "id": "J232",
+    "period": 2,
+    "doi": "10.1371/journal.pone.0295807",
+    "pmc": "PMC10721062",
+    "name": "ETSR-YOLO: An improved multi-scale traffic sign detection algorithm based on YOLOv5.",
+    "day": "2023-12-14"
+  },
+  {
+    "id": "J233",
+    "period": 2,
+    "doi": "10.3390/s23115091",
+    "pmc": "PMC10255601",
+    "name": "Research on a Traffic Sign Recognition Method under Small Sample Conditions.",
+    "day": "2023-05-26"
+  },
+  {
+    "id": "J234",
+    "period": 1,
+    "doi": "10.1038/s41598-026-58862-8",
+    "pmc": "PMC13558604",
+    "name": "Multi-sensor satellite data fusion and machine learning for Eucalyptus mapping in Meket district, Ethiopia.",
+    "day": "2026-06-20"
+  },
+  {
+    "id": "J235",
+    "period": 3,
+    "doi": "10.1038/s41598-017-04605-9",
+    "pmc": "PMC5493623",
+    "name": "Automatic Detection of Galaxy Type From Datasets of Galaxies Image Based on Image Retrieval Approach.",
+    "day": "2017-06-30"
+  },
+  {
+    "id": "J236",
+    "period": 2,
+    "doi": "10.1155/2023/9831917",
+    "pmc": "PMC10356265",
+    "name": "Retracted: Yolo-Based Traffic Sign Recognition Algorithm.",
+    "day": "2023-07-12"
+  },
+  {
+    "id": "J237",
+    "period": 2,
+    "doi": "10.3390/s23104674",
+    "pmc": "PMC10223536",
+    "name": "Recent Advances in Traffic Sign Recognition: Approaches and Datasets.",
+    "day": "2023-05-11"
+  },
+  {
+    "id": "J238",
+    "period": 2,
+    "doi": "10.1021/acsomega.5c05292",
+    "pmc": "PMC12713425",
+    "name": "Assessment of Air Pollutant Emissions from Road Transport in Thailand.",
+    "day": "2025-12-03"
+  },
+  {
+    "id": "J239",
+    "period": 2,
+    "doi": "10.1007/s11042-023-14823-1",
+    "pmc": "PMC9985491",
+    "name": "Identification of traffic signs for advanced driving assistance systems in smart cities using deep learning.",
+    "day": "2023-03-04"
+  },
+  {
+    "id": "J240",
+    "period": 3,
+    "doi": "10.1007/s10202-011-0090-1",
+    "pmc": "PMC3106158",
+    "name": "Kaspar Schott's \"encyclopedia of all mathematical sciences\"",
+    "day": "2011-05-13"
+  }
+]

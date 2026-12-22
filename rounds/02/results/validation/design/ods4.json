@@ -1,0 +1,74 @@
+{
+  "key": "ods4",
+  "query": "\"Pauli\" \"convex\" optimal measurement scheme Pauli strings sample complexity grouping fractional cover optimal measurement allocation product shadow BeH2 lower bound design",
+  "results": [
+    {
+      "title": "Optimal Tradeoffs for Estimating Pauli Observables",
+      "url": "https://ieee-focs.org/FOCS-2024-Papers/pdfs/FOCS2024-1oojWxXs5YAKfs3z3lBRMF/167400b086/167400b086.pdf#page=3"
+    },
+    {
+      "title": "Resource-Optimized Grouping Shadow for Efficient Energy Estimation",
+      "url": "https://cdn.amazon.science/d1/0e/07e8e9d04601831fa70644d1cf93/resource-optimized-grouping-shadow-for-efficient-energy-estimation.pdf#page=3"
+    },
+    {
+      "title": "Fast and shot-efficient Pauli-basis measurement design for Hamiltonian expectation values",
+      "url": "https://zga-arxiv.unionpdf.com/pdf/2612.11980#page=3"
+    },
+    {
+      "title": "Optimal Tradeoffs for Estimating Pauli Observables",
+      "url": "https://ieee-focs.org/FOCS-2024-Papers/pdfs/FOCS2024-1oojWxXs5YAKfs3z3lBRMF/167400b086/167400b086.pdf#page=12"
+    },
+    {
+      "title": "Resource-Optimized Grouping Shadow for Efficient Energy Estimation",
+      "url": "https://cdn.amazon.science/d1/0e/07e8e9d04601831fa70644d1cf93/resource-optimized-grouping-shadow-for-efficient-energy-estimation.pdf#page=1"
+    },
+    {
+      "title": "The Variational Quantum Eigensolver: a review of methods and best practices",
+      "url": "https://www.researchgate.net/publication/356083566_The_Variational_Quantum_Eigensolver_a_review_of_methods_and_best_practices"
+    },
+    {
+      "title": "Resource-Optimized Grouping Shadow for Efficient Energy",
+      "url": "https://www.znakschoola.ru/?_=%2Fpdf%2F2406.17252%23UE7DkG0PaBHZOakR54g1Wl8%3D#page=9"
+    },
+    {
+      "title": "How Hard Is It to Verify a Classical Shadow?",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol374-icalp2026/html/LIPIcs.ICALP.2026.123/LIPIcs.ICALP.2026.123.html"
+    },
+    {
+      "title": "Convex Optimization-Based Parameter Estimation and Experiment Design for Pauli Channels",
+      "url": "https://www.researchgate.net/publication/260661569_Convex_Optimization-Based_Parameter_Estimation_and_Experiment_Design_for_Pauli_Channels"
+    },
+    {
+      "title": "Certified Optimal Measurement Reduction over Quantum Context Landscapes",
+      "url": "https://www.researchgate.net/publication/410635417_Certified_Optimal_Measurement_Reduction_over_Quantum_Context_Landscapes"
+    },
+    {
+      "title": "Quantum Error Mitigated Classical Shadows",
+      "url": "https://www.researchgate.net/publication/378121984_Quantum_Error_Mitigated_Classical_Shadows"
+    },
+    {
+      "title": "Quantum-enhanced metrology with classical shadows — Valency Hub",
+      "url": "https://hub.valency.io/works/W_kjqfmzwv"
+    },
+    {
+      "title": "Pauli Measurements Are Near-Optimal for Single-Qubit Tomography",
+      "url": "https://www.researchgate.net/publication/394101066_Pauli_Measurements_Are_Near-Optimal_for_Single-Qubit_Tomography"
+    },
+    {
+      "title": "Sample-optimal classical shadows for pure states",
+      "url": "https://www.researchgate.net/publication/381510558_Sample-optimal_classical_shadows_for_pure_states"
+    },
+    {
+      "title": "Joint Optimization of Shallow Clifford Measurements for Molecular Energy Estimation",
+      "url": "https://www.paperpeel.com/paper/2612.17178"
+    },
+    {
+      "title": "Deterministic improvements of quantum measurements with grouping of compatible operators, non-local transformations, and covariance estimates",
+      "url": "https://www.researchgate.net/publication/368724373_Deterministic_improvements_of_quantum_measurements_with_grouping_of_compatible_operators_non-local_transformations_and_covariance_estimates"
+    },
+    {
+      "title": "Quantum tomography via compressed sensing: error bounds, sample complexity and efficient estimators",
+      "url": "https://iopscience.iop.org/article/10.1088/1367-2630/14/9/095022"
+    }
+  ]
+}

@@ -56,3 +56,23 @@ The [cubic bridge study](cases/etg/README.md) uses the price calculus and curvat
 | P021 | [Tito Bisma May Willis and Ade Aisyah Arifna Putri](https://journal.itk.ac.id/index.php/sjt/article/view/8481356) | Volumes and the within-radius relation. The [diagram](assets/coverage.svg) visualizes our own two-plan comparison. |
 
 For P005 and P021 we link to the journal pages. The frozen lists preserve the identifiers printed by the journals. Source corrections and earlier comparable results are welcome via the [contribution guide](CONTRIBUTING.md).
+
+## Knowledge diffusion · 知识传播效率
+
+The [astronomy ledger](diffusion/data/astronomy.csv) links to the method anchors and versioned arXiv applications. [Search requests](diffusion/data/astronomy/requests.json) identify the source of the recorded metadata. The public projection retains IDs, dates, categories, field-match indicators and limited title information. The [later LOF check](https://arxiv.org/pdf/0902.4764v1#page=4) is separate from the frozen comparison.
+
+[Quantum measurement events](diffusion/data/events.csv) cite the relevant preprints, commits, releases and source locations. Metadata and hashes describe the [Qiskit Aqua releases](https://github.com/qiskit-community/qiskit-aqua/releases), PyPI distributions and other software named in the ledger. The original package code and archives are excluded. The [forest mapping ledger](diffusion/data/forestry.csv) credits Cohen, the NASA Technical Reports Server records and the journal sources. Dates and calculations here are interpretations of those public records.
+
+传播研究保留文献、发行记录和对应的原文位置。软件档案、原始摘要和报告全文由原提供方管理。复用时请分别引用事件来源和果园的判定与计算。
+
+## Round 2 · 第二轮的输入与衍生结果
+
+The LiH and wetland follow-ups reuse the original files credited above. The grouping and planning certificates are new calculations. The multi-copy construction discusses [Kuang and Wang’s covering work](https://arxiv.org/abs/2608.13252) and other sources in the [prior-work notes](rounds/02/notes/02.zh-CN.md). For the BeH₂ calculation, coefficients and term labels were transcribed from [Kandala et al., Table S2](https://arxiv.org/pdf/1704.05018v1#page=21). Proofs, settings and numerical checks refer to the stated models.
+
+| Study | Source and use |
+| --- | --- |
+| [Delivery and scheduling](rounds/02/tables/screening.csv) | Registry identifiers and bibliographic metadata from Crossref and the linked publications. The [case notes](rounds/02/notes/07b.zh-CN.md) specify table locations and interpretations. Inputs include [N044](https://doi.org/10.59024/jis.v3i1.1048), [N069](https://doi.org/10.53026/prosidingsntem.v4i1.82), [V017](https://doi.org/10.36456/buanamatematika.v13i1.7445), [N097](https://doi.org/10.33884/jrsi.v9i2.8801) and [V037](https://doi.org/10.47650/jsce.v4i1.718). |
+| [Environmental siting](rounds/02/tables/environment.csv), [mapping](rounds/02/tables/maps.csv) and [holdout](rounds/02/tables/holdout.csv) | [Europe PMC](https://europepmc.org/) and the publishers identified by DOI or PMCID in each ledger. Numeric inputs, transcriptions and inferred bounds are distinguished in the corresponding notes. The reference-count example uses [Tables 3 and 8](https://doi.org/10.3389/frai.2022.964279). |
+| [Star groups](rounds/02/tables/sky-groups.csv) | ESA’s Hipparcos catalogue as served by [NASA HEASARC](https://heasarc.gsfc.nasa.gov/w3browse/all/hipparcos.html), [Caballero and Dinis (2008)](https://arxiv.org/abs/0807.0895v1) and their [VizieR catalogue](https://doi.org/10.26093/cds/vizier.113290801), and [Hunt and Reffert (2024)](https://doi.org/10.26093/cds/vizier.36860042) via CDS VizieR. We include model assignments by HIP identifier, derived comparisons and group counts. The [catalogue replay](rounds/02/verification.md) uses separate external inputs. |
+
+第二轮与首轮分开。原始论文、数据、题名、程序名与文献元数据的权利归原来源。数值推导、判定记录、可视化和程序依照本页开头的分类复用。研究所用地块表格、泡利项、印刷计数和星表各有适用条件，引用时请保留数据版本和分析口径。

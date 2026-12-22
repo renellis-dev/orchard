@@ -1,0 +1,344 @@
+{
+  "excluded_cube": "000",
+  "excluded_test": "C=3",
+  "size": 79,
+  "edges": 1795,
+  "types": {
+    "(1, 4, 4)": 96,
+    "(2, 2, 2)": 432,
+    "(4, 1, 4)": 96,
+    "(4, 4, 1)": 96
+  },
+  "triples": 2880,
+  "counts": {
+    "L": 15,
+    "LM": 144274,
+    "depth9": 144274,
+    "depth8": 124303,
+    "depth7": 64139,
+    "depth6": 17230,
+    "depth5": 2337,
+    "depth4": 332,
+    "depth3": 43,
+    "depth2": 12,
+    "depth1": 11
+  },
+  "words": [
+    {
+      "id": 1,
+      "label": "ZYZYIIIIIIII"
+    },
+    {
+      "id": 2,
+      "label": "ZYZZZYIIIIII"
+    },
+    {
+      "id": 3,
+      "label": "ZYZZZZZZZZZY"
+    },
+    {
+      "id": 4,
+      "label": "ZXZXIIIIIIII"
+    },
+    {
+      "id": 5,
+      "label": "ZIIZIIIIIIII"
+    },
+    {
+      "id": 6,
+      "label": "ZIIYZYIIIIII"
+    },
+    {
+      "id": 7,
+      "label": "ZIIYZZZZZZZY"
+    },
+    {
+      "id": 8,
+      "label": "ZXZZZXIIIIII"
+    },
+    {
+      "id": 9,
+      "label": "ZIIXZXIIIIII"
+    },
+    {
+      "id": 10,
+      "label": "ZIIIIZIIIIII"
+    },
+    {
+      "id": 11,
+      "label": "ZIIIIYZZZZZY"
+    },
+    {
+      "id": 12,
+      "label": "ZXZZZZZZZZZX"
+    },
+    {
+      "id": 13,
+      "label": "ZIIXZZZZZZZX"
+    },
+    {
+      "id": 14,
+      "label": "ZIIIIXZZZZZX"
+    },
+    {
+      "id": 15,
+      "label": "ZIIIIIIIIIIZ"
+    },
+    {
+      "id": 16,
+      "label": "YIYIIIIIIIII"
+    },
+    {
+      "id": 17,
+      "label": "YXXYIIIIIIII"
+    },
+    {
+      "id": 18,
+      "label": "YXXZZYIIIIII"
+    },
+    {
+      "id": 19,
+      "label": "YXXZZZZZZZZY"
+    },
+    {
+      "id": 20,
+      "label": "YYXXIIIIIIII"
+    },
+    {
+      "id": 21,
+      "label": "YZYZIIIIIIII"
+    },
+    {
+      "id": 22,
+      "label": "YZYYZYIIIIII"
+    },
+    {
+      "id": 23,
+      "label": "YZYYZZZZZZZY"
+    },
+    {
+      "id": 24,
+      "label": "YYXZZXIIIIII"
+    },
+    {
+      "id": 25,
+      "label": "YZYXZXIIIIII"
+    },
+    {
+      "id": 26,
+      "label": "YZYIIZIIIIII"
+    },
+    {
+      "id": 27,
+      "label": "YZYIIYZZZZZY"
+    },
+    {
+      "id": 28,
+      "label": "YYXZZZZZZZZX"
+    },
+    {
+      "id": 29,
+      "label": "YZYXZZZZZZZX"
+    },
+    {
+      "id": 30,
+      "label": "YZYIIXZZZZZX"
+    },
+    {
+      "id": 31,
+      "label": "YZYIIIIIIIIZ"
+    },
+    {
+      "id": 32,
+      "label": "YIZZYIIIIIII"
+    },
+    {
+      "id": 33,
+      "label": "YXIXYIIIIIII"
+    },
+    {
+      "id": 34,
+      "label": "YXIIXYIIIIII"
+    },
+    {
+      "id": 35,
+      "label": "YXIIXZZZZZZY"
+    },
+    {
+      "id": 36,
+      "label": "YYIYYIIIIIII"
+    },
+    {
+      "id": 37,
+      "label": "YZZIYIIIIIII"
+    },
+    {
+      "id": 38,
+      "label": "YZZXXYIIIIII"
+    },
+    {
+      "id": 39,
+      "label": "YZZXXZZZZZZY"
+    },
+    {
+      "id": 40,
+      "label": "YYIIXXIIIIII"
+    },
+    {
+      "id": 41,
+      "label": "YZZYXXIIIIII"
+    },
+    {
+      "id": 42,
+      "label": "YZZZYZIIIIII"
+    },
+    {
+      "id": 43,
+      "label": "YZZZYYZZZZZY"
+    },
+    {
+      "id": 44,
+      "label": "YYIIXZZZZZZX"
+    },
+    {
+      "id": 45,
+      "label": "YZZYXZZZZZZX"
+    },
+    {
+      "id": 46,
+      "label": "YZZZYXZZZZZX"
+    },
+    {
+      "id": 47,
+      "label": "YZZZYIIIIIIZ"
+    },
+    {
+      "id": 48,
+      "label": "YIZZZZZZZZYI"
+    },
+    {
+      "id": 49,
+      "label": "YXIXZZZZZZYI"
+    },
+    {
+      "id": 50,
+      "label": "YXIIIXZZZZYI"
+    },
+    {
+      "id": 51,
+      "label": "YXIIIIIIIIXY"
+    },
+    {
+      "id": 52,
+      "label": "YYIYZZZZZZYI"
+    },
+    {
+      "id": 53,
+      "label": "YZZIZZZZZZYI"
+    },
+    {
+      "id": 54,
+      "label": "YZZXIXZZZZYI"
+    },
+    {
+      "id": 55,
+      "label": "YZZXIIIIIIXY"
+    },
+    {
+      "id": 56,
+      "label": "YYIIIYZZZZYI"
+    },
+    {
+      "id": 57,
+      "label": "YZZYIYZZZZYI"
+    },
+    {
+      "id": 58,
+      "label": "YZZZZIZZZZYI"
+    },
+    {
+      "id": 59,
+      "label": "YZZZZXIIIIXY"
+    },
+    {
+      "id": 60,
+      "label": "YYIIIIIIIIXX"
+    },
+    {
+      "id": 61,
+      "label": "YZZYIIIIIIXX"
+    },
+    {
+      "id": 62,
+      "label": "YZZZZYIIIIXX"
+    },
+    {
+      "id": 63,
+      "label": "YZZZZZZZZZYZ"
+    },
+    {
+      "id": 64,
+      "label": "YXIIIIXYIIII"
+    },
+    {
+      "id": 65,
+      "label": "YZZXIIXYIIII"
+    },
+    {
+      "id": 66,
+      "label": "YZZZZXXYIIII"
+    },
+    {
+      "id": 68,
+      "label": "YYIIIIXXIIII"
+    },
+    {
+      "id": 69,
+      "label": "YZZYIIXXIIII"
+    },
+    {
+      "id": 70,
+      "label": "YZZZZYXXIIII"
+    },
+    {
+      "id": 71,
+      "label": "YZZZZZYYZZZY"
+    },
+    {
+      "id": 72,
+      "label": "IZIZIIIIIIII"
+    },
+    {
+      "id": 73,
+      "label": "IZIYZYIIIIII"
+    },
+    {
+      "id": 74,
+      "label": "IZIYZZZZZZZY"
+    },
+    {
+      "id": 75,
+      "label": "IZIXZXIIIIII"
+    },
+    {
+      "id": 76,
+      "label": "IZIIIZIIIIII"
+    },
+    {
+      "id": 77,
+      "label": "IZIIIYZZZZZY"
+    },
+    {
+      "id": 78,
+      "label": "IZIXZZZZZZZX"
+    },
+    {
+      "id": 79,
+      "label": "IZIIIXZZZZZX"
+    },
+    {
+      "id": 80,
+      "label": "IZIIIIIIIIIZ"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "P01",
+    "stratum": "S",
+    "pmc": "PMC10674006",
+    "doi": "10.1038/s41598-023-47610-x",
+    "title": "Research on the site selection of emergency medical facilities from the perspective of country parks.",
+    "draw": "03d4bd017838c04dce393a0f9cc69790bff4896976c59172d7c7769015df8bb3"
+  },
+  {
+    "id": "P02",
+    "stratum": "F",
+    "pmc": "PMC8878559",
+    "doi": "10.3390/ijerph19042464",
+    "title": "Effect of Urbanization on the River Network Structure in Zhengzhou City, China.",
+    "draw": "1e6b161532602c0912388ab894a7a44588a3972f3b13eccfa0e88a5fdc4be3bf"
+  },
+  {
+    "id": "P03",
+    "stratum": "G",
+    "pmc": "PMC11612143",
+    "doi": "10.1038/s41598-024-76989-4",
+    "title": "Assessment of groundwater potential zones in Kuwait's semi-arid region: a hybrid approach of multi-criteria decision making, Google earth engine, and geospatial techniques.",
+    "draw": "5ed5ea7b0067a2af3d6c4aa45c5d4bea6825963d34cb74e22e0d17754829763e"
+  },
+  {
+    "id": "P04",
+    "stratum": "S",
+    "pmc": "PMC12568080",
+    "doi": "10.3390/toxics13100878",
+    "title": "Extended Environmental Multimedia Modeling System (EEMMS) with Analytic Hierarchy Process for Dual Evaluation of Energy Consumption and Pollutants in Solid Waste.",
+    "draw": "1e8becd5939ed74cafadfec93793b055da40c9d8a1fe9f578605e64e09a67254"
+  },
+  {
+    "id": "P05",
+    "stratum": "S",
+    "pmc": "PMC10643545",
+    "doi": "10.1038/s41598-023-47149-x",
+    "title": "Site suitability assessment for the development of wind power plant in Wolaita area, Southern Ethiopia: an AHP-GIS model.",
+    "draw": "205fa2c297378667eeec6536df50a11eec20280467900d32c83c6176fb39a088"
+  },
+  {
+    "id": "P06",
+    "stratum": "F",
+    "pmc": "PMC12830949",
+    "doi": "10.1038/s41598-025-32871-5",
+    "title": "GIS-integrated flood risk assessment for metro systems based on bayesian cosine maximization method: a case study in Beijing.",
+    "draw": "11c3705145b5d0328737ec899de7ade0b8c7cf2dcf0a874b8673e19912ceb019"
+  },
+  {
+    "id": "P07",
+    "stratum": "F",
+    "pmc": "PMC12511604",
+    "doi": "10.1038/s41598-025-19230-0",
+    "title": "Risk assessment of rainstorm flood disasters in the China-Pakistan economic corridor.",
+    "draw": "269b9f39dd6674c4cf708797b2f24ee220eaf5b642dbfe951044edecd7b1cdf2"
+  },
+  {
+    "id": "P08",
+    "stratum": "G",
+    "pmc": "PMC12085692",
+    "doi": "10.1038/s41598-025-01837-y",
+    "title": "Mapping the groundwater potential zones in mountainous areas of Southern China using GIS, AHP, and fuzzy AHP.",
+    "draw": "0f3030738efe4c717ff2e845d349cbc82da359471829d54c4a7573629e119a58"
+  },
+  {
+    "id": "P09",
+    "stratum": "F",
+    "pmc": "PMC9266610",
+    "doi": "10.7717/peerj.13560",
+    "title": "A comprehensive drought monitoring method integrating multi-source data.",
+    "draw": "36e3b4e5c8f68596a17c7ef816711f03b7d0856ad984246d9d96dc7b470f9634"
+  },
+  {
+    "id": "P10",
+    "stratum": "G",
+    "pmc": "PMC10979164",
+    "doi": "10.1016/j.heliyon.2024.e28186",
+    "title": "Mapping coastal groundwater potential zones using remote sensing based AHP model in Al Qunfudhah region along Red Sea, Saudi Arabia.",
+    "draw": "098914bdb0ab15b99a0a9053dedf2be0506c9eae01c6de66380797c632db5802"
+  },
+  {
+    "id": "P11",
+    "stratum": "F",
+    "pmc": "PMC10491653",
+    "doi": "10.1016/j.mex.2023.102348",
+    "title": "Is the existing methods sustainable? A hybrid approach to flood risk mapping.",
+    "draw": "3657968b0d0bfbe5dd424a29fa1ba6d1d74516ec2e0902d6feb8155c97ec2777"
+  },
+  {
+    "id": "P12",
+    "stratum": "G",
+    "pmc": "PMC10835173",
+    "doi": "10.1016/j.heliyon.2024.e24310",
+    "title": "Application of analytical hierarchy process to assess groundwater potential for a sustainable management in the Menoua Division.",
+    "draw": "3b2c4ff572708b083609d02f4c59d148625b79a81bb3fe172e580d1db062ffa3"
+  },
+  {
+    "id": "P13",
+    "stratum": "F",
+    "pmc": "PMC11886490",
+    "doi": "10.4102/jamba.v17i2.1750",
+    "title": "Barriers to organisational resilience to climate hazards: A case study of Chikwawa, Malawi.",
+    "draw": "2d9e19209bacf01c1f5924ea9c137d20f9958329157f5ffe21b14b1e0383915a"
+  },
+  {
+    "id": "P14",
+    "stratum": "S",
+    "pmc": "PMC10415925",
+    "doi": "10.1016/j.heliyon.2023.e18865",
+    "title": "Solid waste disposal site selection analysis using geospatial technology in Dessie city Ethiopia.",
+    "draw": "7f83d0293458da4316d130efcfe23d323c8df2eca8ad30ed7e1e936645446c56"
+  },
+  {
+    "id": "P15",
+    "stratum": "S",
+    "pmc": "PMC8917154",
+    "doi": "10.1038/s41598-022-08257-2",
+    "title": "Offshore wind power station (OWPS) site selection using a two-stage MCDM-based spherical fuzzy set approach.",
+    "draw": "29c145e812dade7aa263fa3acae5c59825b612c64259b3e3388a2d9aa392d75c"
+  },
+  {
+    "id": "P16",
+    "stratum": "G",
+    "pmc": "PMC10277280",
+    "doi": "10.1038/s41598-023-36897-5",
+    "title": "Delineation of suitable sites for groundwater recharge based on groundwater potential with RS, GIS, and AHP approach for Mand catchment of Mahanadi Basin.",
+    "draw": "3f65606a298980abcde405dfddf230385df22256b1a6075ca42e7820f0f3fd4f"
+  },
+  {
+    "id": "P17",
+    "stratum": "S",
+    "pmc": "PMC10622390",
+    "doi": "10.1007/s10661-023-11946-8",
+    "title": "Landfill site selection using MCDM methods and GIS in the central part of the Nile Delta, Egypt.",
+    "draw": "ab2a92d5ca57aeb4692b9e981f7312c5b234184e72c92bb748b4862c14a31a64"
+  },
+  {
+    "id": "P18",
+    "stratum": "F",
+    "pmc": "PMC9231754",
+    "doi": "10.1371/journal.pone.0270467",
+    "title": "District flood vulnerability assessment using analytic hierarchy process (AHP) with historical flood events in Bhutan.",
+    "draw": "452d2b94ae3d23f439a0a00cb207d3210916644cc10331fad77991f9c74486ba"
+  },
+  {
+    "id": "P19",
+    "stratum": "G",
+    "pmc": "PMC11436740",
+    "doi": "10.1038/s41598-024-69633-8",
+    "title": "Application of remote sensing and electrical resistivity technique for delineating groundwater potential in North Western Nigeria.",
+    "draw": "055b766b93d03dfdb8704814dd1ee8e287c2c6125aae41096968b3714a613a06"
+  },
+  {
+    "id": "P20",
+    "stratum": "G",
+    "pmc": "PMC11929930",
+    "doi": "10.1038/s41598-025-94603-z",
+    "title": "Integrating geospatial, hydrogeological, and geophysical data to identify groundwater recharge potential zones in the Sulaymaniyah basin, NE of Iraq.",
+    "draw": "15393957c4900b86cdef83e441b3ead072cfb529a8ea008338f28381338e5a07"
+  },
+  {
+    "id": "P21",
+    "stratum": "F",
+    "pmc": "PMC10110371",
+    "doi": "10.1155/2023/1675634",
+    "title": "Flood Hazard Zoning of Upper Awash River Basin, Ethiopia, Using the Analytical Hierarchy Process (AHP) as Compared to Sensitivity Analysis.",
+    "draw": "135ad3cfffa3baa9d6c3cab52b03189bcaa4ba467d45c74558c0d7a26a9f8e1b"
+  },
+  {
+    "id": "P22",
+    "stratum": "G",
+    "pmc": "PMC10966596",
+    "doi": "10.1016/j.heliyon.2024.e27545",
+    "title": "Groundwater quality and potential analysis using geospatial techniques: The case of Ashanti Region in Ghana.",
+    "draw": "76140119497943073719633cea63bba25842cdb4744214103ae674e139f83196"
+  },
+  {
+    "id": "P23",
+    "stratum": "F",
+    "pmc": "PMC12695911",
+    "doi": "10.1038/s41598-025-27456-1",
+    "title": "A probabilistic GIS-based framework for urban flood risk assessment in Chengdu metro network.",
+    "draw": "2ef670821e1c5c5c218a4496853c6a1ed6a964c2be40dedd2b0236b5da9f84a5"
+  },
+  {
+    "id": "P24",
+    "stratum": "G",
+    "pmc": "PMC10011207",
+    "doi": "10.1016/j.heliyon.2023.e13966",
+    "title": "Groundwater potential mapping in Jashore, Bangladesh.",
+    "draw": "6c95f9f8e1a6122fc6f53991a2a580f009fa899f2282e22ae83aed9e65c62eda"
+  },
+  {
+    "id": "P25",
+    "stratum": "S",
+    "pmc": "PMC12361799",
+    "doi": "10.1016/j.mex.2025.103555",
+    "title": "Landfill site suitability analysis for sustainable solid waste management using AHP and GIS in Burdur Lake Basin, Türkiye.",
+    "draw": "1cfaf7ffa18698afcd9f0d00b9d084c113857cc0b9ed67a7624804ce7a5ebed1"
+  },
+  {
+    "id": "P26",
+    "stratum": "S",
+    "pmc": "PMC11847470",
+    "doi": "10.1016/j.mex.2025.103194",
+    "title": "Advancing GIS-based suitability analysis of BtX, PtX, PBtX, and eBtX facilities using the fuzzy analytic hierarchy process.",
+    "draw": "eb0fb696a08beb43fbb691bb8b3da347be3fad4131ac7de7bb4e3e1d0569a9b4"
+  },
+  {
+    "id": "P27",
+    "stratum": "S",
+    "pmc": "PMC10275792",
+    "doi": "10.1016/j.heliyon.2023.e16432",
+    "title": "Sustainable landfill sites selection using geospatial information and AHP-GDM approach: A case study of Abha-Khamis in Saudi Arabia.",
+    "draw": "1ec6407af89e57944aaf794cd3c47beddb9edc7d431fdb18880fab96212b08fa"
+  },
+  {
+    "id": "P28",
+    "stratum": "F",
+    "pmc": "PMC12749824",
+    "doi": "10.1038/s41598-025-29659-y",
+    "title": "Collaborative spatial decision making empowering urban flood governance toward city resilience.",
+    "draw": "3247e4cc831e474e83f44b2d0931f90176e219376ea307e1f632400d286c5339"
+  },
+  {
+    "id": "P29",
+    "stratum": "S",
+    "pmc": "PMC11809921",
+    "doi": "10.1371/journal.pone.0312668",
+    "title": "Assessment of potential dominant factors for brownfield landscape regeneration: A case study in Xi'an, China.",
+    "draw": "a1bd8a08e237a9617624ffd9bab2c74bd2b41fbe3b427c4de2f0fa8d6217b7cd"
+  },
+  {
+    "id": "P30",
+    "stratum": "G",
+    "pmc": "PMC12151800",
+    "doi": "10.1002/gch2.202400354",
+    "title": "Assessing Groundwater Potential in the Ziway Lake Watershed Using Geographical Information System, Analytic Hierarchy Process, and Drinking Water Quality Index.",
+    "draw": "8b6313e0b91b436e8402d3db93ac3bddca30072d6bb24b5927e4bfc75a8d6a8b"
+  }
+]

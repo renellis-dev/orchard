@@ -1,0 +1,62 @@
+{
+  "key": "lhp1",
+  "query": "\"LiH\" \"17\" \"630\" Pauli clique covering \"16\" Jordan-Wigner 12 qubit Hamiltonian fully commuting settings colouring exact partition graph 2026",
+  "results": [
+    {
+      "title": "Quantum computation support method and information processing apparatus",
+      "url": "https://eureka.patsnap.com/patent/US20260065113A1"
+    },
+    {
+      "title": "Beyond Orbital Rotations: Correlation-Rank Limits and Clifford-Accessible Measurement, from Algebra and Global Optimization",
+      "url": "https://www.researchgate.net/publication/410636320_Beyond_Orbital_Rotations_Correlation-Rank_Limits_and_Clifford-Accessible_Measurement_from_Algebra_and_Global_Optimization"
+    },
+    {
+      "title": "Minimizing State Preparations in Variational Quantum Eigensolver by Partitioning into Commuting Families",
+      "url": "https://www.researchgate.net/publication/334821761_Minimizing_State_Preparations_in_Variational_Quantum_Eigensolver_by_Partitioning_into_Commuting_Families"
+    },
+    {
+      "title": "Optimization of Simultaneous Measurement for Variational Quantum Eigensolver Applications",
+      "url": "https://www.researchgate.net/publication/346377803_Optimization_of_Simultaneous_Measurement_for_Variational_Quantum_Eigensolver_Applications"
+    },
+    {
+      "title": "Fast and shot-efficient Pauli-basis measurement design for Hamiltonian expectation values",
+      "url": "https://arxiv.cnoctave.top/pdf/2612.11980#page=17"
+    },
+    {
+      "title": "Model for Simultaneous Measurements",
+      "url": "https://pubs.acs.org/doi/abs/10.1021/acs.jpca.2c06453"
+    },
+    {
+      "title": "The Variational Quantum Eigensolver: A review of methods and best practices",
+      "url": "https://www.researchgate.net/publication/365152814_The_Variational_Quantum_Eigensolver_A_review_of_methods_and_best_practices"
+    },
+    {
+      "title": "Optimised fermion-qubit encodings for quantum simulation with reduced circuit depth",
+      "url": "https://iopscience.iop.org/article/10.1088/2058-9565/ae9b40/pdf#page=22"
+    },
+    {
+      "title": "Minimizing State Preparations in Variational Quantum Eigensolver by Partitioning into Commuting Families",
+      "url": "https://www.academia.edu/44591472/Minimizing_State_Preparations_in_Variational_Quantum_Eigensolver_by_Partitioning_into_Commuting_Families?force_claim_to_highlight=true"
+    },
+    {
+      "title": "Measure commuting terms together · Leona Quantum",
+      "url": "https://leonaqt.com/repository/layers/measurement-grouped-readout"
+    },
+    {
+      "title": "Optimizing VQE with Simultaneous Measurement | PDF | Quantum Computing | Physics",
+      "url": "https://www.scribd.com/document/891385346/IEEE-2020-IEEE-International-Conference-on-Quantum-Computing-and-Engineering-QCE-Denver-CO-USA-2020-10-12-2020-10-16-Gokhale-Pranav-Angiu"
+    },
+    {
+      "title": "Reducing quantum measurements in qubit-based overlapping grouping methods for quantum energy estimation through better initializations",
+      "url": "https://www.researchgate.net/publication/408521584_Reducing_quantum_measurements_in_qubit-based_overlapping_grouping_methods_for_quantum_energy_estimation_through_better_initializations"
+    },
+    {
+      "title": "Problem-aware sampling for bias and variance reduction in randomised Hamiltonian simulation",
+      "url": "https://www.paperpeel.com/paper/2610.31515"
+    },
+    {
+      "title": "Model for Simultaneous Measurements",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.jpca.2c06453"
+    }
+  ]
+}

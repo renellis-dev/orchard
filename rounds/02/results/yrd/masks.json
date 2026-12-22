@@ -1,0 +1,74 @@
+{
+  "listed": {
+    "scenarios": {
+      "lower": {
+        "threshold_km2": 495.2968446621002,
+        "minimum_share_50": 0.4859929260330884,
+        "RMB_per_ha_decrease": 569.9346405228758
+      },
+      "central": {
+        "threshold_km2": 585.6056228780288,
+        "minimum_share_50": 0.5739710740791276,
+        "RMB_per_ha_decrease": 569.9346405228758
+      },
+      "upper": {
+        "threshold_km2": 676.1050085911501,
+        "minimum_share_50": 0.6619418386206629,
+        "RMB_per_ha_decrease": 569.9346405228758
+      }
+    },
+    "illustrations": [
+      {
+        "A50": 600,
+        "A60": 700,
+        "margin_RMB": 39075039.42154476
+      },
+      {
+        "A50": 875,
+        "A60": 125,
+        "margin_RMB": -9369405.022899685
+      },
+      {
+        "A50": 700,
+        "A60": 700,
+        "margin_RMB": 33375693.016316
+      }
+    ]
+  },
+  "implied_from_6790m": {
+    "scenarios": {
+      "lower": {
+        "threshold_km2": 514.165295887323,
+        "minimum_share_50": 0.5042692895785829,
+        "RMB_per_ha_decrease": 549.0196078431372
+      },
+      "central": {
+        "threshold_km2": 607.9144085114775,
+        "minimum_share_50": 0.5955559644191855,
+        "RMB_per_ha_decrease": 549.0196078431372
+      },
+      "upper": {
+        "threshold_km2": 701.8613898708129,
+        "minimum_share_50": 0.6868349780894883,
+        "RMB_per_ha_decrease": 549.0196078431372
+      }
+    },
+    "illustrations": [
+      {
+        "A50": 600,
+        "A60": 700,
+        "margin_RMB": 38865889.09474737
+      },
+      {
+        "A50": 875,
+        "A60": 125,
+        "margin_RMB": -7800777.571919294
+      },
+      {
+        "A50": 700,
+        "A60": 700,
+        "margin_RMB": 33375693.016316
+      }
+    ]
+  }
+}

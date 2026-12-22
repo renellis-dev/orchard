@@ -1,0 +1,46 @@
+{
+  "key": "lhp5",
+  "query": "\"LiH\" \"265\" exact commuting measurements 630 17 fermionic hamiltonian coloring 16 lower bound 374 core support settings 12 chemistry",
+  "results": [
+    {
+      "title": "## E. Data of the icMRCC2 performance tests",
+      "url": "https://elib.uni-stuttgart.de/server/api/core/bitstreams/6ad2c435-93ed-4a9c-8ab0-c016594835db/content#page=134"
+    },
+    {
+      "title": "Recent developments in TURBOMOLE",
+      "url": "https://pubs.aip.org/aip/jcp/article/165/16/162503/3407533/Recent-developments-in-TURBOMOLE"
+    },
+    {
+      "title": "HamLib: A Library of Hamiltonians for Benchmarking Quantum Algorithms and Hardware",
+      "url": "https://escholarship.org/uc/item/8hq203nw"
+    },
+    {
+      "title": "The Variational Quantum Eigensolver: A review of methods and best practices",
+      "url": "https://www.researchgate.net/publication/365152814_The_Variational_Quantum_Eigensolver_A_review_of_methods_and_best_practices"
+    },
+    {
+      "title": "Exploring Ground and Excited States Via Single Reference Coupled-Cluster Theory and Algebraic Geometry",
+      "url": "https://www.researchgate.net/publication/384086241_Exploring_Ground_and_Excited_States_Via_Single_Reference_Coupled-Cluster_Theory_and_Algebraic_Geometry?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJzY2llbnRpZmljQ29udHJpYnV0aW9ucyIsInByZXZpb3VzUGFnZSI6bnVsbCwic3ViUGFnZSI6bnVsbH19"
+    },
+    {
+      "title": "Coupled-Cluster Theory and Algebraic Geometry",
+      "url": "https://pubs.acs.org/jctcce/article/20/19/8517/168972/Exploring-Ground-and-Excited-States-Via-Single"
+    },
+    {
+      "title": "Quantum hydrogen vibrational dynamics in LiH: Neutron-scattering measurements and variational Monte Carlo simulations",
+      "url": "https://www.academia.edu/8493551/Quantum_hydrogen_vibrational_dynamics_in_LiH_Neutron_scattering_measurements_and_variational_Monte_Carlo_simulations"
+    },
+    {
+      "title": "Efficient Quantum Time Evolution Algorithm | PDF | Matrix (Mathematics) | Hamiltonian (Quantum Mechanics)",
+      "url": "https://www.scribd.com/document/795670621/2022-03-21-ArXiv2203-11112-Efficient-Quantum-Imaginary-Time-Evolution-by-Drifting-Real-Time-Evolution-an-Approach-With-Low-Gate-and-Measurement-Com"
+    },
+    {
+      "title": "The Variational Quantum Eigensolver: a review of methods and best practices",
+      "url": "https://www.researchgate.net/publication/356083566_The_Variational_Quantum_Eigensolver_a_review_of_methods_and_best_practices"
+    },
+    {
+      "title": "qubithub/lih-excited-states | QubitHub",
+      "url": "https://qubithub.co/qubithub/lih-excited-states?tab=code"
+    }
+  ]
+}

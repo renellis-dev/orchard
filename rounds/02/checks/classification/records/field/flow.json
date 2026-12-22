@@ -1,0 +1,72 @@
+[
+  {
+    "k": 1,
+    "start": 1990,
+    "end": 2013,
+    "total": 26,
+    "n": {
+      "taken": 25,
+      "fields": 1
+    },
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B1990-01-01+TO+2013-12-31%5D+AND+%28TITLE_ABS%3A%22land+use%22+OR+TITLE_ABS%3A%22land+cover%22+OR+TITLE_ABS%3ALULC%29+AND+%28TITLE_ABS%3ALandsat+OR+TITLE_ABS%3ASentinel%29+AND+%28TITLE_ABS%3Aclassif%2A+OR+TITLE_ABS%3Amap%2A%29+AND+OPEN_ACCESS%3AY+AND+IN_EPMC%3AY&format=json&pageSize=1000&resultType=lite",
+    "digest": "a323054260fc1dbd27b7101dcee82370f39b3f743f9570b5a53a6b315e5a6b84"
+  },
+  {
+    "k": 2,
+    "start": 2014,
+    "end": 2017,
+    "total": 41,
+    "n": {
+      "taken": 41
+    },
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2014-01-01+TO+2017-12-31%5D+AND+%28TITLE_ABS%3A%22land+use%22+OR+TITLE_ABS%3A%22land+cover%22+OR+TITLE_ABS%3ALULC%29+AND+%28TITLE_ABS%3ALandsat+OR+TITLE_ABS%3ASentinel%29+AND+%28TITLE_ABS%3Aclassif%2A+OR+TITLE_ABS%3Amap%2A%29+AND+OPEN_ACCESS%3AY+AND+IN_EPMC%3AY&format=json&pageSize=1000&resultType=lite",
+    "digest": "182fab60150c760fd5b3ce8cba6cab88f728a3f0f5143223989b79237dcf104d"
+  },
+  {
+    "k": 3,
+    "start": 2018,
+    "end": 2020,
+    "total": 82,
+    "n": {
+      "taken": 82
+    },
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2018-01-01+TO+2020-12-31%5D+AND+%28TITLE_ABS%3A%22land+use%22+OR+TITLE_ABS%3A%22land+cover%22+OR+TITLE_ABS%3ALULC%29+AND+%28TITLE_ABS%3ALandsat+OR+TITLE_ABS%3ASentinel%29+AND+%28TITLE_ABS%3Aclassif%2A+OR+TITLE_ABS%3Amap%2A%29+AND+OPEN_ACCESS%3AY+AND+IN_EPMC%3AY&format=json&pageSize=1000&resultType=lite",
+    "digest": "5ad629b56439c83117e478b9a71bc64d3fa5f5534c4e18b71b6eaa38dbe971cf"
+  },
+  {
+    "k": 4,
+    "start": 2021,
+    "end": 2022,
+    "total": 78,
+    "n": {
+      "taken": 77,
+      "fields": 1
+    },
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2021-01-01+TO+2022-12-31%5D+AND+%28TITLE_ABS%3A%22land+use%22+OR+TITLE_ABS%3A%22land+cover%22+OR+TITLE_ABS%3ALULC%29+AND+%28TITLE_ABS%3ALandsat+OR+TITLE_ABS%3ASentinel%29+AND+%28TITLE_ABS%3Aclassif%2A+OR+TITLE_ABS%3Amap%2A%29+AND+OPEN_ACCESS%3AY+AND+IN_EPMC%3AY&format=json&pageSize=1000&resultType=lite",
+    "digest": "48de7779ae8185abb6fa3dc498870c996477866388d836730a82b5f7e527058b"
+  },
+  {
+    "k": 5,
+    "start": 2023,
+    "end": 2024,
+    "total": 114,
+    "n": {
+      "taken": 112,
+      "fields": 2
+    },
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2023-01-01+TO+2024-12-31%5D+AND+%28TITLE_ABS%3A%22land+use%22+OR+TITLE_ABS%3A%22land+cover%22+OR+TITLE_ABS%3ALULC%29+AND+%28TITLE_ABS%3ALandsat+OR+TITLE_ABS%3ASentinel%29+AND+%28TITLE_ABS%3Aclassif%2A+OR+TITLE_ABS%3Amap%2A%29+AND+OPEN_ACCESS%3AY+AND+IN_EPMC%3AY&format=json&pageSize=1000&resultType=lite",
+    "digest": "c438213d39ce8e0f33657beb3811f0ec931edd7239065d4ab1fd955e73d540e7"
+  },
+  {
+    "k": 6,
+    "start": 2025,
+    "end": 2025,
+    "total": 90,
+    "n": {
+      "taken": 89,
+      "overlap": 1
+    },
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2025-01-01+TO+2025-12-31%5D+AND+%28TITLE_ABS%3A%22land+use%22+OR+TITLE_ABS%3A%22land+cover%22+OR+TITLE_ABS%3ALULC%29+AND+%28TITLE_ABS%3ALandsat+OR+TITLE_ABS%3ASentinel%29+AND+%28TITLE_ABS%3Aclassif%2A+OR+TITLE_ABS%3Amap%2A%29+AND+OPEN_ACCESS%3AY+AND+IN_EPMC%3AY&format=json&pageSize=1000&resultType=lite",
+    "digest": "e3b8597fd28aed8f69f3302bf537eed3ed3260c81bb590e05fb3333bd5498a07"
+  }
+]

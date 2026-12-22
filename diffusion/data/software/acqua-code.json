@@ -1,0 +1,51 @@
+{
+  "tracked": [
+    {
+      "event": "commit",
+      "sha": "f17180df2ffdc787ce92d3c0469f4ea7063a3223",
+      "date": "2018-05-24T20:57:52Z",
+      "files": [
+        {
+          "path": "https://github.com/qiskit-community/qiskit-aqua/blob/f17180df2ffdc787ce92d3c0469f4ea7063a3223/qiskit_acqua/utils/pauligraph.py",
+          "blob": "1c20241c950a29765922dcde5c671481eb936d91",
+          "lines": 131,
+          "kind": "QWC/LF",
+          "range": "56-98"
+        },
+        {
+          "path": "https://github.com/qiskit-community/qiskit-aqua/blob/f17180df2ffdc787ce92d3c0469f4ea7063a3223/qiskit_acqua/operator.py",
+          "blob": "9b8498835611a0ec2147c12049279b1639ed6ee6",
+          "lines": 1366,
+          "kind": "construct",
+          "range": "794-795"
+        }
+      ]
+    },
+    {
+      "event": "tagged source",
+      "sha": "7a32ec864fbf48818a84be98af6cfbfb07d5dd9f",
+      "date": "2018-06-15T02:15:21Z",
+      "files": [
+        {
+          "path": "https://github.com/qiskit-community/qiskit-aqua/blob/7a32ec864fbf48818a84be98af6cfbfb07d5dd9f/qiskit_acqua/utils/pauligraph.py",
+          "blob": "7014caddee8937dce5cd2de407f9c56cd2381762",
+          "lines": 132,
+          "kind": "QWC/LF",
+          "range": "57-99"
+        },
+        {
+          "path": "https://github.com/qiskit-community/qiskit-aqua/blob/7a32ec864fbf48818a84be98af6cfbfb07d5dd9f/qiskit_acqua/operator.py",
+          "blob": "38ce9f10ffaa7679cc710850fd6d9ae9400bcbe0",
+          "lines": 1393,
+          "kind": "construct",
+          "range": "829-830"
+        }
+      ]
+    }
+  ],
+  "matched_label": {
+    "tag": "0.1.0",
+    "path": "https://github.com/qiskit-community/qiskit-aqua/blob/0.1.0/qiskit_acqua/utils/pauligraph.py",
+    "blob": "7014caddee8937dce5cd2de407f9c56cd2381762"
+  }
+}

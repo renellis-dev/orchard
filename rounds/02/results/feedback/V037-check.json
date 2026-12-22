@@ -1,0 +1,394 @@
+{
+  "score": 442926,
+  "dual_total": 4429260000,
+  "scale": 10000,
+  "nonzero_prices": 42,
+  "table4": 275550,
+  "table5_sum": 277596,
+  "table5_mismatches_job_slot_3_5": [
+    [
+      8,
+      2,
+      7453,
+      8525
+    ],
+    [
+      16,
+      4,
+      4426,
+      8811
+    ],
+    [
+      12,
+      5,
+      8904,
+      5493
+    ]
+  ],
+  "completions": [
+    {
+      "slot5": 6,
+      "missing_slots": [
+        2,
+        2,
+        1
+      ],
+      "score": 304750
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        2,
+        2,
+        2
+      ],
+      "score": 303678
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        2,
+        3,
+        1
+      ],
+      "score": 308772
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        2,
+        3,
+        2
+      ],
+      "score": 307700
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        2,
+        5,
+        1
+      ],
+      "score": 310171
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        2,
+        5,
+        2
+      ],
+      "score": 309099
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        2,
+        6,
+        1
+      ],
+      "score": 308635
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        2,
+        6,
+        2
+      ],
+      "score": 307563
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        2,
+        8,
+        1
+      ],
+      "score": 311705
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        2,
+        8,
+        2
+      ],
+      "score": 310633
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        5,
+        2,
+        1
+      ],
+      "score": 304978
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        5,
+        2,
+        2
+      ],
+      "score": 303906
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        5,
+        3,
+        1
+      ],
+      "score": 309000
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        5,
+        3,
+        2
+      ],
+      "score": 307928
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        5,
+        5,
+        1
+      ],
+      "score": 310399
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        5,
+        5,
+        2
+      ],
+      "score": 309327
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        5,
+        6,
+        1
+      ],
+      "score": 308863
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        5,
+        6,
+        2
+      ],
+      "score": 307791
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        5,
+        8,
+        1
+      ],
+      "score": 311933
+    },
+    {
+      "slot5": 6,
+      "missing_slots": [
+        5,
+        8,
+        2
+      ],
+      "score": 310861
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        2,
+        2,
+        1
+      ],
+      "score": 295560
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        2,
+        2,
+        2
+      ],
+      "score": 294488
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        2,
+        3,
+        1
+      ],
+      "score": 299582
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        2,
+        3,
+        2
+      ],
+      "score": 298510
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        2,
+        5,
+        1
+      ],
+      "score": 300981
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        2,
+        5,
+        2
+      ],
+      "score": 299909
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        2,
+        6,
+        1
+      ],
+      "score": 299445
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        2,
+        6,
+        2
+      ],
+      "score": 298373
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        2,
+        8,
+        1
+      ],
+      "score": 302515
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        2,
+        8,
+        2
+      ],
+      "score": 301443
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        5,
+        2,
+        1
+      ],
+      "score": 295788
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        5,
+        2,
+        2
+      ],
+      "score": 294716
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        5,
+        3,
+        1
+      ],
+      "score": 299810
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        5,
+        3,
+        2
+      ],
+      "score": 298738
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        5,
+        5,
+        1
+      ],
+      "score": 301209
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        5,
+        5,
+        2
+      ],
+      "score": 300137
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        5,
+        6,
+        1
+      ],
+      "score": 299673
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        5,
+        6,
+        2
+      ],
+      "score": 298601
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        5,
+        8,
+        1
+      ],
+      "score": 302743
+    },
+    {
+      "slot5": 8,
+      "missing_slots": [
+        5,
+        8,
+        2
+      ],
+      "score": 301671
+    }
+  ],
+  "lo": 294488,
+  "hi": 311933,
+  "min_error": 91,
+  "rounding_guarantee_min_relative_gain": 0.41974560678039996
+}

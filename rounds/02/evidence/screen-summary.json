@@ -1,0 +1,644 @@
+{
+  "waves": {
+    "AB": {
+      "frozen": "2026-12-21T16:36:04+00:00",
+      "judged": "2026-12-21T17:17:45+00:00",
+      "sha": "d3cea9fdf6af12d5dd39732987974444d64b99a9b4082d1a1e7e4e4628bb02d8",
+      "retrieval": {
+        "new": 562,
+        "doi seen": 24,
+        "metadata": 11,
+        "title seen": 2,
+        "scope": 1
+      }
+    },
+    "CD": {
+      "frozen": "2026-12-21T17:21:26+00:00",
+      "judged": "2026-12-21T17:44:10+00:00",
+      "sha": "0d827ae964b2fb8edb7479880d6e74e1dfa5589e5d4f51c2f94c8ee72dd2b2c3",
+      "retrieval": {
+        "new": 557,
+        "doi seen": 20,
+        "title seen": 10,
+        "metadata": 13
+      }
+    }
+  },
+  "by_arm": {
+    "KA": {
+      "n": 4,
+      "proposed": 4,
+      "rebuilt": 3,
+      "primary": 3,
+      "secondary": 0,
+      "ids": [
+        "N067",
+        "N036",
+        "N098",
+        "N100"
+      ],
+      "gains": [],
+      "boundary": {
+        "sure": [],
+        "tie": [
+          "N067",
+          "N036",
+          "N098",
+          "N100",
+          "N033",
+          "N071",
+          "N034",
+          "N074"
+        ],
+        "slots": 4,
+        "positive": 6,
+        "lo": 2,
+        "mean": 3.0,
+        "hi": 4
+      }
+    },
+    "KB": {
+      "n": 4,
+      "proposed": 4,
+      "rebuilt": 4,
+      "primary": 4,
+      "secondary": 2,
+      "ids": [
+        "N044",
+        "N078",
+        "N070",
+        "N069"
+      ],
+      "gains": [
+        "N044",
+        "N069"
+      ],
+      "boundary": {
+        "sure": [],
+        "tie": [
+          "N044",
+          "N078",
+          "N070",
+          "N069"
+        ],
+        "slots": 4,
+        "positive": 4,
+        "lo": 4,
+        "mean": 4.0,
+        "hi": 4
+      }
+    },
+    "SA": {
+      "n": 4,
+      "proposed": 4,
+      "rebuilt": 2,
+      "primary": 2,
+      "secondary": 0,
+      "ids": [
+        "N050",
+        "N030",
+        "N064",
+        "N052"
+      ],
+      "gains": [],
+      "boundary": {
+        "sure": [
+          "N050",
+          "N030"
+        ],
+        "tie": [
+          "N064",
+          "N052",
+          "N100",
+          "N035",
+          "N034"
+        ],
+        "slots": 2,
+        "positive": 3,
+        "lo": 1,
+        "mean": 2.2,
+        "hi": 3
+      }
+    },
+    "SB": {
+      "n": 4,
+      "proposed": 4,
+      "rebuilt": 4,
+      "primary": 4,
+      "secondary": 2,
+      "ids": [
+        "N097",
+        "N069",
+        "N044",
+        "N005"
+      ],
+      "gains": [
+        "N069",
+        "N044"
+      ],
+      "boundary": {
+        "sure": [
+          "N097",
+          "N069",
+          "N044"
+        ],
+        "tie": [
+          "N005",
+          "N027",
+          "N029",
+          "N009"
+        ],
+        "slots": 1,
+        "positive": 4,
+        "lo": 4,
+        "mean": 4.0,
+        "hi": 4
+      }
+    },
+    "KC": {
+      "n": 4,
+      "proposed": 4,
+      "rebuilt": 4,
+      "primary": 4,
+      "secondary": 1,
+      "ids": [
+        "V053",
+        "V018",
+        "V017",
+        "V062"
+      ],
+      "gains": [
+        "V017"
+      ],
+      "boundary": {
+        "sure": [],
+        "tie": [
+          "V053",
+          "V018",
+          "V017",
+          "V062",
+          "V084",
+          "V058"
+        ],
+        "slots": 4,
+        "positive": 5,
+        "lo": 3,
+        "mean": 3.3333333333333335,
+        "hi": 4
+      }
+    },
+    "KD": {
+      "n": 4,
+      "proposed": 4,
+      "rebuilt": 4,
+      "primary": 4,
+      "secondary": 0,
+      "ids": [
+        "V100",
+        "V061",
+        "V089",
+        "V096"
+      ],
+      "gains": [],
+      "boundary": {
+        "sure": [],
+        "tie": [
+          "V100",
+          "V061",
+          "V089",
+          "V096"
+        ],
+        "slots": 4,
+        "positive": 4,
+        "lo": 4,
+        "mean": 4.0,
+        "hi": 4
+      }
+    },
+    "SC": {
+      "n": 4,
+      "proposed": 4,
+      "rebuilt": 2,
+      "primary": 2,
+      "secondary": 0,
+      "ids": [
+        "V097",
+        "V084",
+        "V063",
+        "V041"
+      ],
+      "gains": [],
+      "boundary": {
+        "sure": [
+          "V097",
+          "V084"
+        ],
+        "tie": [
+          "V063",
+          "V041"
+        ],
+        "slots": 2,
+        "positive": 1,
+        "lo": 2,
+        "mean": 2.0,
+        "hi": 2
+      }
+    },
+    "SD": {
+      "n": 4,
+      "proposed": 4,
+      "rebuilt": 3,
+      "primary": 3,
+      "secondary": 0,
+      "ids": [
+        "V066",
+        "V061",
+        "V024",
+        "V094"
+      ],
+      "gains": [],
+      "boundary": {
+        "sure": [
+          "V066",
+          "V061",
+          "V024"
+        ],
+        "tie": [
+          "V094"
+        ],
+        "slots": 1,
+        "positive": 0,
+        "lo": 3,
+        "mean": 3.0,
+        "hi": 3
+      }
+    },
+    "RC": {
+      "n": 4,
+      "proposed": 4,
+      "rebuilt": 3,
+      "primary": 3,
+      "secondary": 0,
+      "ids": [
+        "V009",
+        "V062",
+        "V023",
+        "V031"
+      ],
+      "gains": [],
+      "boundary": {
+        "sure": [
+          "V009",
+          "V062"
+        ],
+        "tie": [
+          "V023",
+          "V031"
+        ],
+        "slots": 2,
+        "positive": 1,
+        "lo": 3,
+        "mean": 3.0,
+        "hi": 3
+      }
+    },
+    "RD": {
+      "n": 4,
+      "proposed": 4,
+      "rebuilt": 3,
+      "primary": 3,
+      "secondary": 0,
+      "ids": [
+        "V037",
+        "V040",
+        "V066",
+        "V078"
+      ],
+      "gains": [],
+      "boundary": {
+        "sure": [
+          "V037",
+          "V040",
+          "V066"
+        ],
+        "tie": [
+          "V078"
+        ],
+        "slots": 1,
+        "positive": 0,
+        "lo": 3,
+        "mean": 3.0,
+        "hi": 3
+      }
+    },
+    "XA": {
+      "n": 3,
+      "proposed": 1,
+      "rebuilt": 1,
+      "primary": 1,
+      "secondary": 0,
+      "ids": [
+        "N017",
+        "N051",
+        "N096"
+      ],
+      "gains": []
+    },
+    "XB": {
+      "n": 3,
+      "proposed": 2,
+      "rebuilt": 1,
+      "primary": 1,
+      "secondary": 0,
+      "ids": [
+        "N006",
+        "N041",
+        "N048"
+      ],
+      "gains": []
+    },
+    "XC": {
+      "n": 3,
+      "proposed": 2,
+      "rebuilt": 2,
+      "primary": 2,
+      "secondary": 0,
+      "ids": [
+        "V008",
+        "V039",
+        "V042"
+      ],
+      "gains": []
+    },
+    "XD": {
+      "n": 3,
+      "proposed": 2,
+      "rebuilt": 0,
+      "primary": 0,
+      "secondary": 0,
+      "ids": [
+        "V005",
+        "V048",
+        "V075"
+      ],
+      "gains": []
+    }
+  },
+  "reviewed": {
+    "n": 47,
+    "proposed": 42,
+    "rebuilt": 31,
+    "primary": 31,
+    "secondary": 3,
+    "ids": [
+      "N005",
+      "N006",
+      "N017",
+      "N030",
+      "N036",
+      "N041",
+      "N044",
+      "N048",
+      "N050",
+      "N051",
+      "N052",
+      "N064",
+      "N067",
+      "N069",
+      "N070",
+      "N078",
+      "N096",
+      "N097",
+      "N098",
+      "N100",
+      "V005",
+      "V008",
+      "V009",
+      "V017",
+      "V018",
+      "V023",
+      "V024",
+      "V031",
+      "V037",
+      "V039",
+      "V040",
+      "V041",
+      "V042",
+      "V048",
+      "V053",
+      "V061",
+      "V062",
+      "V063",
+      "V066",
+      "V075",
+      "V078",
+      "V084",
+      "V089",
+      "V094",
+      "V096",
+      "V097",
+      "V100"
+    ],
+    "gains": [
+      "N044",
+      "N069",
+      "V017"
+    ]
+  },
+  "by_batch": {
+    "A": {
+      "screen": {
+        "n": 8,
+        "proposed": 8,
+        "rebuilt": 5,
+        "primary": 5,
+        "secondary": 0,
+        "ids": [
+          "N030",
+          "N036",
+          "N050",
+          "N052",
+          "N064",
+          "N067",
+          "N098",
+          "N100"
+        ],
+        "gains": []
+      },
+      "audit": {
+        "n": 3,
+        "proposed": 1,
+        "rebuilt": 1,
+        "primary": 1,
+        "secondary": 0,
+        "ids": [
+          "N017",
+          "N051",
+          "N096"
+        ],
+        "gains": []
+      },
+      "overlap": {
+        "KS": []
+      }
+    },
+    "B": {
+      "screen": {
+        "n": 6,
+        "proposed": 6,
+        "rebuilt": 6,
+        "primary": 6,
+        "secondary": 2,
+        "ids": [
+          "N005",
+          "N044",
+          "N069",
+          "N070",
+          "N078",
+          "N097"
+        ],
+        "gains": [
+          "N044",
+          "N069"
+        ]
+      },
+      "audit": {
+        "n": 3,
+        "proposed": 2,
+        "rebuilt": 1,
+        "primary": 1,
+        "secondary": 0,
+        "ids": [
+          "N006",
+          "N041",
+          "N048"
+        ],
+        "gains": []
+      },
+      "overlap": {
+        "KS": [
+          "N044",
+          "N069"
+        ]
+      }
+    },
+    "C": {
+      "screen": {
+        "n": 11,
+        "proposed": 11,
+        "rebuilt": 8,
+        "primary": 8,
+        "secondary": 1,
+        "ids": [
+          "V009",
+          "V017",
+          "V018",
+          "V023",
+          "V031",
+          "V041",
+          "V053",
+          "V062",
+          "V063",
+          "V084",
+          "V097"
+        ],
+        "gains": [
+          "V017"
+        ]
+      },
+      "audit": {
+        "n": 3,
+        "proposed": 2,
+        "rebuilt": 2,
+        "primary": 2,
+        "secondary": 0,
+        "ids": [
+          "V008",
+          "V039",
+          "V042"
+        ],
+        "gains": []
+      },
+      "overlap": {
+        "KS": [],
+        "KR": [
+          "V062"
+        ],
+        "SR": []
+      }
+    },
+    "D": {
+      "screen": {
+        "n": 10,
+        "proposed": 10,
+        "rebuilt": 8,
+        "primary": 8,
+        "secondary": 0,
+        "ids": [
+          "V024",
+          "V037",
+          "V040",
+          "V061",
+          "V066",
+          "V078",
+          "V089",
+          "V094",
+          "V096",
+          "V100"
+        ],
+        "gains": []
+      },
+      "audit": {
+        "n": 3,
+        "proposed": 2,
+        "rebuilt": 0,
+        "primary": 0,
+        "secondary": 0,
+        "ids": [
+          "V005",
+          "V048",
+          "V075"
+        ],
+        "gains": []
+      },
+      "overlap": {
+        "KS": [
+          "V061"
+        ],
+        "KR": [],
+        "SR": [
+          "V066"
+        ]
+      }
+    }
+  },
+  "prefetched": 24,
+  "obtained": 13,
+  "shared_tie_distribution": {
+    "A": {
+      "1": 19559040,
+      "0": 12603840,
+      "-1": 1093440,
+      "2": 6513600,
+      "3": 146880
+    },
+    "B": {
+      "0": 40320
+    },
+    "C": {
+      "2": 13440,
+      "1": 26880
+    },
+    "D": {
+      "1": 120
+    }
+  },
+  "total_diff": {
+    "1": 142208642580480000,
+    "2": 1710311756267520000,
+    "3": 3363377979064320000,
+    "4": 2119021142999040000,
+    "5": 442669659586560000,
+    "6": 9551326740480000
+  }
+}

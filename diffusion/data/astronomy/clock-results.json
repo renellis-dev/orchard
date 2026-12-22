@@ -1,0 +1,361 @@
+{
+  "events": {
+    "DBSCAN": {
+      "anchor": 1996,
+      "link": "https://cdn.aaai.org/KDD/1996/KDD96-037.pdf",
+      "source": "Ester 等，KDD 论文",
+      "A": {
+        "uid": "0807.0895",
+        "date": "2008-07-06",
+        "year_lag": 12,
+        "day_lag": null,
+        "proof": "https://arxiv.org/pdf/0807.0895v1#page=3",
+        "pages": "3–5",
+        "kind": "观测",
+        "observation": "按赤道坐标找 Hipparcos 的 35 个聚集区"
+      },
+      "T": {
+        "uid": "1210.0522",
+        "date": "2012-10-01",
+        "year_lag": 16,
+        "day_lag": null,
+        "proof": "https://arxiv.org/pdf/1210.0522v1#page=10",
+        "pages": "10、14",
+        "kind": "观测与模拟",
+        "observation": "在 Fermi-LAT 光子上实际检测。用了 γ-ray DBSCAN 改型"
+      },
+      "diff": 1548,
+      "censor": null,
+      "size": {
+        "A": 91,
+        "T": 5
+      }
+    },
+    "HDBSCAN": {
+      "anchor": 2013,
+      "link": "https://doi.org/10.1007/978-3-642-37456-2_14",
+      "source": "Campello 等，层次密度算法",
+      "A": {
+        "uid": "1805.09029",
+        "date": "2018-05-23",
+        "year_lag": 5,
+        "day_lag": null,
+        "proof": "https://arxiv.org/pdf/1805.09029v1#page=5",
+        "pages": "5–6、11",
+        "kind": "观测",
+        "observation": "在 Coma 超星系团找出群与团"
+      },
+      "T": {
+        "uid": "1911.05107",
+        "date": "2019-11-12",
+        "year_lag": 6,
+        "day_lag": null,
+        "proof": "https://arxiv.org/pdf/1911.05107v1#page=10",
+        "pages": "10、20",
+        "kind": "观测",
+        "observation": "恒星、星系与类星体分类"
+      },
+      "diff": 538,
+      "censor": null,
+      "size": {
+        "A": 67,
+        "T": 6
+      }
+    },
+    "tSNE": {
+      "anchor": 2008,
+      "link": "https://www.jmlr.org/beta/papers/v9/vandermaaten08a.html",
+      "source": "van der Maaten 与 Hinton，JMLR",
+      "A": {
+        "uid": "1612.02242",
+        "date": "2016-12-07",
+        "year_lag": 8,
+        "day_lag": null,
+        "proof": "https://arxiv.org/pdf/1612.02242v1#page=5",
+        "pages": "5",
+        "kind": "观测",
+        "observation": "GALAH 的 209,533 份光谱，图 1"
+      },
+      "T": {
+        "uid": "1612.02242",
+        "date": "2016-12-07",
+        "year_lag": 8,
+        "day_lag": null,
+        "proof": "https://arxiv.org/pdf/1612.02242v1#page=5",
+        "pages": "5",
+        "kind": "观测",
+        "observation": "GALAH 的 209,533 份光谱，图 1"
+      },
+      "diff": 0,
+      "censor": null,
+      "size": {
+        "A": 64,
+        "T": 9
+      }
+    },
+    "UMAP": {
+      "anchor": "2018-02-09",
+      "link": "https://arxiv.org/abs/1802.03426v1",
+      "source": "McInnes 等，首版预印本",
+      "A": {
+        "uid": "1909.10963",
+        "date": "2019-09-24",
+        "year_lag": 1,
+        "day_lag": 592,
+        "proof": "https://arxiv.org/pdf/1909.10963v1#page=15",
+        "pages": "15–16",
+        "kind": "观测",
+        "observation": "SDSS 天体分类数据的低维表示"
+      },
+      "T": {
+        "uid": "2011.06103",
+        "date": "2020-11-11",
+        "year_lag": 2,
+        "day_lag": 1006,
+        "proof": "https://arxiv.org/pdf/2011.06103v1#page=7",
+        "pages": "7",
+        "kind": "观测",
+        "observation": "SDSS 分布式嵌入，图 5。交叉分类，主类为 cs.DC"
+      },
+      "diff": 414,
+      "censor": null,
+      "size": {
+        "A": 51,
+        "T": 6
+      }
+    },
+    "LOF": {
+      "anchor": 2000,
+      "link": "https://doi.org/10.1145/342009.335388",
+      "source": "Breunig 等，SIGMOD",
+      "A": {
+        "uid": "2006.08238",
+        "date": "2020-06-15",
+        "year_lag": 20,
+        "day_lag": null,
+        "proof": "https://arxiv.org/pdf/2006.08238v1#page=9",
+        "pages": "9",
+        "kind": "观测",
+        "observation": "SDSS Stripe 82 图像异常检测，图 4"
+      },
+      "T": null,
+      "diff": null,
+      "censor": 2025,
+      "size": {
+        "A": 6,
+        "T": 0
+      }
+    },
+    "IF": {
+      "anchor": 2008,
+      "link": "https://doi.org/10.1109/ICDM.2008.17",
+      "source": "Liu 等，ICDM",
+      "A": {
+        "uid": "1905.11516",
+        "date": "2019-05-27",
+        "year_lag": 11,
+        "day_lag": null,
+        "proof": "https://arxiv.org/pdf/1905.11516v1#page=8",
+        "pages": "1、8",
+        "kind": "观测",
+        "observation": "Open Supernova Catalog 的异常目标筛选"
+      },
+      "T": {
+        "uid": "2509.18264",
+        "date": "2025-09-22",
+        "year_lag": 17,
+        "day_lag": null,
+        "proof": "https://arxiv.org/pdf/2509.18264v1#page=5",
+        "pages": "5、8",
+        "kind": "观测",
+        "observation": "GAMA 的 E+A 星系异常检测"
+      },
+      "diff": 2310,
+      "censor": null,
+      "size": {
+        "A": 22,
+        "T": 2
+      }
+    },
+    "XGBoost": {
+      "anchor": "2016-03-09",
+      "link": "https://arxiv.org/abs/1603.02754v1",
+      "source": "Chen 与 Guestrin，首版预印本",
+      "A": {
+        "uid": "1605.00711",
+        "date": "2016-05-03",
+        "year_lag": 0,
+        "day_lag": 55,
+        "proof": "https://arxiv.org/pdf/1605.00711v1#page=9",
+        "pages": "9",
+        "kind": "观测",
+        "observation": "3FGL 分类概率表中的 XGBoost 一列"
+      },
+      "T": {
+        "uid": "2004.13299",
+        "date": "2020-04-28",
+        "year_lag": 4,
+        "day_lag": 1511,
+        "proof": "https://arxiv.org/pdf/2004.13299v1#page=8",
+        "pages": "8、23",
+        "kind": "观测",
+        "observation": "太阳耀斑预报和效能比较"
+      },
+      "diff": 1456,
+      "censor": null,
+      "size": {
+        "A": 116,
+        "T": 7
+      }
+    },
+    "CatBoost": {
+      "anchor": "2017-06-28",
+      "link": "https://arxiv.org/abs/1706.09516v1",
+      "source": "Dorogush 等，早期技术报告。按方案取本年，首版未使用 CatBoost 名称",
+      "A": {
+        "uid": "1906.01638",
+        "date": "2019-06-04",
+        "year_lag": 2,
+        "day_lag": 706,
+        "proof": "https://arxiv.org/pdf/1906.01638v1#page=5",
+        "pages": "5、7",
+        "kind": "观测",
+        "observation": "KiDS 中筛选河外目标"
+      },
+      "T": {
+        "uid": "2207.04725",
+        "date": "2022-07-11",
+        "year_lag": 5,
+        "day_lag": 1839,
+        "proof": "https://arxiv.org/pdf/2207.04725v1#page=4",
+        "pages": "4",
+        "kind": "观测",
+        "observation": "Fermi-LAT 未识别源分类"
+      },
+      "diff": 1133,
+      "censor": null,
+      "size": {
+        "A": 22,
+        "T": 6
+      }
+    }
+  },
+  "summary": {
+    "A": {
+      "assignments": 439,
+      "unique": 388,
+      "hist": {
+        "1": 341,
+        "2": 43,
+        "3": 4
+      }
+    },
+    "T": {
+      "assignments": 41,
+      "unique": 39,
+      "hist": {
+        "1": 37,
+        "2": 2
+      }
+    }
+  },
+  "paired": {
+    "gaps": [
+      0,
+      414,
+      538,
+      1133,
+      1456,
+      1548,
+      2310
+    ],
+    "median": 1133,
+    "omit": {
+      "DBSCAN": 835.5,
+      "HDBSCAN": 1294.5,
+      "tSNE": 1294.5,
+      "UMAP": 1294.5,
+      "IF": 835.5,
+      "XGBoost": 835.5,
+      "CatBoost": 997.0
+    }
+  },
+  "alternates": {
+    "DBSCAN": {
+      "uid": "1902.08201",
+      "date": "2019-02-21",
+      "days": 3882
+    },
+    "UMAP": {
+      "uid": "2406.11611",
+      "date": "2024-06-17",
+      "days": 1728
+    }
+  },
+  "variant_summaries": {
+    "DBSCAN": {
+      "gaps": [
+        0,
+        414,
+        538,
+        1133,
+        1456,
+        2310,
+        3882
+      ],
+      "median": 1133,
+      "omit": {
+        "DBSCAN": 835.5,
+        "HDBSCAN": 1294.5,
+        "tSNE": 1294.5,
+        "UMAP": 1294.5,
+        "IF": 835.5,
+        "XGBoost": 835.5,
+        "CatBoost": 997.0
+      }
+    },
+    "UMAP": {
+      "gaps": [
+        0,
+        538,
+        1133,
+        1456,
+        1548,
+        1728,
+        2310
+      ],
+      "median": 1456,
+      "omit": {
+        "DBSCAN": 1294.5,
+        "HDBSCAN": 1502.0,
+        "tSNE": 1502.0,
+        "UMAP": 1294.5,
+        "IF": 1294.5,
+        "XGBoost": 1340.5,
+        "CatBoost": 1502.0
+      }
+    }
+  },
+  "flips": [
+    [
+      "HDBSCAN",
+      "XGBoost"
+    ],
+    [
+      "tSNE",
+      "XGBoost"
+    ],
+    [
+      "UMAP",
+      "IF"
+    ],
+    [
+      "UMAP",
+      "CatBoost"
+    ],
+    [
+      "IF",
+      "CatBoost"
+    ]
+  ]
+}

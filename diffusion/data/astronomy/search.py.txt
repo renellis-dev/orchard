@@ -1,0 +1,95 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from common import *
+
+import urllib.parse,xml.etree.ElementTree as ET,unicodedata
+M0=m/'astro';R0=r/'astro'
+def forms():
+ return {
+ 'DBSCAN':(['DBSCAN','density based spatial clustering of applications with noise'],r'\bdbscan\b|\bdensity based spatial clustering of applications with noise\b'),
+ 'HDBSCAN':(['HDBSCAN','hierarchical density based spatial clustering','hierarchical DBSCAN'],r'\bhdbscan\b|\bhierarchical density based spatial clustering\b|\bhierarchical dbscan\b'),
+ 'tSNE':(['t-SNE','tSNE','t distributed stochastic neighbor embedding','t distributed stochastic neighbour embedding'],r'\bt ?sne\b|\bt distributed stochastic neighbou?r embedding\b'),
+ 'UMAP':(['UMAP','uniform manifold approximation and projection'],r'\bumap\b|\buniform manifold approximation and projection\b'),
+ 'LOF':(['LOF','local outlier factor'],r'\blof\b|\blocal outlier factors?\b'),
+ 'IF':(['isolation forest','isolation forests','iForest'],r'\bisolation forests?\b|\biforest\b'),
+ 'XGBoost':(['XGBoost','extreme gradient boosting'],r'\bxgboost\b|\bextreme gradient boosting\b'),
+ 'CatBoost':(['CatBoost','categorical boosting'],r'\bcatboost\b|\bcategorical boosting\b')}
+def normalize(s):return ' '.join(re.sub(r'[^a-z0-9]+',' ',unicodedata.normalize('NFKC',s).lower()).split())
+def test(name,s):
+ x=normalize(s)
+ if name=='DBSCAN':x=re.sub(r'\bhierarchical dbscan\b',' ',x)
+ return bool(re.search(forms()[name][1],x))
+def query(name,arm):
+ terms=forms()[name][0]
+ phrases=[prefix+':"'+z+'"' for z in terms for prefix in (['ti'] if arm=='T' else ['ti','abs'])]
+ return 'cat:astro-ph* AND submittedDate:[199001010000 TO 202512312359] AND ('+' OR '.join(phrases)+')'
+def parse(data):
+ v=ET.fromstring(data)
+ ns={'a':'http://www.w3.org/2005/Atom','ar':'http://arxiv.org/schemas/atom','op':'http://a9.com/-/spec/opensearch/1.1/'}
+ total=int(v.findtext('op:totalResults',None,ns))
+ rows=[]
+ for e in v.findall('a:entry',ns):
+  def get(t):return ' '.join(e.findtext('a:'+t,'',ns).split())
+  code=re.sub(r'^https?://arxiv\.org/abs/','',get('id'))
+  uid=re.sub(r'v\d+$','',code)
+  assert re.fullmatch(r'(?:[a-z-]+(?:\.[A-Z]+)?/\d{7}|\d{4}\.\d{4,5})',uid),uid
+  cats=[x.attrib['term'] for x in e.findall('a:category',ns)]
+  assert get('published')<'2026' and any(k.startswith('astro-ph')for k in cats)
+  rows.append(dict(id=uid,version=code,pub=get('published'),change=get('updated'),title=get('title'),abstract=get('summary'),cats=cats))
+ assert len(rows)==min(total,200)
+ assert [x['pub'] for x in rows]==sorted(x['pub'] for x in rows)
+ return total,rows
+def fetch():
+ import requests
+ st=0
+ lock=(R0/'start.json')
+ state=dict(at=now(),method=sha(Path(__file__)),protocol=sha(R0/'protocol.md'))
+ if not lock.exists():dump(lock,state)
+ else:assert all(load(lock)[k]==state[k] for k in ('method','protocol'))
+ tasks=[]
+ with requests.Session() as pool:
+  pool.headers.update({'User-Agent':'Orchard research (metadata pilot; https://github.com/renellis-dev/orchard)'})
+  for name in forms():
+   for arm in ('A','T'):
+    s=query(name,arm);path=M0/(name+'_'+arm+'.xml')
+    row=dict(name=name,arm=arm,query=s)
+    tasks.append(row)
+    if not path.exists():
+     for i in range(3):
+      time.sleep(max(0,3.3-time.monotonic()+st) if not i else (10+10*i))
+      try:
+       result=pool.get('https://export.arxiv.org/api/query',params=dict(search_query=s,start=0,max_results=200,sortBy='submittedDate',sortOrder='ascending'),timeout=65)
+       row.update(url=result.url,at=now(),status=result.status_code)
+       result.raise_for_status()
+       parse(result.content);save(path,result.content);break
+      except Exception as e:
+       row.setdefault('errors',[]).append(str(e)[:400]);print('ERROR',str(e)[:90],flush=True)
+      finally:st=time.monotonic()
+    if path.exists():
+     count,rows=parse(path.read_bytes())
+     row.update(count=count,obtained=len(rows),sha=sha(path))
+    print(name,arm,row.get('count','failed'),flush=True)
+    dump(R0/'requests.json',tasks)
+def combine():
+ found={};trials=[]
+ for name in forms():
+  allrows={}
+  for arm in ('A','T'):
+   q=M0/(name+'_'+arm+'.xml')
+   if not q.exists():continue
+   _,rows=parse(q.read_bytes())
+   for v in rows:
+    if v['id']in allrows:assert v==allrows[v['id']]
+    allrows[v['id']]=v
+  ordered=sorted(allrows.values(),key=lambda z:(z['pub'],z['id']))
+  found[name]={}
+  for arm in ('A','T'):
+   vals=[v for v in ordered if test(name,v['title']) or (arm=='A' and test(name,v['abstract']))]
+   found[name][arm]=[v['id']for v in vals]
+   for i,v in enumerate(vals[:6],1):
+    trials.append(dict(method=name,arm=arm,idx=i,id=v['id'],pub=v['pub'],version=v['version'],title=v['title'],cats=v['cats']))
+ dump(R0/'arms.json',found)
+ dump(R0/'candidates.json',trials)
+ dump(R0/'frozen.json',dict(at=now(),arms=sha(R0/'arms.json'),candidates=sha(R0/'candidates.json')))
+if __name__=='__main__':fetch();combine()

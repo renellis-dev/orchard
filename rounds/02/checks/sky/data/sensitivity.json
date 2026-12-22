@@ -1,0 +1,2462 @@
+{
+  "jack": {
+    "all": {
+      "P": {
+        "count": 35,
+        "stars": 406,
+        "matched": 94,
+        "ids": 41,
+        "three": 13,
+        "same": 106,
+        "different": 46
+      },
+      "S406": {
+        "count": 39,
+        "stars": 406,
+        "matched": 99,
+        "ids": 42,
+        "three": 13,
+        "same": 126,
+        "different": 48
+      },
+      "delta": {
+        "count": 4,
+        "stars": 0,
+        "matched": 5,
+        "ids": 1,
+        "three": 0,
+        "same": 20,
+        "different": 2
+      }
+    },
+    "remove_one": [
+      {
+        "id": 11,
+        "name": "ASCC_19",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 105,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 97,
+          "ids": 41,
+          "three": 13,
+          "same": 125,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 12,
+        "name": "ASCC_20",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 89,
+          "ids": 40,
+          "three": 12,
+          "same": 96,
+          "different": 41
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 94,
+          "ids": 41,
+          "three": 12,
+          "same": 116,
+          "different": 43
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 40,
+        "name": "ASCC_79",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 94,
+          "ids": 41,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 97,
+          "ids": 41,
+          "three": 13,
+          "same": 125,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 3,
+          "ids": 0,
+          "three": 0,
+          "same": 19,
+          "different": 2
+        }
+      },
+      {
+        "id": 80,
+        "name": "Alessi_21",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 90,
+          "ids": 40,
+          "three": 12,
+          "same": 100,
+          "different": 42
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 99,
+          "ids": 42,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 9,
+          "ids": 2,
+          "three": 1,
+          "same": 26,
+          "different": 6
+        }
+      },
+      {
+        "id": 84,
+        "name": "Alessi_33",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 105,
+          "different": 42
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 97,
+          "ids": 41,
+          "three": 13,
+          "same": 125,
+          "different": 46
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 4
+        }
+      },
+      {
+        "id": 89,
+        "name": "Alessi_43",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 105,
+          "different": 34
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 97,
+          "ids": 41,
+          "three": 13,
+          "same": 125,
+          "different": 36
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 132,
+        "name": "BH_23",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 91,
+          "ids": 40,
+          "three": 12,
+          "same": 103,
+          "different": 40
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 96,
+          "ids": 41,
+          "three": 12,
+          "same": 123,
+          "different": 42
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 290,
+        "name": "Briceno_1",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 41
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 43
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 348,
+        "name": "CWNU_45",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 97,
+          "ids": 41,
+          "three": 13,
+          "same": 125,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 19,
+          "different": 2
+        }
+      },
+      {
+        "id": 478,
+        "name": "CWNU_340",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 43
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 46
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 3
+        }
+      },
+      {
+        "id": 576,
+        "name": "CWNU_1044",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 105,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 96,
+          "ids": 41,
+          "three": 13,
+          "same": 125,
+          "different": 47
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 4,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 1
+        }
+      },
+      {
+        "id": 608,
+        "name": "CWNU_1142",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 1322,
+        "name": "Collinder_132",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 105,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 97,
+          "ids": 41,
+          "three": 13,
+          "same": 125,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 1324,
+        "name": "Collinder_140",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 88,
+          "ids": 40,
+          "three": 12,
+          "same": 91,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 93,
+          "ids": 41,
+          "three": 12,
+          "same": 111,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 1750,
+        "name": "Gulliver_2",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 105,
+          "different": 40
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 97,
+          "ids": 41,
+          "three": 13,
+          "same": 125,
+          "different": 42
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 1755,
+        "name": "Gulliver_9",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 94,
+          "ids": 41,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 47
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 4,
+          "ids": 0,
+          "three": 0,
+          "same": 20,
+          "different": 1
+        }
+      },
+      {
+        "id": 1766,
+        "name": "Gulliver_21",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 43
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 99,
+          "ids": 42,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 6,
+          "ids": 2,
+          "three": 0,
+          "same": 20,
+          "different": 5
+        }
+      },
+      {
+        "id": 2280,
+        "name": "HSC_601",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 3293,
+        "name": "HSC_1865",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 91,
+          "ids": 40,
+          "three": 12,
+          "same": 103,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 96,
+          "ids": 41,
+          "three": 12,
+          "same": 123,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 3320,
+        "name": "HSC_1902",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 45
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 47
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 3355,
+        "name": "HSC_1942",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 4206,
+        "name": "HXHWL_22",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 42
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 99,
+          "ids": 42,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 6,
+          "ids": 2,
+          "three": 0,
+          "same": 20,
+          "different": 6
+        }
+      },
+      {
+        "id": 4289,
+        "name": "IC_2391",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 90,
+          "ids": 40,
+          "three": 12,
+          "same": 100,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 95,
+          "ids": 41,
+          "three": 12,
+          "same": 120,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 4290,
+        "name": "IC_2395",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 4293,
+        "name": "IC_2602",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 94,
+          "ids": 41,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 92,
+          "ids": 41,
+          "three": 12,
+          "same": 105,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": -2,
+          "ids": 0,
+          "three": -1,
+          "same": -1,
+          "different": 2
+        }
+      },
+      {
+        "id": 4379,
+        "name": "LISC-III_3668",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 94,
+          "ids": 41,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 4,
+          "ids": 0,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 4423,
+        "name": "Melotte_22",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 90,
+          "ids": 40,
+          "three": 12,
+          "same": 100,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 95,
+          "ids": 41,
+          "three": 12,
+          "same": 120,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 4524,
+        "name": "NGC_2232",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 105,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 6,
+          "ids": 1,
+          "three": 0,
+          "same": 21,
+          "different": 2
+        }
+      },
+      {
+        "id": 4555,
+        "name": "NGC_2362",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 45
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 47
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 4566,
+        "name": "NGC_2422",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 91,
+          "ids": 40,
+          "three": 12,
+          "same": 103,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 96,
+          "ids": 41,
+          "three": 12,
+          "same": 123,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 4590,
+        "name": "NGC_2547",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 89,
+          "ids": 40,
+          "three": 12,
+          "same": 96,
+          "different": 41
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 93,
+          "ids": 41,
+          "three": 12,
+          "same": 111,
+          "different": 36
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 4,
+          "ids": 1,
+          "three": 0,
+          "same": 15,
+          "different": -5
+        }
+      },
+      {
+        "id": 4872,
+        "name": "NGC_2451A",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 89,
+          "ids": 40,
+          "three": 12,
+          "same": 96,
+          "different": 41
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 94,
+          "ids": 41,
+          "three": 12,
+          "same": 116,
+          "different": 43
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 4873,
+        "name": "NGC_2451B",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 41
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 43
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 5000,
+        "name": "OC_0395",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 105,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 97,
+          "ids": 41,
+          "three": 13,
+          "same": 125,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 5020,
+        "name": "OC_0470",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 90,
+          "ids": 40,
+          "three": 12,
+          "same": 100,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 95,
+          "ids": 41,
+          "three": 12,
+          "same": 120,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 5025,
+        "name": "OC_0479",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 94,
+          "ids": 41,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 41
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 4,
+          "ids": 0,
+          "three": 0,
+          "same": 20,
+          "different": -5
+        }
+      },
+      {
+        "id": 5102,
+        "name": "OCSN_61",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 44
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 46
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 5176,
+        "name": "Pismis_4",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 5201,
+        "name": "Pozzo_1",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 41
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 41
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 0
+        }
+      },
+      {
+        "id": 5349,
+        "name": "Sigma_Orionis",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 91,
+          "ids": 40,
+          "three": 12,
+          "same": 103,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 96,
+          "ids": 41,
+          "three": 12,
+          "same": 123,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 5481,
+        "name": "Theia_13",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 44
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 46
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 5813,
+        "name": "Theia_2267",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 105,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 6,
+          "ids": 1,
+          "three": 0,
+          "same": 21,
+          "different": 2
+        }
+      },
+      {
+        "id": 5909,
+        "name": "Theia_3397",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 99,
+          "ids": 42,
+          "three": 13,
+          "same": 126,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 6,
+          "ids": 2,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 6048,
+        "name": "Trumpler_10",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 88,
+          "ids": 40,
+          "three": 12,
+          "same": 91,
+          "different": 34
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 93,
+          "ids": 41,
+          "three": 12,
+          "same": 111,
+          "different": 36
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 6155,
+        "name": "UBC_159",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 92,
+          "ids": 40,
+          "three": 13,
+          "same": 105,
+          "different": 46
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 97,
+          "ids": 41,
+          "three": 13,
+          "same": 125,
+          "different": 48
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      },
+      {
+        "id": 6925,
+        "name": "UBC_17a",
+        "P": {
+          "count": 35,
+          "stars": 406,
+          "matched": 93,
+          "ids": 40,
+          "three": 13,
+          "same": 106,
+          "different": 44
+        },
+        "S406": {
+          "count": 39,
+          "stars": 406,
+          "matched": 98,
+          "ids": 41,
+          "three": 13,
+          "same": 126,
+          "different": 46
+        },
+        "delta": {
+          "count": 4,
+          "stars": 0,
+          "matched": 5,
+          "ids": 1,
+          "three": 0,
+          "same": 20,
+          "different": 2
+        }
+      }
+    ]
+  },
+  "order": {
+    "P": {
+      "shared": [
+        26727,
+        34528
+      ],
+      "alternates": [
+        {
+          "order": [
+            6,
+            7,
+            14,
+            15
+          ],
+          "selection": [
+            6,
+            14
+          ],
+          "score": {
+            "count": 35,
+            "stars": 406,
+            "matched": 94,
+            "ids": 41,
+            "three": 13,
+            "same": 106,
+            "different": 46
+          }
+        },
+        {
+          "order": [
+            6,
+            7,
+            15,
+            14
+          ],
+          "selection": [
+            6,
+            15
+          ],
+          "score": {
+            "count": 35,
+            "stars": 406,
+            "matched": 94,
+            "ids": 41,
+            "three": 13,
+            "same": 107,
+            "different": 46
+          }
+        },
+        {
+          "order": [
+            7,
+            6,
+            14,
+            15
+          ],
+          "selection": [
+            7,
+            14
+          ],
+          "score": {
+            "count": 35,
+            "stars": 406,
+            "matched": 94,
+            "ids": 41,
+            "three": 13,
+            "same": 106,
+            "different": 46
+          }
+        },
+        {
+          "order": [
+            7,
+            6,
+            15,
+            14
+          ],
+          "selection": [
+            7,
+            15
+          ],
+          "score": {
+            "count": 35,
+            "stars": 406,
+            "matched": 94,
+            "ids": 41,
+            "three": 13,
+            "same": 107,
+            "different": 46
+          }
+        }
+      ]
+    },
+    "S406": {
+      "shared": [
+        26727
+      ],
+      "alternates": [
+        {
+          "order": [
+            6,
+            9
+          ],
+          "selection": [
+            6
+          ],
+          "score": {
+            "count": 39,
+            "stars": 406,
+            "matched": 99,
+            "ids": 42,
+            "three": 13,
+            "same": 126,
+            "different": 48
+          }
+        },
+        {
+          "order": [
+            9,
+            6
+          ],
+          "selection": [
+            9
+          ],
+          "score": {
+            "count": 39,
+            "stars": 406,
+            "matched": 99,
+            "ids": 42,
+            "three": 13,
+            "same": 126,
+            "different": 48
+          }
+        }
+      ]
+    },
+    "S": {
+      "shared": [
+        26727,
+        34528,
+        34871
+      ],
+      "alternates": [
+        {
+          "order": [
+            6,
+            7,
+            11,
+            13,
+            14
+          ],
+          "selection": [
+            6,
+            11,
+            13
+          ],
+          "score": {
+            "count": 47,
+            "stars": 540,
+            "matched": 131,
+            "ids": 58,
+            "three": 17,
+            "same": 145,
+            "different": 107
+          }
+        },
+        {
+          "order": [
+            6,
+            7,
+            11,
+            14,
+            13
+          ],
+          "selection": [
+            6,
+            11,
+            14
+          ],
+          "score": {
+            "count": 47,
+            "stars": 540,
+            "matched": 131,
+            "ids": 58,
+            "three": 17,
+            "same": 145,
+            "different": 107
+          }
+        },
+        {
+          "order": [
+            6,
+            7,
+            13,
+            11,
+            14
+          ],
+          "selection": [
+            6,
+            13,
+            13
+          ],
+          "score": {
+            "count": 47,
+            "stars": 540,
+            "matched": 131,
+            "ids": 58,
+            "three": 17,
+            "same": 145,
+            "different": 101
+          }
+        },
+        {
+          "order": [
+            6,
+            7,
+            14,
+            11,
+            13
+          ],
+          "selection": [
+            6,
+            14,
+            14
+          ],
+          "score": {
+            "count": 47,
+            "stars": 540,
+            "matched": 131,
+            "ids": 58,
+            "three": 17,
+            "same": 146,
+            "different": 101
+          }
+        },
+        {
+          "order": [
+            7,
+            6,
+            11,
+            13,
+            14
+          ],
+          "selection": [
+            7,
+            11,
+            13
+          ],
+          "score": {
+            "count": 47,
+            "stars": 540,
+            "matched": 131,
+            "ids": 58,
+            "three": 17,
+            "same": 145,
+            "different": 107
+          }
+        },
+        {
+          "order": [
+            7,
+            6,
+            11,
+            14,
+            13
+          ],
+          "selection": [
+            7,
+            11,
+            14
+          ],
+          "score": {
+            "count": 47,
+            "stars": 540,
+            "matched": 131,
+            "ids": 58,
+            "three": 17,
+            "same": 145,
+            "different": 107
+          }
+        },
+        {
+          "order": [
+            7,
+            6,
+            13,
+            11,
+            14
+          ],
+          "selection": [
+            7,
+            13,
+            13
+          ],
+          "score": {
+            "count": 47,
+            "stars": 540,
+            "matched": 131,
+            "ids": 58,
+            "three": 17,
+            "same": 145,
+            "different": 101
+          }
+        },
+        {
+          "order": [
+            7,
+            6,
+            14,
+            11,
+            13
+          ],
+          "selection": [
+            7,
+            14,
+            14
+          ],
+          "score": {
+            "count": 47,
+            "stars": 540,
+            "matched": 131,
+            "ids": 58,
+            "three": 17,
+            "same": 146,
+            "different": 101
+          }
+        }
+      ]
+    }
+  },
+  "masks": {
+    "active": [
+      39431,
+      55181,
+      72592
+    ],
+    "cases": [
+      {
+        "keep": [],
+        "input_count": 265182149218,
+        "r": 0.714255151912,
+        "pair": [
+          35326,
+          35611
+        ],
+        "n": 405,
+        "next": 411,
+        "same_radius": {
+          "cores": 313,
+          "score": {
+            "count": 47,
+            "stars": 535,
+            "matched": 130,
+            "ids": 57,
+            "three": 17,
+            "same": 145,
+            "different": 98
+          },
+          "drop_IC_2602": {
+            "count": 47,
+            "stars": 535,
+            "matched": 123,
+            "ids": 56,
+            "three": 16,
+            "same": 124,
+            "different": 98
+          },
+          "difference": {
+            "count": 12,
+            "stars": 129,
+            "matched": 36,
+            "ids": 16,
+            "three": 4,
+            "same": 39,
+            "different": 52
+          },
+          "shared": [
+            26727,
+            34528,
+            34871
+          ]
+        },
+        "budget": {
+          "cores": 208,
+          "score": {
+            "count": 39,
+            "stars": 405,
+            "matched": 98,
+            "ids": 41,
+            "three": 13,
+            "same": 126,
+            "different": 41
+          },
+          "drop_IC_2602": {
+            "count": 39,
+            "stars": 405,
+            "matched": 91,
+            "ids": 40,
+            "three": 12,
+            "same": 105,
+            "different": 41
+          },
+          "difference": {
+            "count": 4,
+            "stars": -1,
+            "matched": 4,
+            "ids": 0,
+            "three": 0,
+            "same": 20,
+            "different": -5
+          },
+          "shared": [
+            26727
+          ]
+        }
+      },
+      {
+        "keep": [
+          72592
+        ],
+        "input_count": 151532656696,
+        "r": 0.705102251334,
+        "pair": [
+          39679,
+          39691
+        ],
+        "n": 406,
+        "next": 407,
+        "same_radius": {
+          "cores": 314,
+          "score": {
+            "count": 48,
+            "stars": 541,
+            "matched": 134,
+            "ids": 58,
+            "three": 18,
+            "same": 151,
+            "different": 98
+          },
+          "drop_IC_2602": {
+            "count": 48,
+            "stars": 541,
+            "matched": 127,
+            "ids": 57,
+            "three": 17,
+            "same": 130,
+            "different": 98
+          },
+          "difference": {
+            "count": 13,
+            "stars": 135,
+            "matched": 40,
+            "ids": 17,
+            "three": 5,
+            "same": 45,
+            "different": 52
+          },
+          "shared": [
+            26727,
+            34528,
+            34871
+          ]
+        },
+        "budget": {
+          "cores": 201,
+          "score": {
+            "count": 40,
+            "stars": 406,
+            "matched": 101,
+            "ids": 42,
+            "three": 14,
+            "same": 131,
+            "different": 41
+          },
+          "drop_IC_2602": {
+            "count": 40,
+            "stars": 406,
+            "matched": 94,
+            "ids": 41,
+            "three": 13,
+            "same": 110,
+            "different": 41
+          },
+          "difference": {
+            "count": 5,
+            "stars": 0,
+            "matched": 7,
+            "ids": 1,
+            "three": 1,
+            "same": 25,
+            "different": -5
+          },
+          "shared": [
+            26727
+          ]
+        }
+      },
+      {
+        "keep": [
+          55181
+        ],
+        "input_count": 151532656696,
+        "r": 0.714255151912,
+        "pair": [
+          35326,
+          35611
+        ],
+        "n": 405,
+        "next": 411,
+        "same_radius": {
+          "cores": 314,
+          "score": {
+            "count": 48,
+            "stars": 540,
+            "matched": 131,
+            "ids": 58,
+            "three": 17,
+            "same": 145,
+            "different": 98
+          },
+          "drop_IC_2602": {
+            "count": 48,
+            "stars": 540,
+            "matched": 124,
+            "ids": 57,
+            "three": 16,
+            "same": 124,
+            "different": 98
+          },
+          "difference": {
+            "count": 13,
+            "stars": 134,
+            "matched": 37,
+            "ids": 17,
+            "three": 4,
+            "same": 39,
+            "different": 52
+          },
+          "shared": [
+            26727,
+            34528,
+            34871,
+            54630
+          ]
+        },
+        "budget": {
+          "cores": 208,
+          "score": {
+            "count": 39,
+            "stars": 405,
+            "matched": 98,
+            "ids": 41,
+            "three": 13,
+            "same": 126,
+            "different": 41
+          },
+          "drop_IC_2602": {
+            "count": 39,
+            "stars": 405,
+            "matched": 91,
+            "ids": 40,
+            "three": 12,
+            "same": 105,
+            "different": 41
+          },
+          "difference": {
+            "count": 4,
+            "stars": -1,
+            "matched": 4,
+            "ids": 0,
+            "three": 0,
+            "same": 20,
+            "different": -5
+          },
+          "shared": [
+            26727
+          ]
+        }
+      },
+      {
+        "keep": [
+          55181,
+          72592
+        ],
+        "input_count": 78378960360,
+        "r": 0.705102251334,
+        "pair": [
+          39679,
+          39691
+        ],
+        "n": 406,
+        "next": 407,
+        "same_radius": {
+          "cores": 315,
+          "score": {
+            "count": 49,
+            "stars": 546,
+            "matched": 135,
+            "ids": 59,
+            "three": 18,
+            "same": 151,
+            "different": 98
+          },
+          "drop_IC_2602": {
+            "count": 49,
+            "stars": 546,
+            "matched": 128,
+            "ids": 58,
+            "three": 17,
+            "same": 130,
+            "different": 98
+          },
+          "difference": {
+            "count": 14,
+            "stars": 140,
+            "matched": 41,
+            "ids": 18,
+            "three": 5,
+            "same": 45,
+            "different": 52
+          },
+          "shared": [
+            26727,
+            34528,
+            34871,
+            54630
+          ]
+        },
+        "budget": {
+          "cores": 201,
+          "score": {
+            "count": 40,
+            "stars": 406,
+            "matched": 101,
+            "ids": 42,
+            "three": 14,
+            "same": 131,
+            "different": 41
+          },
+          "drop_IC_2602": {
+            "count": 40,
+            "stars": 406,
+            "matched": 94,
+            "ids": 41,
+            "three": 13,
+            "same": 110,
+            "different": 41
+          },
+          "difference": {
+            "count": 5,
+            "stars": 0,
+            "matched": 7,
+            "ids": 1,
+            "three": 1,
+            "same": 25,
+            "different": -5
+          },
+          "shared": [
+            26727
+          ]
+        }
+      },
+      {
+        "keep": [
+          39431
+        ],
+        "input_count": 151532656696,
+        "r": 0.714255151912,
+        "pair": [
+          35326,
+          35611
+        ],
+        "n": 406,
+        "next": 412,
+        "same_radius": {
+          "cores": 316,
+          "score": {
+            "count": 47,
+            "stars": 540,
+            "matched": 131,
+            "ids": 58,
+            "three": 17,
+            "same": 145,
+            "different": 107
+          },
+          "drop_IC_2602": {
+            "count": 47,
+            "stars": 540,
+            "matched": 124,
+            "ids": 57,
+            "three": 16,
+            "same": 124,
+            "different": 107
+          },
+          "difference": {
+            "count": 12,
+            "stars": 134,
+            "matched": 37,
+            "ids": 17,
+            "three": 4,
+            "same": 39,
+            "different": 61
+          },
+          "shared": [
+            26727,
+            34528,
+            34871
+          ]
+        },
+        "budget": {
+          "cores": 209,
+          "score": {
+            "count": 39,
+            "stars": 406,
+            "matched": 99,
+            "ids": 42,
+            "three": 13,
+            "same": 126,
+            "different": 48
+          },
+          "drop_IC_2602": {
+            "count": 39,
+            "stars": 406,
+            "matched": 92,
+            "ids": 41,
+            "three": 12,
+            "same": 105,
+            "different": 48
+          },
+          "difference": {
+            "count": 4,
+            "stars": 0,
+            "matched": 5,
+            "ids": 1,
+            "three": 0,
+            "same": 20,
+            "different": 2
+          },
+          "shared": [
+            26727
+          ]
+        }
+      },
+      {
+        "keep": [
+          39431,
+          72592
+        ],
+        "input_count": 78378960360,
+        "r": 0.698853612706,
+        "pair": [
+          34898,
+          34964
+        ],
+        "n": 406,
+        "next": 407,
+        "same_radius": {
+          "cores": 317,
+          "score": {
+            "count": 48,
+            "stars": 546,
+            "matched": 135,
+            "ids": 59,
+            "three": 18,
+            "same": 151,
+            "different": 107
+          },
+          "drop_IC_2602": {
+            "count": 48,
+            "stars": 546,
+            "matched": 128,
+            "ids": 58,
+            "three": 17,
+            "same": 130,
+            "different": 107
+          },
+          "difference": {
+            "count": 13,
+            "stars": 140,
+            "matched": 41,
+            "ids": 18,
+            "three": 5,
+            "same": 45,
+            "different": 61
+          },
+          "shared": [
+            26727,
+            34528,
+            34871
+          ]
+        },
+        "budget": {
+          "cores": 197,
+          "score": {
+            "count": 41,
+            "stars": 406,
+            "matched": 101,
+            "ids": 42,
+            "three": 14,
+            "same": 131,
+            "different": 39
+          },
+          "drop_IC_2602": {
+            "count": 41,
+            "stars": 406,
+            "matched": 94,
+            "ids": 41,
+            "three": 13,
+            "same": 110,
+            "different": 39
+          },
+          "difference": {
+            "count": 6,
+            "stars": 0,
+            "matched": 7,
+            "ids": 1,
+            "three": 1,
+            "same": 25,
+            "different": -7
+          },
+          "shared": [
+            26727,
+            39431,
+            39461,
+            39691
+          ]
+        }
+      },
+      {
+        "keep": [
+          39431,
+          55181
+        ],
+        "input_count": 78378960360,
+        "r": 0.714255151912,
+        "pair": [
+          35326,
+          35611
+        ],
+        "n": 406,
+        "next": 412,
+        "same_radius": {
+          "cores": 317,
+          "score": {
+            "count": 48,
+            "stars": 545,
+            "matched": 132,
+            "ids": 59,
+            "three": 17,
+            "same": 145,
+            "different": 107
+          },
+          "drop_IC_2602": {
+            "count": 48,
+            "stars": 545,
+            "matched": 125,
+            "ids": 58,
+            "three": 16,
+            "same": 124,
+            "different": 107
+          },
+          "difference": {
+            "count": 13,
+            "stars": 139,
+            "matched": 38,
+            "ids": 18,
+            "three": 4,
+            "same": 39,
+            "different": 61
+          },
+          "shared": [
+            26727,
+            34528,
+            34871,
+            54630
+          ]
+        },
+        "budget": {
+          "cores": 209,
+          "score": {
+            "count": 39,
+            "stars": 406,
+            "matched": 99,
+            "ids": 42,
+            "three": 13,
+            "same": 126,
+            "different": 48
+          },
+          "drop_IC_2602": {
+            "count": 39,
+            "stars": 406,
+            "matched": 92,
+            "ids": 41,
+            "three": 12,
+            "same": 105,
+            "different": 48
+          },
+          "difference": {
+            "count": 4,
+            "stars": 0,
+            "matched": 5,
+            "ids": 1,
+            "three": 0,
+            "same": 20,
+            "different": 2
+          },
+          "shared": [
+            26727
+          ]
+        }
+      },
+      {
+        "keep": [
+          39431,
+          55181,
+          72592
+        ],
+        "input_count": 36576848168,
+        "r": 0.698853612706,
+        "pair": [
+          34898,
+          34964
+        ],
+        "n": 406,
+        "next": 407,
+        "same_radius": {
+          "cores": 318,
+          "score": {
+            "count": 49,
+            "stars": 551,
+            "matched": 136,
+            "ids": 60,
+            "three": 18,
+            "same": 151,
+            "different": 107
+          },
+          "drop_IC_2602": {
+            "count": 49,
+            "stars": 551,
+            "matched": 129,
+            "ids": 59,
+            "three": 17,
+            "same": 130,
+            "different": 107
+          },
+          "difference": {
+            "count": 14,
+            "stars": 145,
+            "matched": 42,
+            "ids": 19,
+            "three": 5,
+            "same": 45,
+            "different": 61
+          },
+          "shared": [
+            26727,
+            34528,
+            34871,
+            54630
+          ]
+        },
+        "budget": {
+          "cores": 197,
+          "score": {
+            "count": 41,
+            "stars": 406,
+            "matched": 101,
+            "ids": 42,
+            "three": 14,
+            "same": 131,
+            "different": 39
+          },
+          "drop_IC_2602": {
+            "count": 41,
+            "stars": 406,
+            "matched": 94,
+            "ids": 41,
+            "three": 13,
+            "same": 110,
+            "different": 39
+          },
+          "difference": {
+            "count": 6,
+            "stars": 0,
+            "matched": 7,
+            "ids": 1,
+            "three": 1,
+            "same": 25,
+            "different": -7
+          },
+          "shared": [
+            26727,
+            39431,
+            39461,
+            39691
+          ]
+        }
+      }
+    ]
+  },
+  "all_ref": 433
+}
