@@ -1,0 +1,12 @@
+01 PASS 523/540, unique two-row repair, [95,192] -> [100,190]
+02 PASS 500 games, distance sigma 0.099216 km, two time optima 5796 / 5793, strict lower bounds 35.65 / 61.75 km, 32-game quota extension
+03 PASS 14792 normalized witnesses, 25776 classes (exhaustion separate), 154656 boards, fixed/adaptive clues 8/5
+04 PASS quadratic threshold: 13740 early histories, 11 penultimate patterns, dimension arithmetic; analytic argument in 04
+05 PASS n=2..1000000: upper attained 16345, strict parallel preference 16344, asymptotic density 0.016346035
+06 PASS 300 rays, 675 bases, 147 critical bases, all 147 deletion assignments
+07 PASS 121 rectangular constructions and four 6 x 6 trades
+08 PASS 74 valid, 4429 lines regenerated, 8-drop barrier (12-drop census separate)
+09 PASS min odd-side counterexample 72 vertices; C3 x C4: 24 four-layer and 24 five-layer words, all have unique period-6 continuations, 7-color cycles checked
+   8-point bound: 170 cores, 2f+h >= 39. 9-point exclusion: {'pmax': 13, 'graphs': 61307, 'labelled': 4552602248, 'cases': 625, 'nodes': 219695, 'covers': 128, 'choices': 40146, 'residual': 24}
+10 PASS minimum 45 covers all 330 states, multiplicity {1: 211, 2: 86, 3: 18, 4: 13, 5: 2}
+Done in 40.26 seconds. No claim about external review or priority.

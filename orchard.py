@@ -18,6 +18,10 @@ BUNDLES = {
         "Second round of discovery, replication and robustness checks",
         [("rounds/02/verify.py",)],
     ),
+    "round3": (
+        "Ten research attempts, from tomography settings to four-token domination",
+        [("rounds/03/verify.py",)],
+    ),
     "cold-chain": ("A coverage counterexample", [("cases/cold-chain/verify.py",)]),
     "lih": (
         "A matching construction and lower bound",
@@ -67,8 +71,9 @@ def integrity(target):
     paths = {
         "pilot": ("pilot/",),
         "diffusion": ("diffusion/",),
-        # The new checks reuse the original inputs and the software event ledger.
+        # Round 2 reuses the original inputs and the software event ledger.
         "round2": ("rounds/02/", "cases/lih/", "cases/wetlands/", "diffusion/data/"),
+        "round3": ("rounds/03/",),
     }
     prefix = paths.get(target, (f"cases/{target}/",))
     count = 0
@@ -102,12 +107,14 @@ def verify(target, full):
     print(f"\n[{target}] {heading}", flush=True)
     integrity(target)
     for command in checks:
-        if full and target == "round2":
+        if full and target in {"round2", "round3"}:
             execute(*command, "--full")
         else:
             execute(*command)
     if target == "round2":
         print("For catalogue inputs, Lean and the optional sweep, see rounds/02/verification.md.")
+    if target == "round3":
+        print("For the separate CP-SAT and C# checks, see rounds/03/verification.md.")
     if target == "atg":
         if full:
             execute("cases/atg/crosscheck.py")
@@ -140,7 +147,7 @@ def main():
     check.add_argument(
         "--full",
         action="store_true",
-        help="include the full round 2 Python checks, LiH, ATG, ETG and wetland flow reconstruction",
+        help="include extra Python checks for rounds 2 and 3, LiH, ATG, ETG and wetlands",
     )
     args = parser.parse_args()
     if args.action == "list":

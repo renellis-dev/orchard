@@ -1,6 +1,6 @@
 # Orchard · 果园
 
-[简体中文](README.zh-CN.md) · [Cross-disciplinary discovery](rounds/02/README.md) · [Knowledge diffusion](diffusion/README.md) · [Research design](docs/method.md) · [Pilot](pilot/README.md) · [Updates](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
+[简体中文](README.zh-CN.md) · [Cross-disciplinary discovery](rounds/03/README.md) · [Knowledge diffusion](diffusion/README.md) · [Research design](docs/method.md) · [Pilot](pilot/README.md) · [Updates](CHANGELOG.md) · [Contribute](CONTRIBUTING.md)
 
 **How long does it take a solution to find its problem?**
 
@@ -12,11 +12,23 @@ Orchard is an experiment in using AI to find these connections systematically. O
 
 ## Two research programs
 
-**[Cross-disciplinary discovery](rounds/02/README.md)** asks where a mature tool from one field can change a result in another. We work with the original inputs, objectives and constraints, produce a solution, bound or counterexample, then test our search rules on fresh samples.
+**[Cross-disciplinary discovery](rounds/03/README.md)** asks where a mature tool from one field can change a result in another. We work with the original inputs, objectives and constraints, produce a solution, bound or counterexample, then test our search rules on fresh samples.
 
 **[The efficiency of knowledge diffusion](diffusion/README.md)** asks how long adoption takes once a method is available and the receiving field is ready. We reconstruct histories of use, publication and visibility. An earlier working program or a missed application can be a finding in its own right, even when no algorithm improves a baseline.
 
 The two programs can meet in one paper. Tracing DBSCAN into astronomy led us to a [2008 star catalogue](rounds/02/notes/11b.zh-CN.md). That suggested a new question. Can the published memberships of 406 stars tell us which distance the authors used?
+
+## 28 December 2026 · Round 3
+
+**How many positions cover an entire game in one move?** Four tokens on the complete bipartite graph K₂,₉ have 330 possible positions. Two preprints give an upper bound of 46. We found [45 positions](rounds/03/evidence/10.json) and a [finite argument ruling out 44](rounds/03/notes/10.zh-CN.md). Checking coverage is easy. Rewriting the lower-bound search would be a valuable independent test.
+
+* **[Baseball scheduling](rounds/03/notes/02.zh-CN.md)** shows how one rule changes the answer. Keep each team's home dates fixed. Allowing the same host and visitor in consecutive series gives a minimum distance standard deviation of 0.0992 km. Forbidding those repeats gives 62.3711 km. Both exclusions rely on CP-SAT.
+* **[Magic figures](rounds/03/notes/03.zh-CN.md)** already had an order-six count. We asked how many cells identify any of the 154,656 oriented figures. Eight fixed cells suffice and are necessary. If each question depends on earlier answers, five are optimal in the worst case.
+* **[No three in line](rounds/03/notes/08.zh-CN.md)** resisted the attempt to place 75 points. The search excludes every alternative set of at least 74 points that keeps 62 or more points from the reference set.
+
+These ten deliberately selected attempts include changed objectives and prior work. They have no independent peer review and give no estimate of a discovery rate.
+
+[Ten attempts](rounds/03/README.md) · [Case ledger](rounds/03/evidence/attempts.csv) · [Offline notebook in Chinese](rounds/03/notebook.zh-CN.html) · [Verification guide](rounds/03/verification.md)
 
 ## 22 December 2026 · Round 2
 
@@ -38,17 +50,18 @@ Across seven methods, the earliest astronomy application found by searching titl
 
 ## Check the work
 
-With Python 3.10+ and assertions enabled, all three checks run offline after cloning.
+With Python 3.10+ and assertions enabled, these checks run offline after cloning.
 
 ```sh
 git clone https://github.com/renellis-dev/orchard.git
 cd orchard
 python orchard.py verify diffusion
 python orchard.py verify round2
+python orchard.py verify round3
 python orchard.py verify cold-chain
 ```
 
-`python orchard.py list` lists the checks. Use `python orchard.py verify round2 --full` for the complete second-round Python suite or `python orchard.py verify --full` for the standard-library checks across rounds. See the [verification guide](rounds/02/verification.md) for catalogue inputs, an additional exhaustive sweep and Lean replay. Open `rounds/02/notebook.zh-CN.html` in a browser after cloning for an offline interactive notebook in Chinese.
+`python orchard.py list` lists the checks. Use `python orchard.py verify round2 --full` for the complete second-round Python suite or `python orchard.py verify --full` for the standard-library checks across rounds. See the [Round 2 guide](rounds/02/verification.md) for catalogue inputs and Lean replay, and the [Round 3 guide](rounds/03/verification.md) for solver checks and additional enumerations. Both rounds include an offline Chinese notebook. Open `notebook.zh-CN.html` in the respective round folder.
 
 ## What counts as a better answer?
 

@@ -1,0 +1,17 @@
+03 - enumerating, first traversal (4 threads)
+03 - enumerating, second traversal
+03 FULL PASS: 256 groups, 22135036960 nodes, 14792 solutions, 25776 classes.
+size 1, 0.003s, found=False
+size 2, 0.001s, found=False
+size 3, 0.000s, found=False
+size 4, 0.003s, found=False
+size 5, 0.018s, found=False
+size 6, 0.080s, found=False
+size 7, 0.345s, found=False
+size 8, 1.798s, found=False
+size 9, 1.243s, found=False
+size 10, 5.777s, found=False
+size 11, 32.382s, found=False
+size 12, 179.908s, found=False
+08 FULL PASS: no distinct 74-set in any of 12 neighborhoods.
+10 EXTRA PASS: minimum of 2f+h on eight points is 39.

@@ -1,6 +1,6 @@
 # 果园 · Orchard
 
-[English](README.md) · [跨学科发现](rounds/02/README.zh-CN.md) · [知识传播效率](diffusion/README.zh-CN.md) · [研究设计](docs/method.zh-CN.md) · [首轮](pilot/README.zh-CN.md) · [更新](CHANGELOG.md) · [参与](CONTRIBUTING.md)
+[English](README.md) · [跨学科发现](rounds/03/README.zh-CN.md) · [知识传播效率](diffusion/README.zh-CN.md) · [研究设计](docs/method.zh-CN.md) · [首轮](pilot/README.zh-CN.md) · [更新](CHANGELOG.md) · [参与](CONTRIBUTING.md)
 
 **一个解法，要等多久才能遇到它能解决的问题？**
 
@@ -12,11 +12,23 @@
 
 ## 两条研究线
 
-**[跨学科发现](rounds/02/README.zh-CN.md)**　一个领域里已经成熟的工具，能在哪个具体问题上改变结果？我们在原始输入、目标和约束下给出解、界或反例，再换一批论文，检查这套找问题的方法能否重复奏效。
+**[跨学科发现](rounds/03/README.zh-CN.md)**　一个领域里已经成熟的工具，能在哪个具体问题上改变结果？我们在原始输入、目标和约束下给出解、界或反例，再换一批论文，检查这套找问题的方法能否重复奏效。
 
 **[知识传播效率](diffusion/README.zh-CN.md)**　方法已经可用，另一个学科也具备使用条件后，它要走多久才会被采用？我们重建传播史，区分实际使用、公开记录与检索可见性。即便没有任何算法改进，一份更早的程序或一条被漏掉的应用也能独立构成研究结果。
 
 两条线会在同一篇论文相遇。追查 DBSCAN 何时走入天文学，我们找到了[一张 2008 年的星表](rounds/02/notes/11b.zh-CN.md)。它又带来一道新题。仅凭 406 颗星的分组名单，能反推出作者当时用了什么距离吗？
+
+## 2026 年 12 月 28 日 · 第三轮
+
+**四枚棋子有 330 种摆法，要挑出多少种，才能让任意摆法至多一步就走到其中一种？** 在完全二部图 K₂,₉ 上，两份预印本给出的上界都是 46。我们找到[一组 45 种的摆法](rounds/03/evidence/10.json)，并用[有限计算排除 44](rounds/03/notes/10.zh-CN.md)。逐一检查覆盖很容易，值得独立重写的是下界程序。
+
+* **[棒球赛程](rounds/03/notes/02.zh-CN.md)**　固定八队每轮的主客身份，同一主队和客队能不能连续打两个系列赛？允许时，最小里程标准差为 0.0992 公里。禁止时，变为 62.3711 公里。两项最优性都依赖 CP-SAT 求解器。
+* **[六阶幻图](rounds/03/notes/03.zh-CN.md)**　查到总数已有先例后，我们换了个问题。在 154,656 张有朝向的图里认出任意一张，预先定好位置至少要读 8 格，根据前面的答案接着问，最坏只需 5 格。两种问法都不能再少。
+* **[立方格换点](rounds/03/notes/08.zh-CN.md)**　没能放下第 75 个点。穷举表明，任何另一套至少 74 点的合法配置，至多保留指定原解里的 61 个点。
+
+十篇主文献各计一次，包含改换目标的尝试和已有结果的复算。选题偏向容易验证的对象，不能换算成发现率。十项均未独立外审。
+
+[十题全览](rounds/03/README.zh-CN.md) · [逐篇账本](rounds/03/evidence/attempts.csv) · [离线交互札记](rounds/03/notebook.zh-CN.html) · [复核指南](rounds/03/verification.zh-CN.md)
 
 ## 2026 年 12 月 22 日 · 第二轮
 
@@ -38,17 +50,18 @@
 
 ## 自己复算
 
-使用 Python 3.10 或更新版本，保留断言。下载仓库后，以下三项均可离线运行。
+使用 Python 3.10 或更新版本，保留断言。下载仓库后，以下各项均可离线运行。
 
 ```sh
 git clone https://github.com/renellis-dev/orchard.git
 cd orchard
 python orchard.py verify diffusion
 python orchard.py verify round2
+python orchard.py verify round3
 python orchard.py verify cold-chain
 ```
 
-`python orchard.py list` 列出全部入口。`python orchard.py verify round2 --full` 运行第二轮完整 Python 检查，`python orchard.py verify --full` 覆盖历轮标准库检查。重建星表、额外穷举和 Lean 重放见[第二轮复核指南](rounds/02/verification.md)。克隆后用浏览器打开 `rounds/02/notebook.zh-CN.html` 可离线切换筛选条件与规划参数。
+`python orchard.py list` 列出全部入口。`python orchard.py verify round2 --full` 运行第二轮完整 Python 检查，`python orchard.py verify --full` 覆盖历轮标准库检查。重建星表、额外穷举和 Lean 重放见[第二轮复核指南](rounds/02/verification.md)。排程的最优性检查和额外穷举见[第三轮复核指南](rounds/03/verification.zh-CN.md)。用浏览器打开各轮目录里的 `notebook.zh-CN.html` 即可离线操作。
 
 ## 先弄明白，谁的奶算进去
 

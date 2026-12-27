@@ -2,6 +2,13 @@
 
 [中文首页](README.zh-CN.md) · [English home](README.md)
 
+## 2026-12-28 · 第三轮跨学科发现 · Round 3
+
+[第三轮](rounds/03/README.zh-CN.md) · [Round 3](rounds/03/README.md) · [十题账本](rounds/03/evidence/attempts.csv) · [Verification](rounds/03/verification.md)
+
+* 新增十篇主文献的研究札记、点火附录、选题记录和可离线重建的交互网页。记录四棋子图的 45 个状态、棒球赛程的两种连打规则、幻图辨认的 8 格和 5 格界，以及立方格换点的局部排除。保留原始假设、已知先例与未决范围。
+* `python orchard.py verify round3` runs the ten standard checks. Add `--full` to test damaged inputs and rebuild the offline notebook in memory. CP-SAT and C# runs are separate. The earlier evidence snapshots and their digest entries are unchanged.
+
 ## 2026-12-22 · 第二轮与知识传播效率 · Round 2 and knowledge diffusion
 
 [第二轮](rounds/02/README.zh-CN.md) · [Round 2](rounds/02/README.md) · [知识传播效率](diffusion/README.zh-CN.md) · [Knowledge diffusion](diffusion/README.md) · [复核指南 / Verification](rounds/02/verification.md)

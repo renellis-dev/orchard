@@ -64,6 +64,8 @@ The results changed the next question. A positive definite remainder measured ho
 
 [Round 2](../rounds/02/README.md) tested explicit ranking rules. With equal numbers of review slots the winner depended on the sample, access and endpoint. Structure helped find computable tables in a set of 426 mapping papers. An arithmetic alert and a structural rule picked the same 12 records in the primary pass on a new holdout of 240. Later retrievals and new theorems are separate outcomes.
 
+[Round 3](../rounds/03/README.md) explored ten papers selected for accessible inputs and checkable questions. We counted each primary paper once, even when the objective changed or one construction led to another. The [selection record](../rounds/03/search.zh-CN.md) distinguishes searches, replications and failed improvements. These cases can suggest future tests. Their selection precludes using them to score either ranking rule.
+
 The independent blind experiment below remains a proposal. It calls for independent readers, equal reading time and an explicit audit sample.
 
 1. **Calibrate on withheld cases.** Hide names and solutions of previously documented transfers. Pair each with a near miss where changing just one condition invalidates the method. Record recovery, abstention and false accepts. Keep calibration cases out of the field sample.

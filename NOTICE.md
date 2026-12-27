@@ -30,6 +30,14 @@ The [cubic bridge study](cases/etg/README.md) uses the price calculus and curvat
 
 [桥图模块](cases/etg/README.zh-CN.md)提供此次计算的整数权重和新写的验证程序。核验用 Lean 4.19.0 与 mathlib v4.19.0，重放程序沿用果园四方提取工程的做法。稿件、排印源文件和原图按本项目 CC BY 4.0 条款署名。两个张量几何模块所附 PDF 都是果园自己的研究稿。未分发上游论文、证明库或第三方证书。
 
+## Round 3 · 第三轮的文献、输入与证据
+
+The [case index](rounds/03/README.md), [version record](rounds/03/evidence/sources.json) and [search notes](rounds/03/search.zh-CN.md) identify each source. The numerical inputs include settings transcribed from Ma et al. (Table II), stadium costs and fixtures from Jeong et al. (Tables II–VII), the 120-cell coordinates specified by Waegell and Aravind and the grid instance from Nishida (Appendix A). Original sources retain their own terms. The round links to third-party articles, proofs and programs without bundling them.
+
+Park had recorded the order-six count in [OEIS A391236](https://oeis.org/A391236). The distributed potential vectors come from Orchard's traversals. The [comparison record](rounds/03/evidence/03-check.json) identifies the displayed output of [Park's notebook](https://github.com/gwahak/mathematics/blob/master/A391236/trihexagonal_magic_figure_order6.ipynb) used for comparison. Cases 04 and 05 credit the existing [fixed-capacity result](https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/Hypercube/LiminalBurningFixedCapacity.html) and [three-piece formula](https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Geometry/Polygons/Roldan/Main.html). [OR-Tools](https://github.com/google/or-tools) is an optional separate dependency.
+
+[第三轮账本](rounds/03/evidence/attempts.csv)按题记录原文位置、改动的目标与复核边界。原始文献、外部笔记本和第三方软件各自沿用原有条款。六阶幻图的势值由本项目枚举得到。原创验证器和网页程序按项目代码许可复用，原创论证与图示按文稿许可复用。离线网页内的附件沿用各自来源的条款。
+
 ## Redistributed inputs
 
 | Material | Credit and terms | Changes |

@@ -1,0 +1,715 @@
+[
+  {
+    "batch": 1,
+    "queries": [
+      "site:arxiv.org 2026 open problem conjecture smallest values unsolved queens knights domination chess board grid 2025"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/pdf/2605.10326#page=1",
+      "https://arxiv.org/pdf/0808.4003#page=2",
+      "https://arxiv.org/pdf/1506.03949#page=2",
+      "https://arxiv.org/pdf/2607.25928#page=1",
+      "https://arxiv.org/pdf/1506.03949#page=23"
+    ]
+  },
+  {
+    "batch": 2,
+    "queries": [
+      "site:arxiv.org 2026 minimum redundancy arrays sparse rulers optimal lengths sensor arrays conjecture open problem nonredundant"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/pdf/2010.08977#page=4",
+      "https://arxiv.org/pdf/1803.02219#page=1",
+      "https://arxiv.org/pdf/1803.02219#page=2",
+      "https://arxiv.org/pdf/2010.08977#page=11",
+      "https://arxiv.org/pdf/1808.07505#page=1"
+    ]
+  },
+  {
+    "batch": 3,
+    "queries": [
+      "site:arxiv.org 2026 combinatorial optimization bounds open small instances new records packing squares circles animals problem unsolved"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/pdf/2511.05045#page=1",
+      "https://arxiv.org/pdf/2004.12619#page=22",
+      "https://arxiv.org/pdf/2503.09983#page=1",
+      "https://arxiv.org/pdf/2001.01125#page=1",
+      "https://arxiv.org/pdf/1202.5673#page=1"
+    ]
+  },
+  {
+    "batch": 4,
+    "queries": [
+      "overlapping quantum tomography optimal measurement settings covering arrays open problem k=3 2025 2026"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/abs/2601.10059",
+      "https://arxiv.org/abs/2408.05730",
+      "https://journals.aps.org/prl/abstract/10.1103/t6qb-kdcp"
+    ]
+  },
+  {
+    "batch": 5,
+    "queries": [
+      "site:arxiv.org \"conjecture\" \"exhaustive\" 2026 \"smallest\" connected graphs counterexamples trees graph theory open problem domination after:2025-11-01"
+    ],
+    "url_count": 3,
+    "url_sample": [
+      "https://arxiv.org/abs/2609.04686",
+      "https://arxiv.org/pdf/1412.5302#page=2",
+      "https://arxiv.org/pdf/2504.13067#page=2"
+    ]
+  },
+  {
+    "batch": 6,
+    "queries": [
+      "site:arxiv.org 2026 \"we conjecture\" \"grid\" chessboard independence packing exact values after:2025-08-01"
+    ],
+    "url_count": 6,
+    "url_sample": [
+      "https://arxiv.org/abs/2612.32412",
+      "https://arxiv.org/pdf/1111.6027#page=15",
+      "https://arxiv.org/pdf/math-ph/0209017#page=7",
+      "https://arxiv.org/pdf/1802.10484#page=15",
+      "https://arxiv.org/pdf/math-ph/0509011#page=18"
+    ]
+  },
+  {
+    "batch": 7,
+    "queries": [
+      "site:arxiv.org \"conjecture\" \"we leave\" 2026 quantum measurements Kochen Specker minimum optimal settings measurement bases pauli"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/pdf/1511.01130#page=34",
+      "https://arxiv.org/pdf/2010.08372#page=3",
+      "https://arxiv.org/pdf/1605.00806#page=74",
+      "https://arxiv.org/pdf/quant-ph/0404137#page=16",
+      "https://arxiv.org/pdf/1312.4810#page=6"
+    ]
+  },
+  {
+    "batch": 8,
+    "queries": [
+      "site:arxiv.org \"we conjecture\" \"small values\" discrete mathematics 2026 minimum number nonattacking covering after:2025-08-01"
+    ],
+    "url_count": 6,
+    "url_sample": [
+      "https://arxiv.org/pdf/2505.10727#page=5",
+      "https://arxiv.org/pdf/1412.5302#page=9",
+      "https://arxiv.org/pdf/1602.00413#page=9",
+      "https://arxiv.org/pdf/1801.01142#page=11",
+      "https://arxiv.org/pdf/1906.01169#page=12"
+    ]
+  },
+  {
+    "batch": 9,
+    "queries": [
+      "site:arxiv.org combinatorial puzzle conjecture \"open\" 2026 nonattacking board queen rook bishops maximum after:2025-01-01"
+    ],
+    "url_count": 6,
+    "url_sample": [
+      "https://arxiv.org/pdf/2605.10326#page=2",
+      "https://arxiv.org/pdf/1708.00527#page=2",
+      "https://arxiv.org/pdf/2512.14319#page=2",
+      "https://arxiv.org/pdf/1207.0930#page=22",
+      "https://arxiv.org/pdf/cond-mat/0702432#page=7"
+    ]
+  },
+  {
+    "batch": 10,
+    "queries": [
+      "\"we conjecture\" \"small values\" minimum number board chess queens grids paths covering optimization"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 11,
+    "queries": [
+      "conjecture still open least number of moves longest game puzzle tilings coverings board packing chess piece 2026"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 12,
+    "queries": [
+      "we conjecture first open case smallest unknown value combinatorial optimization graph colouring small order tree counterexample 2026"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 13,
+    "queries": [
+      "open problem smallest known best found configurations combinatorial optimization magic squares graceful labeling conjecture bounds n= 2026"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 14,
+    "queries": [
+      "observatory telescope scheduling optimal visiting sequence traveling salesman 2026 benchmark number stars optimal example"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 15,
+    "queries": [
+      "we conjecture optimal exact minimum number settings quantum contextuality inequalities graph coloring stabilizer state classical shadows 2026"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 16,
+    "queries": [
+      "\"Trihexagonal magic figures\" order 6 Park solutions 2026 conjecture"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/abs/2609.05536"
+    ]
+  },
+  {
+    "batch": 17,
+    "queries": [
+      "\"traveling baseball players\" Korea improved fairness schedule standard deviation 2012 distance minimization"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/abs/1205.1299",
+      "https://pure.skku.edu/en/publications/traveling-baseball-players-problem-in-korea/",
+      "https://arxiv.org/pdf/1205.1299#page=1"
+    ]
+  },
+  {
+    "batch": 18,
+    "queries": [
+      "\"liminal burning\" hypercubes k 2026 paths proof"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://www.sciencedirect.com/science/article/pii/S0012365X26002220",
+      "https://arxiv.org/pdf/2505.10727#page=1",
+      "https://arxiv.org/abs/2505.10727",
+      "https://math.ryerson.ca/~abonato/papers/Liminal_051525.pdf#page=5"
+    ]
+  },
+  {
+    "batch": 19,
+    "queries": [
+      "\"optimal measurement order\" \"overlapping\" tomography Hamiltonian cost 98 185 qudit improvements"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/abs/2601.10059"
+    ]
+  },
+  {
+    "batch": 20,
+    "queries": [
+      "\"How many stacks\" hocquard 2026 acquisition hexagonal 9 17 open"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/abs/2612.32412"
+    ]
+  },
+  {
+    "batch": 21,
+    "queries": [
+      "\"liminal burning\" \"hypercube\" conjecture n−1 Saboteur rainbow 2026 site:arxiv.org OR site:research.luminaryoddities.org OR site:zenodo.org"
+    ],
+    "url_count": 5,
+    "url_sample": [
+      "https://arxiv.org/pdf/2505.10727#page=5",
+      "https://arxiv.org/abs/2505.10727",
+      "https://arxiv.org/pdf/2505.10727#page=1",
+      "https://arxiv.org/pdf/2505.10727#page=3",
+      "https://arxiv.org/pdf/2505.10727#page=2"
+    ]
+  },
+  {
+    "batch": 22,
+    "queries": [
+      "\"liminal burning\" hypercubes \"hypercube\" 2026 after:2026-05-01 -Bonato"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://www.sciencedirect.com/science/article/pii/S0012365X26002220",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/Hypercube/PrescribedRankAntichain.html",
+      "https://www.torontomu.ca/graphs-group/news/2025/11/seminar--liminal-burning-the-hypercube/",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/Hypercube/LiminalBurning.html",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/Hypercube/LiminalBurningSmallCubes.html"
+    ]
+  },
+  {
+    "batch": 23,
+    "queries": [
+      "\"liminal burning\" \"rainbow\" hypercubes k \"conjecture\" n-1 Marbach 2026 solution fixed k"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://math.ryerson.ca/~abonato/papers/Liminal_051525.pdf#page=7",
+      "https://arxiv.org/pdf/2505.10727#page=5",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Library/Certificates/alexanderssonleite2026sinkpolynomials.html"
+    ]
+  },
+  {
+    "batch": 24,
+    "queries": [
+      "\"2601.10059\" \"Table II\" measurement order \"98\" correction arxiv covering array missing invalid SA"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 25,
+    "queries": [
+      "\"trihexagonal magic\" \"A391236\" 6 solution Park OEIS 2026"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://oeis.org/A391236",
+      "https://oeis.org/A391236/internal"
+    ]
+  },
+  {
+    "batch": 26,
+    "queries": [
+      "\"CA(33\" 6 3 measurement settings \"121200\" covering array optimal covering array 33 6 3 classification"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 27,
+    "queries": [
+      "site:the-omega-institute.github.io \"liminal burning\" capacity growing exact k n hypercubes burning linear"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/Hypercube/LiminalBurningFixedCapacity.html",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Problems/fixed-capacity-liminal-burning-large-hypercubes.html",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/Hypercube/LiminalBurningUpper.html",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/Hypercube/LiminalBurning.html",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Library/Hamming/bonato2025liminalburning.html"
+    ]
+  },
+  {
+    "batch": 28,
+    "queries": [
+      "qubit-wise commuting groupings Pauli Hamiltonian best known chromatic number grouping exact optimal fermions measurement upper bound table 2026"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 29,
+    "queries": [
+      "minimum number of measurement settings optimal Pauli noise quantum state certification conjecture locally maximally entangled graphs table number tests 2026"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 30,
+    "queries": [
+      "graph coloring Kochen Specker criticality minimum bases Peres 600 cell table number proofs conjecture"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 31,
+    "queries": [
+      "computational design astronomy interferometry observatory nonredundant aperture masks \"holes\" maximum 2025 2026"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 32,
+    "queries": [
+      "low autocorrelation binary arrays minimum energy Ising Bernasconi 2 dimensional ground states smallest known optimum n merit factor"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 33,
+    "queries": [
+      "site:arxiv.org 2026 magic square unsolved existence n \"we conjecture\" magic rectangle hexagon 2026 new combinatorial designs puzzles"
+    ],
+    "url_count": 6,
+    "url_sample": [
+      "https://arxiv.org/pdf/math/0607447#page=5",
+      "https://arxiv.org/pdf/1806.09167#page=14",
+      "https://arxiv.org/pdf/cond-mat/0406027#page=1",
+      "https://arxiv.org/pdf/1111.6027#page=15",
+      "https://arxiv.org/pdf/1912.06286#page=19"
+    ]
+  },
+  {
+    "batch": 34,
+    "queries": [
+      "quantum contextuality degree upper bound \"W(7,2)\" 2026 contextuality degree n qubit new bounds"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 35,
+    "queries": [
+      "site:arxiv.org \"optimal\" 2026 \"Golomb\" ruler \"sparse arrays\" sum coarray difference array symmetric integer optimum apertures"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 36,
+    "queries": [
+      "site:arxiv.org \"conjecture\" 2026 shortest \"peg solitaire\" grid moves 2026 games mathematical puzzles polyominoes open"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 37,
+    "queries": [
+      "site:arxiv.org 2026 \"we conjecture\" \"optimal\" minimum mutual coupling sparse array holes open problem 2025"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/pdf/1509.05932#page=9",
+      "https://arxiv.org/pdf/math/0606345#page=26",
+      "https://arxiv.org/pdf/0802.1570#page=4",
+      "https://arxiv.org/pdf/math/0611451#page=19",
+      "https://arxiv.org/pdf/1411.5729#page=9"
+    ]
+  },
+  {
+    "batch": 38,
+    "queries": [
+      "\"120-cell\" \"parity proofs\" bases 41 KS critical largest 300-675 2026"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/pdf/1309.7530#page=1",
+      "https://arxiv.org/pdf/1309.7530#page=8",
+      "https://arxiv.org/pdf/1309.7530#page=3"
+    ]
+  },
+  {
+    "batch": 39,
+    "queries": [
+      "sparse array coarray S(1) minimum unit spacings planar \"CRA\" fewer revised concentric rectangular array mutual coupling"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/abs/1803.02219",
+      "https://arxiv.org/pdf/1803.02219#page=2",
+      "https://arxiv.org/pdf/1803.02219#page=4"
+    ]
+  },
+  {
+    "batch": 40,
+    "queries": [
+      "\"300-675\" critical KS sets \"bases\" largest 120 cell Waegell parity 2025"
+    ],
+    "url_count": 6,
+    "url_sample": [
+      "https://arxiv.org/pdf/1709.05430#page=12",
+      "https://arxiv.org/pdf/1709.05430#page=17"
+    ]
+  },
+  {
+    "batch": 41,
+    "queries": [
+      "\"Sophie Taeuber-Arp\" problem hexagon perfect partition defect 2026 Roldan hex(13) after:2026-12-01"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/abs/2612.12915"
+    ]
+  },
+  {
+    "batch": 42,
+    "queries": [
+      "\"25776\" \"A391236\" \"trihexagonal\" magic figures order 6 enumeration 2026"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 43,
+    "queries": [
+      "\"Conjecture 6.3\" \"Taeuber\" hexagon Roldán exact formula proof D3 hex(n)"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Geometry/Polygons/Roldan/Main.html",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Problems/roldan-2026-taeuber-arp-conjecture-63.html"
+    ]
+  },
+  {
+    "batch": 44,
+    "queries": [
+      "\"trihexagonal\" \"magic figures\" solved Park 6 conjecture site:github.com OR site:zenodo.org OR site:the-omega-institute.github.io"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 45,
+    "queries": [
+      "\"2612.12915\" \"D3\" Sophie Taeuber-Arp Github conjecture Érika Roldán Hexagon proof area December"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 46,
+    "queries": [
+      "\"7 × 7 × 7\" collinear \"75\" no three 2026 grid 74 Nishida"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://hexagonmath.org/2612.09183v1"
+    ]
+  },
+  {
+    "batch": 47,
+    "queries": [
+      "\"Target Ramsey\" \"TR\" ladder Yoshida  Γ3 exact conjecture 2026"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/abs/2612.02508",
+      "https://combinatorialpress.com/article/jcmcc/Volume%20131/target-ramsey-numbers-in-graphs.pdf#page=5"
+    ]
+  },
+  {
+    "batch": 48,
+    "queries": [
+      "\"The smallest switching components for seven lattice directions\" eight lattice directions exact 2026"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/abs/2612.31774"
+    ]
+  },
+  {
+    "batch": 49,
+    "queries": [
+      "\"A399138\" 74 75 76 no three collinear cube points 2026"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://oeis.org/A399138",
+      "https://oeis.org/A399138/internal"
+    ]
+  },
+  {
+    "batch": 50,
+    "queries": [
+      "Kırtışoğlu star coloring hypercubes tori \"2612.31272\" conjecture toroidal grids odd 2026"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 51,
+    "queries": [
+      "K2,m \"four-token\" exact domination 9 10 Turan Benitez 2026"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 52,
+    "queries": [
+      "star chromatic number \"three\" cycles Han C5 C6 6 Cartesian product odd star coloring torus 2026"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 53,
+    "queries": [
+      "\"star coloring\" \"C3\" cartesian product of three cycles grids \"Han\" star chromatic product C3 C3 Cn 7"
+    ],
+    "url_count": 6,
+    "url_sample": []
+  },
+  {
+    "batch": 54,
+    "queries": [
+      "\"star coloring\" \"C_3\" triple cycles 7 Kirtisoglu star chromatic number torus"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 55,
+    "queries": [
+      "\"star chromatic number\" \"three cycles\" Han products star coloring C3 Cartesian full text"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 56,
+    "queries": [
+      "\"star chromatic number\" \"Han\" \"three cycles\" K3 K3 tori 2016 cartesian product of paths and cycles Han Shao"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 57,
+    "queries": [
+      "\"Star coloring of Cartesian product of paths and cycles\" Han C3 Cn 7 2016 filetype:pdf"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://combinatorialpress.com/ars-articles/volume-124-ars-articles/star-coloring-of-cartesian-product-of-paths-and-cycles/",
+      "https://combinatorialpress.com/ars-articles/volume-124-ars-articles/"
+    ]
+  },
+  {
+    "batch": 58,
+    "queries": [
+      "\"minimum\" \"147\" \"120-cell\" parity proofs critical 294 rays 147 bases Kochen Specker proof factor critical 300 675"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 59,
+    "queries": [
+      "\"star chromatic number\" \"C3\" \"C3\" \"Cn\" 7 star coloring Cartesian product of cycles square 2016"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 60,
+    "queries": [
+      "\"four-token\" \"K2,9\" domination number 45 46 T(m,4,3) 2611.15124"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 61,
+    "queries": [
+      "\"C3\" \"C4\" \"star coloring\" 6 \"cycles\" Han Cartesian product C6 grid 3 4 6 star chromatic number 2026 after:2026-12-01"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 62,
+    "queries": [
+      "\"2612.31272\" torus \"six\" star coloring proof 3,4,6 site:zenodo.org OR site:github.com OR site:itsdavis.com OR site:hexagonmath.org"
+    ],
+    "url_count": 0,
+    "url_sample": []
+  },
+  {
+    "batch": 63,
+    "queries": [
+      "\"C_3\" \"C_4\" star coloring \"tori\" six 2026 conjecture Cartesian product star 3 4 n Kirtisoglu"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://link.springer.com/article/10.1007/s00373-025-02953-2"
+    ]
+  },
+  {
+    "batch": 64,
+    "queries": [
+      "sparse array unit spacings lower bound checkerboard sum coarray \"8\" CRA rectangular S(1) \"unit spacings\" odd"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://arxiv.org/pdf/1803.02219#page=2"
+    ]
+  },
+  {
+    "batch": 65,
+    "queries": [
+      "\"domination in token graphs\" \"45\" K2 9 after:2026-11-01",
+      "\"four-token graph\" domination exact values 9 arxiv December 2026",
+      "\"Suvagiya\" \"Benítez-Bobadilla\" 45 domination K2,9 2026"
+    ],
+    "url_count": 9,
+    "url_sample": [
+      "https://arxiv.org/abs/2612.00048"
+    ]
+  },
+  {
+    "batch": 66,
+    "queries": [
+      "\"trihexagonal magic figures\" \"clues\" identification minimum 25776",
+      "\"trihexagonal magic\" unique determining labels critical sets 6 52080",
+      "\"A391236\" 25776 3222 Park \"order 6\" after:2026-09-15"
+    ],
+    "url_count": 7,
+    "url_sample": [
+      "https://oeis.org/A391236"
+    ]
+  },
+  {
+    "batch": 67,
+    "queries": [
+      "\"star chromatic number\" \"72\" Han 3 4 6 \"three cycles\" Kırtışoğlu counterexample",
+      "\"C3\" \"C4\" \"C6\" star coloring tori counterexample Han et al 2026 after:2026-12-17",
+      "site:hexagonmath.org star coloring tori hypercubes Han Kirtisoglu 2026"
+    ],
+    "url_count": 7,
+    "url_sample": []
+  },
+  {
+    "batch": 68,
+    "queries": [
+      "\"liminal burning\" hypercubes \"threshold\" polynomial k Bonato arXiv",
+      "\"liminal burning\" hypercube capacity quadratic conjecture 2026 n^2",
+      "\"LiminalBurning\" Hypercube quadratic site:github.com OR site:the-omega-institute.github.io OR site:hexagonmath.org"
+    ],
+    "url_count": 9,
+    "url_sample": [
+      "https://www.sciencedirect.com/science/article/pii/S0012365X26002220",
+      "https://arxiv.org/abs/2505.10727",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/Hypercube/LiminalBurningSmallCubes.html",
+      "https://www.torontomu.ca/graphs-group/news/2025/11/seminar--liminal-burning-the-hypercube/",
+      "https://the-omega-institute.github.io/trureturing-mdbook/Blueprint/D5/S3/Combinatorics/Graph/Hypercube/LiminalBurningFixedCapacity.html"
+    ]
+  },
+  {
+    "batch": 69,
+    "queries": [
+      "\"Traveling Baseball Players\" \"2012\" equalized standard deviation travel distance Jeong Korean League follow-up minimization improved scheduling",
+      "\"liminal burning\" hypercube between burning and cooling Saboteur newly revealed previous \"revealed\" Marcoux 2026",
+      "\"optimal qudit overlapping\" erratum \"33\" measurement order 2026 Ma"
+    ],
+    "url_count": 9,
+    "url_sample": [
+      "https://arxiv.org/abs/1205.1299",
+      "https://arxiv.org/pdf/2505.10727#page=6",
+      "https://arxiv.org/pdf/2505.10727#page=2",
+      "https://math.ryerson.ca/~abonato/papers/Liminal_051525.pdf#page=6",
+      "https://math.ryerson.ca/~abonato/papers/Liminal_051525.pdf#page=10"
+    ]
+  }
+]
