@@ -2,6 +2,13 @@
 
 [中文首页](README.zh-CN.md) · [English home](README.md)
 
+## 2026-12-28 · 算术张量几何续篇 · Arithmetic and spectral geometry
+
+[中文索引](cases/atg/2026-12-28/README.zh-CN.md) · [English index](cases/atg/2026-12-28/README.md) · [合订本 / Proof volume](cases/atg/2026-12-28/volume.pdf)
+
+* 新增三页书问题、重叠张量的偶数阶结果、星形目标与矩阵乘法转换等 20 篇研究稿。保留旧版证明，区分原文结论、本稿推导和外部前提。独立审稿与优先权核实仍待进行。
+* The offline `python orchard.py verify atg --full` command adds 19 finite checks. The new Lean build covers 245 named statements under explicit hypotheses. The full spectral theory and the prose arguments remain separate. No pilot or round data changed.
+
 ## 2026-12-28 · 第三轮跨学科发现 · Round 3
 
 [第三轮](rounds/03/README.zh-CN.md) · [Round 3](rounds/03/README.md) · [十题账本](rounds/03/evidence/attempts.csv) · [Verification](rounds/03/verification.md)

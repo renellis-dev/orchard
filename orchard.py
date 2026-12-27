@@ -32,7 +32,7 @@ BUNDLES = {
         [("cases/wetlands/verify.py", "--self-test")],
     ),
     "atg": (
-        "Arithmetic tensor geometry: four-party extraction and the three-copy optimum",
+        "Arithmetic tensor geometry, rational stars, the book and overlapping tensors",
         [
             ("cases/atg/verify.py", "--self-test"),
             ("cases/atg/compose.py",),
@@ -118,7 +118,10 @@ def verify(target, full):
     if target == "atg":
         if full:
             execute("cases/atg/crosscheck.py")
-        print("Finite checks only. For a fresh Lean build and replay, see cases/atg/README.md.")
+            execute("cases/atg/2026-12-28/verify.py")
+        else:
+            execute("cases/atg/2026-12-28/verify.py", "--inventory-only")
+        print("Python checks only. For both Lean builds, see cases/atg/README.md.")
     if target == "etg":
         if full:
             execute("cases/etg/crosscheck.py")

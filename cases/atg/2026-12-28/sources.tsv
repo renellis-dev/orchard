@@ -1,0 +1,54 @@
+ID	Title	URL	Pages	Checked_At	SHA256
+eto-arxiv	The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI	https://arxiv.org/pdf/2612.39031v1	103	2026-12-28T00:25:38+08:00	a5570a5190ba09fe294ed1d0e016dee04c6ae952d7835223658b7c3f4d43385c
+eto-current	The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI	https://hexagonmath.org/pdf/2612.04265	103	2026-12-28T00:16:53+08:00	590e264ed1e61c8c50d5475f952501607534faa387c784c2ac9d7ac35fa460dd
+eto-v3	The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpöge and OpenAI	https://hexagonmath.org/pdf/2612.04265v3	85	2026-12-28T00:16:49+08:00	eee256da51e60573083a500d6b0f14f5f646294a878cffc923347e273ae6c431
+gehring	Two cases of Eto's Question 4.7	https://hexagonmath.org/pdf/2612.06053	7	2026-12-28T00:25:39+08:00	8e6d0ddcb5e4cfbca9bf2acfc2c052ad6908c9878d32a5e8da3293a4300d6b2b
+gehring-compare	Modular and blocked comparison of rational tensors	https://hexagonmath.org/pdf/2612.05527	7	2026-12-28T00:25:40+08:00	14bbc8468ca29fb57b717d27e2e52012a19ee7bba73988406b33e9c9094f8adc
+connected	The asymptotic spectrum of tensors is connected	https://arxiv.org/pdf/2611.34664	65	2026-12-28T00:29:00+08:00	9ae1e15f878453c91fa54d7f4ca16d34bec4d8831e4dc2613acda173688d5027
+cvz	Universal points in the asymptotic spectrum of tensors	https://arxiv.org/pdf/1709.07851	57	2026-12-28T00:27:17+08:00	80da2b563058bfc7d478fc0f47a510692192e0381ab546a09f723801342daf5c
+gap	A Gap in the Subrank of Tensors	https://arxiv.org/pdf/2212.01668	25	2026-12-28T00:27:19+08:00	b1f18bd812d563a250cc348ac4970173cbcb9d0bbb33cc7e62831dbc552add2c
+edge	The edge of the asymptotic spectrum of tensors	https://arxiv.org/pdf/2604.01386	65	2026-12-28T00:27:18+08:00	b0e6a31868c630b36eb393404478758613093db92a4d98aed2b8c5037cd95851
+single-gap	A Single-Copy Gap for Tensor Support Functionals on the Boundary	https://hexagonmath.org/pdf/2612.09072v1	39	2026-12-28T02:27:36+08:00	2d540f35aeea1a074f631ec8d7e87840d372a5eca3b6b3fdb30291ace951b1ca
+wmm	The rate of conversion of W-tensors into matrix multiplication	https://hexagonmath.org/pdf/2612.05985v1	10	2026-12-28T01:33:38+08:00	50403ed29b96fce84e613064906785b75afd5610ad44e081095387aaec81a2c9
+allcuts	All cuts at once: Asymptotic partition rank and simultaneous quantum smoothing	https://hexagonmath.org/pdf/2612.06905	23	2026-12-28T00:31:36+08:00	94a4ea451360cb51a6a7646c4fda33944bcb1c5e1b7596c94711d6b86aec5c7a
+adder	Adder MAC and estimates for Rényi entropy	https://gajjanag.github.io/doc/allerton15_renyi.pdf	8	2026-12-28T01:53:11+08:00	d7e28020bbbbd5cfc2e9e20ef8d8dff2797b8bf619050297694c6476891e5229
+descendpr	Strength is bounded linearly by Birch rank	https://arxiv.org/pdf/2410.00248	24	2026-12-28T01:02:02+08:00	b743af36f58abb5a1eaa7d9aa9f2145a04ef966e69c9384fd259e565736e5749
+finitepr	Partition rank and analytic rank over finite field	https://arxiv.org/pdf/2611.30721	18	2026-12-28T01:02:01+08:00	e495deb093e623fde86634ced0dd44b882581d94b2ba24c398a7ebbc60e16e12
+infinitepr	Geometry of multilinear varieties over infinite fields and its applications	https://arxiv.org/pdf/2605.04859	17	2026-12-28T01:02:02+08:00	021e2ff7018fe6bef4c6182ea677bc2729db8d8526ecbdb28fa9e85d3dd67bfc
+kirsz	Alexandrov meets Kirszbraun	https://arxiv.org/pdf/1012.5636	21	2026-12-28T00:29:01+08:00	e481dc41124cc9056421cd7df32d04c6724d0a1952d443036d410d88cf918ae3
+quantum	On quantum functionals for higher-order tensors	https://arxiv.org/pdf/2604.18283	32	2026-12-28T00:27:17+08:00	c23955bfd218ee50cc72d7e7101fbeb907ca07158c4ab05fa4dad66ee8adc4aa
+quantumcodes	The Minimum Geometric Cost of Quantum Code Spaces	https://hexagonmath.org/pdf/2612.09070v1	44	2026-12-28T02:31:50+08:00	5812d322bcba84ac75ee671476fc89c2a705a1030f586ce669b79a5e88537a0e
+bv	Interpolating between Rényi entanglement entropies for arbitrary bipartitions via operator geometric means	https://arxiv.org/pdf/2208.14438	43	2026-12-28T00:28:59+08:00	b33848c8b170cdd82e260bd9b1d7e7105605363006c7a59c8b3cc24c440a9b7d
+support	Strassen's support functionals coincide with the quantum functionals	https://arxiv.org/pdf/2601.21553	20	2026-12-28T00:29:00+08:00	dea4d6b234cd444bb96cd6ae493c9bcb1ff06d408ed0134a78dee5862f604994
+diversity	Euclidean Tensor Geometry and Diversity Theory	https://arxiv.org/pdf/2612.34058	19	2026-12-28T00:25:44+08:00	3f07c9422b389cfabba20120f7232779a6d01378bc265b70436f29529bd15eed
+comptensor	Euclidean tensor geometry bounds fidelity of post-selected circuits	https://arxiv.org/pdf/2612.39574	22	2026-12-28T00:31:37+08:00	af8ca235c5362a5057a0034bfa9f226e442053285b3905b1405d9f7f13ab837e
+subtensor	Linear-size coordinate subtensors for slice rank and partition rank	https://arxiv.org/pdf/2612.35562	15	2026-12-28T01:02:03+08:00	c764b1df819aacbc9c6d19fb9b0bedf3f45b6a69eaea8bf5afde1381b295f7b8
+zhou	Asymptotic Spectral Geometry and the Complexity of Tensors	https://arxiv.org/pdf/2611.38525v3	160	2026-12-28T03:00:28+08:00	dbc53915b333e4c2ba8bc45d7ba3105b0a2acdb0eb8974955b04b2f41cc8fe03
+prices	Euclidean prices for tensors and graphs	https://hexagonmath.org/pdf/2612.00226	111	2026-12-28T03:00:30+08:00	3cda2293dc8d1e20826cbdab3bf855eb134f5c749e22d3fe71e8ab629b1d73b4
+congruence-tree	Congruence precision and entropy loss on a tree of tensor cuts	https://hexagonmath.org/pdf/2612.07171v1	29	2026-12-28T04:20:07+08:00	54032086a7fa9f3bfd591ab7ffb31fedb2b38920b93c0da33b0e150a43d4efb3
+separated	Exact entanglement distillation with separated helpers: Success and failure exponents, crossing cuts and Gaussian fluctuations	https://hexagonmath.org/pdf/2612.06436v1	48	2026-12-28T04:20:08+08:00	01566d018af00d8c44ddec9a126b0e50db292ec1e17cde9c12a40487c7c2aa17
+franks	Operator scaling with specified marginals	https://arxiv.org/pdf/1801.01412	38	2026-12-28T04:20:08+08:00	d7e1b4c8288f17f015ca6b7eb9a788fc2ca2fe06fda0189b09373ee240117b01
+finite-infinite	Approximate slice rank at finite and infinite places	https://arxiv.org/pdf/2612.27001v1	43	2026-12-28T04:20:09+08:00	8f02402008745cc8eef29d9c872065a4370fd1878ae2ee896d14b5a66bf0ddd8
+mms	Vinogradov’s theorem with almost equal summands	https://arxiv.org/pdf/1610.02017	28	2026-12-28T05:35:49+08:00	abf442b6c248e633c564b9096251d085364342e9098a443e71920cb24fe2bb73
+caka	On fast multiplication of polynomials over arbitrary algebras	https://kaltofen.math.ncsu.edu/bibliography/91/CaKa91.pdf	9	2026-12-28T05:35:51+08:00	77ffaa44cbd00cb10e7ede057de1f1744624370a1eaed7eeae44391e80bab647
+clt	On the Asymptotic Nonnegative Rank of Matrices and its Applications in Information Theory	https://arxiv.org/pdf/2308.07187	22	2026-12-28T05:45:16+08:00	a449d408d5b3139b83e27a6f2d294245dc24273d84b38cdb1b41ac71e74e5d56
+singh2	The matrix-multiplication spectrum of small tensors after omega = 9/4	https://hexagonmath.org/pdf/2612.06510v1	23	2026-12-28T05:56:48+08:00	f2b7dacc2f82b999d091d608bdc037c921ae1bf72594b3867873b958ef5a40cc
+legal	Powers of tensors and fast matrix multiplication	https://arxiv.org/pdf/1401.7714	28	2026-12-28T05:56:49+08:00	932702e5e93fd05b8593fa05cfea3a586efef094549f0f03c52d41986ab7d334
+refined	A Refined Laser Method and Faster Matrix Multiplication	https://arxiv.org/pdf/2010.05846	32	2026-12-28T05:57:20+08:00	2b5e88697acf93da869adc5ab66eed9727822981fbd68cb1e4d27cb123468c75
+asymm	Faster matrix multiplication via asymmetric hashing	https://arxiv.org/pdf/2210.10173	87	2026-12-28T05:59:11+08:00	c4efd2ade954f2fed5fca3bce71473060253681d512e5b48f4df848b99853544
+moreasym	More Asymmetry Yields Faster Matrix Multiplication	https://arxiv.org/pdf/2404.16349	45	2026-12-28T05:59:12+08:00	187ae46534c65095a4cc04d2b172d27c221d326667cbd038e5dd0fb12f0410d6
+rect	The exponents for rectangular matrix multiplication are also tight	https://people.csail.mit.edu/virgi/rectangularmultopt.pdf	6	2026-12-28T06:02:38+08:00	6ca802d8b8d4b78d2bd45d77aa5e53c3c751033dd380db155f20997bfc0daa15
+lower9	The matrix multiplication exponent is nine fourths	https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf	111	2026-12-28T06:03:33+08:00	ddde9ab7755596c6f0210c148985f9761f2c291582e4d0a045987ad1766e5a01
+upper9	An Upper Bound of 9/4 for the Matrix Multiplication Exponent	https://raw.githubusercontent.com/openai/math/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/paper.pdf	13	2026-12-28T06:03:34+08:00	9c430672ddf2a1d0d2335c55c03b0b1fdea72f5a000c586bf130c2e984f19ae6
+lu	Polynomial Separation of a Shared Tensor Leg and Matrix Multiplication in Arbitrary Characteristic	https://arxiv.org/pdf/2610.18914	5	2026-12-28T06:17:55+08:00	b9f5231c18a786b07819150152072c75ddb50caf68453c57538c92b9fe34567f
+polybarrier	Multiplying matrices via polynomials: exposition and barriers	https://arxiv.org/pdf/2610.30054	43	2026-12-28T06:17:54+08:00	00f5ed823228ea84c99806b4b16f5ea1afa5510920250ce96e94079d67dd236a
+uz	Rectangular matrix multiplication from polynomial products	https://arxiv.org/pdf/2610.10494v2	18	2026-12-28T06:17:55+08:00	5971c35fb4103957a14ca7cb4739f7b5fdb7c4431090a7f7742365461007261e
+liu	A uniform exponent bound for asymptotic tensor rank	https://hexagonmath.org/pdf/2611.00972v1	8	2026-12-28T06:49:45+08:00	41a48399daef3b23676ed7114ace848ff023bb3ca92f92250dd90eac1541f79d
+amvw	Upper and lower bounds for the universal asymptotic rank exponent	https://hexagonmath.org/pdf/2611.01211v1	41	2026-12-28T06:49:44+08:00	738d13d20e009746a49a1553da124ef06b62509986cab9af94bc0661ba3d4db9
+groupsharp	A three-group formula for the universal asymptotic rank exponent of tensors	https://hexagonmath.org/pdf/2612.05934v1	120	2026-12-28T06:51:11+08:00	2e08993ecc323e7aa97303c052d512cce7e7be4c33c9bf1c642a57c04ccbf1d6
+oddsharp	The universal asymptotic rank exponent in every order	https://hexagonmath.org/pdf/2612.05939v1	22	2026-12-28T06:51:09+08:00	e361c855bcb54e47f505ced042db159265f0f0b96061579729ff37c599bd2007
+thirdsharp	The sharp universal exponent for asymptotic tensor rank	https://hexagonmath.org/pdf/2612.05793v1	29	2026-12-28T06:51:10+08:00	79149f0a13b08d6ed96c5ce064c9faa5ac1d5165312cad2910ce831a69ce6f47
+grenfell	When three blocks determine the asymptotic rank of a graph tensor	https://hexagonmath.org/pdf/2612.03430v2	47	2026-12-28T06:51:44+08:00	8535f8e9f9e7c8b7d3da2d9ad6ee31294c33c7b662eaa252b73c9ee642a8273e
+wclg	Three-Block Bounds for the Asymptotic Rank of Weighted Graph Tensors	https://arxiv.org/pdf/2611.37796	47	2026-12-28T06:51:44+08:00	1da5c7e7eceb9f2fc040230b4154d66fbe87a8f0d0897e1b1e562017098c8c46
+two7	Exact asymptotic ranks of two seven-vertex graph tensors	https://hexagonmath.org/pdf/2612.04942v1	19	2026-12-28T06:51:41+08:00	26163f3c1325ca94f00f7669577bc8e3f6acd80e3b5e0c867dea7bcb9be20843
+hard4	Can four hard tensors stay hard together?	https://hexagonmath.org/pdf/2612.07882v1	5	2026-12-28T06:53:01+08:00	838f364fd3ea1d197e99001133f3ca582863a4169de64284e3facdb7166289f4

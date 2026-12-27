@@ -2,6 +2,16 @@
 
 [English](README.md) · [果园](../../README.zh-CN.md) · [中文证明](proof.zh-CN.md) · [16 页 PDF](paper.zh-CN.pdf) · [英文全文](proof.md) · [原文与查新](sources.zh-CN.md)
 
+## [12 月 28 日 · 算术张量几何与谱几何](2026-12-28/README.zh-CN.md)
+
+[三页书与重叠张量](2026-12-28/spectral.zh-CN.md)给出 Tomar 第 10.1 问的肯定解答，并证明 Singh 重叠张量猜想在所有至少 18 方的偶数阶成立。[星形目标](2026-12-28/proof.zh-CN.md)给出 Eto 第 4.13 问的一类部分解，供给可以是任意非零有理张量。研究稿依赖所列文献，尚待独立复核。
+
+[20 篇手稿](2026-12-28/README.zh-CN.md) · [217 页图解与全文](2026-12-28/volume.pdf) · [查新与边界](2026-12-28/review.zh-CN.md) · [形式证明](2026-12-28/lean/)
+
+在根目录运行 `python orchard.py verify atg --full` 可同时复验两批有限计算。两批 Lean 各有编译入口。以下保留原研究。
+
+## 12 月 21 日 · 四方提取
+
 **四个人各拿到一串数字。** 甲、乙拿到同一个行号，丙、丁拿到同一个列号。行列组合会改变这一项的系数。四个人各自对手中的向量做有理线性变换，能否消去这些系数，同时保留尽可能多的行号和列号？
 
 果园将 OpenAI [《Arithmetic tensor geometry》推论 4.1](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L736-L762)和[第 7.1 节的平方构造](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L1870-L1908)，用在 Tokuhiro Eto [预印本 2612.04265v1](https://hexagonmath.org/2612.04265v1) 的两个问题上。这是独立于首轮抽样的数学研究。研究日期为 2026-12-21，尚未经同行评议。

@@ -2,6 +2,16 @@
 
 [简体中文](README.zh-CN.md) · [Orchard](../../README.md) · [Full proof](proof.md) · [Chinese PDF](paper.zh-CN.pdf) · [Lean project](lean/)
 
+## [28 December · Arithmetic and spectral geometry](2026-12-28/README.md)
+
+The follow-up gives an affirmative answer to [Tomar's three-page book question](2026-12-28/book.md), a proof of [Singh's overlapping tensor bound for every even order at least 18](2026-12-28/overlap.md), and [a partial answer to Eto's Question 4.13](2026-12-28/stars.md) for arbitrary nonzero rational supply. These research drafts rely on cited spectral geometry results and await independent review.
+
+[Twenty notes](2026-12-28/README.md) · [Illustrated guide and proofs](2026-12-28/volume.pdf) · [Source register](2026-12-28/sources.tsv) · [Lean scope](2026-12-28/README.md#verify-the-claims)
+
+The command `python orchard.py verify atg --full` now also runs the new finite checks. The two Lean builds are separate. The original study follows.
+
+## 21 December · Four-party extraction
+
 **Four people each receive a label.** The first two see the same row index, the last two the same column index. Each combination of a row and a column carries a coefficient. With one rational linear map per person, how many rows and columns can we keep while turning all the coefficients into ones?
 
 We use [the readable-label inequality](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L736-L762) and [the square construction](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L1870-L1908) from OpenAI's *Arithmetic tensor geometry* to study two questions in Tokuhiro Eto's [Hexagon 2612.04265v1](https://hexagonmath.org/2612.04265v1). This study is separate from the pilot. Research draft, 21 December 2026. No independent peer review yet.

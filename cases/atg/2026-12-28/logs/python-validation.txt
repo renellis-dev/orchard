@@ -1,0 +1,207 @@
+--- bounds.py ---
+C  lower evaluation [3.41075208749655626, 3.41075208749655627]
+C  upper evaluation [3.62672039812260233, 3.62672039812260234]
+C  upper derivative [0.00000000013608596, 0.00000000013608597]
+C  tangent at 0,1/2 [3.62672039807052597, 3.62672039807052598] [3.62672039813856895, 3.62672039813856896]
+C  elementary lower [3.16992500144231236, 3.16992500144231237]
+C  preflat upper    [3.74505130727668937, 3.74505130727668938]
+A  exact rate 0.5 log2(1521/1520) [0.00047441469677442, 0.00047441469677443]
+A  ratio at 39/20 3042/3041
+A  equal endpoint example, k=3, rank 4602 gaps 13959/250000000 5319/80000
+B  constants and 1861 points in the diamond OK
+All rational interval and constant checks passed.
+
+--- finite.py ---
+A  exact Schur checks W4 live tuples 11
+A  exact Schur checks D4(2) live tuples 13
+A  exact Schur checks T0 live tuples 13
+A  noncommuting negative control on an invariant power ('D4(2)', 0, 0, 72)
+A  moved standard-representation lines 48
+A  nested short-row dimensions 3 8 1 root 16
+C  direct conditional-bin check 12 4 vertices per side 495 degree 70 bins 280 good edges 27178 output 248 35
+D  exact grid probabilities 31/1331 149/1089 7/27
+All finite tests passed.
+
+--- pencils.py ---
+A  nonsplit trace tensor ('diagonal', 4) [-64]
+A  complete binary four-site enumeration over Q
+   ('W', 3) 480
+   ('W', 4) 96
+   ('diagonal', 3) 1608
+   ('diagonal', 4) 618
+   ('excluded', 4) 62328
+   ('matrix', 2) 324
+   ('pure', 0) 81
+A  total 65535 nonsplit tests in enumeration 144
+All pencil checks passed.
+
+--- star.py ---
+A  five sites, planes 55 nonzero arrays passing first cut 1804575
+A  active centre passing star 22426 violations 0
+A  inactive centre passing star 196605 violations 186984
+All five-site checks passed.
+
+--- mixed.py ---
+E  exact-rate enclosure 0.08816805737 < e < 0.08816805738
+E  target entropy inequalities verified by integer powers
+E  t=3/4, g(t) at u=71/200 [0.92102109853677387, 0.92102109853677388] tangent slope [0.00022703975037407, 0.00022703975037408]
+E  modular extra-copy exponent > 39/500 for the negative target
+E  selection (12, 5, 5, 2) extra pair size 1 edges 16632 kept 11 third loads [1, 2, 2, 2, 4] trial 156 copies 6 exact output 7 4
+E  selection (9, 2, 2, 5) extra pair size 4 edges 3024 kept 5 third loads [1, 1, 1, 1, 1] trial 73 copies 7 exact output 7 4
+E  small packing instances 8500
+All mixed-label checks passed.
+
+--- collision.py ---
+F  four-copy restricted error count 38 out of 3136
+F.8 affine lower bound at 0 [2.902255692885850621, 2.902255692885850622]
+F.8 affine lower bound at 1 [2.902255692898518253, 2.902255692898518254]
+F.8 affine lower bound at 59028410287/200000000000 [2.902255692889589372, 2.902255692889589373]
+F.8 length 1 types 1 nontrivial entries 2
+F.8 length 2 types 3 nontrivial entries 20
+F.8 length 3 types 6 nontrivial entries 152
+F.8 length 4 types 10 nontrivial entries 1040
+F.8 length 5 types 15 nontrivial entries 6752
+F.8 length 6 types 21 nontrivial entries 42560
+F.9 intercept [0.00000000000878057, 0.00000000000878058] slope [-0.00000000002931183, -0.00000000002931182]
+F.9 angular intervals 142 coarse enclosures [11.6022609, 21.5812638, 0.0124023, 0.3877549]
+F  uniform bound [2.83007499855768763, 2.83007499855768764]
+F  two-bit bound [2.84799690655495001, 2.84799690655495002]
+F  ten-bit mass 99912 word support 524 collision numerator 4954055658254640
+F  ten-bit lower-bound constant [2.85918997498884589, 2.85918997498884590]
+All collision certificates passed.
+
+--- recovery.py ---
+G  leaf dimensions (2, 2) input rank 2 recovered rank 4 images used [2, 2, 2, 2]
+G  leaf dimensions (2, 3) input rank 2 recovered rank 6 images used [4, 4, 4, 4]
+G  leaf dimensions (3, 2, 2) input rank 6 recovered rank 12 images used [4, 4, 4, 4]
+G  leaf dimensions (2, 2, 2, 2) input rank 4 recovered rank 16 images used [8, 8, 8, 8]
+G  example exponent [0.13441801614694451, 0.13441801614694453]
+G  bipartite supports 46305
+G  worst exponent for leaf sizes 4 and 2 [0.37054657130436170, 0.37054657130436171]
+G  exact counts (2, 4) [2, 3, 3, 6, 64785]
+G  exact counts (4, 2) [3, 4, 6, 42, 1303715101884]
+G  exact local matrix constructions 6
+G  flow and cut comparisons 500
+G  integer column comparisons 1944
+All star-target recovery checks passed.
+
+--- flags.py ---
+H  reduced two-row maps 2715 fixed flag optimal 2667 strict loss 48 unbalanced free case 315
+H  ordered bases 168 flags 21 covered with multiplicities [(1, 13), (2, 7), (3, 1)]
+All ordered-flag checks passed.
+
+--- height.py ---
+I  image count 1 to 1156 input height 48 grid bits 33 discarded tails (low/high) [9, 30] max final error 2475880288262176267014824251/158456325028528675187087900672
+I  image count 2 to 2312 input height 48 grid bits 34 discarded tails (low/high) [64, 64] max final error 9903539998412082112209792579/633825300114114700748351602688
+All height-exchange checks passed.
+
+--- onesided.py ---
+J  nested splittings 7500 non-saturated indices checked 2, 3, 5, 7, 31, 257
+J  row spans 3 3 magnitude bits 237 denominator bits 351
+All one-sided checks passed.
+
+--- path.py ---
+K  paired flags, exterior maxima and midpoint comparisons 168
+L  (2, 2, 2) worst rate strictly between 0.37214366897 and 0.37214366898
+L  (2, 2, 2, 2) worst rate strictly between 0.90493356017 and 0.90493356019
+L  (3, 3, 3) worst rate strictly between 1.00173871917 and 1.00173871920
+L  (2, 4, 8) worst rate strictly between 1.93561666660 and 1.93561666663
+L  direct sums, 3 through 8 blocks: all certified below 0.37
+L  graphs with integer vertex costs and sorted prefixes 71298
+L  binary extremizer 12 terms, seven cut ranks [11, 5, 9, 2, 12, 4, 8]
+L  all cuts checked for 7 explicit tensors
+All path checks passed.
+
+--- broadcast.py ---
+M.8 | Copy cost and production rate enclosed at different entropy crossings.
+M.4 | Exact local coefficient extraction on 4955 assignments.
+M.8.1 | The full 32-entry output includes the returned label of size 4.
+M.8.1 | No square block of side 2^n in the first four powers.
+M.5 | 318 tables, 18336 assignments of binary bins.
+M.6 | 250 finite schedules with full recovery under indivisible sizes.
+All broadcast checks passed.
+
+--- weighted.py ---
+N | 36 local tuples. Normalizer 5492 multiplicities [(196, 47432), (256, 68168), (784, 94864), (2401, 23716)]
+N | Small lower certificate [2.9042569203420, 2.9042569203421]
+N | 10 word orbits, 1248 pair orbits, 60466176 tuples in 26102 weighted classes.
+N | Orthogonal symmetric lower certificate [2.905850146430318, 2.905850146430319]
+N | symmetric 24 closed cosine intervals. Minimum certified endpoint > 2905850145545 /10^12.
+N | one_bit 6 closed cosine intervals. Minimum certified endpoint > 2906159806394 /10^12.
+All weighted certificates passed.
+
+--- signed.py ---
+O | 137292 prime/power-of-two projections, 126 divisor filters and a composite negative control.
+O | 2808 direct tests of the two-modulus and four-modulus identities.
+O | 181164 signed separated products tested at all carry targets on three alphabets.
+P | One-copy row maximum 6 over 65536 maps. Two nonnegative copies suffice.
+P | Entrywise reduction to one negative product checked.
+All signed integer checks passed.
+
+--- positive.py ---
+P | 2649 boxes and 4 remaining rectangles.
+P | Grid rectangle 2417851639229258349412352 2417851639229260313783262 2417851639229258349412352 2417851639229260313783262 [0.214070372038789, 0.214070372038790]
+P | Grid rectangle 3789156376772993224247693 3789156376773298337525880 3789156376773072994047214 3789156376773225005472669 [0.169602834669312, 0.169602834669313]
+P | Grid rectangle 4220145084087746556032357 4220145084087746832827734 3158297924069944484517753 3158297924069944489824271 [0.169597894772507, 0.169597894772508]
+P | Grid rectangle 4374595296992204474470811 4374595296992204488411825 2417851639229258349412352 2417851639229267604286968 [0.169602834669438, 0.169602834669439]
+P | Rational law joint H [2.000000000000077609, 2.000000000000077610] mean marginal H [1.169597894772576161, 1.169597894772576162]
+All positive-map checks passed.
+
+--- envelope.py ---
+P | Strict convex comparisons. Full square, leaves 51724 maximum depth 23
+P | Rate exceeds 67839157909/400000000000
+All convex envelope checks passed.
+
+--- rates.py ---
+19-cell example, rate >= 0.431110619749060
+W 2.250000 n= 4 score >= 3.880081527088337 rate >= 0.431120169676481 internal entries 4
+W 2.250000 n= 8 score >= 7.812149800983534 rate >= 0.434008322276863 internal entries 41
+W 2.250000 n= 16 score >= 15.656208609462568 rate >= 0.434894683596182 internal entries 406
+W 2.250000 n= 32 score >= 31.327312255025972 rate >= 0.435101559097582 internal entries 4603
+W 2.250000 n= 64 score >= 62.662172328426462 rate >= 0.435153974502961 internal entries 59632
+W 2.371339 n= 4 score >= 3.998670212138876 rate >= 0.421562481380654 internal entries 4
+W 2.371339 n= 8 score >= 8.074027296110791 rate >= 0.425604863755814 internal entries 41
+W 2.371339 n= 16 score >= 16.196319945614334 rate >= 0.426876965546004 internal entries 406
+W 2.371339 n= 32 score >= 32.411525588515881 rate >= 0.427125845204385 internal entries 4603
+A2 n= 4 A,B,C integers 332021567021591497 649867394418637522 655294580196789219 rate >= 0.693211857853244
+A2 n= 16 A,B,C integers 1275599055801852167 2634567875801839802 2635040337095947753 rate >= 0.694248962315314
+A3 n= 4 A,B,C integers 151237177155825425 939841864301333750 934686602252690692 rate >= 0.871957147867237
+A3 n= 8 A,B,C integers 309841973593481551 1877068816751413125 1864989450048251757 rate >= 0.871975492702630
+W and square-zero rate certificates passed
+
+--- wrect.py ---
+n= 1 k >= 0.311278124459132
+n= 2 k >= 0.394756921259014
+n= 4 k >= 0.416149495951756
+n= 8 k >= 0.421942861215674
+n= 16 k >= 0.423589678453639
+n= 32 k >= 0.424370534574818
+n= 64 k >= 0.424781036058631
+X-marginals exact; rectangular certificates passed
+
+--- replay_rates.py ---
+w 2.25 4 0.4311201696764819598866
+w 2.25 8 0.4340083222768630083033
+w 2.25 16 0.4348946835961824697646
+w 2.25 32 0.4351015590975829494566
+w 2.25 64 0.4351539745029615467603
+w 2.371339 4 0.4215624813806542276926
+w 2.371339 8 0.4256048637558143316441
+w 2.371339 16 0.4268769655460041438976
+w 2.371339 32 0.4271258452043850766283
+A,B,C 4.4256232560666443,9.1404934864156011,9.1421326658123600
+a 2 16 0.6942489623153141861125
+A,B,C 1.0749802908711968,6.5123906848853675,6.4704819628955543
+a 3 8 0.8719754927026309875308
+A,B,C 1.1519312136859233,2.2546804507397791,2.2735097838954736
+a 2 4 0.6932118578532442830609
+A,B,C 0.5247093633053473,3.2607314914186647,3.2428455832174779
+a 3 4 0.8719571478672379363135
+r 0 1 0.3112781244591328639097
+r 0 2 0.3947569212590142589580
+r 0 4 0.4161494959517568739606
+r 0 8 0.4219428612156742355144
+r 0 16 0.4235896784536395065473
+r 0 32 0.4243705345748188231124
+r 0 64 0.4247810360586314670345
+decimal replay passed

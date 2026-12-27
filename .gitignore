@@ -10,6 +10,9 @@ Thumbs.db
 scratch/
 *.pdf
 !cases/atg/paper.zh-CN.pdf
+!cases/atg/2026-12-28/volume.pdf
+cases/atg/2026-12-28/lean/*.olean
+cases/atg/2026-12-28/lean/*.ilean
 !cases/etg/paper.zh-CN.pdf
 *.zip
 
